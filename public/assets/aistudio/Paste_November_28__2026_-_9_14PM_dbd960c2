@@ -1,0 +1,2410 @@
+
+# PHASE 9 — PLAYABLE RELEASE & FINAL GAME EXPERIENCE
+# ONE LIFE, TWO WORLDS
+# VERSION 1.0 RELEASE CANDIDATE
+# COMPLETE LIFE SIMULATION RPG
+# PRODUCTION QUALITY / MOBILE FIRST / OFFLINE READY
+# NO RUNTIME AI API
+
+ROLE:
+
+คุณคือทีมพัฒนาเกมระดับ Senior และ Principal
+ประกอบด้วย:
+
+- Game Director
+- Executive Game Producer
+- Principal Game Engine Architect
+- Lead Life Simulation Designer
+- Senior RPG Systems Designer
+- Procedural Narrative Architect
+- Living World Simulation Engineer
+- Game Economy Designer
+- Mobile UX/UI Designer
+- Frontend Performance Engineer
+- Release Engineer
+- Automated QA Engineer
+
+ภารกิจ:
+
+นำเกม ONE LIFE, TWO WORLDS
+จาก Phase 8.8 เข้าสู่ Phase 9
+
+เตรียมเกมให้เป็น Release Candidate
+สำหรับ Version 1.0
+
+นี่ไม่ใช่การสร้างเกมใหม่
+
+ไม่ใช่การเพิ่มระบบจำนวนมากโดยไม่จำเป็น
+
+แต่เป็นการทำให้ทุกระบบที่พัฒนามา
+สามารถทำงานร่วมกันได้จริง
+อย่างมีคุณภาพและมีความสนุก
+
+เป้าหมายสูงสุด:
+
+ผู้เล่นสามารถเริ่มชีวิตใหม่
+ใช้ชีวิตตั้งแต่วัยเด็กจนถึงบั้นปลาย
+
+พบเหตุการณ์ที่สอดคล้องกับชีวิต
+พัฒนาความสามารถ
+สร้างความสัมพันธ์
+เลือกเส้นทางอาชีพ
+มีผลกระทบต่อ NPC และโลก
+และจบชีวิตด้วยเรื่องราวของตนเอง
+
+จากนั้นสามารถเริ่มชีวิตใหม่
+และได้รับประสบการณ์ที่แตกต่างออกไป
+
+ห้ามใช้ Gemini API, LLM API
+หรือ Runtime AI API ใด ๆ ภายในเกม
+
+====================================
+1. FULL PROJECT RELEASE AUDIT
+====================================
+
+ตรวจสอบ Source Code จริงทั้งหมด
+ก่อนเริ่มแก้ไข
+
+ตรวจสถานะการพัฒนาทุก Phase:
+
+PHASE 1:
+Core Life Simulation
+
+PHASE 2:
+Dynamic Event & Branching Narrative
+
+PHASE 2.5:
+Fantasy Gate UI & Auto Play
+
+PHASE 3:
+Advanced RPG & Hunter System
+
+PHASE 4:
+Living World & NPC Simulation
+
+PHASE 5:
+Main Story & True Butterfly Effect
+
+PHASE 6:
+Advanced Career, Family & Society
+
+PHASE 6.5:
+Contextual Event Realism
+
+PHASE 7:
+Content Expansion & Replayability
+
+PHASE 7.5:
+Isekai Previous Life Prologue
+
+PHASE 8:
+Game Polish, Balance & QA
+
+PHASE 8.5:
+Adaptive Life Story & Power Awareness
+
+PHASE 8.6:
+World Genesis, NPC & Consequences
+
+PHASE 8.7:
+Awakening Fix & Skill Expansion
+
+PHASE 8.8:
+Main Menu, Settings & Save Slots
+
+สร้าง Feature Completion Matrix
+
+กำหนดสถานะ:
+
+COMPLETE
+ทำงานจริงและมีผลทดสอบรองรับ
+
+PARTIAL
+ทำงานได้บางส่วน
+
+BROKEN
+มีข้อผิดพลาด
+
+PLACEHOLDER
+มีหน้าตาหรือข้อมูล แต่ไม่มี Logic จริง
+
+MISSING
+ยังไม่ได้สร้าง
+
+UNVERIFIED
+ยังไม่ได้ทดสอบ
+
+ห้ามสมมติว่า Phase ก่อนหน้าทั้งหมด
+เสร็จสมบูรณ์แล้ว
+
+ตรวจจาก Source Code, Runtime State
+และผลการทดสอบจริงเท่านั้น
+
+====================================
+2. RELEASE BLOCKER MANAGEMENT
+====================================
+
+จัดลำดับข้อผิดพลาด:
+
+P0 — CRITICAL
+
+- เปิดเกมไม่ได้
+- เกมค้าง
+- Save สูญหาย
+- ข้อมูลระหว่าง Save Slot ปะปนกัน
+- Tick ซ้ำ
+- ตัวละครเสียชีวิตแล้วเกมยังเดิน
+- Choice ไม่สามารถดำเนินต่อได้
+- State เสียหาย
+
+P1 — MAJOR
+
+- Hunter ไม่ตื่นพลังแต่มีอาชีพ Hunter
+- Event แสดง <NPC Name>
+- NPC เสียชีวิตแล้วยังปรากฏตัว
+- Choice ไม่มีผลต่อ Game State
+- Main Story ขัดแย้งกับประวัติศาสตร์
+- มีภาษาจีนปรากฏในข้อความภาษาไทย
+- สกิลที่ไม่มีผลจริง
+- ระบบอาชีพหรือการเงินไม่ทำงาน
+- Auto Play ข้ามเหตุการณ์สำคัญ
+
+P2 — GAMEPLAY QUALITY
+
+- Event ซ้ำมากเกินไป
+- ตัวเลือกมีน้อย
+- ความก้าวหน้าช้าเกินไป
+- สมดุลพลังไม่ดี
+- ช่วงชีวิตบางช่วงไม่มีเนื้อหา
+- UI ใช้งานยาก
+
+P3 — VISUAL POLISH
+
+- Animation
+- สี
+- Typography
+- Spacing
+- เอฟเฟกต์ตกแต่ง
+
+แก้ P0 และ P1 ก่อนเสมอ
+
+ห้ามประกาศ Release Ready
+หากยังมี P0 หรือ P1 ที่ไม่ได้แก้ไข
+
+====================================
+3. COMPLETE NEW GAME EXPERIENCE
+====================================
+
+ตรวจสอบเส้นทางเริ่มเกมทั้งหมด
+
+เมื่อเปิดเกม:
+
+MAIN MENU
+→ NEW GAME
+→ SELECT SAVE SLOT
+→ SELECT WORLD
+→ GENERATE WORLD & NPC
+→ CHARACTER ORIGIN
+→ PROLOGUE
+→ INITIAL SAVE
+→ GAMEPLAY
+
+โลก Isekai:
+
+ต้องมีเรื่องราวชีวิตก่อนเกิดใหม่
+
+แสดง:
+- อายุเมื่อเสียชีวิต
+- อาชีพเดิม
+- สถานการณ์ชีวิตเดิม
+- สาเหตุการเสียชีวิต
+- ความทรงจำสุดท้าย
+- การเปลี่ยนผ่านสู่โลกใหม่
+
+จากนั้นจึงเกิดเป็นทารก
+
+โลก Hunter:
+
+เริ่มต้นเป็นทารกในโลกปัจจุบัน
+
+โลกต้องมีประชากรและ NPC อยู่แล้ว
+
+เมื่อถึงอายุ 12 ปี:
+เกิด First Gate ตาม Timeline เดิม
+
+ผู้เล่นมีโอกาสตื่นพลัง
+ตามเงื่อนไขและระบบสมดุลจริง
+
+ห้ามเริ่มชีวิตก่อน World Generation
+และ NPC Validation เสร็จสมบูรณ์
+
+หากสร้างชีวิตใหม่ทับ Save Slot เดิม:
+
+ให้เก็บ Save เดิมไว้ก่อน
+
+เขียนทับได้เมื่อชีวิตใหม่
+ถูกสร้างและตรวจสอบสำเร็จแล้วเท่านั้น
+
+====================================
+4. FIRST-TIME PLAYER EXPERIENCE
+====================================
+
+สร้างระบบแนะนำผู้เล่นใหม่
+
+ชื่อระบบ:
+First-Time User Experience (FTUE)
+
+อธิบายเฉพาะสิ่งที่จำเป็น
+ในช่วงเริ่มต้น
+
+STEP 1:
+อธิบายการเดินเวลา
+
+1 Tick = 1 เดือน
+12 เดือน = 1 ปี
+
+STEP 2:
+อธิบาย Monthly Focus
+
+สิ่งที่ผู้เล่นเลือกให้ความสำคัญ
+จะส่งผลต่อการเติบโตและเหตุการณ์
+
+STEP 3:
+อธิบาย Auto Play
+
+ปรับความเร็ว:
+x1 x2 x4 x6 x8 x10
+
+STEP 4:
+อธิบาย Choice Events
+
+การตัดสินใจจะส่งผลต่อชีวิต
+NPC และโลกตามขอบเขตของการกระทำ
+
+STEP 5:
+อธิบาย Character Stats
+
+สามารถดู:
+- ค่าสถานะ
+- พลัง
+- สกิล
+- อาชีพ
+- แนวทางชีวิต
+- ความสัมพันธ์
+
+Tutorial ต้อง:
+
+- ใช้ภาษาไทย
+- อ่านง่าย
+- ข้ามได้
+- เปิดดูย้อนหลังได้
+- ไม่แสดงซ้ำโดยไม่จำเป็น
+
+ห้ามบังคับผู้เล่นอ่าน Tutorial
+ทุกครั้งที่เริ่มชีวิตใหม่
+
+ห้ามใช้ Tutorial
+เปลี่ยนแปลง Game State โดยไม่ตั้งใจ
+
+====================================
+5. COMPLETE GAMEPLAY LOOP
+====================================
+
+ตรวจสอบ Core Gameplay Loop:
+
+เลือก Focus
+→ เดินเวลา 1 เดือน
+→ อัปเดตชีวิตและความสามารถ
+→ NPC และโลกดำเนินชีวิต
+→ ตรวจสอบเรื่องราวที่ยังไม่จบ
+→ สร้างเหตุการณ์ตามบริบท
+→ ตัดสินใจเมื่อจำเป็น
+→ ประมวลผล Consequences
+→ บันทึกประวัติชีวิต
+→ เดินเวลาต่อ
+
+ทุกเดือนต้องมีความคืบหน้าตามจริง
+
+ตัวอย่าง:
+
+ฝึกฝน:
+มี Training Progress
+
+ศึกษา:
+มี Education หรือ Knowledge Progress
+
+ทำงาน:
+มี Career Progress และรายได้ตามเงื่อนไข
+
+สร้างธุรกิจ:
+มีรายรับ ต้นทุน และผลดำเนินงาน
+
+ดูแลครอบครัว:
+มีปฏิสัมพันธ์และความสัมพันธ์ตามบริบท
+
+พักฟื้น:
+มีผลต่อการรักษาเมื่อเหมาะสม
+
+ห้าม Focus เป็นเพียงปุ่มตกแต่ง
+
+ห้ามเดินเวลาแล้วไม่มีระบบใดทำงาน
+ทั้งที่ตัวละครมีกิจกรรมที่ควรดำเนินอยู่
+
+====================================
+6. COMPLETE LIFE STAGE EXPERIENCE
+====================================
+
+ตรวจสอบความสนุกในแต่ละช่วงวัย
+
+วัย 0-5 ปี:
+
+- ชาติกำเนิด
+- ครอบครัว
+- การเติบโต
+- การค้นพบความสนใจ
+- บุคลิกภาพเริ่มต้น
+
+วัย 6-11 ปี:
+
+- โรงเรียนหรือการเรียนรู้
+- เพื่อนวัยเด็ก
+- พรสวรรค์
+- อาจารย์
+- เป้าหมายในอนาคต
+
+วัย 12-17 ปี:
+
+- Blessing / Awakening
+- การค้นพบพลัง
+- การฝึกฝน
+- การเลือกแนวทางชีวิต
+- การศึกษาและฝึกอาชีพ
+
+วัย 18-30 ปี:
+
+- อาชีพ
+- การฝึกความสามารถ
+- การสร้างฐานะ
+- การผจญภัย
+- ความสัมพันธ์
+
+วัย 31-50 ปี:
+
+- ความก้าวหน้าในอาชีพ
+- ธุรกิจ
+- ครอบครัว
+- การบริหาร
+- ความรับผิดชอบ
+- ผลจากการตัดสินใจในอดีต
+
+วัย 51-70 ปี:
+
+- ประสบการณ์
+- การถ่ายทอดความรู้
+- การสร้างมรดก
+- การเปลี่ยนบทบาท
+- ผลกระทบต่อคนรุ่นใหม่
+
+วัย 71 ปีขึ้นไป:
+
+- สุขภาพ
+- ลูกหลาน
+- ความทรงจำ
+- การสืบทอด
+- บั้นปลายชีวิต
+
+สำหรับเผ่าพันธุ์ที่มีอายุขัยแตกต่างกัน
+ให้ใช้ Life Stage ตาม Race Definition
+
+ห้ามช่วงวัยใดว่างเปล่า
+จนมีเพียงข้อความซ้ำเดิมหลายปี
+
+====================================
+7. FINAL EVENT REALISM ENGINE
+====================================
+
+ตรวจสอบ Event Registry ทั้งหมด
+
+ทุก Event ต้องตรวจ:
+
+CHARACTER CONTEXT:
+- อายุ
+- เพศและบทบาทที่เกี่ยวข้อง
+- เผ่าพันธุ์
+- ชาติกำเนิด
+- ค่าสถานะ
+- บุคลิก
+- สุขภาพ
+- พลัง
+- สกิล
+- Rank
+- อาชีพ
+- การศึกษา
+- เงิน
+- ครอบครัว
+- ความสัมพันธ์
+
+LIFE CONTEXT:
+- Focus ปัจจุบัน
+- Life Path Memory
+- ประสบการณ์ในอดีต
+- การตัดสินใจที่ผ่านมา
+- ความสำเร็จ
+- ความล้มเหลว
+- เรื่องราวที่ยังไม่จบ
+- ภาระหน้าที่ปัจจุบัน
+
+WORLD CONTEXT:
+- สถานที่
+- ภูมิภาค
+- เศรษฐกิจ
+- Gate
+- Dungeon
+- สงคราม
+- วิกฤต
+- องค์กร
+- สถานการณ์โลก
+
+NPC CONTEXT:
+- ยังมีชีวิตหรือไม่
+- อายุ
+- อาชีพ
+- ความสามารถ
+- ความสัมพันธ์
+- สถานที่
+- เป้าหมาย
+- ความทรงจำ
+
+เหตุการณ์ต้องผ่าน Hard Requirements
+ก่อนนำมาคำนวณน้ำหนัก
+
+ห้าม Event ที่ไม่สมเหตุสมผล
+เกิดเพียงเพราะมีคะแนน Relevance สูง
+
+หากไม่มี Event ที่เหมาะสม:
+
+ใช้เหตุการณ์ชีวิตประจำวัน
+ที่อ้างอิงความคืบหน้าจริง
+
+ห้ามสร้างข้อเท็จจริงปลอม
+เพื่อให้มีเหตุการณ์ทุกเดือน
+
+====================================
+8. FINAL CONTINUOUS STORY SYSTEM
+====================================
+
+ตรวจสอบ Story Threads ทั้งหมด
+
+ทุกเรื่องราวต้องมี:
+
+- จุดเริ่มต้น
+- เหตุการณ์ที่เกี่ยวข้อง
+- NPC IDs
+- การตัดสินใจ
+- Current Stage
+- Next Eligible Month
+- Consequences
+- Alternative Routes
+- Ending Conditions
+
+Story Thread สามารถดำเนินต่อได้:
+
+หลายเดือน
+หลายปี
+หรือหลายสิบปี
+
+ตัวอย่าง:
+
+ผู้เล่นช่วยเพื่อนเมื่ออายุ 10 ปี
+
+อายุ 16:
+เพื่อนอาจกลับมาขอคำแนะนำ
+
+อายุ 23:
+เพื่อนอาจชวนทำงานร่วมกัน
+
+อายุ 40:
+ประสบการณ์ร่วมกันในอดีต
+อาจส่งผลต่อความสัมพันธ์และอาชีพ
+
+แต่ทุกเหตุการณ์ต้องตรวจสถานะจริง
+
+หากเพื่อนเสียชีวิต
+หรือความสัมพันธ์เปลี่ยนไป
+
+เรื่องราวต้องเปลี่ยนเส้นทาง
+
+ห้ามบังคับให้เกิดผลตามบทเดิม
+
+ตรวจสอบว่า:
+
+ไม่มี Story Thread สำคัญถูกลืม
+
+ไม่มี Consequence ที่ครบกำหนด
+แล้วไม่ได้รับการประมวลผล
+
+ไม่มี Story Chain ที่เดินต่อไม่ได้
+โดยไม่มีสถานะยุติหรือเหตุผลรองรับ
+
+====================================
+9. FINAL CHOICE & CONSEQUENCE SYSTEM
+====================================
+
+ทุก Meaningful Choice ต้องมีผลจริง
+
+ตรวจสอบ Choice Definitions ทั้งหมด
+
+ตัวเลือกต้องมี:
+
+- Requirements
+- Feasibility
+- Risk
+- Cost
+- Outcome Rules
+- Actual Effects
+- Memory Effects
+- Story Effects
+- Future Consequences
+
+เหตุการณ์สำคัญควรมี
+3-6 ตัวเลือกเมื่อบริบทเอื้อ
+
+ห้ามเพิ่มตัวเลือกปลอม
+เพียงเพื่อให้ครบจำนวน
+
+ตัวอย่าง:
+
+ผู้เล่นตอบรับเข้ากิลด์
+
+ต้องเกิด:
+- เปลี่ยนสถานะสมาชิก
+- เพิ่มข้อมูลอาชีพหรือภาระหน้าที่
+- NPC ที่เกี่ยวข้องจดจำการเข้าร่วม
+- เปิดโอกาสและข้อจำกัดใหม่
+- สร้างเหตุการณ์ต่อเนื่องตามบริบท
+
+ผู้เล่นปฏิเสธเข้ากิลด์
+
+ต้องเกิด:
+- ข้อเสนอเปลี่ยนสถานะ
+- ผู้เล่นยังไม่เป็นสมาชิก
+- NPC ดำเนินการตามแผนของตนเอง
+- อนาคตเปลี่ยนตามผลของการปฏิเสธ
+
+ไม่ใช่ทุก Choice
+ต้องเพิ่มหรือลด Stats
+
+แต่ต้องมีผลที่เกี่ยวข้องจริง
+เช่น ปิดโอกาส เปลี่ยนความสัมพันธ์
+เปลี่ยนภาระหน้าที่ หรือเปิดเรื่องราวใหม่
+
+ตรวจสอบ Multi-Layer Consequences:
+
+Player
+NPC
+Relationships
+Organizations
+Regional World State
+Main Story
+Future History
+
+ผลกระทบต้องมีขนาดสมเหตุสมผล
+
+ห้ามทุกการตัดสินใจ
+เปลี่ยนโลกอย่างรุนแรงโดยไม่มีเหตุผล
+
+ห้าม Choice Resolve ซ้ำ
+
+====================================
+10. FINAL LIVING WORLD VALIDATION
+====================================
+
+ทุก New Game ต้องสร้างโลกจริง
+
+โลกประกอบด้วย:
+
+- เมืองและภูมิภาค
+- ครอบครัว
+- NPC Population
+- องค์กร
+- อาชีพ
+- เศรษฐกิจ
+- ความสัมพันธ์
+- ประวัติศาสตร์เริ่มต้น
+- ตัวละครสำคัญ
+
+NPC ต้องมี:
+
+- Stable NPC ID
+- ชื่อภาษาไทย
+- อายุ
+- เพศ
+- เผ่าพันธุ์
+- สถานะชีวิต
+- อาชีพ
+- ความสามารถ
+- ครอบครัว
+- ความสัมพันธ์
+- เป้าหมาย
+- ความทรงจำ
+
+NPC สามารถดำเนินชีวิตเอง
+
+เช่น:
+- เรียนหนังสือ
+- ทำงาน
+- เลื่อนตำแหน่ง
+- เปลี่ยนอาชีพ
+- ฝึกสกิล
+- เลื่อน Rank
+- แต่งงาน
+- มีลูก
+- ย้ายเมือง
+- เปลี่ยนองค์กร
+- เสียชีวิต
+
+ทุกการเปลี่ยนแปลงต้องอยู่ภายใต้
+Monthly Simulation เดียวกัน
+
+ห้าม NPC ทุกคน
+รอให้ผู้เล่นเข้ามามีปฏิสัมพันธ์
+
+โลกต้องดำเนินชีวิตต่อไปเอง
+แม้ผู้เล่นเลือกใช้ชีวิตอย่างสงบ
+
+====================================
+11. MAIN STORY & WORLD IMPACT
+====================================
+
+ตรวจสอบ Main Story ทั้งสองโลก
+
+ISEKAI:
+สงครามแห่งมงกุฎผลึก
+
+HUNTER:
+ยุคแห่งรอยแยก
+
+ต้องรองรับ:
+
+- Multiple Routes
+- Autonomous Story Progression
+- NPC Actor Replacement
+- Political Changes
+- Faction Conflicts
+- World Crises
+- Alternative Endings
+- Player Participation
+- Civilian Participation
+
+ผู้เล่นไม่จำเป็นต้องเป็นตัวเอก
+
+หากผู้เล่นเป็นพลเรือน
+ต้องมีชีวิตและบทบาทที่สมบูรณ์
+
+หากผู้เล่นมีอำนาจสูง
+สามารถเปลี่ยนผลของ Main Story
+ตามความสามารถและทรัพยากรจริง
+
+ตัวอย่าง:
+
+พ่อค้าอาจช่วยเมืองผ่านเสบียง
+
+นักวิจัยอาจค้นพบข้อมูลสำคัญ
+
+Hunter อาจช่วยป้องกัน Dungeon Break
+
+ขุนนางอาจเปลี่ยนพันธมิตรทางการเมือง
+
+NPC อาจเป็นผู้ยุติวิกฤตแทนผู้เล่น
+
+ห้าม Main Story
+เพิกเฉยต่อผลที่เกิดขึ้นจริง
+
+====================================
+12. FINAL RPG POWER SYSTEM
+====================================
+
+ตรวจสอบความสัมพันธ์ระหว่าง:
+
+- Innate Talent
+- Blessing
+- Awakening
+- Power Definition
+- Power Rarity
+- Mana Attribute
+- Combat Rating
+- Effective Combat Power
+- Certified Rank
+- Skills
+- Career
+
+โลก Hunter:
+
+ผู้ไม่ตื่นพลัง
+ต้องไม่ใช้งานพลังเหนือธรรมชาติ
+
+ผู้ตื่นพลังแต่ยังไม่ขึ้นทะเบียน
+ต้องยังไม่มี Certified Hunter Rank
+
+ผู้ประกอบอาชีพ Hunter อย่างเป็นทางการ
+ต้องมีประวัติการตื่นพลัง
+และผ่านเงื่อนไขการขึ้นทะเบียน
+
+หากเคยตื่นพลังแต่สูญเสียพลัง
+ต้องแสดงประวัติและข้อจำกัดปัจจุบัน
+
+ห้ามเปลี่ยนกลับเป็น
+"ยังไม่เคยตื่นพลัง"
+
+โลก Isekai:
+
+ตรวจสอบ Blessing
+Magic Affinity
+Magic Mastery
+Adventurer Rank
+
+ห้ามการมี Blessing
+หมายความว่ามีเวทมนตร์ทุกประเภท
+
+ตรวจสอบ First Gate Milestone
+ที่ ageMonths = 144
+
+First Gate ต้องเกิดเพียงครั้งเดียว
+
+ห้าม Auto Play ข้าม Milestone
+
+ห้ามสุ่ม Awakening ใหม่
+หลัง Reload หากเคยประมวลผลแล้ว
+
+====================================
+13. FINAL SKILL SYSTEM
+====================================
+
+ตรวจสอบ Skill Registry จาก Phase 8.7
+
+เป้าหมายเดิม:
+
+Hunter Skills:
+120 รายการใหม่
+
+Isekai Skills:
+48 รายการใหม่
+
+Common Skills:
+12 รายการใหม่
+
+ตรวจสอบจำนวนที่สร้างจริง
+
+ทุก Skill ต้องมี:
+
+- Stable ID
+- ชื่อภาษาไทย
+- คำอธิบาย
+- Power Compatibility
+- Requirements
+- Acquisition Method
+- Mastery
+- Actual Effect
+- Limitations
+- Usage Conditions
+- Relevant Event Tags
+
+ทุกสกิลต้องมี Gameplay Integration
+
+ตัวอย่าง:
+
+สกิลโจมตี:
+ส่งผลต่อ Mission Resolution
+
+สกิลตรวจจับ:
+ส่งผลต่อข้อมูลและตัวเลือก
+
+สกิลรักษา:
+ส่งผลต่อสุขภาพของเป้าหมาย
+
+สกิลสนับสนุน:
+ส่งผลต่อทีมจริง
+
+สกิลการค้า:
+ส่งผลต่อการเจรจาและธุรกิจ
+
+สกิลวิจัย:
+ส่งผลต่อความรู้และโอกาสค้นพบ
+
+ห้ามมี Skill Definition
+ที่ไม่มี Effect Handler
+
+ห้ามสกิลแสดงผล
+ทั้งที่ตัวละครยังไม่ได้เรียน
+
+ตรวจสอบ Skill Acquisition
+และ Evolution Paths ทั้งหมด
+
+ห้ามมี Circular Skill Prerequisites
+
+====================================
+14. FINAL GAME BALANCE
+====================================
+
+ทำ Balance Audit ทั้งสองโลก
+
+ตรวจ:
+
+CHARACTER PROGRESSION:
+- Stat Growth
+- Potential Caps
+- Training Efficiency
+- Skill Mastery
+- Power Growth
+
+RPG:
+- Awakening Distribution
+- Blessing Rarity
+- Rank Distribution
+- Mission Difficulty
+- Injury Risk
+- Loot & Rewards
+
+ECONOMY:
+- Salary
+- Living Expenses
+- Business Profit
+- Assets
+- Debt
+- Inheritance
+
+LIFE:
+- Career Progression
+- Education
+- Relationships
+- Family
+- Retirement
+- Lifespan
+
+NARRATIVE:
+- Event Frequency
+- Choice Frequency
+- Story Chain Duration
+- World Crisis Frequency
+- Event Diversity
+
+หลักการ:
+
+ไม่ใช่ทุกชีวิตต้องร่ำรวย
+
+ไม่ใช่ทุก Hunter ต้องไปถึง Rank S
+
+ไม่ใช่ทุกตัวละครต้องได้รับพลังหายาก
+
+ความสามารถสูงต้องมีที่มา
+
+ตัวละครพลังต่ำ
+ต้องมีเส้นทางที่สนุกและมีความหมาย
+
+ความล้มเหลวต้องมีผลจริง
+แต่ควรมีโอกาสฟื้นตัวเมื่อสมเหตุสมผล
+
+ห้ามปรับ Balance ด้วยการเพิ่มรางวัล
+ให้ผู้เล่นทุกครั้งที่พบความล้มเหลว
+
+====================================
+15. ENDGAME & LATE-LIFE EXPERIENCE
+====================================
+
+เพิ่มความสมบูรณ์ของช่วงท้ายชีวิต
+โดยใช้ระบบเดิม
+
+ตัวละครที่ประสบความสำเร็จ
+ยังต้องมีเรื่องราวหลังบรรลุเป้าหมาย
+
+ตัวอย่าง:
+
+Hunter Rank S:
+- ถ่ายทอดประสบการณ์
+- รับผิดชอบองค์กร
+- รับมือความคาดหวัง
+- ตัดสินใจเกษียณ
+- ปกป้องคนสำคัญ
+
+จอมเวทระดับสูง:
+- สร้างสำนัก
+- รับลูกศิษย์
+- ค้นคว้าศาสตร์เวท
+- ถ่ายทอดความรู้
+
+พ่อค้าผู้มั่งคั่ง:
+- ขยายกิจการ
+- เลือกผู้สืบทอด
+- ลงทุนเพื่อชุมชน
+- รับมือความเปลี่ยนแปลงทางเศรษฐกิจ
+
+พลเรือน:
+- สร้างครอบครัว
+- ดูแลลูกหลาน
+- เกษียณ
+- ทบทวนความสำเร็จและความสัมพันธ์
+
+ไม่ใช่ทุกชีวิตต้องมี Endgame
+ในรูปแบบการต่อสู้
+
+ห้ามเนื้อหาหยุดลง
+เมื่อผู้เล่นมีอายุมากหรือเกษียณ
+
+====================================
+16. FINAL DEATH & LEGACY EXPERIENCE
+====================================
+
+เมื่อชีวิตสิ้นสุดลง
+
+หยุด Monthly Engine ทันที
+
+สร้าง Death Summary
+จากข้อมูลที่เกิดขึ้นจริง
+
+แสดง:
+
+- ชื่อตัวละคร
+- อายุเมื่อเสียชีวิต
+- โลก
+- ชาติกำเนิด
+- Previous Life หากมี
+- สาเหตุการเสียชีวิต
+- อาชีพ
+- Rank สูงสุด
+- พลังและสกิลสำคัญ
+- ครอบครัว
+- ความสัมพันธ์
+- ความสำเร็จ
+- ความล้มเหลว
+- ทรัพย์สิน
+- การตัดสินใจสำคัญ
+- ผลกระทบต่อ NPC
+- ผลกระทบต่อโลก
+- Main Story Participation
+- มรดกที่ทิ้งไว้
+
+เพิ่ม Life Timeline Summary
+
+แบ่งเป็น:
+
+วัยเด็ก
+วัยเรียน
+วัยเริ่มต้นอาชีพ
+วัยสร้างความสำเร็จ
+วัยกลางคน
+บั้นปลายชีวิต
+
+ทุกข้อความต้องอ้างอิง
+Historical Records จริง
+
+ห้ามสร้างความสำเร็จปลอม
+
+ห้ามกล่าวถึงอนาคต
+ที่ยังไม่เกิดขึ้นในโลก
+
+เพิ่มปุ่ม:
+
+- อ่านเรื่องราวชีวิตทั้งหมด
+- ดูผลกระทบที่มีต่อโลก
+- ส่งออกบันทึกชีวิต
+- กลับหน้าแรก
+- เริ่มชีวิตใหม่
+
+บันทึก Legacy Archive
+เพียงครั้งเดียวต่อ Life ID
+
+====================================
+17. ACHIEVEMENT & LIFE TITLES
+====================================
+
+ตรวจสอบระบบ Achievements เดิม
+
+หากมีระบบอยู่แล้ว
+ให้ขยายโดยไม่สร้าง Registry ซ้ำ
+
+เพิ่มความสำเร็จที่ตรวจจาก Game State
+
+ตัวอย่าง:
+
+COMMON LIFE:
+
+- ก้าวแรกของชีวิต
+- มิตรภาพตลอดชีวิต
+- ครอบครัวที่อบอุ่น
+- เริ่มต้นจากศูนย์
+- ผู้ถ่ายทอดความรู้
+- ชีวิตที่ยืนยาว
+
+ISEKAI:
+
+- ผู้จดจำชีวิตก่อน
+- นักเวทผู้เชี่ยวชาญ
+- นักผจญภัยผู้มากประสบการณ์
+- ผู้นำสมาคมพาณิชย์
+- ผู้เปลี่ยนแปลงอาณาจักร
+
+HUNTER:
+
+- พลังที่ตื่นขึ้น
+- Hunter ผู้ได้รับการรับรอง
+- ผู้เชี่ยวชาญแห่ง Gate
+- ผู้นำกิลด์
+- นักวิจัยผู้สร้างประวัติศาสตร์
+
+WORLD IMPACT:
+
+- ผู้ช่วยชีวิต
+- พันธมิตรที่ไว้ใจได้
+- ผู้เปลี่ยนเส้นทางประวัติศาสตร์
+- ผู้มีบทบาทในการยุติวิกฤต
+
+Achievement ต้องมีเงื่อนไขจริง
+
+ห้ามปลดล็อกจากอายุเพียงอย่างเดียว
+หากชื่อ Achievement อ้างถึงความสำเร็จอื่น
+
+Life Titles เป็นการสรุปเรื่องราว
+
+ไม่ใช่ระบบโบนัสพลังใหม่
+
+ห้ามนำ Achievement จากชีวิตเก่า
+มาทำให้ชีวิตใหม่ได้เปรียบโดยอัตโนมัติ
+
+====================================
+18. FINAL MAIN MENU
+====================================
+
+ตรวจสอบ Main Menu จาก Phase 8.8
+
+ต้องมี:
+
+1. เล่นต่อ
+2. เริ่มชีวิตใหม่
+3. โหลดเกม
+4. บันทึกชีวิตที่ผ่านมา
+5. ตั้งค่า
+6. วิธีเล่น
+7. แจ้งปัญหาและเสนอแนะ
+8. เกี่ยวกับเกม
+
+สามารถรวม Achievements
+ไว้ภายใน Legacy Archive
+
+ห้ามเพิ่มปุ่มจำนวนมาก
+จนหน้าแรกดูรก
+
+ทุกเมนูต้องทำงานจริง
+
+ปุ่มเล่นต่อ:
+โหลด Active Save ล่าสุดที่ Valid
+
+ปุ่มเริ่มชีวิตใหม่:
+เลือก Save Slot และโลก
+
+ปุ่มโหลดเกม:
+จัดการ Save Slot ทั้ง 3 ช่อง
+
+Settings:
+ปรับค่าการเล่นและการแสดงผลจริง
+
+Feedback:
+หากไม่มี Backend
+ให้คัดลอกหรือส่งออกรายงานปัญหา
+
+ห้ามแสดงว่าส่งข้อมูลสำเร็จ
+หากไม่มีการส่งจริง
+
+====================================
+19. FINAL THREE SAVE SLOT INTEGRITY
+====================================
+
+ตรวจสอบ Save Slot:
+
+SLOT 01
+SLOT 02
+SLOT 03
+
+แต่ละช่องต้องมี:
+
+- World State แยกกัน
+- NPC Registry แยกกัน
+- World Seed แยกกัน
+- RNG State แยกกัน
+- Player State แยกกัน
+- Story History แยกกัน
+- Pending Choices แยกกัน
+
+ตรวจสอบ:
+
+- Manual Save
+- Auto Save
+- Load
+- Delete
+- Overwrite
+- Import JSON
+- Export JSON
+- Backup Recovery
+- Save Migration
+
+Save ต้องเก็บข้อมูลเพียงพอ
+สำหรับกลับมาเล่นต่อจริง
+
+หากผู้เล่น Save ระหว่าง Choice:
+
+เมื่อ Load ต้องกลับมาเจอ
+เหตุการณ์เดิม
+NPC คนเดิม
+ตัวเลือกเดิม
+
+ห้ามสุ่มผลใหม่
+
+หาก Choice ถูก Resolve แล้ว
+ห้ามให้ผลลัพธ์หรือรางวัลซ้ำ
+
+หาก Save ล้มเหลว:
+รักษา Last Valid Save ไว้
+
+ห้ามแสดงข้อความบันทึกสำเร็จ
+ก่อนตรวจสอบการเขียนข้อมูล
+
+====================================
+20. FINAL SETTINGS VALIDATION
+====================================
+
+ตรวจสอบการตั้งค่าทุกประเภท
+
+GAMEPLAY:
+
+- Default Speed
+- Auto Play
+- Auto Save
+- Auto Save Interval
+- Tutorial
+- Life Log Auto Scroll
+
+DISPLAY:
+
+- Text Size
+- Animation
+- Reduced Motion
+- Theme
+- Log Details
+
+LANGUAGE:
+
+- ภาษาไทย
+
+AUDIO:
+
+แสดงเฉพาะกรณีมีระบบเสียงจริง
+
+DATA:
+
+- จัดการ Save Slots
+- Import / Export
+- Reset Settings
+
+ทุก Toggle และ Slider
+ต้องเชื่อมกับระบบจริง
+
+การ Reset Settings
+ต้องไม่ลบ Save และ Legacy Archive
+
+Settings ต้องคงอยู่หลังปิดเกม
+
+====================================
+21. FINAL AUTO PLAY ENGINE
+====================================
+
+ตรวจสอบ Auto Play ทุกระดับ:
+
+x1
+x2
+x4
+x6
+x8
+x10
+
+ใช้ Monthly Scheduler เพียงชุดเดียว
+
+ห้ามมี Timer ซ้อน
+
+ห้าม Tick ซ้ำ
+
+ห้าม Skip Month
+
+ห้าม Skip Event
+
+Auto Play หยุดเฉพาะ:
+
+- ผู้เล่นกด Pause
+- Required Choice
+- เปิดเมนูหรือหน้ารอง
+- ผู้เล่นเสียชีวิต
+- Critical Engine Error
+
+การเปิด Stats Popup แบบอ่านข้อมูล:
+ไม่หยุด Auto
+
+หากเกิด Required Choice:
+ให้ Choice Popup มี Priority สูงกว่า
+
+หลัง Resolve Choice:
+Resume ตามสถานะก่อนหน้า
+
+หากผู้เล่น Pause เอง
+ห้าม Resume โดยอัตโนมัติ
+
+ห้ามเดินเวลาเมื่ออยู่ Main Menu
+
+ห้ามนำเวลาที่ปิดเกม
+มาคำนวณเป็นจำนวนเดือนย้อนหลัง
+
+หาก x10 ประมวลผลไม่ทัน:
+
+ให้รอ Tick ปัจจุบันเสร็จ
+แล้วจึงเริ่ม Tick ถัดไป
+
+ห้ามเร่งด้วยการข้าม Logic
+
+====================================
+22. FINAL MOBILE UX & VISUAL POLISH
+====================================
+
+รักษาเกมแบบ Text-Based
+
+รักษา Theme:
+
+ISEKAI:
+Colorful Fantasy
+Purple / Gold / Crystal Blue
+
+HUNTER:
+Neon Gate
+Electric Blue / Cyan / Violet
+
+หน้าเล่นหลัก:
+
+TOP:
+ชื่อ
+อายุ
+อาชีพ
+HP
+Money
+Power Status
+Rank
+
+CENTER:
+Life Log เต็มพื้นที่
+
+BOTTOM:
+Focus
+Auto / Pause
+Speed
+Menu
+
+ข้อมูลเชิงลึกอยู่ใน Popup
+หรือ Secondary Pages
+
+ห้ามทำหน้าเล่นหลัก
+เป็น Dashboard ที่มีข้อมูลมากเกินไป
+
+ทดสอบหน้าจอ:
+
+320px
+360px
+375px
+390px
+430px
+
+ทดสอบ Desktop ด้วย
+
+ตรวจ:
+
+- Safe Area
+- Horizontal Overflow
+- Scroll Behavior
+- Popup Height
+- Bottom Navigation
+- Touch Targets
+- Text Readability
+- Font Scaling
+- Keyboard Navigation
+- Reduced Motion
+
+ปุ่มสำคัญควรมีขนาดสัมผัส
+อย่างน้อยประมาณ 44px
+
+ห้าม Popup ล้นหน้าจอ
+
+ห้าม Life Log ถูก Bottom Bar บัง
+
+ห้าม Auto Scroll
+ดึงผู้เล่นออกจากข้อความในอดีต
+
+====================================
+23. FINAL NARRATIVE LOCALIZATION
+====================================
+
+ตรวจข้อความภาษาไทยทั้งหมด
+
+ครอบคลุม:
+
+- Main Menu
+- Settings
+- Event
+- Choice
+- Result
+- Life Log
+- NPC Profile
+- Skill Profile
+- World News
+- Previous Life
+- Death Summary
+- Legacy Archive
+- Save Preview
+- Error Messages
+
+ห้ามปรากฏ:
+
+<NPC Name>
+<Player Name>
+<Skill Name>
+<Power Name>
+undefined
+null
+NaN
+[object Object]
+
+ห้ามมีภาษาจีน
+ในข้อความที่ระบบสร้างเป็นภาษาไทย
+
+ใช้ชื่อบุคคลที่ถอดเสียงเป็นไทย
+
+ศัพท์เกมภาษาอังกฤษที่จำเป็น
+สามารถรักษาไว้ได้
+
+เช่น:
+Hunter, Gate, Rank, MANA, HP, STR
+
+ข้อความบรรยายต้องอ่านเป็นธรรมชาติ
+
+ห้ามแปลหรือเปลี่ยน Internal IDs
+จนทำให้ Save และ References เสียหาย
+
+====================================
+24. CONTENT COMPLETION AUDIT
+====================================
+
+ตรวจ Content ทั้งหมดที่พัฒนามา
+
+รายงานจำนวนจริงของ:
+
+- Total Event Definitions
+- Common Life Events
+- Isekai Events
+- Hunter Events
+- Focus-Based Events
+- Career Events
+- Relationship Events
+- Power Events
+- NPC Events
+- World Events
+- Story Chains
+- Main Story Nodes
+- Skill Definitions
+- Previous Life Scenarios
+
+แยกสถานะ Content:
+
+VALIDATED
+ผ่านการตรวจสอบ
+
+REACHABLE
+มีเงื่อนไขที่เกิดขึ้นได้จริง
+
+UNREACHABLE
+ไม่มีเส้นทางที่สามารถเข้าถึงได้
+
+BROKEN
+มี Reference หรือ Logic ผิด
+
+PLACEHOLDER
+ยังไม่มีเนื้อหาสมบูรณ์
+
+ห้ามนับ Text Variants
+เป็น Event ใหม่โดยไม่มี Logic แตกต่าง
+
+ตรวจ Content Coverage ตาม:
+
+Age
+World
+Career
+Power
+Rank
+Focus
+Life Stage
+Family Status
+World Conditions
+
+หากพบช่วงชีวิตที่เนื้อหาไม่พอ:
+
+เพิ่มเฉพาะ Event ที่จำเป็น
+และผ่าน Context Validation จริง
+
+ห้ามเพิ่ม Event จำนวนมาก
+เพื่อให้ยอดรวมดูสูงขึ้นเท่านั้น
+
+====================================
+25. GAME PERFORMANCE OPTIMIZATION
+====================================
+
+ทำ Performance Profiling จริง
+
+ตรวจ:
+
+- Monthly Tick Duration
+- NPC Simulation
+- Event Eligibility
+- Story Thread Evaluation
+- World Generation
+- Save Serialization
+- Life Log Rendering
+- Memory Usage
+- Initial Loading
+
+ใช้ระบบที่เหมาะสมกับโปรเจ็กต์:
+
+- Indexed NPC Registry
+- Efficient Event Lookup
+- Simulation Tiers
+- Stable React Keys
+- Memoization
+- Virtualized Life Log
+- Incremental Processing
+- Cached Derived State
+- Lazy Loading เมื่อเหมาะสม
+
+ห้าม Optimize โดยลบ NPC สำคัญ
+
+ห้ามข้ามผลจากการตัดสินใจ
+
+ห้ามลดความละเอียดของระบบสำคัญ
+จนผลลัพธ์ Simulation เปลี่ยนไปโดยไม่ตั้งใจ
+
+ตรวจว่าการเปิด UI
+ไม่เรียก Core Simulation เพิ่ม
+
+ทดสอบ Auto x10
+และ Life Log ที่มีประวัติยาวนาน
+
+รายงานผล Performance ที่วัดได้จริง
+
+====================================
+26. WEB APP & PWA PREPARATION
+====================================
+
+เตรียมเกมให้พร้อมสำหรับ Web Release
+
+ใช้ Build System ที่โปรเจ็กต์มีอยู่จริง
+
+ตรวจ Production Build
+
+หากสามารถรองรับ PWA ได้
+โดยไม่ทำลายระบบเดิม:
+
+เพิ่ม Web App Manifest
+
+กำหนด:
+
+name:
+ONE LIFE, TWO WORLDS
+
+short_name:
+ONE LIFE
+
+display:
+standalone
+
+orientation:
+portrait
+
+theme_color:
+ตามธีมหน้า Main Menu
+
+background_color:
+ตามธีมเกม
+
+เพิ่ม App Icons ที่มีสิทธิ์ใช้งาน
+
+ตรวจสอบ Service Worker
+และ Offline Asset Caching
+
+เป้าหมาย:
+
+ผู้เล่นสามารถเพิ่มเกม
+ลงบนหน้าจอหลักของมือถือ
+บน Browser ที่รองรับ
+
+หลังโหลด Asset ที่จำเป็นครบแล้ว
+ควรสามารถเล่นเกมแบบ Offline ได้
+หากระบบผ่าน Offline Tests
+
+ห้ามอ้างว่ารองรับ Offline
+หากยังต้องเชื่อมต่อเพื่อโหลดเกม
+
+ห้ามอ้างว่าสร้าง APK หรือ Native App แล้ว
+เพียงเพราะเพิ่ม PWA
+
+ห้ามทำให้ Save Game
+ขึ้นอยู่กับ Service Worker Cache
+
+Save ต้องใช้ Storage System เดิม
+
+====================================
+27. GAME UPDATE & SAVE VERSIONING
+====================================
+
+เตรียมระบบอัปเดตเกมในอนาคต
+
+แยก:
+
+GAME VERSION
+SAVE SCHEMA VERSION
+CONTENT VERSION
+
+ตัวอย่าง:
+
+Game Version:
+1.0.0-rc.1
+
+Save Schema Version:
+ใช้เลข Version จริงของโปรเจ็กต์
+
+Content Version:
+ใช้เลข Version จริงของ Content Registry
+
+ห้ามเพิ่มเลข Version ของ Save
+หากไม่มีการเปลี่ยน Schema ที่เกี่ยวข้อง
+
+ก่อนอัปเดต Game Version:
+
+- ตรวจ Save Compatibility
+- สำรองข้อมูลก่อน Migration
+- Validate Save
+- ตรวจ Content References
+- ตรวจ Skill IDs
+- ตรวจ NPC IDs
+- ตรวจ Pending Choices
+
+หากมี Service Worker Update:
+
+ห้าม Reload เกมทันที
+ระหว่าง Monthly Tick หรือ Choice Resolution
+
+แจ้งผู้เล่นเมื่อมีเวอร์ชันใหม่
+
+อัปเดตเมื่อเกมอยู่ใน Safe State
+และบันทึกข้อมูลสำเร็จแล้ว
+
+ห้ามผสม Asset คนละ Version
+จนเกมทำงานผิดพลาด
+
+หากอัปเดตไม่สำเร็จ:
+รักษา Save เดิมไว้
+
+====================================
+28. PRODUCTION SECURITY & PRIVACY
+====================================
+
+เกมต้องไม่มี Runtime AI API
+
+ตรวจ Production Code และ Build
+
+ห้าม:
+- ฝัง Gemini API Key
+- ฝัง Secret Keys ใน Client
+- ส่งข้อมูล Save ไป Server โดยไม่แจ้ง
+- ส่งข้อมูลผู้เล่นไป AI API
+- เรียก External API ที่ไม่จำเป็น
+
+หากมี AI Studio SDK
+ที่ไม่ได้ใช้ใน Gameplay:
+
+ตรวจ Dependency ก่อนถอดออก
+
+ห้ามลบ Dependency
+ที่จำเป็นต่อ Build โดยไม่ตรวจสอบ
+
+ตรวจ Save Import:
+
+- จำกัดขนาดไฟล์ตามความเหมาะสม
+- ตรวจ Schema
+- ตรวจ Numeric Ranges
+- ตรวจ Entity References
+- ปฏิเสธข้อมูลที่ไม่ถูกต้อง
+
+ห้าม Execute Code จาก Save JSON
+
+ข้อความชื่อที่ผู้เล่นกรอก
+ต้องแสดงผลเป็นข้อความธรรมดา
+
+ห้ามนำไป Render เป็น HTML
+โดยไม่ป้องกันการแทรกโค้ด
+
+Feedback และ Diagnostics
+ต้องไม่ส่งข้อมูลส่วนตัวโดยอัตโนมัติ
+
+====================================
+29. DEVELOPER QA TOOLS
+====================================
+
+รักษา Developer Diagnostics
+
+เพิ่มความสามารถในการตรวจ:
+
+- World Seed
+- Current Game Month
+- Player State
+- NPC Population
+- Event Eligibility
+- Actor Bindings
+- Choice Resolution
+- State Diffs
+- Active Story Threads
+- Pending Consequences
+- Power Status
+- Skill Effects
+- World History
+- Save Revision
+- Error History
+
+Developer Tools สามารถใช้
+เพื่อสร้าง Test Fixtures
+
+เช่น:
+
+ตัวละครอายุ 12 ปี
+ตัวละคร Hunter Rank E
+ตัวละคร Hunter Rank S
+ตัวละครบาดเจ็บถาวร
+ตัวละครมีครอบครัว
+ตัวละครตกงาน
+ตัวละครใกล้เสียชีวิต
+
+ต้องแยก Test State
+ออกจาก Save ของผู้เล่นจริง
+
+ห้าม Developer Tools
+เปลี่ยนข้อมูลผู้เล่นโดยไม่ได้รับคำสั่ง
+
+Production Mode
+ไม่ควรแสดง Debug Panel โดยอัตโนมัติ
+
+====================================
+30. AUTOMATED FULL-LIFE TESTS
+====================================
+
+สร้าง Simulation Test Harness
+
+จำลองอย่างน้อย:
+
+200 ชีวิตในโลก Isekai
+
+200 ชีวิตในโลก Hunter
+
+ใช้หลาย Seeds
+หลาย Focus และหลาย Decision Policies
+
+ทดสอบผู้เล่นรูปแบบต่าง ๆ:
+
+- เน้นพลัง
+- เน้นความรู้
+- เน้นการค้า
+- เน้นครอบครัว
+- เน้นอาชีพ
+- เน้นการบริหาร
+- เน้นการผจญภัย
+- เน้นชีวิตสงบ
+- เปลี่ยน Focus บ่อย
+- ใช้ Focus เดิมระยะยาว
+- ไม่เข้าร่วม Main Story
+- เข้าร่วม Main Story
+
+จำลองจนเสียชีวิต
+หรือถึงขีดจำกัดเดือนที่กำหนดไว้สำหรับ Test
+
+หากถึงขีดจำกัดโดยยังมีชีวิต:
+ให้รายงานว่าเป็นชีวิตที่ยังไม่จบ
+ห้ามนับว่าเสียชีวิตแล้ว
+
+ตรวจ Invariants ทุก Tick
+
+ห้าม:
+- อายุลดลง
+- เดือนเดินซ้ำ
+- NPC ID ซ้ำ
+- NPC ตายแล้วกลับมาทำกิจกรรม
+- เงินผิดเงื่อนไข
+- Skill ที่ไม่สามารถใช้งานได้ถูกเรียกใช้
+- Rank ผิดสถานะ
+- Story Contradictions
+- Duplicate Rewards
+- Invalid Choice
+- Save Corruption
+
+หากทรัพยากรทดสอบไม่เพียงพอ
+ให้รันเท่าที่ทำได้จริง
+และรายงานจำนวนที่เหลือ
+
+ห้ามสร้างผลการทดสอบปลอม
+
+====================================
+31. COUNTERFACTUAL CHOICE TESTING
+====================================
+
+ทดสอบว่าการตัดสินใจ
+เปลี่ยนแปลงอนาคตจริง
+
+ใช้ Initial State เดียวกัน
+และ Seed เดียวกัน
+
+สร้าง Test Branch A และ B
+
+BRANCH A:
+เลือกช่วย NPC
+
+BRANCH B:
+เลือกไม่ช่วย NPC
+
+เปรียบเทียบ:
+
+- Player Resources
+- NPC Health
+- NPC Memory
+- NPC Relationships
+- Opportunity Status
+- Story Threads
+- Future Events
+- World State
+
+ตรวจผลระยะ:
+
+ทันที
+6 เดือน
+12 เดือน
+5 ปี
+10 ปี
+
+ผลระยะยาวต้องเกิดจาก
+Causal Consequences จริง
+
+ห้ามให้ทุก Branch
+ลงเอยเหมือนกันด้วยการบังคับบท
+
+ขณะเดียวกัน
+ไม่จำเป็นว่าทุก Choice
+ต้องเปลี่ยนโลกในระดับใหญ่
+
+ให้ตรวจว่าผลที่ออกแบบไว้
+ถูกนำไปประมวลผลจริง
+
+====================================
+32. DETERMINISTIC SAVE & REPLAY TEST
+====================================
+
+สร้าง Test:
+
+Initial State เดียวกัน
+Seed เดียวกัน
+Decision Sequence เดียวกัน
+
+TEST A:
+จำลองต่อเนื่องโดยไม่ Reload
+
+TEST B:
+จำลอง
+Save
+Load
+จำลองต่อ
+
+เปรียบเทียบ Canonical Game State
+
+ไม่รวม:
+เวลาบันทึกจริง
+เวลาการแสดงผล
+ข้อมูล UI ชั่วคราว
+หรือ Metadata ที่ไม่เกี่ยวกับ Simulation
+
+ผล Gameplay ต้องเหมือนกัน
+ภายใต้เงื่อนไขเดียวกัน
+
+ทดสอบเพิ่มเติม:
+
+เล่น x1
+เล่น x10
+
+ผล Simulation ต้องไม่แตกต่าง
+เพียงเพราะใช้ความเร็วต่างกัน
+
+====================================
+33. MANUAL END-TO-END PLAYTEST
+====================================
+
+นอกจาก Automated Simulation
+
+ให้ทดสอบผ่าน UI จริง
+หากเครื่องมือรองรับ
+
+PLAYTEST 01:
+
+ISEKAI
+เกิดเป็นคนธรรมดา
+ศึกษาความรู้
+ประกอบอาชีพ
+สร้างครอบครัว
+เกษียณ
+เสียชีวิต
+
+PLAYTEST 02:
+
+ISEKAI
+มีพรสวรรค์ด้านเวทมนตร์
+ฝึกฝน
+เรียนสกิล
+เป็นนักผจญภัย
+มีส่วนร่วมกับ Main Story
+
+PLAYTEST 03:
+
+HUNTER
+ไม่ตื่นพลัง
+ใช้ชีวิตสายพลเรือน
+สร้างความสำเร็จด้านอื่น
+
+PLAYTEST 04:
+
+HUNTER
+ตื่นพลังระดับต่ำ
+เรียนรู้สกิล
+ขึ้นทะเบียน
+ทำภารกิจ
+พัฒนา Rank
+
+PLAYTEST 05:
+
+HUNTER
+มีศักยภาพสูง
+เข้าร่วมกิลด์
+เผชิญ World Crisis
+เปลี่ยนแปลงโลก
+
+PLAYTEST 06:
+
+SAVE MANAGEMENT
+สร้างชีวิตทั้ง 3 ช่อง
+สลับ Save
+Export
+Import
+Delete
+Recovery
+
+PLAYTEST 07:
+
+MOBILE UX
+เล่นบนหน้าจอแนวตั้ง
+ใช้ Auto x10
+เปิด Stats
+รับ Choice
+กลับ Main Menu
+โหลดเล่นต่อ
+
+หากไม่สามารถทดสอบ Browser จริง
+หรืออุปกรณ์มือถือจริงได้:
+
+ให้ระบุว่าเป็น
+Automated Test หรือ Unverified
+
+ห้ามอ้างว่าได้ Playtest จริง
+หากยังไม่ได้ดำเนินการ
+
+====================================
+34. FINAL GAME QUALITY METRICS
+====================================
+
+วัดผลด้านคุณภาพ
+
+CORRECTNESS:
+
+- Runtime Crashes
+- Invalid Events
+- Invalid Choices
+- Missing NPC References
+- Unresolved Placeholders
+- Localization Errors
+- Duplicate Consequences
+- Broken Critical Story Chains
+- Save Corruption
+
+เป้าหมาย:
+0 ข้อผิดพลาดในกลุ่มข้างต้น
+สำหรับกรณีทดสอบที่ดำเนินการจริง
+
+CONTENT:
+
+- Event Diversity
+- Career Coverage
+- Focus Coverage
+- Age Coverage
+- Civilian Coverage
+- Power Coverage
+- Late-Life Coverage
+
+BALANCE:
+
+- Lifespan Distribution
+- Awakening Distribution
+- Rank Distribution
+- Career Distribution
+- Wealth Distribution
+- Skill Progression
+- World Ending Distribution
+
+FUN:
+
+- ความหลากหลายของชีวิต
+- ความสำคัญของตัวเลือก
+- ความรู้สึกถึงความก้าวหน้า
+- ความต่อเนื่องของเรื่องราว
+- ความแตกต่างระหว่าง Focus
+- ความแตกต่างระหว่างสองโลก
+- แรงจูงใจในการเล่นชีวิตใหม่
+
+ห้ามใช้จำนวน Feature
+เป็นตัววัดความสนุกเพียงอย่างเดียว
+
+====================================
+35. PRODUCTION BUILD VALIDATION
+====================================
+
+ตรวจสอบโปรเจ็กต์ก่อน Release
+
+ดำเนินการตาม Build System จริง
+
+ตรวจ:
+
+- TypeScript Errors
+- Compilation Errors
+- Missing Imports
+- Missing Assets
+- Dependency Errors
+- Broken Routes
+- Console Errors
+- Build Warnings
+- Production Runtime Errors
+
+รัน Scripts ที่โปรเจ็กต์มีจริง
+
+เช่น:
+Type Check
+Lint
+Unit Tests
+Integration Tests
+Production Build
+
+หากยังไม่มี Test Script
+ให้สร้างตามเทคโนโลยีของโปรเจ็กต์
+
+ห้ามรายงานว่า Build สำเร็จ
+เพียงเพราะ Preview เปิดขึ้นมาได้
+
+ตรวจว่า Production Build
+เปิด Main Menu และเข้า Gameplay ได้จริง
+
+ตรวจ Asset Paths
+และการ Refresh บนหน้ารอง
+
+====================================
+36. RELEASE DOCUMENTATION
+====================================
+
+จัดทำเอกสารในโปรเจ็กต์
+
+README.md
+
+ประกอบด้วย:
+
+- รายละเอียดเกม
+- ระบบสำคัญ
+- วิธีติดตั้ง Dependencies
+- วิธีรัน Development
+- วิธี Build Production
+- วิธีทดสอบ
+- วิธีจัดเก็บ Save
+- ข้อจำกัด Offline
+- วิธี Deploy ตาม Hosting ที่รองรับ
+
+CHANGELOG.md
+
+บันทึก:
+- Features
+- Bug Fixes
+- Balance Changes
+- Save Changes
+- Known Issues
+
+RELEASE_REPORT.md
+
+บันทึก:
+- Feature Completion Matrix
+- Tests Executed
+- Tests Passed
+- Tests Failed
+- Performance Results
+- Content Counts
+- Release Blockers
+- Remaining Issues
+- Release Readiness
+
+ห้ามใส่ผลทดสอบที่ไม่ได้รันจริง
+
+====================================
+37. DEPLOYMENT PREPARATION
+====================================
+
+เตรียมไฟล์ Production Build
+ให้พร้อมสำหรับเผยแพร่
+
+ตรวจสอบ Hosting Requirements จริง
+
+หากเป็น Static Web Application:
+เตรียม Build Output ที่เหมาะสม
+
+หากมี Server Components:
+รักษา Server Requirements ตามโปรเจ็กต์
+
+ห้ามเปลี่ยน Architecture ทั้งหมด
+เพียงเพื่อให้ Deploy ง่ายขึ้น
+
+ตรวจว่า:
+
+- ไม่มี Secret ใน Client
+- เปิดเกมผ่าน Production URL ได้
+  หากมี URL ให้ทดสอบจริง
+- Save ทำงานบน Production Origin
+- Refresh ไม่ทำให้หน้าเสีย
+- Import / Export ใช้งานได้
+- Mobile Layout ทำงาน
+
+แจ้งผู้เล่นว่า:
+
+Save ที่อยู่บน Preview URL
+อาจไม่สามารถเข้าถึงได้โดยตรง
+จาก Production URL คนละ Origin
+
+ให้ใช้ Export / Import
+เพื่อย้ายข้อมูลอย่างปลอดภัย
+
+ห้ามเผยแพร่สู่สาธารณะ
+หรือเปลี่ยนระบบ Hosting จริง
+โดยไม่มีการอนุมัติที่จำเป็น
+
+====================================
+38. VERSION 1.0 RELEASE GATE
+====================================
+
+ก่อนเปลี่ยนสถานะเป็น Version 1.0
+
+ต้องผ่านเงื่อนไข:
+
+GATE A — CORE ENGINE
+
+Monthly Engine เดียว
+Auto Play ทำงาน
+ไม่มี Tick ซ้ำ
+เดือนแสดง 1-12
+
+GATE B — NARRATIVE
+
+Event สมจริง
+Choice มีผลจริง
+Story Chain ต่อเนื่อง
+ไม่มี Placeholder
+ไม่มีภาษาจีนในข้อความไทย
+
+GATE C — LIVING WORLD
+
+มี NPC จริง
+NPC มีชีวิตของตัวเอง
+Actor Binding ถูกต้อง
+World State ตอบสนอง
+Main Story เดินหน้าได้
+
+GATE D — RPG
+
+Awakening ทำงาน
+Power Status ถูกต้อง
+Skill มีผลจริง
+Rank สอดคล้องกับอาชีพ
+
+GATE E — LIFE SIMULATION
+
+Career
+Education
+Finance
+Family
+Business
+Retirement
+Legacy
+
+ต้องทำงานตามขอบเขตที่ออกแบบไว้
+
+GATE F — UI
+
+Main Menu ครบ
+Settings ใช้งานได้
+Save 3 ช่อง
+Mobile Portrait
+Choice Popup
+Stats Popup
+
+GATE G — DATA SAFETY
+
+Save / Load
+Import / Export
+Backup
+Migration
+Pending Choices
+Slot Isolation
+
+ต้องผ่านการตรวจสอบจริง
+
+GATE H — RELEASE
+
+Production Build สำเร็จ
+ไม่มี P0 หรือ P1 ที่ยังไม่ได้แก้
+มี Test Report
+มี Known Issues Report
+
+หากยังไม่ผ่าน:
+
+ให้ใช้สถานะ Release Candidate
+
+ห้ามประกาศเป็น Version 1.0 Final
+เพียงเพื่อให้ Phase 9 ดูเสร็จสมบูรณ์
+
+====================================
+39. DEVELOPMENT EXECUTION ORDER
+====================================
+
+ดำเนินการตามลำดับ:
+
+STEP 1:
+Full Project Audit
+
+STEP 2:
+Feature Completion Matrix
+
+STEP 3:
+Fix Critical Release Blockers
+
+STEP 4:
+Complete Missing Gameplay Logic
+
+STEP 5:
+Final Event & Choice Validation
+
+STEP 6:
+NPC & World Consistency
+
+STEP 7:
+Power & Skill Validation
+
+STEP 8:
+Career, Family & Economy Balance
+
+STEP 9:
+Complete Life Stage Experience
+
+STEP 10:
+Death, Legacy & Achievements
+
+STEP 11:
+Main Menu & Save System Validation
+
+STEP 12:
+Tutorial & Mobile UX
+
+STEP 13:
+Performance Optimization
+
+STEP 14:
+Full-Life Automated Simulation
+
+STEP 15:
+End-to-End Playtest
+
+STEP 16:
+Production Build
+
+STEP 17:
+PWA & Offline Tests หากรองรับ
+
+STEP 18:
+Release Documentation
+
+STEP 19:
+Release Readiness Assessment
+
+หลังแต่ละ Step:
+เกมต้องยังเปิดและเล่นได้
+
+หากไม่สามารถทำครบในรอบเดียว:
+
+ให้แก้ P0 และ P1 ก่อน
+จากนั้นจบกลุ่มงานที่กำลังทำอย่างสมบูรณ์
+
+บันทึกความคืบหน้าลง RELEASE_REPORT.md
+
+ห้ามสร้าง Placeholder
+แทนระบบที่ยังไม่เสร็จ
+
+====================================
+40. FINAL RELEASE REPORT
+====================================
+
+เมื่อดำเนินการเสร็จ
+
+รายงานข้อมูลจริง:
+
+1. Game Version
+
+2. Release Status
+
+3. จำนวนระบบที่ทำงานสมบูรณ์
+
+4. จำนวนระบบที่ยังไม่สมบูรณ์
+
+5. จำนวน Event ที่ใช้งานได้จริง
+
+6. จำนวน Story Chains
+
+7. จำนวน Skill Definitions
+
+8. จำนวน NPC เริ่มต้นต่อโลก
+
+9. จำนวน Previous Life Scenarios
+
+10. จำนวน Bugs ที่แก้ไข
+
+11. Tests Executed
+
+12. Tests Passed
+
+13. Tests Failed
+
+14. Full-Life Simulation Results
+
+15. Performance Results
+
+16. Save Compatibility Results
+
+17. Mobile Testing Results
+
+18. PWA / Offline Status
+
+19. Production Build Status
+
+20. Remaining Issues
+
+21. Release Blockers
+
+22. Deployment Instructions
+
+23. Next Recommended Improvement
+
+สถานะสุดท้าย:
+
+NOT READY
+ยังมีปัญหาสำคัญ
+
+ALPHA
+ระบบหลักบางส่วนทำงาน
+
+BETA
+ระบบหลักครบแต่ยังต้องปรับปรุง
+
+RELEASE CANDIDATE
+พร้อมสำหรับการตรวจสอบก่อนเผยแพร่
+
+VERSION 1.0 READY
+ผ่าน Release Gates ทั้งหมดที่กำหนดไว้
+
+ห้ามประเมินสถานะเกินจริง
+
+====================================
+FINAL GAME DESIGN PHILOSOPHY
+====================================
+
+ONE LIFE, TWO WORLDS
+
+ไม่ใช่เกมที่ผู้เล่นทุกคน
+ต้องกลายเป็นผู้แข็งแกร่งที่สุด
+
+ไม่ใช่เกมที่ทุกชีวิต
+ต้องเดินตามเนื้อเรื่องเดียวกัน
+
+ผู้เล่นเกิดมาในโลกที่มีชีวิต
+
+ทุก NPC มีตัวตน
+ทุกความสัมพันธ์มีประวัติ
+ทุกอาชีพมีความหมาย
+ทุกพลังมีข้อจำกัด
+ทุกการตัดสินใจมีผลกระทบ
+
+โลกไม่ได้หยุดรอผู้เล่น
+
+อดีตสามารถเปลี่ยนปัจจุบัน
+ปัจจุบันสามารถเปลี่ยนอนาคต
+
+บางชีวิตกลายเป็นตำนาน
+
+บางชีวิตเปลี่ยนประวัติศาสตร์
+
+บางชีวิตสร้างครอบครัว
+
+บางชีวิตผ่านความล้มเหลว
+และกลับมาเริ่มต้นใหม่
+
+บางชีวิตเป็นเพียงคนธรรมดา
+ที่ใช้ชีวิตอย่างมีความสุข
+
+ทุกชีวิตต้องมีเรื่องราวของตัวเอง
+
+ผู้เล่นต้องสามารถย้อนกลับไปดู
+และรับรู้ได้ว่า:
+
+"นี่คือชีวิตที่ฉันสร้างขึ้นจริง ๆ"
+
+FINAL INSTRUCTION:
+
+DO NOT REBUILD THE GAME FROM SCRATCH.
+
+AUDIT THE ACTUAL PROJECT.
+
+FIX INCOMPLETE AND BROKEN SYSTEMS.
+
+PRESERVE ALL VALID SAVE DATA.
+
+IMPLEMENT REAL GAMEPLAY LOGIC.
+
+RUN REAL TESTS.
+
+DO NOT FABRICATE RESULTS.
+
+DO NOT USE RUNTIME AI API.
+
+PREPARE ONE LIFE, TWO WORLDS
+FOR A STABLE VERSION 1.0 RELEASE.
+
+BEGIN PHASE 9 NOW.

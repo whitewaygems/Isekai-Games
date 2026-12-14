@@ -1,0 +1,158 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+  --safe-top: env(safe-area-inset-top, 0px);
+}
+
+/* =========================================================
+   THEME A: ISEKAI — COLORFUL FANTASY RPG
+   Royal Purple #7549F8 | Crystal Blue #55C8FF | Emerald #37D9A0
+   Fantasy Gold #FFC857 | Soft Lavender #E9DFFF | BG #F7F2FF
+   ========================================================= */
+.theme-isekai {
+  --bg-primary: #F7F2FF;
+  --bg-secondary: #E9DFFF;
+  --accent-primary: #7549F8;
+  --accent-secondary: #55C8FF;
+  --accent-emerald: #37D9A0;
+  --accent-gold: #FFC857;
+  --text-main: #211447;
+  --text-sub: #534085;
+  background-color: #F7F2FF;
+  background-image:
+    radial-gradient(circle at 12% 10%, rgba(117, 73, 248, 0.14) 0%, transparent 45%),
+    radial-gradient(circle at 88% 18%, rgba(85, 200, 255, 0.18) 0%, transparent 45%),
+    radial-gradient(circle at 50% 92%, rgba(255, 200, 87, 0.16) 0%, transparent 50%),
+    linear-gradient(180deg, #FBF8FF 0%, #F4ECFF 52%, #EDE2FF 100%);
+  color: #211447;
+}
+
+/* =========================================================
+   THEME B: HUNTER / GATE — DIMENSIONAL HOLOGRAPHIC MANHWA
+   Electric Blue #3578FF | Neon Cyan #27E5FF | Mystic Purple #8B5CF6
+   Deep Navy #101D43 | Bright Violet #BC8CFF
+   ========================================================= */
+.theme-hunter {
+  --bg-primary: #101D43;
+  --bg-secondary: #172A5E;
+  --accent-primary: #3578FF;
+  --accent-secondary: #27E5FF;
+  --accent-purple: #8B5CF6;
+  --accent-violet: #BC8CFF;
+  --text-main: #F0F7FF;
+  --text-sub: #A5C4FF;
+  background-color: #101D43;
+  background-image:
+    radial-gradient(circle at 15% 12%, rgba(39, 229, 255, 0.18) 0%, transparent 44%),
+    radial-gradient(circle at 85% 20%, rgba(139, 92, 246, 0.24) 0%, transparent 48%),
+    radial-gradient(circle at 50% 88%, rgba(53, 120, 255, 0.22) 0%, transparent 52%),
+    linear-gradient(180deg, #101D43 0%, #152555 50%, #1B1C4E 100%);
+  color: #F0F7FF;
+}
+
+@layer base {
+  html,
+  body {
+    font-family: 'Sarabun', system-ui, -apple-system, sans-serif;
+    overflow-x: hidden;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  .font-display {
+    font-family: 'Cinzel', 'Sarabun', serif;
+  }
+
+  .font-mono-num {
+    font-family: 'IBM Plex Mono', monospace;
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Subtle animations with reduced-motion respect */
+@keyframes pulseGlow {
+  0%, 100% {
+    opacity: 0.85;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.015);
+  }
+}
+
+@keyframes modalPopIn {
+  0% {
+    opacity: 0;
+    transform: translateY(10px) scale(0.97);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes logSlideIn {
+  0% {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-modal-pop {
+  animation: modalPopIn 0.2s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-log-entry {
+  animation: logSlideIn 0.18s ease-out forwards;
+}
+
+.animate-gate-pulse {
+  animation: pulseGlow 2.8s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-modal-pop,
+  .animate-log-entry,
+  .animate-gate-pulse {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
+/* Custom sleek scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.theme-isekai ::-webkit-scrollbar-track {
+  background: rgba(233, 223, 255, 0.5);
+}
+
+.theme-isekai ::-webkit-scrollbar-thumb {
+  background: rgba(117, 73, 248, 0.35);
+  border-radius: 9999px;
+}
+
+.theme-isekai ::-webkit-scrollbar-thumb:hover {
+  background: rgba(117, 73, 248, 0.55);
+}
+
+.theme-hunter ::-webkit-scrollbar-track {
+  background: rgba(16, 29, 67, 0.6);
+}
+
+.theme-hunter ::-webkit-scrollbar-thumb {
+  background: rgba(39, 229, 255, 0.35);
+  border-radius: 9999px;
+}
+
+.theme-hunter ::-webkit-scrollbar-thumb:hover {
+  background: rgba(39, 229, 255, 0.6);
+}

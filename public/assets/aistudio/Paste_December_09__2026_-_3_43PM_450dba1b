@@ -1,0 +1,3992 @@
+
+# PHASE 11.2 — INFINITE NARRATIVE FRAMEWORK
+# ONE LIFE, TWO WORLDS
+# LIVING WORLD ENGINE 2.0
+# NEXT-GENERATION EMERGENT NARRATIVE
+# DYNAMIC PERSONAL MAIN STORY
+# AUTONOMOUS NPC STORYLINES
+# PROCEDURAL SCENARIO COMPOSITION
+# LONG-TERM BUTTERFLY EFFECT
+# SYSTEMIC STORY INTERSECTION
+# MULTI-GENERATIONAL NARRATIVE
+# NO RUNTIME AI API
+
+==================================================
+ROLE & EXECUTION INSTRUCTION
+==================================================
+
+Act as a professional AAA game development team:
+
+- Principal Game Architect
+- Lead Narrative Designer
+- Narrative Systems Engineer
+- Procedural Content Designer
+- Gameplay AI Programmer
+- Life Simulation Designer
+- World Simulation Engineer
+- RPG Quest Designer
+- Interactive Fiction Writer
+- Thai Localization Specialist
+- Senior TypeScript Developer
+- Performance Engineer
+- Automated QA Engineer
+
+Continue developing the EXISTING project:
+
+ONE LIFE, TWO WORLDS
+ชีวิตเดียว สองโลก
+
+Continue directly after Phase 11.1:
+
+ADVANCED NPC INTELLIGENCE
+
+Use Living World Engine 2.0.
+
+Implement the ENTIRE Phase 11.2
+as one integrated development task.
+
+DO NOT split into user-facing subphases.
+
+DO NOT require another continuation prompt.
+
+DO NOT deliver only a narrative design document.
+
+Inspect the actual source code.
+Implement the narrative framework.
+Connect existing gameplay systems.
+Validate actual story progression.
+Preserve valid saves.
+Run actual regression tests.
+
+Do not recreate the project.
+Do not create duplicate narrative engines.
+Do not create duplicate simulation kernels.
+Do not reset existing worlds.
+Do not use runtime AI APIs.
+
+==================================================
+1. NEXT-GENERATION NARRATIVE VISION
+==================================================
+
+เปลี่ยนเกมจาก:
+
+EVENT-DRIVEN LIFE SIMULATION
+
+ไปสู่:
+
+SYSTEMIC EMERGENT LIFE NARRATIVE
+
+เรื่องราวต้องเกิดจาก:
+
+ชีวิตของผู้เล่น
+
+ชีวิตของ NPC
+
+ความสัมพันธ์
+
+เป้าหมาย
+
+ความต้องการ
+
+การกระทำ
+
+ข้อจำกัด
+
+ทรัพยากร
+
+อาชีพ
+
+พลังและความสามารถ
+
+ประวัติศาสตร์
+
+การเปลี่ยนแปลงของโลก
+
+ไม่ใช่เพียงการสุ่ม Event
+จากรายการข้อความที่เขียนไว้
+
+ตัวละครสองคนที่มีอายุเท่ากัน
+
+อาศัยอยู่ในเมืองเดียวกัน
+
+ได้รับพรสวรรค์เหมือนกัน
+
+อาจมีเรื่องราวชีวิต
+แตกต่างกันอย่างสิ้นเชิง
+
+เพราะ:
+
+ครอบครัวต่างกัน
+
+บุคลิกต่างกัน
+
+ประสบการณ์ต่างกัน
+
+การตัดสินใจต่างกัน
+
+โอกาสต่างกัน
+
+โลกตอบสนองต่างกัน
+
+คำว่า Infinite Narrative
+หมายถึง Framework ที่รองรับ
+การสร้างเรื่องราวแบบประกอบ
+และการขยาย Content ในระยะยาว
+
+ไม่ใช่การรับประกันว่า
+ทุกเรื่องราวจะไม่ซ้ำกันตลอดไป
+
+==================================================
+2. VERIFY EXISTING ENGINE ARCHITECTURE
+==================================================
+
+ตรวจ Implementation จาก:
+
+Phase 9.9
+Phase 10.5.1
+Phase 11
+Phase 11.1
+
+ตรวจระบบที่เกี่ยวข้อง:
+
+Simulation Kernel
+
+Universal Action Framework
+
+Domain Event Bus
+
+NPC Cognition
+
+NPC Goals
+
+NPC Plans
+
+Personality
+
+Knowledge & Beliefs
+
+Structured Memory
+
+Relationship Graph
+
+Causal History
+
+Story Threads
+
+Scenario Composer
+
+Game Director
+
+Event Arbitration
+
+Semantic Novelty
+
+Content Registry
+
+World Packs
+
+Save Manager
+
+ตรวจว่าระบบเหล่านี้
+ทำงานจริงหรือเป็น Placeholder
+
+ให้ขยายระบบที่มีอยู่
+
+ห้ามสร้าง Narrative Engine 2 หรือ 3
+ขึ้นมาทำงานขนานกัน
+
+หากพบ Dependency ที่ยังไม่สมบูรณ์:
+
+แก้เฉพาะส่วนที่จำเป็น
+
+เชื่อมเข้ากับ Engine เดิม
+
+เพิ่ม Regression Tests
+
+รักษา Working Implementation
+
+==================================================
+3. NARRATIVE SYSTEM LAYERING
+==================================================
+
+แบ่งความรับผิดชอบเป็น 6 Layers
+
+LAYER 1 — WORLD TRUTH
+
+ข้อมูลจริงของโลก
+
+NPC State
+Resources
+Locations
+Relationships
+Organizations
+Historical Records
+
+LAYER 2 — CAUSAL CONTEXT
+
+ข้อเท็จจริงและสาเหตุ
+ที่เกี่ยวข้องกับสถานการณ์ปัจจุบัน
+
+LAYER 3 — SCENARIO COMPOSITION
+
+ประกอบสถานการณ์
+จาก Actor, Motivation, Opportunity
+และข้อจำกัดที่มีอยู่จริง
+
+LAYER 4 — STORY MANAGEMENT
+
+จัดการ Story Threads
+Story Stages
+Story Branches
+Commitments
+Consequences
+
+LAYER 5 — NARRATIVE DIRECTOR
+
+ตรวจ Eligibility
+ความสำคัญ
+ความเกี่ยวข้อง
+ความซ้ำ
+Decision Budget
+Presentation Priority
+
+LAYER 6 — NARRATIVE REALIZATION
+
+แสดงผลเป็น:
+
+ข้อความภาษาไทย
+Life Log
+Choice Popup
+Story Journal
+Life Chronicle
+
+ทุก Layer ต้องมี Typed Contracts
+
+ห้าม Narrative Text
+เปลี่ยน World State โดยตรง
+
+ห้าม UI Component
+สร้างเหตุการณ์จากการ Render
+
+ห้าม Story Director
+บังคับเปลี่ยนผล Simulation
+เพื่อให้ตรงกับบทที่เขียนไว้
+
+==================================================
+4. CANONICAL NARRATIVE FACT MODEL
+==================================================
+
+สร้างหรือปรับ Narrative Fact Model
+จาก Causal History เดิม
+
+Fact Record ตัวอย่าง:
+
+factId
+factType
+worldId
+worldMonth
+subjectIds
+objectIds
+sourceRecordIds
+knownValue
+verificationStatus
+visibilityScope
+validFrom
+validUntil
+
+แยก:
+
+OBJECTIVE FACT
+
+ข้อเท็จจริงที่เกิดขึ้นในโลก
+
+OBSERVED FACT
+
+สิ่งที่ตัวละครรับรู้โดยตรง
+
+REPORTED INFORMATION
+
+สิ่งที่ได้รับจากบุคคลหรือข่าวสาร
+
+BELIEF
+
+สิ่งที่ตัวละครเชื่อ
+
+NARRATIVE INTERPRETATION
+
+คำอธิบายที่สร้างจากข้อมูลจริง
+
+ตัวอย่าง:
+
+NPC ก่อตั้งกิจการสำเร็จ
+
+เป็น Objective Fact
+
+ผู้เล่นได้รับจดหมายจาก NPC
+
+เป็น Observed Fact
+หรือ Reported Information
+
+ผู้เล่นเชื่อว่ากิจการกำลังไปได้ดี
+
+เป็น Belief
+
+ห้าม Belief เปลี่ยน Objective Fact
+
+ห้าม Narrative Interpretation
+ถูกนำไปใช้เป็น Gameplay Effect
+
+==================================================
+5. DEEP CONTEXT ENGINE
+==================================================
+
+ก่อนสร้างสถานการณ์
+
+ให้รวบรวม Context ที่เกี่ยวข้องจริง
+
+PLAYER CONTEXT:
+
+อายุ
+
+ช่วงวัย
+
+เผ่าพันธุ์
+
+สถานที่
+
+ครอบครัว
+
+อาชีพ
+
+การศึกษา
+
+พรสวรรค์
+
+พลัง
+
+สกิล
+
+สุขภาพ
+
+ทรัพยากร
+
+Focus
+
+เป้าหมาย
+
+ภาระผูกพัน
+
+NPC CONTEXT:
+
+ตัวตน
+
+บุคลิก
+
+แรงจูงใจ
+
+เป้าหมาย
+
+แผนปัจจุบัน
+
+ความสัมพันธ์
+
+ความทรงจำร่วมกัน
+
+ความรู้ที่รับรู้
+
+ตำแหน่ง
+
+ความพร้อม
+
+WORLD CONTEXT:
+
+World Type
+
+World Era
+
+สถานการณ์เศรษฐกิจ
+
+สังคม
+
+การเมือง
+
+องค์กร
+
+เทคโนโลยี
+
+วิกฤต
+
+โอกาสที่เปิดอยู่
+
+NARRATIVE CONTEXT:
+
+เหตุการณ์ที่ผ่านมา
+
+Active Story Threads
+
+Pending Decisions
+
+Scheduled Consequences
+
+Recent Semantic History
+
+Unresolved Commitments
+
+Story Dependencies
+
+ห้าม Clone โลกทั้งหมด
+เพื่อสร้าง Context ทุกครั้ง
+
+ใช้ Indexed Queries
+
+รวบรวมเฉพาะข้อมูลที่จำเป็น
+
+ตรวจ Context Revision
+ก่อนสร้าง Event Instance
+
+==================================================
+6. PROCEDURAL STORYLET ARCHITECTURE
+==================================================
+
+ใช้ Storylet เป็นหน่วยพื้นฐาน
+ของการสร้างเรื่องราว
+
+Storylet Definition ตัวอย่าง:
+
+storyletId
+semanticFamilyId
+worldScope
+ageScope
+lifeStageScope
+actorRoles
+requiredFacts
+forbiddenFacts
+motivationRequirements
+locationRequirements
+knowledgeRequirements
+opportunityType
+actionBlueprintIds
+outcomeContract
+followUpRules
+presentationPolicy
+cooldownPolicy
+
+Storylet ต้องมีความหมาย
+ในระดับสถานการณ์
+
+ไม่ใช่แค่ข้อความสำเร็จรูป
+
+องค์ประกอบของสถานการณ์:
+
+WHO
+ใครเกี่ยวข้อง
+
+WHY
+เหตุใดจึงเกิดขึ้น
+
+WHAT
+กำลังเกิดอะไร
+
+WHEN
+เกิดในช่วงเวลาใด
+
+WHERE
+เกิดที่ไหน
+
+STAKE
+สิ่งที่อาจได้รับหรือสูญเสีย
+
+ACTION
+สามารถทำอะไรได้จริง
+
+CONSEQUENCE
+ผลจากการกระทำ
+
+CONTINUATION
+สิ่งที่อาจเกิดขึ้นต่อ
+
+ห้ามนำส่วนประกอบมาสุ่มผสม
+โดยไม่ตรวจ Compatibility
+
+ห้ามผู้เล่นพบเพื่อนวัยเด็ก
+ที่ไม่เคยรู้จักกันมาก่อน
+
+ห้าม NPC เสนอสิ่งที่ตนเอง
+ไม่มีสิทธิ์หรือทรัพยากรให้
+
+==================================================
+7. COMPOSITION GRAMMAR
+==================================================
+
+สร้าง Typed Narrative Composition Grammar
+
+รองรับส่วนประกอบ เช่น:
+
+Actor Role
+
+Goal
+
+Motivation
+
+Opportunity
+
+Constraint
+
+Conflict
+
+Resource
+
+Location
+
+Relationship
+
+Historical Reference
+
+Action Intent
+
+Outcome Pattern
+
+Follow-up Pattern
+
+ตัวอย่าง Grammar:
+
+KNOWN_NPC
+
++ ACTIVE_GOAL
+
++ REAL_OBSTACLE
+
++ PLAYER_RELEVANT_CAPABILITY
+
++ FEASIBLE_ASSISTANCE
+
+= PERSONAL_OPPORTUNITY
+
+ตัวอย่าง:
+
+NPC ต้องการเข้าศึกษาต่อ
+
+NPC มีผลการเรียนตามเกณฑ์
+
+NPC ขาดทรัพยากรบางส่วน
+
+ผู้เล่นรู้จัก NPC จริง
+
+ผู้เล่นมีความรู้หรือช่องทางช่วยเหลือ
+
+จึงสามารถสร้างสถานการณ์
+เกี่ยวกับการสนับสนุนการศึกษา
+
+หากผู้เล่นไม่มีเงิน:
+
+ห้ามแสดงตัวเลือกให้เงิน
+ในจำนวนที่ไม่สามารถจ่ายได้
+
+หากผู้เล่นไม่มีความรู้ที่เกี่ยวข้อง:
+
+ห้ามแสดงตัวเลือก
+ใช้ความรู้ขั้นสูงแก้ปัญหา
+
+หาก NPC ไม่ต้องการความช่วยเหลือ:
+
+ให้ประเมินการปฏิเสธ
+หรือไม่สร้างสถานการณ์นั้น
+
+ทุก Composition ต้องผ่าน
+Schema และ Eligibility Validator
+
+==================================================
+8. PERSISTENT NARRATIVE OPPORTUNITIES
+==================================================
+
+สร้าง Opportunity Framework
+ผ่านระบบ Action และ Story เดิม
+
+Opportunity อาจเกิดจาก:
+
+NPC ต้องการผู้ร่วมงาน
+
+องค์กรมีตำแหน่งว่าง
+
+ตลาดต้องการสินค้า
+
+อาจารย์กำลังรับลูกศิษย์
+
+โครงการต้องการผู้เชี่ยวชาญ
+
+ครอบครัวต้องการความช่วยเหลือ
+
+ภารกิจต้องการสมาชิกเพิ่ม
+
+เกิดการค้นพบทางวิชาการ
+
+Opportunity Record:
+
+opportunityId
+originRecordIds
+issuerId
+targetScope
+requiredQualifications
+availableResources
+createdWorldMonth
+expiryWorldMonth
+status
+acceptedBy
+relatedStoryThreadIds
+
+สถานะ:
+
+OPEN
+RESERVED
+ACCEPTED
+IN_PROGRESS
+COMPLETED
+FAILED
+EXPIRED
+WITHDRAWN
+
+Opportunity ไม่จำเป็นต้องเปิด Popup
+
+สามารถแสดงใน:
+
+Life Log
+
+Story Journal
+
+Career Opportunities
+
+Mission Board
+
+Relevant Notifications
+
+หากผู้เล่นไม่สนใจ:
+
+NPC สามารถดำเนินแผนอื่น
+
+องค์กรสามารถเลือกบุคคลอื่น
+
+โอกาสสามารถหมดอายุ
+
+ห้ามทุก Opportunity
+รอผู้เล่นไปตลอดชีวิต
+
+ห้ามคัดลอก Opportunity ทั้งหมด
+เข้าสู่ Pending Choice Queue
+
+==================================================
+9. DYNAMIC QUEST GENERATION
+==================================================
+
+ขยาย Quest และ Mission Framework เดิม
+
+ไม่สร้าง Quest Engine แยก
+
+Quest ต้องเกิดจากความต้องการจริง
+
+ประเภท:
+
+PERSONAL GOAL
+
+RELATIONSHIP REQUEST
+
+CAREER OPPORTUNITY
+
+RESEARCH PROJECT
+
+FAMILY COMMITMENT
+
+ORGANIZATION ASSIGNMENT
+
+BUSINESS PROJECT
+
+WORLD CRISIS CONTRIBUTION
+
+ADVENTURE MISSION
+
+POWER DEVELOPMENT
+
+แต่ละ Quest ต้องมี:
+
+Quest ID
+
+Origin Record
+
+Issuer หากเกี่ยวข้อง
+
+Participant IDs
+
+Objective
+
+Requirements
+
+Resource Costs
+
+Authority Requirements
+
+Available Actions
+
+Success Criteria
+
+Failure Criteria
+
+Expiry Rules
+
+Consequences
+
+ตัวอย่าง:
+
+สถาบันวิจัยต้องการข้อมูลจาก Gate
+
+จึงสร้างโครงการสำรวจ
+
+องค์กรจัดหาทุนจริง
+
+รับผู้มีคุณสมบัติเหมาะสม
+
+ผู้เล่นสามารถเข้าร่วม
+ตามบทบาทและความสามารถ
+
+ผลวิจัยต้องเข้าสู่ Research Engine
+
+ห้ามสร้าง Quest:
+
+เก็บสิ่งของที่ไม่มีอยู่จริง
+
+พูดกับ NPC ที่เสียชีวิตแล้ว
+
+เดินทางไปเมืองที่ไม่มีใน Registry
+
+รับรางวัลจากองค์กรที่ไม่มีเงิน
+
+ทำกิจกรรมเกินอายุหรือสิทธิ์
+
+==================================================
+10. PERSONAL MAIN STORY
+==================================================
+
+ตัวละครผู้เล่นแต่ละชีวิต
+ต้องสามารถมีเส้นเรื่องหลักเฉพาะตนเอง
+
+Personal Main Story ไม่ใช่
+World Main Story
+
+และไม่จำเป็นต้องมี
+เนื้อเรื่องตายตัวตั้งแต่เกิด
+
+ให้ค้นหา Narrative Themes
+จากชีวิตที่กำลังดำเนินอยู่
+
+ตัวอย่าง Themes:
+
+01. การค้นหาความฝัน
+
+02. ความพยายามและการเติบโต
+
+03. การค้นพบพรสวรรค์
+
+04. การพัฒนาความเชี่ยวชาญ
+
+05. การสร้างความมั่นคง
+
+06. การผจญภัยและการค้นพบ
+
+07. มิตรภาพที่เติบโตตามเวลา
+
+08. การสร้างครอบครัว
+
+09. การเริ่มต้นใหม่
+
+10. การสร้างกิจการ
+
+11. การค้นคว้าและนวัตกรรม
+
+12. การถ่ายทอดความรู้
+
+13. ความรับผิดชอบต่อสังคม
+
+14. การเลือกเส้นทางของตนเอง
+
+15. การเปลี่ยนแปลงเป้าหมายชีวิต
+
+16. การสร้างมรดกให้คนรุ่นหลัง
+
+เลือก Theme จาก:
+
+Actual Goals
+
+Actual Actions
+
+Actual Commitments
+
+Life History
+
+Relevant Relationships
+
+Current Opportunities
+
+ห้ามกำหนดว่าผู้เล่นทุกคน
+ต้องกลายเป็นวีรบุรุษ
+
+ห้ามระบบสร้างความฝัน
+แล้วบังคับผู้เล่นทำตาม
+
+Personal Main Story สามารถเปลี่ยนได้
+เมื่อเส้นทางชีวิตเปลี่ยนจริง
+
+รักษาประวัติ Theme เดิมไว้
+
+==================================================
+11. STORY ARC ARCHITECTURE
+==================================================
+
+ขยาย Story Thread Framework เดิม
+
+ให้รองรับ Narrative Arcs
+หลายช่วงเวลา
+
+SHORT ARC:
+
+ประมาณ 1-6 เดือน
+
+MEDIUM ARC:
+
+ประมาณ 6-24 เดือน
+
+LONG ARC:
+
+ประมาณ 2-10 ปี
+
+LIFETIME ARC:
+
+อาจดำเนินไปตลอดชีวิต
+
+DYNASTY ARC:
+
+สามารถดำเนินต่อหลายชั่วอายุคน
+
+ระยะเวลาเป็นแนวทาง
+
+ไม่ใช่การบังคับรอครบเวลา
+
+Story Arc Instance:
+
+arcId
+arcDefinitionId
+worldId
+scope
+ownerIds
+participantIds
+originRecordIds
+currentSituation
+activeGoals
+activeObjectives
+completedObjectives
+unresolvedConflicts
+dependencies
+currentStage
+branchHistory
+scheduledTransitions
+status
+terminationReason
+
+สถานะ:
+
+DORMANT
+
+AVAILABLE
+
+ACTIVE
+
+WAITING
+
+BLOCKED
+
+RESOLVED
+
+FAILED
+
+ABANDONED
+
+EXPIRED
+
+ARCHIVED
+
+Arc ต้องมีวิธีดำเนินต่อ
+หรือสิ้นสุดอย่างสมเหตุสมผล
+
+ห้าม Story Arc
+ติดค้างเพราะผู้เล่นไม่เข้าร่วม
+
+==================================================
+12. FLEXIBLE STORY STRUCTURE
+==================================================
+
+รองรับโครงสร้างเรื่องราว เช่น:
+
+INTRODUCTION
+
+OPPORTUNITY
+
+COMMITMENT
+
+DEVELOPMENT
+
+OBSTACLE
+
+TURNING POINT
+
+RESOLUTION
+
+AFTERMATH
+
+ไม่บังคับทุก Arc
+ต้องมีครบทุก Stage
+
+บางเรื่องเป็นการเติบโตตามปกติ
+โดยไม่มีวิกฤต
+
+บางเรื่องจบลงอย่างรวดเร็ว
+
+บางเรื่องต้องปรับเป้าหมายหลายครั้ง
+
+บางเรื่องอาจไม่มีบทสรุปตามความฝันเดิม
+
+ทุก Stage Transition ต้องเกิดจาก:
+
+Action Completion
+
+Goal Progress
+
+Resource Change
+
+NPC Decision
+
+World Change
+
+Deadline
+
+Actual Milestone
+
+หรือ Valid Story Condition
+
+ห้ามเพิ่ม Story Progress
+เพียงเพราะเวลาผ่านไป
+
+เว้นแต่เป็นกิจกรรมที่กำลังดำเนินอยู่
+และมีการใช้เวลาและทรัพยากรจริง
+
+==================================================
+13. TRUE BRANCHING NARRATIVE
+==================================================
+
+ระบบเรื่องราวต้องรองรับ
+การแตกแขนงแบบ State-Based
+
+ไม่จำเป็นต้องเขียนทุกเส้นทาง
+เป็น Branch Tree ขนาดมหาศาล
+
+ใช้การผสมผสาน:
+
+Authored Story Graph
+
+Conditional Transitions
+
+World State
+
+Dynamic Objectives
+
+Reusable Storylets
+
+Causal Consequences
+
+ตัวอย่างสถานการณ์:
+
+ผู้เล่นได้รับโอกาส
+เข้าร่วมองค์กรวิจัย
+
+สามารถ:
+
+ตอบรับ
+
+เจรจาบทบาทใหม่
+
+ขอข้อมูลเพิ่มเติม
+
+เลื่อนการตัดสินใจ
+หากเงื่อนไขอนุญาต
+
+ปฏิเสธ
+
+เสนอความร่วมมือรูปแบบอื่น
+
+การตอบรับ:
+
+ต้องสร้าง Membership
+หรือ Project Commitment จริง
+
+การเจรจา:
+
+ต้องประเมิน Authority
+และ NPC Utility
+
+การปฏิเสธ:
+
+องค์กรสามารถดำเนินแผนอื่น
+
+การขอข้อมูล:
+
+ต้องเปิดเผยเฉพาะสิ่งที่เข้าถึงได้
+
+ห้ามทุกตัวเลือก
+ไปสู่ State เดียวกันโดยไม่มีเหตุผล
+
+ผลลัพธ์สามารถมาบรรจบกันได้
+หากกลไกของโลกนำไปสู่ผลเดียวกันจริง
+
+แต่ประวัติการตัดสินใจ
+ต้นทุน และผลกระทบระหว่างทาง
+ต้องได้รับการรักษาไว้
+
+==================================================
+14. NARRATIVE ACTION BLUEPRINTS
+==================================================
+
+สร้างหรือขยาย Action Blueprints
+ที่นำไปใช้ได้กับหลาย Storylets
+
+ตัวอย่าง:
+
+ASK_INFORMATION
+
+INVESTIGATE
+
+OFFER_ASSISTANCE
+
+REQUEST_ASSISTANCE
+
+NEGOTIATE
+
+ACCEPT_COMMITMENT
+
+DECLINE
+
+DELAY
+
+TRAIN_WITH_MENTOR
+
+APPLY_FOR_POSITION
+
+PROPOSE_RESEARCH
+
+ESTABLISH_PARTNERSHIP
+
+SHARE_KNOWLEDGE
+
+SEEK_MEDIATION
+
+PREPARE_RESOURCES
+
+CHANGE_PLAN
+
+WITHDRAW
+
+Action Blueprint ต้องกำหนด:
+
+Actor
+
+Target
+
+Intent
+
+Method
+
+Eligibility
+
+Resource Cost
+
+Time Cost
+
+Relevant Skills
+
+Risk
+
+Expected Effect Domain
+
+Outcome Resolver
+
+ห้ามสร้าง Generic Special Choices
+
+ตัวอย่างที่ไม่อนุญาต:
+
+"ใช้ความสามารถพิเศษของคุณ"
+
+"ใช้สติปัญญาที่เหนือกว่า"
+
+"ใช้พลังที่ซ่อนอยู่"
+
+ให้ระบุการกระทำที่ชัดเจน เช่น:
+
+"ใช้ทักษะวิเคราะห์ข้อมูล
+เพื่อตรวจสอบข้อผิดพลาดของงานวิจัย"
+
+ตัวเลือกนี้ต้องปรากฏ
+เฉพาะเมื่อผู้เล่นมีทักษะ
+และเข้าถึงข้อมูลจริง
+
+ห้ามบังคับทุก Event
+ต้องมีจำนวน Choice เท่ากัน
+
+==================================================
+15. CONTEXTUAL OUTCOME ENGINE
+==================================================
+
+ใช้ Outcome และ Transaction Engine เดิม
+
+ผลลัพธ์ที่เป็นไปได้:
+
+SUCCESS
+
+PARTIAL_SUCCESS
+
+FAILURE
+
+REJECTED
+
+DEFERRED
+
+INTERRUPTED
+
+CANCELLED
+
+เลือกใช้เฉพาะผลลัพธ์
+ที่เหมาะกับ Action นั้น
+
+แยก:
+
+สิ่งที่ผู้เล่นตั้งใจทำ
+
+สิ่งที่ดำเนินการจริง
+
+สิ่งที่ NPC ตอบสนอง
+
+สิ่งที่เปลี่ยนแปลงในโลก
+
+สิ่งที่ผู้เล่นรับรู้
+
+ตัวอย่าง:
+
+ผู้เล่นช่วยเพื่อนสมัครทุน
+
+ผลทันที:
+
+ใช้เวลาและความรู้ช่วยเตรียมเอกสาร
+
+ผลที่ยังไม่เกิด:
+
+ผลการอนุมัติทุน
+
+ห้ามแสดงว่าเพื่อนได้รับทุนทันที
+หากกระบวนการยังไม่จบ
+
+บันทึก Follow-up ตามกำหนดจริง
+
+ความสำเร็จบางส่วน
+ต้องมี State Diff ที่แตกต่างอย่างมีเหตุผล
+
+ห้ามความล้มเหลวทุกครั้ง
+นำไปสู่บทลงโทษรุนแรง
+
+==================================================
+16. LONG-TERM BUTTERFLY EFFECT
+==================================================
+
+ยกระดับ Causal History
+ให้รองรับผลกระทบระยะยาว
+
+ผลกระทบแบ่งเป็น:
+
+IMMEDIATE
+
+ผลที่เกิดทันที
+
+SHORT-TERM
+
+ผลในช่วงเดือนถัดไป
+
+MEDIUM-TERM
+
+ผลในช่วงหลายเดือนหรือหลายปี
+
+LONG-TERM
+
+ผลที่อาจเกิดในอนาคตหลายปี
+
+GENERATIONAL
+
+ผลที่สืบทอดข้ามรุ่น
+ผ่านกลไกที่มีอยู่จริง
+
+ตัวอย่าง:
+
+ผู้เล่นสนับสนุนเพื่อนศึกษาต่อ
+
+เพื่อนมีคุณสมบัติใหม่
+
+เพื่อนเลือกสมัครงาน
+
+องค์กรพิจารณาเพื่อน
+
+เพื่อนเข้าร่วมโครงการ
+
+โครงการเกิดผลจริง
+
+ผลการวิจัยถูกนำไปใช้
+
+เศรษฐกิจหรือสังคมเปลี่ยนแปลง
+
+แต่ละขั้นต้องมี Causal Record
+
+ห้ามข้ามขั้นแล้วสร้างผลลัพธ์
+ให้เกิดในอนาคตแบบรับประกัน
+
+ใช้ Causal Link Types:
+
+DIRECT_CAUSE
+
+CONTRIBUTING_CAUSE
+
+INDIRECT_INFLUENCE
+
+CONTEXT_ONLY
+
+ห้ามกล่าวว่าผู้เล่น
+เป็นต้นเหตุของทุกสิ่ง
+
+ห้ามเหตุการณ์เล็ก
+ส่งผลระดับโลกเสมอไป
+
+==================================================
+17. DELAYED CONSEQUENCE FRAMEWORK
+==================================================
+
+ใช้ Scheduled Consequence System เดิม
+
+Delayed Consequence Record:
+
+consequenceId
+originRecordIds
+affectedEntityIds
+earliestWorldMonth
+dueWorldMonth หากกำหนดได้
+expiryWorldMonth หากมี
+requirements
+cancellationRules
+resolutionHandlerId
+status
+
+รองรับ:
+
+ผลสมัครงาน
+
+ผลสอบ
+
+ผลโครงการ
+
+ผลการวิจัย
+
+การเปลี่ยนแปลงความสัมพันธ์
+
+การตอบรับข้อเสนอ
+
+ผลจากสัญญา
+
+ผลจากนโยบาย
+
+ผลจากกิจกรรมที่ใช้เวลานาน
+
+ก่อน Resolve:
+
+ตรวจ NPC ยังมีชีวิต
+
+ตรวจองค์กรยังมีอยู่
+
+ตรวจทรัพยากร
+
+ตรวจเงื่อนไขปัจจุบัน
+
+หากสถานการณ์เปลี่ยน:
+
+ใช้ Outcome ที่เหมาะสม
+
+ห้ามรับประกันผลเดิม
+เมื่อเงื่อนไขไม่ตรงแล้ว
+
+ห้าม Follow-up Trigger
+เกิดซ้ำจาก Origin เดียวกัน
+
+ใช้ Stable IDs และ Idempotency
+
+ห้าม Scheduled Consequence
+เรียกตัวเองวนไม่สิ้นสุด
+
+==================================================
+18. LONG-TERM NARRATIVE CALLBACKS
+==================================================
+
+ให้เหตุการณ์ในอนาคต
+สามารถอ้างถึงอดีตที่เกิดขึ้นจริง
+
+ตัวอย่าง:
+
+อายุ 8 ปี
+
+ผู้เล่นเคยช่วยเพื่อนเรียนหนังสือ
+
+อายุ 22 ปี
+
+เพื่อนกล่าวถึงช่วงเวลานั้น
+เมื่อพบกันอีกครั้ง
+
+อายุ 35 ปี
+
+เพื่อนเสนอความร่วมมือ
+จากความสัมพันธ์และความเชี่ยวชาญ
+ที่มีอยู่ในปัจจุบัน
+
+อายุ 60 ปี
+
+ผลงานร่วมกันอาจกลายเป็น
+ส่วนหนึ่งของประวัติชีวิต
+
+Callback Requirements:
+
+Historical Record Exists
+
+Relevant Actor Exists
+
+Knowledge Access Exists
+
+Memory Relevance
+
+Current Context Compatibility
+
+Meaningful Present Situation
+
+ห้าม Callback
+เป็นเพียงการกล่าวถึงอดีตซ้ำ ๆ
+
+Callback ควรเพิ่ม:
+
+ความหมายของความสัมพันธ์
+
+การเปลี่ยนแปลงของชีวิต
+
+มุมมองใหม่
+
+โอกาสที่มีเหตุผล
+
+หรือผลกระทบที่ตรวจสอบได้
+
+ไม่บังคับให้ Callback
+ต้องกลายเป็น Choice Popup
+
+==================================================
+19. AUTONOMOUS NPC STORYLINES
+==================================================
+
+เชื่อม Narrative Framework
+กับ NPC Cognition จาก Phase 11.1
+
+NPC มีเรื่องราวเกิดจาก:
+
+Goals
+
+Plans
+
+Personality
+
+Values
+
+Interests
+
+Relationships
+
+Career
+
+Family
+
+Projects
+
+Resources
+
+Failures
+
+World Conditions
+
+NPC Story สามารถเกิดและจบ
+โดยไม่มีผู้เล่นเกี่ยวข้อง
+
+ตัวอย่าง:
+
+เพื่อนวัยเด็กอยากเป็นนักวิจัย
+
+NPC พยายามศึกษาต่อ
+
+พบข้อจำกัดด้านการเงิน
+
+สมัครทุน
+
+ปรับแผนหากไม่ได้รับทุน
+
+เข้าสู่อาชีพตามโอกาสจริง
+
+ผู้เล่นอาจ:
+
+รับรู้ข่าว
+
+พบ NPC อีกครั้ง
+
+ได้รับข้อเสนอร่วมงาน
+
+ให้ความช่วยเหลือ
+
+หรือไม่มีส่วนร่วมเลย
+
+ห้าม NPC Story
+หยุดรอผู้เล่นทุก Stage
+
+ห้าม NPC สร้างเหตุการณ์
+เพียงเพื่อเพิ่ม Popup ให้ผู้เล่น
+
+==================================================
+20. MULTI-STORY INTERSECTION
+==================================================
+
+รองรับหลาย Story Threads พร้อมกัน
+
+ตัวอย่าง:
+
+PLAYER CAREER STORY
+
+NPC FRIENDSHIP STORY
+
+FAMILY STORY
+
+BUSINESS STORY
+
+WORLD MAIN STORY
+
+RESEARCH STORY
+
+เรื่องราวสามารถมาบรรจบกันได้
+เมื่อมี Dependency จริง
+
+ตัวอย่าง:
+
+ผู้เล่นกำลังทำวิจัย
+
+เพื่อนวัยเด็กเป็นผู้บริหารบริษัท
+
+บริษัทต้องการเทคโนโลยีใหม่
+
+จึงเกิดโอกาสร่วมโครงการ
+
+การบรรจบกันต้องตรวจ:
+
+Actor Availability
+
+Shared Location หรือ Communication
+
+Relevant Goals
+
+Mutual Interests
+
+Resource Availability
+
+Authority
+
+Known Information
+
+Existing Commitments
+
+ห้ามสร้างการบรรจบ
+ด้วยความบังเอิญตลอดเวลา
+
+ห้ามเพื่อนทุกคน
+กลายเป็นบุคคลสำคัญของโลก
+
+เมื่อหลายเรื่องใช้ทรัพยากรเดียวกัน:
+
+ต้องเกิดการจัดสรร
+หรือความขัดแย้งที่มีเหตุผล
+
+ไม่ใช้เงิน เวลา หรือ NPC คนเดียวกัน
+ซ้ำในหลาย Action ที่ขัดแย้งกัน
+
+==================================================
+21. STORY CONFLICT & OPPORTUNITY MANAGEMENT
+==================================================
+
+ความขัดแย้งของเรื่องราว
+ต้องมาจากสถานการณ์จริง
+
+ตัวอย่าง:
+
+เวลาเรียนชนกับโครงการ
+
+ภารกิจชนกับหน้าที่ครอบครัว
+
+เงินทุนไม่เพียงพอ
+
+NPC มีเป้าหมายแตกต่างกัน
+
+องค์กรมีข้อจำกัดด้านนโยบาย
+
+โครงการแข่งขันกันใช้ทรัพยากร
+
+ให้ผู้เล่นมีทางเลือกตามสิทธิ์จริง
+
+เช่น:
+
+ปรับกำหนดการ
+
+ลดขอบเขตโครงการ
+
+มอบหมายงาน
+
+เจรจา
+
+เลือกเป้าหมายที่สำคัญกว่า
+
+เลื่อนแผน
+
+ถอนตัว
+
+ห้ามทุกความขัดแย้ง
+จบลงด้วยการทะเลาะหรือการต่อสู้
+
+ห้ามบังคับสร้างปัญหา
+เพื่อให้เรื่องราวดูน่าตื่นเต้น
+
+ให้ชีวิตสงบและมั่นคง
+เป็นเส้นทางที่เล่นได้อย่างสมบูรณ์
+
+==================================================
+22. WORLD MAIN STORY 2.0
+==================================================
+
+รักษา Main Story เดิม:
+
+ISEKAI:
+
+สงครามแห่งมงกุฎผลึก
+
+HUNTER:
+
+ยุคแห่งรอยแยก
+
+เปลี่ยนให้ Main Story รองรับ
+Dynamic World Conditions อย่างแท้จริง
+
+ประกอบด้วย:
+
+Historical Origins
+
+Faction Goals
+
+Political Conditions
+
+Economic Conditions
+
+Technology
+
+Power Distribution
+
+Major Characters
+
+Active Conflicts
+
+Possible Resolutions
+
+World Aftermath
+
+Main Story ต้องดำเนินต่อได้
+แม้ผู้เล่น:
+
+ยังเป็นเด็ก
+
+ไม่มีพลัง
+
+อยู่คนละภูมิภาค
+
+ประกอบอาชีพพลเรือน
+
+ไม่สนใจเรื่องราวหลัก
+
+ปฏิเสธเข้าร่วม
+
+หรือเสียชีวิตก่อนเรื่องจบ
+
+ผู้เล่นสามารถมีบทบาท:
+
+UNAWARE
+
+OBSERVER
+
+CIVILIAN
+
+SUPPORTER
+
+CONTRIBUTOR
+
+SPECIALIST
+
+OPPONENT
+
+NEGOTIATOR
+
+LEADER
+
+ตามสถานะและการกระทำจริง
+
+ห้ามผู้เล่นได้รับบทบาทผู้นำ
+เพียงเพราะเป็นตัวละครหลัก
+
+หากวิกฤตคลี่คลายด้วยการเจรจา:
+
+ให้ Story ปรับไปตามผลจริง
+
+ห้ามบังคับเกิดสงคราม
+เพราะมีบทสงครามเขียนไว้ล่วงหน้า
+
+หลัง Main Story จบ:
+
+โลกและชีวิตยังดำเนินต่อได้
+
+==================================================
+23. DYNAMIC WORLD AFTERMATH
+==================================================
+
+หลังเหตุการณ์ระดับโลกสิ้นสุด
+
+ให้ World Simulation
+ประมวลผลผลกระทบต่อเนื่อง
+
+ตัวอย่าง:
+
+เศรษฐกิจฟื้นตัว
+
+องค์กรปรับโครงสร้าง
+
+นโยบายเปลี่ยนแปลง
+
+เทคโนโลยีถูกนำมาใช้
+
+ประชากรย้ายถิ่น
+
+โอกาสทางอาชีพเปลี่ยน
+
+ความสัมพันธ์ระหว่างภูมิภาคเปลี่ยน
+
+ใช้เฉพาะผลที่เกิดขึ้นจริง
+
+Aftermath ต้องมีระยะเวลา
+
+มีทรัพยากร
+
+มีผู้รับผิดชอบ
+
+มีผลต่อบุคคลที่เกี่ยวข้อง
+
+ห้ามทุกวิกฤต
+จบแล้วโลกกลับเหมือนเดิมทันที
+
+ห้ามสร้างวิกฤตใหม่ทันที
+เพียงเพราะวิกฤตเดิมจบ
+
+โลกสามารถมีช่วงเวลาสงบสุขได้
+
+==================================================
+24. ADVANCED NARRATIVE DIRECTOR
+==================================================
+
+ขยาย Game Director จาก Phase 11
+
+มีหน้าที่เลือกสิ่งที่ควรนำเสนอ
+
+ไม่ใช่ควบคุมโชคชะตา
+ของทุกตัวละคร
+
+Narrative Priority:
+
+P0:
+Existing Pending Required Decision
+
+P1:
+Mandatory Lifecycle Milestone
+
+P2:
+Due Commitment หรือ Consequence
+
+P3:
+Actual Urgent Personal Situation
+
+P4:
+Active Story Continuation
+
+P5:
+Relevant Goal Opportunity
+
+P6:
+Contextual Optional Event
+
+P7:
+Routine และ Background Information
+
+ใช้ Dependency ก่อน Priority
+เมื่อเหตุการณ์ต้องเกิดตามลำดับ
+
+Narrative Relevance พิจารณา:
+
+Player Goals
+
+Current Focus
+
+Personal Relationships
+
+Story Progress
+
+Recent History
+
+Actual Stakes
+
+Available Actions
+
+Narrative Novelty
+
+Decision Load
+
+ห้าม Priority หรือ Weight
+ข้าม Hard Eligibility
+
+ห้าม Director เพิ่มความยากลับ ๆ
+
+ห้ามปรับ RNG
+เพื่อสร้างความดราม่า
+
+ห้ามสร้างเหตุการณ์สำคัญ
+เพียงเพื่อรักษาความถี่ของ Event
+
+==================================================
+25. NARRATIVE PACING 2.0
+==================================================
+
+ออกแบบจังหวะเรื่องราว
+
+ใช้สถานการณ์จริงกำหนดความเข้มข้น
+
+CALM:
+
+ชีวิตทั่วไป
+
+การพัฒนาอย่างสม่ำเสมอ
+
+RECOVERY:
+
+การฟื้นตัว
+
+ปรับแผนชีวิต
+
+DEVELOPMENT:
+
+เป้าหมายและความก้าวหน้า
+
+OPPORTUNITY:
+
+โอกาสใหม่ที่เกี่ยวข้อง
+
+TENSION:
+
+ความขัดแย้งที่เกิดขึ้นจริง
+
+TURNING POINT:
+
+จุดเปลี่ยนสำคัญ
+
+RESOLUTION:
+
+ผลลัพธ์และบทสรุป
+
+AFTERMATH:
+
+ผลกระทบต่อเนื่อง
+
+ไม่จำเป็นต้องเกิดทุก Stage
+
+ไม่ใช้ Intensity Score
+เพื่อบังคับให้เกิดวิกฤต
+
+ช่วงชีวิตปกติ
+สามารถมีหลายเดือนติดต่อกัน
+โดยไม่มี Optional Choice
+
+Routine Activities
+ยังดำเนินงานตาม Simulation จริง
+
+หากมีเรื่องราวสำคัญหลายสาย:
+
+จัดลำดับการนำเสนอ
+
+ไม่เปิด Popup พร้อมกัน
+
+==================================================
+26. CHILDHOOD NARRATIVE PROTECTION
+==================================================
+
+รักษา Hotfix 10.5.1 อย่างเคร่งครัด
+
+AGE 0-2:
+
+Automatic Development เป็นหลัก
+
+AGE 3-5:
+
+Optional Decision
+ประมาณทุก 6-12 เดือน
+
+AGE 6-8:
+
+Optional Decision
+ประมาณทุก 4-8 เดือน
+
+AGE 9-11:
+
+Optional Decision
+ประมาณทุก 3-6 เดือน
+
+ใช้ Character AgeMonths จริง
+
+ความถี่เป็น Soft Targets
+
+ไม่ใช่จำนวน Event ที่ต้องสร้างให้ครบ
+
+เป้าหมายเบื้องต้น:
+
+Optional Personal Decisions
+ประมาณ 15-25 ครั้ง
+ตลอดวัยเด็กปกติก่อนอายุ 12 ปี
+
+ไม่รวม Mandatory Milestones
+และ Required Decisions
+ที่มีเหตุผลรองรับจริง
+
+การเพิ่ม Storylets
+หรือ NPC Storylines
+
+ต้องไม่เพิ่ม Popup
+ตามจำนวน Content ที่เพิ่ม
+
+ห้ามเพื่อนทุกคน
+ชวนผู้เล่นทำกิจกรรมในเดือนเดียวกัน
+
+ห้ามใช้ Story Continuation
+หลีกเลี่ยง Decision Budget
+
+ห้ามเหตุการณ์เดิมวนซ้ำ
+เพียงเปลี่ยนชื่อเพื่อนหรือข้อความ
+
+ให้วัยเด็กสร้าง:
+
+Interests
+
+Shared Experiences
+
+Education
+
+Friendship
+
+General Skills
+
+Family Memories
+
+Early Goals
+
+โดยไม่ปลดล็อกพลังพิเศษก่อนเวลา
+
+==================================================
+27. MANDATORY AGE 12 MILESTONES
+==================================================
+
+รักษากฎอายุเดิม:
+
+AGE 12 = 144 MONTHS
+
+ISEKAI:
+
+เมื่อ Character AgeMonths ถึง 144
+
+Trigger Blessing Ceremony Milestone
+
+พรสวรรค์พิเศษเปิดเผย
+เมื่อผ่าน Resolution ตาม Lore จริง
+
+หากยังเข้าพิธีไม่ได้:
+
+รักษา Pending Milestone
+
+ห้ามสุ่มทิ้ง
+
+HUNTER:
+
+First Gate เป็น World Milestone
+
+เกิดเมื่อ World Month 144
+ใน Scenario เริ่มต้นเดิม
+
+เกิดเพียงครั้งเดียวต่อโลก
+
+Awakening Evaluation
+ใช้ Character Age และ World Era
+
+ก่อนอายุ 12 ปี:
+
+ห้ามรับพรพิเศษก่อนกำหนด
+
+ห้ามเปิดเผย Hidden Potential
+
+ห้ามตื่นพลังที่ยังไม่ผ่านเงื่อนไข
+
+ก่อน First Gate:
+
+ห้ามมี Gate-Specific Missions
+
+Hunter Guilds
+
+Gate Industry
+
+หรือเหตุการณ์ที่ต้องอาศัย Gate
+
+แต่สามารถเกิด
+เรื่องราวชีวิตสมัยใหม่ปกติได้
+
+NPC ทุกคนใช้กฎเดียวกัน
+
+ห้าม Narrative Director
+ยกเลิกหรือเลื่อน Milestone
+เพียงเพื่อรักษาจังหวะเรื่องราว
+
+==================================================
+28. SEMANTIC NOVELTY & DIVERSITY ENGINE
+==================================================
+
+ตรวจความซ้ำในหลายระดับ
+
+LEVEL 1 — EXACT DEFINITION
+
+Event ID เดิม
+
+LEVEL 2 — SCENARIO FAMILY
+
+ประเภทสถานการณ์เดิม
+
+LEVEL 3 — ACTION INTENT
+
+ตัวเลือกมีความหมายเดิม
+
+LEVEL 4 — OUTCOME STRUCTURE
+
+ผลลัพธ์เหมือนเดิมทุกครั้ง
+
+LEVEL 5 — ACTOR CONTEXT
+
+บุคคลและบริบทคล้ายเดิม
+
+LEVEL 6 — STORY FUNCTION
+
+ทำหน้าที่เดียวกันในเรื่องราว
+
+ตัวอย่าง:
+
+เพื่อนชวนอ่านหนังสือ
+
+เพื่อนชวนทบทวนบทเรียน
+
+เพื่อนชวนเตรียมตัวสอบ
+
+อาจเป็นสถานการณ์ซ้ำ
+หากไม่มี Objective หรือ State Change
+ที่ทำให้แตกต่างอย่างมีความหมาย
+
+แต่หากครั้งใหม่เป็น:
+
+การเตรียมสอบที่มีผลต่อการศึกษาต่อ
+
+และมีเงื่อนไขจริงรองรับ
+
+สามารถถือเป็น Story Development
+ที่แตกต่างจากกิจกรรมทั่วไปได้
+
+ใช้:
+
+Exact Cooldown
+
+Semantic Cooldown
+
+Actor Pair Cooldown
+
+One-Time Milestone Keys
+
+Rolling Presentation History
+
+Context Change Detection
+
+ห้ามเปลี่ยนชื่อ NPC
+เพื่อข้าม Semantic Cooldown
+
+ห้ามเพิ่ม Text Variants
+แล้วนับเป็น Event ใหม่ทั้งหมด
+
+หาก Candidate Pool ว่าง:
+
+NO_OPTIONAL_EVENT
+
+==================================================
+29. SINGLE PLAYER EVENT ARBITRATION
+==================================================
+
+รักษา Event Arbitration จาก Phase 11
+
+ทุก Event Source ส่ง Candidate
+เข้าสู่ระบบกลางเท่านั้น
+
+ห้าม Generator เปิด Modal โดยตรง
+
+กำหนด:
+
+Active Blocking Choice
+สูงสุด 1 รายการในเวลาเดียวกัน
+
+Optional Personal Decision
+สูงสุด 1 รายการต่อ Character ต่อเดือน
+
+ตามกฎและ Pacing เดิม
+
+Required Story Continuation
+สามารถมีหลายขั้นในเดือนเดียว
+
+เฉพาะเมื่อมีความจำเป็น
+และ Origin Record รองรับจริง
+
+ทุก Continuation ต้องมี:
+
+Stable Scene ID
+
+Parent Event ID
+
+Stage Progress
+
+Required Decision Reason
+
+Termination Condition
+
+ห้ามสร้าง Continuation
+วนกลับ Stage เดิม
+
+ห้าม Optional Event
+ถูกเปลี่ยนเป็น Mandatory
+เพียงเพื่อข้าม Budget
+
+ห้ามปิด Popup
+แล้วสุ่ม Event ใหม่ทันที
+
+ห้าม Refresh
+สร้าง Instance ใหม่
+
+ห้าม Optional Queue
+สะสมจำนวนมาก
+
+หากมี Required Decision:
+
+รักษา Pending Transaction
+
+หยุด Scheduler ตามกฎเดิม
+
+หลัง Resolve:
+
+ดำเนิน Continuation ที่จำเป็น
+
+ไม่เพิ่ม World Month ซ้ำ
+
+==================================================
+30. KNOWLEDGE-AWARE NARRATIVE
+==================================================
+
+ทุกข้อความที่นำเสนอแก่ผู้เล่น
+ต้องตรวจ Knowledge Visibility
+
+ผู้เล่นอาจรู้:
+
+สิ่งที่พบเห็นโดยตรง
+
+สิ่งที่ NPC เปิดเผย
+
+ข่าวสาธารณะที่เข้าถึงได้
+
+ประสบการณ์ของตนเอง
+
+ข้อมูลที่องค์กรอนุญาตให้เข้าถึง
+
+แต่ไม่ควรรู้โดยอัตโนมัติ:
+
+แผนลับของ NPC
+
+ความคิดส่วนตัว
+
+Hidden Potential
+
+ข้อมูลการเงินส่วนตัวของผู้อื่น
+
+แผนงานลับขององค์กร
+
+ผลการวิจัยที่ยังไม่เปิดเผย
+
+เนื้อเรื่องในอนาคต
+
+ตัวอย่าง:
+
+ไม่ทราบสาเหตุที่เพื่อนลาออก
+
+ให้แสดง:
+
+"คุณได้รับข่าวว่าเพื่อนลาออกจากงาน
+แต่ยังไม่ทราบเหตุผลที่แน่ชัด"
+
+ห้ามดึง Hidden Goal ของ NPC
+มาเขียนเป็นข้อเท็จจริงที่ผู้เล่นรู้
+
+รองรับข่าวลือและข้อมูลที่ไม่ยืนยัน
+
+แต่ต้องมีข้อความกำกับสถานะ
+
+ห้ามข่าวลือ
+สร้าง World State Change โดยตรง
+
+==================================================
+31. EMOTIONAL NARRATIVE REALIZATION
+==================================================
+
+ปรับการเล่าเรื่อง
+ให้อ่านคล้าย Life Novel
+
+NARRATIVE STRUCTURE:
+
+Context
+
+Observable Behavior
+
+Relevant Dialogue หากเหมาะสม
+
+Situation
+
+Meaningful Choice
+
+Actual Outcome
+
+ข้อความต้องสัมพันธ์กับ:
+
+บุคลิก NPC
+
+ความสัมพันธ์
+
+ประสบการณ์ร่วม
+
+ช่วงวัย
+
+สถานการณ์ปัจจุบัน
+
+วัฒนธรรม
+
+สถานที่
+
+ความรู้ที่รับรู้
+
+ตัวอย่าง:
+
+NPC ที่มีความสนิทสนมสูง
+
+อาจใช้ภาษาที่เป็นกันเอง
+
+NPC ที่เพิ่งรู้จักกัน
+
+อาจใช้ภาษาสุภาพหรือระมัดระวัง
+
+แต่ห้ามบุคลิกกลายเป็น
+บทพูดซ้ำรูปแบบเดียวทุกครั้ง
+
+ห้ามแต่งบทสนทนา
+ที่เปลี่ยนข้อเท็จจริงของโลก
+
+ห้ามบังคับอารมณ์ผู้เล่น
+
+ห้ามเขียนว่าผู้เล่น:
+
+ตกหลุมรัก
+
+โกรธ
+
+เสียใจ
+
+ให้อภัย
+
+ตัดสินใจแล้ว
+
+หากผู้เล่นยังไม่ได้เลือก
+หรือไม่มี State รองรับ
+
+Narrative Realizer เป็น Read-Only
+
+ไม่สามารถแก้ Gameplay State
+
+==================================================
+32. ADAPTIVE STORY LENGTH
+==================================================
+
+กำหนดความยาวการเล่าเรื่อง
+ตามความสำคัญ
+
+ROUTINE LOG:
+
+ข้อความสั้น 1-2 ประโยค
+
+PERSONAL UPDATE:
+
+ข้อความกระชับ
+พร้อมผลที่เกิดขึ้นจริง
+
+SIGNIFICANT EVENT:
+
+ประมาณ 1-3 ย่อหน้า
+หากรายละเอียดมีความหมาย
+
+MAJOR STORY SCENE:
+
+รายละเอียดเพิ่มได้
+ตามความซับซ้อนของเหตุการณ์
+
+LIFE TURNING POINT:
+
+ใช้การนำเสนอพิเศษ
+จาก Phase 10.4
+
+ไม่บังคับทุก Event
+มีข้อความยาวเท่ากัน
+
+ห้ามเพิ่มความยาว
+ด้วยประโยคบรรยายซ้ำ
+
+ห้ามตัดรายละเอียดสำคัญ
+ของตัวเลือกหรือต้นทุน
+
+รักษา Mobile Portrait
+
+Full-Screen Life Log
+
+Choice Popup ที่เลื่อนอ่านได้
+
+Read-Only Stats Popup
+
+==================================================
+33. LIFE CHAPTER GENERATION 2.0
+==================================================
+
+ขยาย Life Chronicle เดิม
+
+ให้แบ่งบทชีวิตจากเหตุการณ์จริง
+
+ตัวอย่าง:
+
+บทที่ 1:
+ชีวิตในเมืองชายแดน
+
+บทที่ 2:
+มิตรภาพในวัยเด็ก
+
+บทที่ 3:
+การค้นพบพรสวรรค์
+
+บทที่ 4:
+เส้นทางของนักเวท
+
+บทที่ 5:
+การเริ่มต้นใหม่
+
+บทที่ 6:
+การถ่ายทอดศาสตร์วิชา
+
+Chapter Boundaries เกิดจาก:
+
+Major Life Transition
+
+Career Change
+
+Location Change
+
+Family Change
+
+Power Milestone
+
+Goal Change
+
+Major Achievement
+
+World Era Transition
+
+Chapter Record:
+
+chapterId
+characterId
+startWorldMonth
+endWorldMonth
+themeId
+importantRecordIds
+relatedActorIds
+majorDecisions
+actualAchievements
+unresolvedGoals
+
+ชื่อบทต้องสัมพันธ์กับประวัติจริง
+
+ห้ามบังคับจำนวน Chapter
+
+ห้ามเรียกผู้เล่นว่า
+ปรมาจารย์หรือบุคคลระดับตำนาน
+หากไม่มีคุณสมบัติจริง
+
+ห้ามสร้างความสำเร็จย้อนหลัง
+
+==================================================
+34. DYNAMIC STORY JOURNAL
+==================================================
+
+ปรับ Story Journal
+ให้ติดตามเรื่องราวได้ง่าย
+
+หมวด:
+
+เรื่องราวชีวิตของฉัน
+
+เรื่องราวที่กำลังดำเนินอยู่
+
+บุคคลสำคัญ
+
+โอกาสที่เปิดอยู่
+
+โครงการและภารกิจ
+
+คำสัญญา
+
+เหตุการณ์ที่ยังไม่คลี่คลาย
+
+เรื่องราวที่สิ้นสุดแล้ว
+
+ประวัติศาสตร์โลก
+
+แต่ละ Story Card แสดง:
+
+ชื่อเรื่อง
+
+จุดเริ่มต้นที่ทราบ
+
+บุคคลที่เกี่ยวข้อง
+
+เหตุการณ์ล่าสุด
+
+สถานะปัจจุบัน
+
+สิ่งที่สามารถทำได้จริง
+
+กำหนดเวลาหากมีจริง
+
+ไม่แสดงผลลัพธ์ในอนาคต
+
+ไม่ใช้ Progress Percentage
+หากเรื่องราวไม่มีจำนวนงานชัดเจน
+
+ไม่แสดง Hidden Story Threads
+ที่ผู้เล่นยังไม่รับรู้
+
+ห้าม Journal ทำให้ Engine
+สร้าง Event ใหม่
+
+==================================================
+35. MULTI-GENERATIONAL NARRATIVE
+==================================================
+
+Story Scope ต้องรองรับ:
+
+CHARACTER
+
+HOUSEHOLD
+
+DYNASTY
+
+ORGANIZATION
+
+REGION
+
+WORLD
+
+เมื่อผู้เล่นเสียชีวิต:
+
+Character Story ต้องได้รับการประเมิน
+
+สามารถ:
+
+จบลงตามเหตุการณ์จริง
+
+บันทึกเป็น Legacy
+
+ยุติ Goal ที่ไม่สามารถดำเนินต่อ
+
+ส่งต่อ Commitment
+ตามสิทธิ์และกฎที่เกี่ยวข้อง
+
+เรื่องราวระดับ Dynasty
+สามารถดำเนินต่อได้
+
+ตัวอย่าง:
+
+บรรพบุรุษก่อตั้งสำนักเวท
+
+สำนักยังดำเนินกิจการ
+
+ลูกหลานอาจมีสิทธิ์สืบทอดบางส่วน
+
+แต่ไม่บังคับให้ลูกหลาน
+ต้องเป็นเจ้าสำนัก
+
+ความรู้ต้องส่งต่อผ่าน:
+
+การสอน
+
+ตำรา
+
+เอกสาร
+
+สถาบัน
+
+ประสบการณ์ที่เรียนรู้จริง
+
+ห้ามคัดลอก Memory
+หรือ Mastery ของบรรพบุรุษ
+
+เมื่อเลือกเล่นผู้สืบทอด:
+
+รักษา Character ID เดิม
+
+รักษาอายุเดิม
+
+รักษา World Month เดิม
+
+รักษาชีวิตที่ NPC เคยดำเนินมา
+
+First Gate ต้องไม่เกิดซ้ำ
+
+Personal Main Story ใหม่
+ต้องเกิดจากชีวิตของผู้สืบทอดเอง
+
+==================================================
+36. NARRATIVE CONTENT EXPANSION
+==================================================
+
+ตรวจ Content Registry เดิมทั้งหมด
+
+เพิ่มเนื้อหาเฉพาะช่องว่างจริง
+
+เป้าหมายคลังเนื้อหา
+รวมรายการเดิมที่ผ่านการตรวจสอบ:
+
+180 Storylet Archetypes
+
+36 Long-Form Story Arc Templates
+
+80 Reusable Action Blueprints
+
+100 Causal Follow-up Rules
+
+60 NPC Personal Story Templates
+
+30 Story Intersection Patterns
+
+จำนวนดังกล่าวเป็น Content Targets
+
+ไม่ใช่จำนวนขั้นต่ำ
+ที่ต้องเพิ่มใหม่ทั้งหมด
+
+STORYLET DISTRIBUTION:
+
+COMMON:
+60 รูปแบบ
+
+ISEKAI:
+60 รูปแบบ
+
+HUNTER:
+60 รูปแบบ
+
+ทุก Storylet ต้องมี
+Logic และ Gameplay Effects จริง
+
+ห้ามสร้าง Text Variants
+เพื่อนับให้ครบจำนวน
+
+ห้ามสร้าง Archetype ซ้ำ
+
+ห้ามเพิ่มความถี่ Popup
+เพราะมี Content มากขึ้น
+
+==================================================
+37. LONG-FORM STORY ARC LIBRARY
+==================================================
+
+เป้าหมายประมาณ 36 Arc Templates
+
+COMMON — 12 ARCS
+
+01. มิตรภาพที่เติบโตตามวัย
+
+02. ความฝันที่ค้นพบในวัยเด็ก
+
+03. อาจารย์ผู้สร้างแรงบันดาลใจ
+
+04. การเดินทางเพื่อค้นหาตัวเอง
+
+05. การเริ่มต้นอาชีพ
+
+06. เส้นทางของผู้เชี่ยวชาญ
+
+07. การสร้างกิจการจากจุดเริ่มต้น
+
+08. ครอบครัวที่เปลี่ยนแปลงตามเวลา
+
+09. การเริ่มต้นใหม่หลังความล้มเหลว
+
+10. ความร่วมมือระยะยาว
+
+11. การเปลี่ยนเป้าหมายชีวิต
+
+12. การถ่ายทอดความรู้สู่คนรุ่นใหม่
+
+ISEKAI — 12 ARCS
+
+01. พรธรรมดากับเส้นทางที่แตกต่าง
+
+02. ศาสตร์เวทที่ยังไม่มีคำตอบ
+
+03. นักเรียนกับอาจารย์เวทมนตร์
+
+04. นักผจญภัยผู้ค้นหาเป้าหมาย
+
+05. การเดินทางข้ามอาณาจักร
+
+06. การสร้างสำนักเวท
+
+07. การคิดค้นวิชาเฉพาะตัว
+
+08. ช่างฝีมือผู้สร้างผลงาน
+
+09. เครือข่ายพ่อค้าต่างแดน
+
+10. ผู้รักษากับการพัฒนาชุมชน
+
+11. บทบาทในความเปลี่ยนแปลงของอาณาจักร
+
+12. มรดกแห่งตำราและศาสตร์วิชา
+
+HUNTER — 12 ARCS
+
+01. มิตรภาพก่อนยุค First Gate
+
+02. ชีวิตหลังการประเมินพลัง
+
+03. ผู้ไม่ตื่นพลังที่ค้นพบเส้นทางตนเอง
+
+04. Hunter ผู้พัฒนาความเชี่ยวชาญ
+
+05. การสร้างทีมภารกิจ
+
+06. การเปลี่ยนอาชีพหลังได้รับบาดเจ็บ
+
+07. งานวิจัยพลังต่างมิติ
+
+08. การคิดค้นอุปกรณ์ยุค Gate
+
+09. การก่อตั้งกิลด์
+
+10. การเติบโตของธุรกิจสนับสนุน Hunter
+
+11. ความร่วมมือเพื่อแก้ปัญหาระดับโลก
+
+12. ชีวิตหลังเกษียณจากวงการ Hunter
+
+ตรวจ Arc เดิมก่อนสร้าง
+
+หากมีเนื้อหาคล้ายกัน:
+
+ขยายความลึกของ Arc เดิม
+
+ทุก Arc ควรมี:
+
+หลายสถานการณ์ที่มีความหมาย
+
+เส้นทางดำเนินเรื่องที่แตกต่างกัน
+
+ผลลัพธ์มากกว่าหนึ่งรูปแบบ
+
+เงื่อนไขการจบหรือยุติที่ชัดเจน
+
+เป้าหมายทดสอบ:
+
+ประมาณ 5-10 Meaningful Story States
+
+อย่างน้อย 3 แนวทางดำเนินเรื่อง
+
+อย่างน้อย 2 ผลลัพธ์ที่มีเหตุผล
+
+สำหรับ Arc ที่เหมาะสม
+
+ห้ามสร้าง Stage ปลอม
+หรือบังคับ Branch ที่ขัดกับบริบท
+เพียงเพื่อให้ครบจำนวน
+
+==================================================
+38. STORY AUTHORING & VALIDATION TOOLS
+==================================================
+
+ขยาย Developer Tools จาก Phase 11
+
+รองรับ:
+
+Storylet Inspector
+
+Story Arc Graph
+
+Scenario Preview
+
+Context Builder
+
+Actor Binding Inspector
+
+Eligibility Inspector
+
+Semantic Family Browser
+
+Choice Blueprint Validator
+
+Causal Trace Viewer
+
+Story Intersection Debugger
+
+สามารถทดสอบ Context เช่น:
+
+ผู้เล่นอายุ 8 ปี
+
+อยู่โลก Hunter ก่อน First Gate
+
+มีเพื่อนที่สนใจวิทยาศาสตร์
+
+ครอบครัวมีทรัพยากรจำกัด
+
+กำลังศึกษา
+
+ตรวจ:
+
+Storylet ใดมีสิทธิ์เกิด
+
+Storylet ใดถูกปฏิเสธ
+
+เหตุผลของการปฏิเสธ
+
+Actor ใดถูก Bind
+
+ตัวเลือกใดทำได้จริง
+
+Story Thread ใดได้รับผลกระทบ
+
+ห้าม Debugger
+แก้ Save จริงโดยไม่ตั้งใจ
+
+ใช้ Test Snapshot แยก
+
+==================================================
+39. NARRATIVE CONTENT COMPILER
+==================================================
+
+ตรวจ Content ก่อนเปิดใช้งาน
+
+VALIDATE:
+
+Duplicate IDs
+
+Missing Actor Roles
+
+Invalid World Scope
+
+Invalid Age Ranges
+
+Invalid Action Handlers
+
+Invalid Resource References
+
+Invalid Knowledge Requirements
+
+Unreachable Story States
+
+Missing Termination Conditions
+
+Recursive Follow-ups
+
+Impossible Branches
+
+Semantic Duplicates
+
+Localization Errors
+
+Missing Outcome Contracts
+
+Story Graph ต้องไม่ติด Loop
+โดยไม่มี Progress หรือ Exit Condition
+
+การทำกิจกรรมซ้ำตามธรรมชาติ
+สามารถใช้ Reusable Loop ได้
+
+แต่ต้องมี:
+
+Bounded Processing
+
+Actual State Progress
+
+Eligibility Recheck
+
+Exit Condition
+
+ห้ามใช้ Loop
+สร้าง Required Choice ไม่สิ้นสุด
+
+==================================================
+40. NARRATIVE DIAGNOSTICS
+==================================================
+
+บันทึก Trace ของทุก Player Event
+
+ตัวอย่าง:
+
+Domain Event ID
+
+Origin Action
+
+World Month
+
+Character AgeMonths
+
+Scenario Family
+
+Story Thread ID
+
+Candidate Sources
+
+Bound Actor IDs
+
+Eligibility Result
+
+Knowledge Visibility
+
+Novelty Result
+
+Cooldown Result
+
+Decision Budget
+
+Arbitration Result
+
+Presentation Channel
+
+Resolution Record
+
+Follow-up IDs
+
+สามารถตรวจย้อนหลังได้ว่า:
+
+เหตุใด Event นี้จึงเกิด
+
+เหตุใดจึงเลือก NPC คนนี้
+
+เหตุใดจึงมี Choice เหล่านี้
+
+เหตุใด Story จึงเปลี่ยน Stage
+
+เหตุใด Event อื่นจึงถูกปฏิเสธ
+
+ห้าม Diagnostics
+เปลี่ยน Gameplay Outcome
+
+ห้ามเปิดข้อมูลลับ
+บน Production UI ปกติ
+
+ไม่ส่ง Diagnostic Data ภายนอก
+โดยอัตโนมัติ
+
+==================================================
+41. PERFORMANCE & SCALABILITY
+==================================================
+
+ใช้ Simulation Kernel และ LOD เดิม
+
+ไม่ต้องประกอบทุก Storylet
+ที่เป็นไปได้ในทุกเดือน
+
+ใช้:
+
+Indexed Storylet Candidates
+
+Contextual Candidate Pools
+
+Bounded Actor Combinations
+
+Dependency-Driven Story Updates
+
+Active Thread Index
+
+Due Consequence Index
+
+Relevant Memory Retrieval
+
+Semantic History Index
+
+Historical Archives
+
+Lazy Narrative Rendering
+
+จำกัดจำนวน Candidate
+ด้วย Deterministic Work Budgets
+
+ไม่ใช้ความเร็วของเครื่อง
+กำหนดผล Gameplay RNG
+
+หากพบ Candidate Pool ขนาดใหญ่:
+
+เลือกกลุ่มที่เกี่ยวข้องก่อน
+
+ตรวจ Hard Requirements
+
+ประเมิน Novelty
+
+ตรวจ Context
+
+เลือกด้วย Seeded RNG
+
+ห้ามค้นหาแบบไม่จำกัด
+
+ห้ามสร้าง Combinatorial Explosion
+
+Mandatory Milestones
+และ Due Consequences ที่สำคัญ
+ต้องไม่ถูกทิ้งเพราะ Budget
+
+หากเครื่องประมวลผลไม่ทัน:
+
+ใช้ Backpressure
+
+ไม่ข้ามเดือน
+
+ไม่ข้ามผลกระทบ
+
+==================================================
+42. SAVE MIGRATION & STORY CONTINUITY
+==================================================
+
+รักษา Save Slots ทั้ง 3 ช่อง
+
+ข้อมูลที่ต้องรักษา:
+
+World ID
+
+Character IDs
+
+NPC Names
+
+World Month
+
+Character Age
+
+Personal History
+
+Shared Memories
+
+Family Relationships
+
+Career
+
+Resources
+
+Powers
+
+Blessing Results
+
+Awakening Results
+
+Existing Story Threads
+
+Pending Choices
+
+Bound Actor IDs
+
+Scheduled Consequences
+
+Narrative Cooldowns
+
+Semantic History
+
+RNG State
+
+หากเพิ่ม Story Schema ใหม่:
+
+ใช้ Versioned Migration
+
+หาก Save เดิมมี Story Thread:
+
+Map ไปยังระบบใหม่
+ตามข้อมูลที่ยืนยันได้
+
+ห้ามสุ่มเรื่องราวย้อนหลัง
+
+ห้ามสร้างเหตุการณ์วัยเด็กปลอม
+
+ห้ามสุ่ม Actor ของ Pending Event ใหม่
+
+ห้ามสร้าง Choice Outcome ใหม่
+หลัง Resolve ไปแล้ว
+
+ห้ามแจก Reward ย้อนหลัง
+
+ห้ามรีเซ็ต Event Budget หลัง Load
+
+หากข้อมูลไม่เพียงพอ:
+
+รักษาประวัติเดิม
+
+ใช้สถานะ Unknown
+หรือ Initialize จากเวลาปัจจุบัน
+
+บันทึกข้อจำกัดของ Migration
+
+รักษา Backup ก่อน Commit
+
+ห้าม Save ที่ถูกลบกลับมาเอง
+
+==================================================
+43. DETERMINISTIC NARRATIVE CONTRACT
+==================================================
+
+แยก RNG Streams ตามระบบเดิม
+
+World Simulation RNG
+
+NPC Decision RNG
+
+Scenario Selection RNG
+
+Outcome RNG
+
+Narrative Text Variant RNG
+
+ข้อความและ Animation
+ต้องไม่เปลี่ยน Gameplay RNG
+
+ภายใต้:
+
+Initial State เดียวกัน
+
+Seed เดียวกัน
+
+Engine Version เดียวกัน
+
+Content Version เดียวกัน
+
+Balance Version เดียวกัน
+
+Command Sequence เดียวกัน
+
+ผล Canonical Gameplay State
+ต้องเทียบเท่ากัน
+
+Manual และ Auto x10
+ต้องไม่ทำให้เรื่องราวเปลี่ยน
+เพียงเพราะความเร็ว
+
+Save / Load ระหว่าง Pending Event
+ต้องรักษาผลและ Actor Binding
+
+ห้ามผู้เล่น Refresh
+เพื่อสุ่มพรหรือผลลัพธ์ใหม่
+
+==================================================
+44. REQUIRED NARRATIVE REGRESSION TESTS
+==================================================
+
+TEST 01:
+Storylet ต้องผ่าน Hard Eligibility
+
+TEST 02:
+ไม่มี Event ผิดช่วงวัย
+
+TEST 03:
+ไม่มี Gate-Specific Event ก่อน First Gate
+
+TEST 04:
+ไม่มีพรพิเศษก่อนอายุ 12 ปี
+
+TEST 05:
+Age 12 Milestone ไม่สูญหาย
+
+TEST 06:
+NPC Actor ใช้ Stable ID
+
+TEST 07:
+Actor Binding คงเดิมหลัง Save / Load
+
+TEST 08:
+NPC ที่เสียชีวิตไม่ถูกเลือก
+เป็นผู้กระทำในปัจจุบัน
+
+TEST 09:
+ไม่มี Shared Memory ปลอม
+
+TEST 10:
+ไม่มี Hidden Knowledge Leak
+
+TEST 11:
+ข่าวลือไม่เปลี่ยน World Truth
+
+TEST 12:
+Story Progress มี Source Record จริง
+
+TEST 13:
+Story ไม่เพิ่ม Progress จาก UI Rendering
+
+TEST 14:
+Story Branch ใช้ State Changes จริง
+
+TEST 15:
+NPC สามารถปฏิเสธผู้เล่น
+
+TEST 16:
+NPC Story ดำเนินต่อโดยไม่มีผู้เล่น
+
+TEST 17:
+Opportunity สามารถหมดอายุ
+
+TEST 18:
+องค์กรสามารถเลือกผู้ร่วมงานคนอื่น
+
+TEST 19:
+Quest ไม่มี Objective ที่เป็นไปไม่ได้
+
+TEST 20:
+Quest Reward มีแหล่งทรัพยากรจริง
+
+TEST 21:
+Delayed Consequence Resolve ครั้งเดียว
+
+TEST 22:
+Follow-up ไม่สร้าง Recursive Loop
+
+TEST 23:
+Causal History ไม่มี Origin Record ปลอม
+
+TEST 24:
+Story Intersection ใช้ Shared Context จริง
+
+TEST 25:
+Story หลายสายไม่ใช้ทรัพยากรซ้ำ
+
+TEST 26:
+Main Story เดินต่อเมื่อผู้เล่นปฏิเสธเข้าร่วม
+
+TEST 27:
+Main Story จบแล้วเล่นต่อได้
+
+TEST 28:
+Optional Event ไม่สะสมใน Queue
+
+TEST 29:
+Active Blocking Popup ไม่เกินหนึ่ง
+
+TEST 30:
+Childhood Decision Budget ไม่ถูกข้าม
+
+TEST 31:
+ไม่มี Semantic Event เดิมวนทุกเดือน
+
+TEST 32:
+เปลี่ยนชื่อ NPC ไม่ข้าม Cooldown
+
+TEST 33:
+Candidate Pool ว่างแล้วเกมเดินต่อได้
+
+TEST 34:
+ปิด Popup ไม่สร้าง Random Event ใหม่
+
+TEST 35:
+Narrative Text ตรงกับ Committed State
+
+TEST 36:
+Life Chapter ไม่สร้างประวัติปลอม
+
+TEST 37:
+Story Journal ไม่เปิดเผยอนาคต
+
+TEST 38:
+Generational Transfer รักษา World History
+
+TEST 39:
+ลูกหลานไม่ได้รับ Private Memory ฟรี
+
+TEST 40:
+Manual และ Auto x10 ให้ผลเทียบเท่ากัน
+
+TEST 41:
+Save Migration รักษา Story Threads
+
+TEST 42:
+Delete Save ไม่ทำให้ Story เดิมกลับมา
+
+TEST 43:
+Content Compiler ปฏิเสธ Invalid Storylets
+
+TEST 44:
+การเพิ่ม Content Pack ไม่ต้องสร้าง Engine ใหม่
+
+TEST 45:
+Production Build และ Core Integration ผ่าน
+
+==================================================
+45. COUNTERFACTUAL STORY VALIDATION
+==================================================
+
+สร้างการทดสอบแบบหลายเส้นทาง
+
+ใช้ Initial State และ Seed เดียวกัน
+
+เปลี่ยนเฉพาะการตัดสินใจที่ต้องการทดสอบ
+
+SCENARIO A — CHILDHOOD FRIENDSHIP
+
+ผู้เล่นช่วยเพื่อนพัฒนาการเรียน
+
+เปรียบเทียบกับเส้นทางที่ไม่ได้ช่วย
+
+ตรวจ:
+
+Skill Progress
+
+Relationship
+
+Education Opportunity
+
+NPC Goals
+
+ผลในอนาคต
+
+SCENARIO B — CAREER OPPORTUNITY
+
+ผู้เล่นตอบรับงาน
+
+เปรียบเทียบกับการปฏิเสธ
+
+ตรวจ:
+
+Employment
+
+Income
+
+Commitments
+
+Alternative Candidate
+
+Career Story
+
+SCENARIO C — RESEARCH PROJECT
+
+ผู้เล่นเข้าร่วมโครงการ
+
+เปรียบเทียบกับการเลือกโครงการอื่น
+
+ตรวจ:
+
+Resource Allocation
+
+Research Progress
+
+NPC Plans
+
+Technology Outcome
+
+SCENARIO D — WORLD MAIN STORY
+
+ผู้เล่นมีส่วนร่วมแก้ไขวิกฤต
+
+เปรียบเทียบกับการเป็นผู้สังเกตการณ์
+
+ตรวจ:
+
+World Progress
+
+Faction Actions
+
+Possible Resolution
+
+Actual Player Influence
+
+SCENARIO E — GENERATIONAL STORY
+
+ผู้เล่นถ่ายทอดความรู้ให้ลูกหลาน
+
+เปรียบเทียบกับเส้นทางที่ไม่มีการสอน
+
+ตรวจ:
+
+Actual Knowledge Access
+
+Skill Learning
+
+Legacy
+
+Successor Opportunities
+
+ทดสอบผลทันที
+
+และผลหลัง:
+
+1 ปี
+
+5 ปี
+
+10 ปี
+
+20 ปี
+
+หากบริบทและอายุขัยรองรับ
+
+ผลไม่จำเป็นต้องแตกต่างทุกด้าน
+
+แต่ต้องอธิบายด้วย Causal Records
+และ State Changes จริง
+
+==================================================
+46. MASS NARRATIVE SIMULATION
+==================================================
+
+ใช้ Headless Simulation Harness
+ที่เรียก Engine เดียวกับเกมจริง
+
+เป้าหมาย:
+
+500 ชีวิตในโลก Isekai
+
+500 ชีวิตในโลก Hunter
+
+รวม 1,000 ชีวิต
+
+ใช้หลาย Playstyles:
+
+นักเรียน
+
+นักวิจัย
+
+นักเวท
+
+นักผจญภัย
+
+Hunter
+
+พลเรือน
+
+ผู้ประกอบการ
+
+ผู้บริหาร
+
+ผู้ให้ความสำคัญกับครอบครัว
+
+ผู้เน้นการเดินทาง
+
+ผู้เน้นการฝึกพลัง
+
+ผู้เน้นการใช้ชีวิตสงบ
+
+ผู้เปลี่ยนเป้าหมายหลายครั้ง
+
+เก็บข้อมูล:
+
+Unique Storylet Families
+
+Semantic Repetition Rate
+
+Optional Decisions Per Year
+
+Required Decisions Per Year
+
+Average Story Arc Duration
+
+Completed Story Arcs
+
+Abandoned Story Arcs
+
+Unresolved Overdue Threads
+
+Causal Follow-up Count
+
+Story Intersection Count
+
+NPC Autonomous Story Progress
+
+Invalid Actor Count
+
+Invalid Age Event Count
+
+Placeholder Count
+
+Maximum Pending Queue Size
+
+วัดความหลากหลายเชิงความหมาย
+
+ไม่วัดจากจำนวนข้อความแตกต่างกัน
+เพียงอย่างเดียว
+
+รายงานจำนวนที่ทดสอบจริง
+
+==================================================
+47. CHILDHOOD NARRATIVE REGRESSION GATE
+==================================================
+
+จำลองช่วงอายุ 0-12 ปีโดยเฉพาะ
+
+ทั้งสองโลก
+
+ทดสอบ Hunter ก่อนและหลัง First Gate
+
+ทดสอบผู้สืบทอดวัยเด็ก
+
+ทดสอบ Focus เดิมต่อเนื่อง
+
+ทดสอบครอบครัวหลายรูปแบบ
+
+ทดสอบ NPC จำนวนมาก
+
+ทดสอบ Manual
+
+Auto x1
+
+Auto x10
+
+Save / Load
+
+เปรียบเทียบ Before / After
+ด้วยชุด Seed ที่เทียบเคียงได้
+
+วัด:
+
+จำนวน Popup ต่อเดือน
+
+จำนวน Popup ต่อปี
+
+จำนวน Event Family ซ้ำ
+
+จำนวน Optional Queue Entries
+
+จำนวน Follow-up ที่ไม่คืบหน้า
+
+จำนวน Event ผิดวัย
+
+จำนวน Milestone ที่สูญหาย
+
+จำนวนเหตุการณ์ที่ NPC
+เสนอซ้ำหลังถูกปฏิเสธ
+
+หากเพิ่ม Narrative Content แล้ว
+เกิด Popup มากขึ้นอย่างผิดปกติ:
+
+ถือเป็น Regression
+
+หาก Event เดิมวนซ้ำทุกเดือน:
+
+ถือเป็น Release Blocker
+สำหรับ Phase นี้
+
+หาก Event น้อยลง
+แต่เกมยังคงมีความหลากหลาย
+และการตัดสินใจที่มีความหมาย:
+
+ถือเป็นทิศทางที่เหมาะสม
+
+==================================================
+48. LONG-TERM STORY STRESS TEST
+==================================================
+
+ทดสอบเรื่องราวระยะยาว
+
+10 ปี
+
+25 ปี
+
+50 ปี
+
+100 ปี
+
+และหลายชั่วอายุคน
+
+ตรวจ:
+
+Story Threads ที่ไม่ยอมจบ
+
+Historical Reference Integrity
+
+NPC Death Handling
+
+Dynasty Story Transfer
+
+World Main Story Continuity
+
+Causal Graph Growth
+
+Memory Growth
+
+Save Size Growth
+
+Story Query Performance
+
+ห้ามทุก Arc
+อยู่ใน Active State ตลอดไป
+
+Story ที่จบแล้วต้อง Archive ได้
+
+แต่ยังเข้าถึงประวัติสำคัญได้
+
+ห้ามลบ Record ที่:
+
+มีคำสัญญาค้างอยู่
+
+ถูกอ้างโดย Story อื่น
+
+เกี่ยวข้องกับมรดก
+
+เป็นต้นทางของ Scheduled Consequence
+
+มีผลต่อความสัมพันธ์ปัจจุบัน
+
+==================================================
+49. FULL NARRATIVE IMPLEMENTATION WORKFLOW
+==================================================
+
+ดำเนินงานภายใน Phase 11.2 เดียว
+
+1. Verify Engine 2.0.
+
+2. Verify NPC Intelligence.
+
+3. Audit existing narrative implementation.
+
+4. Protect existing saves.
+
+5. Establish narrative baseline.
+
+6. Consolidate narrative fact contracts.
+
+7. Improve contextual queries.
+
+8. Expand Storylet composition.
+
+9. Integrate opportunity generation.
+
+10. Integrate dynamic quests.
+
+11. Upgrade personal main stories.
+
+12. Upgrade story arc transitions.
+
+13. Improve branching decisions.
+
+14. Integrate actual outcome contracts.
+
+15. Improve long-term causal effects.
+
+16. Integrate delayed consequences.
+
+17. Implement memory callbacks.
+
+18. Integrate autonomous NPC stories.
+
+19. Implement story intersections.
+
+20. Improve world main stories.
+
+21. Integrate world aftermath.
+
+22. Upgrade Narrative Director.
+
+23. Enforce Event Arbitration.
+
+24. Protect childhood pacing.
+
+25. Protect mandatory milestones.
+
+26. Improve semantic novelty.
+
+27. Improve knowledge-aware narration.
+
+28. Improve Thai narrative realization.
+
+29. Upgrade Life Chronicle.
+
+30. Improve Story Journal.
+
+31. Integrate generational narratives.
+
+32. Validate content coverage.
+
+33. Expand meaningful content gaps.
+
+34. Improve authoring tools.
+
+35. Implement narrative diagnostics.
+
+36. Optimize measured bottlenecks.
+
+37. Migrate valid saves.
+
+38. Run narrative regression tests.
+
+39. Run counterfactual tests.
+
+40. Run childhood simulations.
+
+41. Run long-term simulations.
+
+42. Validate production build.
+
+43. Fix discovered regressions.
+
+44. Deliver final development report.
+
+รายการทั้งหมดเป็น Internal Workflow
+
+ไม่ใช่ Subphases
+
+ไม่ต้องรอคำสั่งต่อจากผู้ใช้
+ระหว่างแต่ละ Module
+
+หาก Environment มีข้อจำกัด:
+
+รักษา Last Verified Implementation
+
+ระบุส่วนที่ทำสำเร็จจริง
+
+ระบุส่วนที่ยังไม่เสร็จ
+
+ห้ามสร้างผลการทดสอบปลอม
+
+==================================================
+50. DEFINITION OF DONE
+==================================================
+
+NARRATIVE DEPTH:
+
+เรื่องราวเกิดจาก Context จริง
+
+Personal Main Story เปลี่ยนตามชีวิต
+
+NPC มีเรื่องราวของตนเอง
+
+เรื่องราวหลายสายเชื่อมโยงกันได้
+
+ผลกระทบระยะยาวมีสาเหตุรองรับ
+
+CHOICE QUALITY:
+
+ตัวเลือกสัมพันธ์กับความสามารถ
+
+การกระทำมีต้นทุนและข้อจำกัด
+
+ผลลัพธ์เปลี่ยน Gameplay State จริง
+
+ไม่มี Generic Special Choices
+
+CONTINUITY:
+
+รักษา Actor Identity
+
+รักษาความทรงจำ
+
+รักษา Historical Records
+
+รักษา Story Threads หลัง Load
+
+รักษาโลกหลังเปลี่ยนรุ่น
+
+VARIETY:
+
+ลด Semantic Repetition
+
+ไม่สร้าง Event เพื่อเติมทุกเดือน
+
+เพิ่มความหลากหลายตามชีวิตและวัย
+
+ไม่มี Optional Queue สะสมผิดปกติ
+
+PACING:
+
+Active Blocking Popup ไม่เกินหนึ่ง
+
+วัยเด็กไม่ถูกขัดจังหวะมากเกินไป
+
+Mandatory Milestones ไม่สูญหาย
+
+ไม่มี Follow-up Loop
+
+TECHNICAL:
+
+ใช้ Simulation Kernel เดิม
+
+ใช้ NPC Cognition เดิม
+
+ใช้ Universal Action Framework เดิม
+
+ใช้ Game Director เดิม
+
+ใช้ Content Pack Framework เดิม
+
+รองรับ Versioned Save Migration
+
+ไม่มี Runtime AI API
+
+มีผล Regression Test จริง
+
+==================================================
+51. FINAL DEVELOPMENT REPORT
+==================================================
+
+สร้างรายงานภายในโปรเจ็กต์:
+
+PHASE_11_2_NARRATIVE_REPORT.md
+
+NARRATIVE_ARCHITECTURE.md
+
+STORYLET_AUTHORING_GUIDE.md
+
+NARRATIVE_REGRESSION_REPORT.md
+
+รายงาน:
+
+1. Phase 11.1 Verification Status
+
+2. Original Narrative Architecture
+
+3. Identified Narrative Problems
+
+4. Actual Storylet Framework
+
+5. Actual Composition Grammar
+
+6. Opportunity Framework
+
+7. Dynamic Quest Implementation
+
+8. Personal Main Story Implementation
+
+9. Autonomous NPC Story Implementation
+
+10. Branching Narrative Implementation
+
+11. Long-Term Causal Effects
+
+12. Narrative Memory Callbacks
+
+13. Story Intersection Implementation
+
+14. World Main Story Improvements
+
+15. Multi-Generational Narratives
+
+16. Actual Storylet Count
+
+17. Actual Story Arc Count
+
+18. Actual Action Blueprint Count
+
+19. Actual Follow-up Rule Count
+
+20. Semantic Repetition Before / After
+
+21. Childhood Popup Before / After
+
+22. Maximum Pending Queue Size
+
+23. Actual Simulated Lives
+
+24. Actual Simulated Months
+
+25. Longest Story Duration Tested
+
+26. Counterfactual Test Results
+
+27. Narrative Performance Results
+
+28. Save Migration Results
+
+29. Files Modified
+
+30. Tests Executed
+
+31. Tests Passed
+
+32. Tests Failed
+
+33. Tests Not Executed
+
+34. Production Build Result
+
+35. Known Limitations
+
+36. Remaining Technical Debt
+
+37. Overall Phase 11.2 Status
+
+สถานะ:
+
+COMPLETED
+
+INCOMPLETE
+
+BLOCKED
+
+ตามหลักฐานจริง
+
+ห้ามนำจำนวนเป้าหมาย
+มาแทนจำนวนที่พัฒนาสำเร็จ
+
+ห้ามแต่งตัวอย่างประวัติชีวิต
+แล้วอ้างว่าเกิดจาก Engine จริง
+
+==================================================
+52. PRESERVE ORIGINAL GAME VISION
+==================================================
+
+รักษาข้อกำหนดทั้งหมด:
+
+ONE LIFE, TWO WORLDS
+
+Living World Engine 2.0
+
+Text-Based Life Simulation RPG
+
+Mobile Portrait
+
+Isekai and Hunter
+
+Single Simulation Kernel
+
+One Month Per Tick
+
+Month Display 1-12
+
+Auto x1 x2 x4 x6 x8 x10
+
+Full-Screen Life Log
+
+Single-Row Focus Bar
+
+Read-Only Stats Popup
+
+Single Active Choice Popup
+
+HP-Based Health
+
+No Fatigue Meter
+
+Six Risk Levels
+
+Cultural NPC Naming
+
+Stable NPC Identity
+
+Age 12 Blessing Ceremony
+
+Age 12 Talent Discovery
+
+First Gate Once Per World
+
+Hunter Awakening
+
+Power Evolution
+
+Custom Skills
+
+Autonomous NPC Intelligence
+
+Education and Careers
+
+Living Economy
+
+Organizations
+
+Politics
+
+Relationships
+
+Family
+
+Personal Main Story
+
+World Main Story
+
+Butterfly Effect
+
+Generational Gameplay
+
+Inheritance
+
+Death and Legacy
+
+Three Save Slots
+
+Thai Localization
+
+No Runtime AI API
+
+ห้ามเปลี่ยนเกมเป็น
+Visual Novel ที่มีเส้นเรื่องตายตัว
+
+ห้ามเปลี่ยนเกมเป็น
+Idle Clicker ที่มีเพียงตัวเลขเพิ่มขึ้น
+
+ห้ามเปลี่ยนเกมเป็น
+Quest Simulator ที่บังคับผู้เล่น
+ทำภารกิจตลอดเวลา
+
+ให้ผู้เล่นสามารถดำเนินชีวิต
+ในรูปแบบที่ตนเองต้องการได้
+
+==================================================
+FINAL NARRATIVE PHILOSOPHY
+==================================================
+
+Do not write the player's life in advance.
+
+Build systems that allow a life
+to become a meaningful story.
+
+อย่าสร้างเหตุการณ์
+เพียงเพื่อให้ผู้เล่นมีสิ่งที่ต้องกด
+
+อย่าสร้าง NPC
+เพียงเพื่อเป็นตัวประกอบในเรื่องราว
+
+อย่าสร้างวิกฤต
+เพียงเพื่อให้เนื้อเรื่องน่าตื่นเต้น
+
+ให้ชีวิตเกิดขึ้นจากการตัดสินใจ
+
+ให้มิตรภาพเกิดขึ้นจากประสบการณ์
+
+ให้โอกาสเกิดขึ้นจากความสามารถ
+
+ให้ความสำเร็จเกิดขึ้นจากความพยายาม
+ทรัพยากร และสถานการณ์ที่รองรับ
+
+ให้ความล้มเหลวเปิดโอกาส
+แก่เส้นทางชีวิตรูปแบบใหม่
+
+ให้โลกเปลี่ยนแปลงตามเหตุและผล
+
+ให้ความทรงจำในวัยเด็ก
+ยังมีความหมายในวัยชรา
+
+ให้การกระทำของคนรุ่นหนึ่ง
+สามารถสร้างโอกาสให้คนรุ่นถัดไป
+
+ทุกเรื่องราวไม่จำเป็นต้องยิ่งใหญ่
+
+แต่ทุกเรื่องราว
+ควรมีเหตุผลในการเกิดขึ้น
+
+==================================================
+FINAL EXECUTION COMMAND
+==================================================
+
+IMPLEMENT THE ENTIRE PHASE 11.2 NOW.
+
+EXTEND LIVING WORLD ENGINE 2.0.
+
+BUILD THE INFINITE NARRATIVE FRAMEWORK.
+
+IMPLEMENT SYSTEMIC EMERGENT STORIES.
+
+IMPLEMENT DYNAMIC PERSONAL MAIN STORIES.
+
+IMPLEMENT AUTONOMOUS NPC STORYLINES.
+
+IMPLEMENT CONTEXTUAL STORYLET COMPOSITION.
+
+IMPLEMENT DYNAMIC NARRATIVE OPPORTUNITIES.
+
+IMPLEMENT SYSTEMIC QUEST GENERATION.
+
+IMPLEMENT MEANINGFUL STORY BRANCHES.
+
+IMPLEMENT LONG-TERM BUTTERFLY EFFECTS.
+
+IMPLEMENT CAUSAL NARRATIVE CALLBACKS.
+
+IMPLEMENT MULTI-STORY INTERSECTIONS.
+
+IMPLEMENT KNOWLEDGE-AWARE NARRATION.
+
+IMPLEMENT MULTI-GENERATIONAL STORIES.
+
+MAKE EVERY STORY CONTEXTUAL.
+
+MAKE EVERY CHOICE MEANINGFUL.
+
+MAKE EVERY CONSEQUENCE TRACEABLE.
+
+MAKE EVERY LIFE FEEL DISTINCT.
+
+PRESERVE CHILDHOOD EVENT PACING.
+
+PRESERVE AGE 12 MILESTONES.
+
+PRESERVE CULTURAL NPC NAMING.
+
+PRESERVE ALL VALID SAVES.
+
+DO NOT CREATE DUPLICATE NARRATIVE ENGINES.
+
+DO NOT FORCE EVENTS EVERY MONTH.
+
+DO NOT GENERATE UNNECESSARY POPUPS.
+
+DO NOT CREATE REPETITIVE STORY LOOPS.
+
+DO NOT CREATE FAKE HISTORIES.
+
+DO NOT CREATE PLACEHOLDER SYSTEMS.
+
+DO NOT USE RUNTIME AI APIS.
+
+RUN REAL REGRESSION TESTS.
+
+RUN REAL NARRATIVE SIMULATIONS.
+
+REPORT ACTUAL IMPLEMENTATION RESULTS.
+
+START FULL PHASE 11.2 IMPLEMENTATION NOW.

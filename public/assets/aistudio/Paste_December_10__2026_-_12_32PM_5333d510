@@ -1,0 +1,4287 @@
+
+# PHASE 11.3 — LIVING SOCIETY & CULTURAL SIMULATION
+# ONE LIFE, TWO WORLDS
+# LIVING WORLD ENGINE 2.0
+# ADVANCED SOCIAL SIMULATION
+# DYNAMIC CULTURAL EVOLUTION
+# SOCIAL CLASS & MOBILITY
+# LIVING COMMUNITIES
+# DEMOGRAPHIC SIMULATION
+# SOCIAL INSTITUTIONS
+# REGIONAL LIFESTYLES
+# MULTI-GENERATIONAL SOCIETY
+# NO RUNTIME AI API
+
+==================================================
+ROLE & EXECUTION INSTRUCTION
+==================================================
+
+Act as a professional AAA game development team:
+
+- Executive Game Director
+- Principal Game Architect
+- Senior Social Simulation Engineer
+- Cultural Systems Designer
+- World Simulation Engineer
+- Demographic Simulation Designer
+- NPC Cognitive Systems Engineer
+- Economic Systems Designer
+- Procedural Narrative Architect
+- RPG Content Designer
+- Senior TypeScript Developer
+- Database Architect
+- Mobile Performance Engineer
+- Thai Localization Specialist
+- Automated QA Engineer
+
+Continue developing the EXISTING project:
+
+ONE LIFE, TWO WORLDS
+ชีวิตเดียว สองโลก
+
+Continue directly after Phase 11.2:
+
+INFINITE NARRATIVE FRAMEWORK
+
+Use Living World Engine 2.0.
+
+Implement the ENTIRE Phase 11.3
+as one integrated development task.
+
+DO NOT split into user-facing subphases.
+
+DO NOT require another continuation prompt.
+
+DO NOT deliver only a social simulation plan.
+
+Inspect the actual existing source code.
+
+Extend existing Engine 2.0 contracts.
+
+Implement functional social simulation.
+
+Integrate NPC Intelligence.
+
+Integrate Infinite Narrative Framework.
+
+Preserve all valid existing saves.
+
+Run actual automated tests.
+
+ห้ามสร้างโปรเจ็กต์ใหม่
+ห้ามสร้าง Simulation Kernel ซ้ำ
+ห้ามสร้าง NPC Engine ซ้ำ
+ห้ามสร้าง Narrative Engine ซ้ำ
+ห้ามรีเซ็ตโลกเดิม
+ห้ามลบ Feature ที่ใช้งานได้
+ห้ามใช้ Runtime AI API
+
+==================================================
+1. LIVING SOCIETY DESIGN VISION
+==================================================
+
+เปลี่ยนโลกจาก:
+
+WORLD WITH CHARACTERS AND LOCATIONS
+
+เป็น:
+
+WORLD WITH LIVING SOCIETIES
+
+ทุกภูมิภาคต้องมีเอกลักษณ์
+ที่ส่งผลต่อ Gameplay จริง
+
+ประกอบด้วย:
+
+Culture
+
+Traditions
+
+Beliefs
+
+Education
+
+Institutions
+
+Social Structure
+
+Economic Conditions
+
+Social Networks
+
+Population
+
+Regional Opportunities
+
+Community History
+
+Life Expectations
+
+Technology
+
+Social Changes
+
+ผู้เล่นที่เกิดในสถานที่ต่างกัน
+
+เติบโตในครอบครัวต่างกัน
+
+อยู่ในยุคสมัยต่างกัน
+
+ควรได้รับประสบการณ์ชีวิตที่แตกต่าง
+
+แต่ห้ามชาติกำเนิด
+กำหนดอนาคตของผู้เล่นทั้งหมด
+
+ผู้เล่นสามารถ:
+
+ปรับเปลี่ยนเป้าหมาย
+
+เปลี่ยนอาชีพ
+
+ย้ายถิ่นฐาน
+
+เข้าถึงสถาบันใหม่
+
+สร้างเครือข่าย
+
+เปลี่ยนฐานะทางเศรษฐกิจ
+
+เรียนรู้วัฒนธรรมอื่น
+
+สร้างความเปลี่ยนแปลงในสังคม
+
+ตามความสามารถและโอกาสจริง
+
+==================================================
+2. VERIFY PREVIOUS ENGINE PHASES
+==================================================
+
+ตรวจ Implementation จาก:
+
+Phase 10.5.1
+Childhood Event Fix
+
+Phase 11
+Living World Engine 2.0
+
+Phase 11.1
+Advanced NPC Intelligence
+
+Phase 11.2
+Infinite Narrative Framework
+
+ตรวจระบบ:
+
+Canonical World State
+
+Entity Registry
+
+Simulation Kernel
+
+Universal Action Framework
+
+Command Processor
+
+NPC Cognition
+
+NPC Goals and Plans
+
+Knowledge and Beliefs
+
+Relationship Graph
+
+Family Graph
+
+Economy
+
+Organizations
+
+Spatial World Model
+
+Causal History
+
+Storylet Composer
+
+Game Director
+
+Event Arbitration
+
+World Packs
+
+Content Packs
+
+Save Manager
+
+ห้ามสร้าง Social Simulation
+ที่ทำงานแยกจาก Engine หลัก
+
+หากพบ Dependency ยังไม่สมบูรณ์:
+
+แก้ส่วนที่จำเป็น
+
+ใช้ Canonical State เดิม
+
+เพิ่ม Regression Tests
+
+รักษา Working Implementation
+
+==================================================
+3. SOCIETY DOMAIN ARCHITECTURE
+==================================================
+
+สร้างหรือขยาย Society Domain
+
+เชื่อมกับ World Registry เดิม
+
+รองรับ Entity Types:
+
+Culture
+
+Cultural Practice
+
+Community
+
+Social Institution
+
+Social Network
+
+Population Cohort
+
+Household
+
+Social Group
+
+Belief Community
+
+Public Service
+
+Festival
+
+Migration Flow
+
+Social Policy
+
+Public Opinion
+
+Social Movement
+
+Historical Cultural Record
+
+ทุก Entity ต้องมี Stable ID
+
+แยก:
+
+Immutable Definition
+
+Runtime Instance
+
+Historical Record
+
+Derived Read Model
+
+ห้าม Society Domain
+สร้างข้อมูลประชากรหรือครอบครัวซ้ำ
+กับ Canonical Registry
+
+กำหนด State Ownership ชัดเจน
+
+Economy Domain:
+รับผิดชอบธุรกรรมและทรัพยากร
+
+NPC Domain:
+รับผิดชอบการตัดสินใจของบุคคล
+
+Society Domain:
+รับผิดชอบกลุ่มสังคม วัฒนธรรม
+สถาบัน และข้อมูลระดับประชากร
+
+Narrative Domain:
+รับผิดชอบการนำเสนอเรื่องราว
+
+ทุกการเปลี่ยนแปลงผ่าน
+Command และ Transaction Contracts เดิม
+
+==================================================
+4. REGIONAL SOCIETY PROFILES
+==================================================
+
+ทุก Region และ Settlement
+ควรมี Society Profile
+
+ตัวอย่าง Schema:
+
+RegionalSocietyProfile {
+
+  regionId
+
+  populationProfile
+
+  dominantCultureIds
+
+  minorityCultureIds
+
+  languageProfileIds
+
+  institutionIds
+
+  communityIds
+
+  economicStructure
+
+  urbanizationLevel
+
+  educationAccess
+
+  healthcareAccess
+
+  infrastructureAccess
+
+  occupationalDistribution
+
+  socialMobilityConditions
+
+  publicServices
+
+  socialNorms
+
+  historicalRecordIds
+
+  activeSocialChanges
+
+}
+
+ใช้ข้อมูลที่เชื่อมกับ
+Region Registry จริง
+
+ห้ามสร้างตัวเลขที่ไม่มีผลต่อ Gameplay
+
+ตัวอย่าง:
+
+Education Access ต่ำ
+
+ต้องมีสาเหตุจาก:
+
+จำนวนสถานศึกษา
+
+ตำแหน่งที่ตั้ง
+
+จำนวนที่นั่ง
+
+บุคลากร
+
+ค่าใช้จ่าย
+
+ข้อจำกัดในการเดินทาง
+
+ไม่ใช่เพียง Modifier ติดลบ
+ที่กำหนดจากชื่อภูมิภาค
+
+ให้ Regional Profile
+เป็นข้อมูลที่เปลี่ยนแปลงได้
+
+เมื่อมีการสร้างโรงเรียนใหม่
+
+Education Access สามารถเพิ่มขึ้น
+
+เมื่อมีเส้นทางคมนาคมใหม่
+
+การเข้าถึงบริการอาจเปลี่ยน
+
+ทุกการเปลี่ยนแปลงต้องมีเหตุผลจริง
+
+==================================================
+5. LIVING CULTURE SYSTEM
+==================================================
+
+สร้าง Culture Definitions
+ตาม Lore ของแต่ละโลก
+
+Culture Definition ตัวอย่าง:
+
+cultureId
+worldScope
+nameTh
+historicalOrigins
+regionalAssociations
+namingProfileId
+languageProfileIds
+socialNormIds
+traditionalPractices
+festivalDefinitionIds
+institutionalTraditions
+familyCustoms
+communicationStyles
+culturalKnowledgeIds
+version
+
+Culture ต้องมีผลต่อ:
+
+ชื่อและธรรมเนียมการตั้งชื่อ
+
+เทศกาล
+
+อาหารและวิถีชีวิต
+
+สถาบัน
+
+กิจกรรมชุมชน
+
+การใช้ภาษา
+
+รูปแบบการแสดงความเคารพ
+
+ความคาดหวังทางสังคม
+
+ช่องทางเข้าถึงโอกาส
+
+แต่ห้าม Culture
+กำหนดบุคลิกของ NPC แบบตายตัว
+
+บุคคลในวัฒนธรรมเดียวกัน
+สามารถมีความคิดเห็นต่างกันได้
+
+ห้ามใช้วัฒนธรรม เชื้อชาติ
+หรือสัญชาติเป็นตัวกำหนดโดยตรงว่า:
+
+ใครฉลาดกว่า
+
+ใครซื่อสัตย์กว่า
+
+ใครมีพรสวรรค์มากกว่า
+
+ใครมีความดีหรือชั่ว
+
+ใช้ Personality, Education,
+Experience และ Individual Goals
+จาก Phase 11.1
+
+==================================================
+6. CULTURAL IDENTITY & MULTICULTURALISM
+==================================================
+
+NPC สามารถมีความเชื่อมโยง
+กับหลายวัฒนธรรมพร้อมกัน
+
+แยก:
+
+Birth Culture
+
+Family Culture
+
+Local Culture
+
+Adopted Cultural Practices
+
+Language Knowledge
+
+Naming Culture
+
+Personal Cultural Affiliation
+
+การย้ายเมืองหรือประเทศ
+ไม่จำเป็นต้องเปลี่ยนวัฒนธรรมเดิมทันที
+
+การเรียนรู้วัฒนธรรมใหม่
+สามารถเกิดผ่าน:
+
+การศึกษา
+
+การทำงาน
+
+เพื่อน
+
+ครอบครัว
+
+การเดินทาง
+
+การแต่งงาน
+
+กิจกรรมชุมชน
+
+ระยะเวลาที่อาศัยอยู่
+
+ห้าม NPC สูญเสีย Identity เดิม
+เพียงเพราะย้ายพื้นที่
+
+รองรับครอบครัวหลายวัฒนธรรม
+เมื่อมีประวัติจริงรองรับ
+
+ไม่บังคับให้ทุกคน
+ยอมรับธรรมเนียมท้องถิ่นทั้งหมด
+
+==================================================
+7. CULTURAL NPC NAMING 2.0
+==================================================
+
+รักษาการแก้ไขชื่อ NPC เดิม
+
+NamingProfile {
+
+  namingCultureId
+
+  givenNamePools
+
+  familyNamePools
+
+  nameOrder
+
+  familyNamingRules
+
+  marriageNamingRules
+
+  adoptionNamingRules
+
+  transliterationRules
+
+}
+
+ชื่อตัวและนามสกุล
+ต้องมาจาก Naming Profile ที่เข้ากันได้
+
+ห้ามสุ่มชื่อญี่ปุ่น
+ผสมกับนามสกุลยุโรป
+โดยไม่มีภูมิหลังรองรับ
+
+ห้ามใช้ชื่อผู้เล่น
+เป็น Fallback ของพ่อแม่หรือเพื่อน
+
+สมาชิกครอบครัวต้องมีชื่อ
+ตาม Family Naming Rules
+
+รองรับ:
+
+นามสกุลร่วมกัน
+
+นามสกุลต่างกันตามธรรมเนียม
+
+ครอบครัวบุญธรรม
+
+ครอบครัวหลายวัฒนธรรม
+
+การเปลี่ยนชื่อที่เกิดขึ้นจริง
+
+ตรวจ Semantic Name Duplication
+ในกลุ่ม NPC ที่เกี่ยวข้องกับผู้เล่น
+
+แต่ไม่ห้ามบุคคลต่างคน
+มีชื่อเหมือนกันตามธรรมชาติ
+
+Identity ต้องยึด Character ID
+
+ห้ามใช้ชื่อเป็น Primary Key
+
+ห้ามสุ่มชื่อใหม่เมื่อ Load Save
+
+ห้ามเปลี่ยนชื่อเพื่อเพิ่ม Event Diversity
+
+==================================================
+8. LANGUAGE & COMMUNICATION SYSTEM
+==================================================
+
+วางรากฐานระบบภาษา
+
+รองรับ:
+
+Native Language
+
+Secondary Languages
+
+Language Learning
+
+Regional Communication
+
+Academic Vocabulary
+
+Professional Terminology
+
+Cultural Communication Styles
+
+ภาษาในโลกสามารถมีผลต่อ:
+
+การเรียน
+
+การค้าขาย
+
+การเข้าถึงตำรา
+
+การทำงานต่างภูมิภาค
+
+การสื่อสาร
+
+การเจรจา
+
+การถ่ายทอดความรู้
+
+ใช้ Skill Framework เดิม
+
+ไม่สร้าง Language Skill Engine แยก
+
+ไม่บังคับผู้เล่นเรียนภาษาใหม่
+ทุกครั้งที่เดินทาง
+
+หากมีภาษากลางตาม Lore:
+
+ให้ใช้ตามกฎจริง
+
+หากมีข้อจำกัดด้านภาษา:
+
+แสดงทางเลือก เช่น
+
+เรียนภาษาเพิ่มเติม
+
+ขอผู้ช่วยแปล
+
+ใช้ช่องทางสื่อสารที่รองรับ
+
+เลื่อนกิจกรรม
+
+ห้ามข้อความภาษาจีน
+หรือภาษาอื่นหลุดจาก Generator
+โดยไม่ได้ตั้งใจ
+
+ภาษาหลักของ UI และ Narrative
+ยังคงเป็นภาษาไทย
+
+==================================================
+9. SOCIAL NORMS & PERSONAL VALUES
+==================================================
+
+แยก Social Norms
+ออกจาก Personal Values
+
+Social Norm คือความคาดหวัง
+ที่พบได้ในกลุ่มสังคมหนึ่ง
+
+Personal Value คือสิ่งที่
+NPC แต่ละคนให้ความสำคัญ
+
+ตัวอย่าง Social Norm:
+
+การให้ความเคารพอาจารย์
+
+การรับผิดชอบต่อครอบครัว
+
+ความสำคัญของการศึกษา
+
+ธรรมเนียมการสืบทอดกิจการ
+
+การให้ความสำคัญกับผลงาน
+
+การรักษาคำสัญญา
+
+การช่วยเหลือชุมชน
+
+NPC สามารถ:
+
+ยอมรับ
+
+ปรับใช้
+
+ไม่เห็นด้วย
+
+รักษาธรรมเนียมบางส่วน
+
+เสนอการเปลี่ยนแปลง
+
+ตามบุคลิกและประสบการณ์
+
+ห้ามทุกคนในวัฒนธรรมเดียวกัน
+มีค่านิยมเหมือนกันทั้งหมด
+
+Social Norms สามารถมีผลต่อ:
+
+การยอมรับทางสังคม
+
+ความคาดหวัง
+
+รูปแบบการเจรจา
+
+ความสัมพันธ์
+
+โอกาสที่เกี่ยวข้อง
+
+แต่ห้ามบังคับ Player Choice
+
+ห้ามทุกการไม่ทำตามธรรมเนียม
+ได้รับบทลงโทษโดยอัตโนมัติ
+
+==================================================
+10. SOCIAL STRATIFICATION SYSTEM
+==================================================
+
+สร้างหรือขยายระบบโครงสร้างสังคม
+
+แยกสถานะหลายมิติ:
+
+ECONOMIC STATUS
+ฐานะทางเศรษฐกิจ
+
+LEGAL STATUS
+สถานะตามกฎหมายของโลก
+
+PROFESSIONAL STATUS
+สถานะทางวิชาชีพ
+
+EDUCATIONAL STATUS
+ระดับการศึกษาและคุณสมบัติ
+
+POLITICAL AUTHORITY
+อำนาจหน้าที่
+
+SOCIAL PRESTIGE
+การได้รับการยอมรับ
+
+NETWORK ACCESS
+การเข้าถึงเครือข่าย
+
+ห้ามรวมทั้งหมด
+เป็นคะแนน Social Class ค่าเดียว
+
+ตัวอย่าง:
+
+นักเวทผู้เชี่ยวชาญอาจมีชื่อเสียงสูง
+แต่ไม่ได้ร่ำรวย
+
+พ่อค้าที่มีทรัพย์สินมาก
+อาจไม่มีตำแหน่งทางการเมือง
+
+ขุนนางอาจมีสถานะตามกฎหมาย
+แต่ไม่มีความสามารถด้านการต่อสู้
+
+Hunter Rank S
+ไม่ได้มีอำนาจบริหารประเทศโดยอัตโนมัติ
+
+ผู้ไม่มีพลังสามารถมี:
+
+การศึกษาสูง
+
+ทรัพย์สิน
+
+ตำแหน่งบริหาร
+
+ชื่อเสียงทางวิชาชีพ
+
+อิทธิพลต่อสังคม
+
+ตามกลไกที่รองรับจริง
+
+==================================================
+11. SOCIAL CLASS IN ISEKAI
+==================================================
+
+รองรับโครงสร้างตาม Lore เดิม
+
+ตัวอย่าง:
+
+ราชวงศ์
+
+ขุนนาง
+
+เจ้าของกิจการ
+
+นักวิชาการ
+
+นักเวท
+
+ช่างฝีมือ
+
+นักผจญภัย
+
+เกษตรกร
+
+แรงงาน
+
+ชาวเมืองทั่วไป
+
+สถานะบางอย่างอาจเกิดจากชาติกำเนิด
+
+บางอย่างเกิดจากอาชีพ
+
+บางอย่างเกิดจากการแต่งตั้ง
+
+บางอย่างเกิดจากความสำเร็จ
+
+ห้ามนำอาชีพทุกประเภท
+ไปจัดเป็นชนชั้นสูงหรือต่ำแบบตายตัว
+
+หากมีระบบบรรดาศักดิ์:
+
+ต้องตรวจ Title Rules
+
+Appointment Authority
+
+Inheritance Rules
+
+Duties
+
+Privileges
+
+Legal Limitations
+
+ห้ามเงินจำนวนมาก
+ทำให้ได้รับบรรดาศักดิ์ทันที
+
+เว้นแต่มี Legal Mechanism
+ที่ Lore รองรับจริง
+
+ห้ามขุนนางทุกคน
+มีพรสวรรค์ระดับสูง
+
+พรจากเทพเมื่ออายุ 12 ปี
+ยังคงใช้กฎของระบบ Blessing
+
+ไม่ใช้ฐานะทางสังคม
+รับประกัน Rarity ของพร
+
+==================================================
+12. SOCIAL CLASS IN HUNTER WORLD
+==================================================
+
+แบ่งสังคมตาม World Era
+
+PRE-FIRST-GATE:
+
+นักเรียน
+
+นักศึกษา
+
+ผู้ประกอบอาชีพทั่วไป
+
+ผู้เชี่ยวชาญ
+
+เจ้าของกิจการ
+
+นักวิจัย
+
+เจ้าหน้าที่รัฐ
+
+และโครงสร้างสังคมสมัยใหม่
+
+POST-FIRST-GATE:
+
+เพิ่มสถานะที่เกิดขึ้นจริง เช่น
+
+ผู้ตื่นพลัง
+
+Hunter ที่ได้รับการรับรอง
+
+ผู้เชี่ยวชาญด้าน Gate
+
+ผู้ผลิตอุปกรณ์
+
+นักวิจัยพลังต่างมิติ
+
+ผู้สนับสนุนภารกิจ
+
+ผู้บริหารกิลด์
+
+ผู้ประกอบการในอุตสาหกรรม Gate
+
+ห้ามผู้ตื่นพลัง
+กลายเป็นชนชั้นปกครองทุกคน
+
+Power Status
+
+Hunter Rank
+
+Economic Status
+
+Political Authority
+
+ต้องเป็นคนละมิติ
+
+ให้สังคมเปลี่ยนไปตาม:
+
+การเกิด First Gate
+
+การพัฒนาอุตสาหกรรม
+
+การเปลี่ยนแปลงอาชีพ
+
+นโยบาย
+
+เทคโนโลยี
+
+การศึกษา
+
+ความต้องการแรงงาน
+
+ห้ามสร้างสถาบัน Hunter
+ก่อน First Gate เกิดขึ้นจริง
+
+==================================================
+13. SOCIAL MOBILITY ENGINE
+==================================================
+
+ผู้เล่นและ NPC
+สามารถเปลี่ยนสถานะทางสังคมได้
+
+ช่องทางตัวอย่าง:
+
+Education
+
+Career Progression
+
+Professional Qualification
+
+Business Development
+
+Public Service
+
+Research Achievement
+
+Organization Leadership
+
+Legal Appointment
+
+Inheritance
+
+Community Contribution
+
+Power Development
+
+สร้าง Social Mobility Pathways
+ผ่าน Progression Framework เดิม
+
+เส้นทางต้องมี:
+
+Requirements
+
+Available Opportunities
+
+Required Resources
+
+Access Conditions
+
+Progress
+
+Expected Duration
+
+Actual Outcome
+
+ตัวอย่าง:
+
+เด็กจากครอบครัวรายได้น้อย
+
+สามารถได้รับทุนการศึกษา
+หากมีคุณสมบัติและทุนที่เปิดอยู่
+
+สามารถศึกษาต่อ
+
+พัฒนาความรู้
+
+เข้าสู่อาชีพ
+
+สร้างความมั่นคงของตนเอง
+
+แต่ไม่รับประกันความสำเร็จทุกขั้น
+
+ห้ามแก้ความเหลื่อมล้ำ
+ด้วยการแจกเงินฟรี
+
+ห้ามสร้างข้อจำกัดถาวร
+จากชาติกำเนิดเพียงอย่างเดียว
+
+ห้ามผู้เล่นต้องแต่งงาน
+เพื่อเพิ่มสถานะทางสังคม
+
+==================================================
+14. HOUSEHOLD ORIGIN & LIFE OPPORTUNITIES
+==================================================
+
+ขยาย Household Origin
+จาก World Genesis เดิม
+
+ตัวอย่างข้อมูล:
+
+Household Wealth
+
+Household Income
+
+Housing
+
+Family Occupations
+
+Education History
+
+Cultural Background
+
+Family Relationships
+
+Social Network
+
+Current Obligations
+
+Living Environment
+
+Available Institutions
+
+Household Origin ต้องส่งผลต่อ:
+
+สภาพความเป็นอยู่ช่วงแรก
+
+กิจกรรมที่เข้าถึงได้
+
+โอกาสทางการศึกษา
+
+บุคคลที่พบเจอ
+
+ทรัพยากรที่ได้รับการสนับสนุน
+
+ภาระผูกพันตามวัย
+
+ความรู้ที่ครอบครัวสามารถถ่ายทอด
+
+ห้ามชาติกำเนิดแจก Stats
+หรือ Mastery โดยไม่มีเหตุผล
+
+เด็กที่เกิดในครอบครัวนักเวท
+อาจเข้าถึงตำราและการสอน
+
+แต่ต้องเรียนรู้จริง
+
+เด็กที่เกิดในครอบครัวพ่อค้า
+อาจพบเครือข่ายธุรกิจ
+
+แต่ไม่ได้เป็นเจ้าของกิจการทันที
+
+ห้ามใช้ทรัพย์สินครอบครัว
+เป็นเงินสดส่วนตัวของเด็กทั้งหมด
+
+==================================================
+15. LIVING COMMUNITY SYSTEM
+==================================================
+
+สร้าง Community Entity
+
+Community Types ตัวอย่าง:
+
+หมู่บ้าน
+
+ชุมชนเมือง
+
+ย่านการค้า
+
+ชุมชนเกษตรกรรม
+
+ชุมชนช่างฝีมือ
+
+ชุมชนวิชาการ
+
+ชุมชนศิลปะ
+
+กลุ่มงานอดิเรก
+
+ชุมชนผู้ประกอบอาชีพ
+
+ชุมชนที่เกี่ยวข้องกับกิลด์
+
+ชุมชนผู้สูงอายุ
+
+เครือข่ายผู้ย้ายถิ่น
+
+Community Instance:
+
+communityId
+locationId
+memberIds
+aggregateMemberCount
+sharedInterests
+availableActivities
+communityResources
+institutionIds
+activeProjects
+socialConditions
+historicalRecords
+
+ชุมชนต้องมีสมาชิกจริง
+หรือ Aggregate Population
+
+ห้ามสร้าง Named NPC ทุกคน
+เพียงเพื่อเติม Community
+
+ชุมชนสามารถ:
+
+จัดกิจกรรม
+
+รับสมาชิก
+
+เปลี่ยนผู้นำ
+
+พัฒนาโครงการ
+
+ร่วมมือกับองค์กร
+
+เปลี่ยนแปลงตามเศรษฐกิจ
+
+มีความสัมพันธ์กับชุมชนอื่น
+
+Player สามารถเป็นสมาชิก
+หรือเข้าร่วมกิจกรรมตามเงื่อนไข
+
+ห้ามทุก Community Event
+กลายเป็น Required Popup
+
+==================================================
+16. COMMUNITY DEVELOPMENT PROJECTS
+==================================================
+
+ใช้ Project Framework เดิม
+
+รองรับโครงการชุมชน เช่น:
+
+สร้างโรงเรียน
+
+ปรับปรุงห้องสมุด
+
+พัฒนาพื้นที่เกษตรกรรม
+
+ปรับปรุงตลาด
+
+จัดตั้งศูนย์ฝึกอาชีพ
+
+สร้างสถานพยาบาล
+
+พัฒนาระบบขนส่ง
+
+สร้างศูนย์วิจัย
+
+พัฒนาสถาบันเวทมนตร์
+
+จัดตั้งพื้นที่กิจกรรม
+
+ทุก Project ต้องมี:
+
+Owner
+
+Authority
+
+Budget
+
+Resources
+
+Participants
+
+Location
+
+Progress
+
+Completion Conditions
+
+Maintenance Requirements
+
+เมื่อโครงการสำเร็จจริง:
+
+ปรับบริการหรือโอกาส
+ใน Region State
+
+ห้ามเพิ่ม Education Access
+เพียงเพราะมีข้อความว่า
+กำลังสร้างโรงเรียน
+
+ต้องแยก:
+
+Proposed
+
+Approved
+
+Funded
+
+Under Construction
+
+Operational
+
+Suspended
+
+Closed
+
+ผู้เล่นสามารถสนับสนุนโครงการ
+ตามทรัพยากรและสิทธิ์ของตน
+
+NPC และองค์กรสามารถ
+ดำเนินโครงการโดยไม่มีผู้เล่น
+
+==================================================
+17. SOCIAL INSTITUTION FRAMEWORK
+==================================================
+
+ขยาย Organization Framework
+
+Social Institutions ตัวอย่าง:
+
+โรงเรียน
+
+มหาวิทยาลัย
+
+ห้องสมุด
+
+สำนักเวท
+
+สถาบันฝึกอาชีพ
+
+สถาบันวิจัย
+
+โรงพยาบาล
+
+สมาคมวิชาชีพ
+
+ศูนย์ชุมชน
+
+สมาคมพ่อค้า
+
+องค์กรการกุศล
+
+สถาบันความเชื่อตาม Lore
+
+สถาบันแต่ละแห่งต้องมี:
+
+institutionId
+organizationId
+institutionTypeId
+locationId
+admissionRules
+serviceRules
+capacity
+staff
+operatingResources
+funding
+qualityFactors
+availablePrograms
+activeProjects
+lifecycleStatus
+
+ห้าม Institution มีเพียงชื่อ
+
+โรงเรียนต้องมี:
+
+นักเรียน
+
+ผู้สอน
+
+หลักสูตร
+
+ความจุ
+
+เวลาเรียน
+
+ค่าใช้จ่ายตามกฎ
+
+โรงพยาบาลต้องมีบริการ
+ที่เชื่อมกับ Health Engine
+
+สถาบันวิจัยต้องเชื่อม
+Research Project Framework
+
+ห้ามสร้าง Institution Engine
+แยกจาก Organization Engine
+
+==================================================
+18. ADVANCED EDUCATION SOCIETY
+==================================================
+
+ขยาย Education Framework เดิม
+
+รองรับเส้นทางการศึกษา:
+
+การเรียนรู้ในครอบครัว
+
+โรงเรียนพื้นฐาน
+
+การเรียนกับอาจารย์ส่วนตัว
+
+การฝึกงาน
+
+สถาบันอาชีวศึกษา
+
+มหาวิทยาลัย
+
+สำนักเวท
+
+สถาบันวิชาชีพ
+
+การศึกษาด้วยตนเอง
+
+การศึกษาตลอดชีวิต
+
+ทุก World Pack
+สามารถกำหนด Education Model
+ที่แตกต่างกันได้
+
+Education Program ต้องมี:
+
+Age Requirements
+
+Entry Qualifications
+
+Knowledge Requirements
+
+Tuition
+
+Duration
+
+Curriculum
+
+Teachers
+
+Capacity
+
+Learning Outcomes
+
+Completion Criteria
+
+Certification หากมีจริง
+
+สถานศึกษาต้องมีจำนวนที่นั่งจริง
+
+NPC สามารถแข่งขันสมัครเรียน
+
+แต่ห้ามสร้างการแข่งขันปลอม
+เพื่อให้ผู้เล่นเสียเปรียบ
+
+เด็กที่ไม่มีโอกาสเข้าโรงเรียน
+
+อาจเรียนรู้ผ่านครอบครัว
+อาจารย์ หรือช่องทางอื่นที่มีจริง
+
+ไม่บังคับทุกคนเรียนตามเส้นทางเดียวกัน
+
+==================================================
+19. SCHOLARSHIPS & ACCESS TO EDUCATION
+==================================================
+
+รองรับโอกาสทางการศึกษา:
+
+ทุนจากสถาบัน
+
+ทุนจากองค์กร
+
+ทุนจากชุมชน
+
+ทุนจากผู้สนับสนุน
+
+ทุนตามผลงาน
+
+ทุนตามความจำเป็น
+
+การฝึกงานแบบมีรายได้
+
+โครงการพัฒนาบุคลากร
+
+Scholarship Record:
+
+scholarshipId
+issuerId
+fundingSource
+availablePlaces
+eligibility
+applicationPeriod
+selectionRules
+benefits
+commitments
+status
+
+ทุนต้องมีงบประมาณจริง
+
+ห้ามแจกทุนซ้ำ
+จากการ Refresh
+
+ห้ามทุกผู้สมัคร
+ได้รับทุนโดยไม่มีการพิจารณา
+
+NPC สามารถสมัครทุนเอง
+
+ผู้เล่นสามารถช่วย NPC
+เตรียมตัวสมัครทุนตามความสามารถ
+
+ผลสมัครทุนอาจเกิดภายหลัง
+ผ่าน Scheduled Consequences
+
+ไม่รับประกันผลสำเร็จ
+
+เชื่อมกับ Narrative Framework
+เพื่อสร้างเรื่องราวการเติบโต
+
+โดยไม่สร้าง Popup สมัครทุน
+ซ้ำทุกเดือน
+
+==================================================
+20. PUBLIC SERVICES & REGIONAL ACCESS
+==================================================
+
+สร้างหรือขยาย Public Service Model
+
+บริการตัวอย่าง:
+
+Education
+
+Healthcare
+
+Transportation
+
+Public Safety
+
+Community Facilities
+
+Information Access
+
+Employment Support
+
+Public Administration
+
+บริการต้องสัมพันธ์กับ:
+
+จำนวนสถาบัน
+
+ทรัพยากร
+
+เจ้าหน้าที่
+
+ความจุ
+
+งบประมาณ
+
+เส้นทางเดินทาง
+
+ประชากรผู้ใช้บริการ
+
+ใช้การคำนวณระดับ Aggregate
+เมื่อเหมาะสม
+
+แต่กรณี Player หรือ Detailed NPC
+ต้องตรวจการเข้าถึงจริง
+
+ตัวอย่าง:
+
+มีโรงพยาบาลในเมือง
+
+แต่ผู้เล่นอยู่ในหมู่บ้านไกล
+
+ต้องพิจารณาการเดินทาง
+ค่าใช้จ่าย และเงื่อนไขของบริการ
+
+ห้ามทุกภูมิภาค
+เข้าถึงบริการเท่ากันโดยไม่มีเหตุผล
+
+ห้าม Public Service
+รักษาสุขภาพหรือเพิ่มทักษะฟรี
+หากตัวละครไม่ได้ใช้บริการจริง
+
+==================================================
+21. RELIGION & FICTIONAL BELIEF SYSTEM
+==================================================
+
+สร้าง Belief Framework
+ตาม Lore ของโลกสมมติ
+
+รองรับ:
+
+ศาสนาตาม Lore
+
+ความเชื่อเกี่ยวกับเทพ
+
+ปรัชญาชีวิต
+
+ความเชื่อท้องถิ่น
+
+ธรรมเนียมบรรพบุรุษ
+
+ผู้ที่ไม่มีศาสนาหรือความเชื่อเฉพาะ
+
+Belief Definition:
+
+beliefId
+worldScope
+nameTh
+loreDescription
+associatedInstitutions
+practices
+festivalIds
+communityActivities
+knowledgeRequirements
+
+แยก:
+
+Belief
+
+World Truth
+
+Divine Power
+
+Magic
+
+Cultural Practice
+
+การมีความเชื่อบางอย่าง
+ไม่ควรเพิ่มพลังโดยอัตโนมัติ
+
+หาก Lore มีผลเหนือธรรมชาติจริง:
+
+ต้องใช้ Power Effect Handler
+
+มี Requirements และข้อจำกัด
+
+ห้ามใช้ความเชื่อ
+กำหนดว่าบุคคลดีหรือชั่ว
+
+ห้ามนำศาสนาในโลกจริง
+มาใช้สร้างค่าความสามารถตายตัว
+
+ห้ามบังคับผู้เล่น
+ต้องเข้าร่วมความเชื่อใด
+
+==================================================
+22. BLESSING CEREMONY AS SOCIAL MILESTONE
+==================================================
+
+โลก Isekai:
+
+รักษาพิธีรับพร
+เมื่อ Character AgeMonths ถึง 144
+
+พิธีรับพรสามารถมี Presentation
+แตกต่างตาม Culture และ Region
+
+ตัวอย่าง:
+
+พิธีในวิหาร
+
+พิธีประจำหมู่บ้าน
+
+พิธีที่จัดโดยสถาบันเวท
+
+พิธีตามธรรมเนียมท้องถิ่น
+
+แต่ทุก Presentation
+ต้องเข้าสู่ Blessing Handler เดียวกัน
+
+ห้ามสร้าง Blessing Generator
+แยกตามวัฒนธรรม
+
+ห้ามรับพรหลายครั้ง
+เพราะเดินทางไปหลายภูมิภาค
+
+ห้ามผู้เล่นได้รับพรพิเศษ
+ก่อนอายุครบ 12 ปี
+
+ห้ามเปิดเผย Rarity ก่อน Resolve
+
+หากพิธีถูกเลื่อน
+จากข้อจำกัดตาม Lore จริง:
+
+รักษา Pending Mandatory Milestone
+
+ให้มีช่องทางดำเนินพิธีตามกฎ
+
+ห้ามความยากจน
+หรือสถานะทางสังคม
+ทำให้ Milestone หายไปจากระบบ
+
+ห้าม NPC ได้รับพร
+เพียงเพราะมีความสัมพันธ์กับผู้เล่น
+
+==================================================
+23. FIRST GATE SOCIAL TRANSFORMATION
+==================================================
+
+โลก Hunter:
+
+First Gate เป็น World Milestone
+
+เกิดครั้งเดียวเมื่อ World Month 144
+สำหรับ Scenario เริ่มต้นเดิม
+
+เมื่อเกิด First Gate จริง:
+
+ไม่ควรเปลี่ยนสังคมทั้งหมด
+เป็นยุค Hunter สมบูรณ์ทันที
+
+ให้สังคมตอบสนองตามกลไกจริง
+
+ตัวอย่างการเปลี่ยนผ่าน:
+
+INITIAL DISCOVERY
+
+รับรู้ปรากฏการณ์ใหม่
+
+SOCIAL RESPONSE
+
+ประชาชนและองค์กรปรับตัว
+
+INSTITUTIONAL RESPONSE
+
+เกิดการศึกษาและนโยบายที่เกี่ยวข้อง
+
+PROFESSIONAL DEVELOPMENT
+
+เกิดคุณสมบัติทางวิชาชีพใหม่
+
+ECONOMIC ADAPTATION
+
+เกิดสินค้า บริการ และอุตสาหกรรม
+
+LONG-TERM INTEGRATION
+
+สังคมพัฒนาไปสู่ยุคใหม่
+
+ขั้นตอนเหล่านี้ไม่ใช่
+Timeline ตายตัว
+
+ต้องขึ้นกับ:
+
+World Conditions
+
+Research Progress
+
+Policy Decisions
+
+Infrastructure
+
+Available Resources
+
+NPC and Organization Actions
+
+ก่อน First Gate:
+
+ห้ามมีเศรษฐกิจที่อาศัย Gate
+
+ห้ามมี Hunter License
+
+ห้ามมีองค์กร Hunter เฉพาะทาง
+
+หลัง First Gate:
+
+ต้องรักษากฎ Awakening
+ตามอายุและคุณสมบัติเดิม
+
+เด็กอายุไม่ถึง 12 ปี
+ห้ามตื่นพลังจาก Social Change
+
+==================================================
+24. FESTIVALS & CULTURAL CALENDAR
+==================================================
+
+สร้างหรือขยาย Cultural Calendar
+
+ใช้ World Clock เดียวกัน
+
+ไม่สร้าง Festival Timer แยก
+
+Festival Definition:
+
+festivalId
+cultureId
+regionScope
+calendarRule
+requiredInstitutions
+requiredResources
+activityDefinitions
+socialPurpose
+eligibility
+occurrenceScope
+
+ตัวอย่าง Isekai:
+
+เทศกาลเก็บเกี่ยว
+
+งานประจำเมือง
+
+เทศกาลศาสตร์เวท
+
+งานแสดงผลงานช่างฝีมือ
+
+เทศกาลรำลึกประวัติศาสตร์
+
+ตัวอย่าง Hunter:
+
+งานโรงเรียน
+
+งานชุมชน
+
+เทศกาลเทคโนโลยี
+
+งานวิชาการ
+
+งานแสดงนวัตกรรม
+
+งานระลึกถึงการเปลี่ยนผ่านยุค Gate
+
+กิจกรรมที่เกี่ยวกับ Gate
+ต้องตรวจ World Era
+
+เทศกาลสามารถเกิดทุกปี
+
+แต่ห้ามนำเสนอ Choice เดิม
+ทุกปีโดยไม่มีความแตกต่าง
+
+หากไม่มีการตัดสินใจสำคัญ:
+
+แสดงเป็น Life Log
+
+หากผู้เล่นมีบทบาทใหม่:
+
+อาจมีโอกาสตามบริบท เช่น
+
+ผู้เข้าชม
+
+ผู้เข้าร่วม
+
+ผู้จัดงาน
+
+ผู้แสดงผลงาน
+
+ผู้สนับสนุน
+
+ห้ามสร้าง Popup หลายรายการ
+จากเทศกาลเดียวกันโดยไม่จำเป็น
+
+==================================================
+25. REGIONAL LIFESTYLE SIMULATION
+==================================================
+
+สร้างความแตกต่างของ Lifestyle
+ตามสภาพพื้นที่จริง
+
+RURAL LIFESTYLE:
+
+กิจกรรมเกษตรกรรม
+
+ชุมชนขนาดเล็ก
+
+การเดินทาง
+
+การใช้ทรัพยากรท้องถิ่น
+
+URBAN LIFESTYLE:
+
+สถานศึกษาหลากหลาย
+
+ตลาดแรงงาน
+
+เครือข่ายวิชาชีพ
+
+ที่อยู่อาศัย
+
+บริการสาธารณะ
+
+ACADEMIC LIFESTYLE:
+
+สถาบันการศึกษา
+
+ห้องสมุด
+
+งานวิจัย
+
+เครือข่ายอาจารย์
+
+INDUSTRIAL LIFESTYLE:
+
+โรงงาน
+
+การผลิต
+
+แรงงาน
+
+เทคโนโลยี
+
+TRADE CENTER LIFESTYLE:
+
+ตลาด
+
+เครือข่ายการค้า
+
+ผู้เดินทาง
+
+วัฒนธรรมที่หลากหลาย
+
+FRONTIER LIFESTYLE:
+
+ข้อจำกัดด้านบริการ
+
+การสำรวจ
+
+การขนส่ง
+
+ความร่วมมือในชุมชน
+
+ใช้ Settlement Characteristics จริง
+
+ห้ามทุกเมืองมี Lifestyle เดียวกัน
+
+NPC และ Player สามารถ
+เลือกรูปแบบชีวิตที่แตกต่างจาก
+คนส่วนใหญ่ในพื้นที่ได้
+
+==================================================
+26. SOCIAL NETWORK ENGINE
+==================================================
+
+ขยาย Social Graph จาก Phase 11.1
+
+รองรับเครือข่ายหลายระดับ:
+
+Family Network
+
+Friendship Network
+
+Education Network
+
+Professional Network
+
+Community Network
+
+Business Network
+
+Research Network
+
+Cultural Network
+
+Institutional Network
+
+ใช้ Sparse Graph
+
+ไม่สร้าง Edge ระหว่างทุก NPC
+
+Social Network สามารถช่วยให้เข้าถึง:
+
+ข้อมูล
+
+โอกาสงาน
+
+ผู้สอน
+
+ผู้ร่วมโครงการ
+
+คู่ค้า
+
+สถาบัน
+
+การสนับสนุน
+
+แต่ไม่รับประกันความสำเร็จ
+
+ตัวอย่าง:
+
+เพื่อนแนะนำตำแหน่งงาน
+
+ผู้เล่นยังต้องมีคุณสมบัติ
+
+องค์กรยังต้องพิจารณา
+
+หากไม่มี Vacancy:
+
+ห้ามได้รับงานฟรี
+
+ห้ามใช้ชื่อเสียง
+ข้าม Hard Requirements
+
+==================================================
+27. CONTEXTUAL SOCIAL REPUTATION
+==================================================
+
+แยก Global Fame
+ออกจาก Contextual Reputation
+
+Reputation Scopes:
+
+Family
+
+Community
+
+School
+
+Professional Field
+
+Organization
+
+City
+
+Region
+
+Nation
+
+World
+
+Reputation Record:
+
+subjectId
+scopeId
+reputationDimensions
+knownAchievements
+knownIncidents
+sourceRecordIds
+lastUpdatedMonth
+
+ชื่อเสียงสามารถมีหลายมิติ:
+
+Reliability
+
+Professional Competence
+
+Community Contribution
+
+Leadership
+
+Trustworthiness
+
+Public Recognition
+
+ห้ามสังคมทุกแห่ง
+รู้จักผู้เล่นพร้อมกัน
+
+ชื่อเสียงต้องแพร่ผ่าน:
+
+บุคคล
+
+ข่าวสาร
+
+ผลงาน
+
+สถาบัน
+
+การติดต่อ
+
+ผู้เล่นอาจมีชื่อเสียงในชุมชน
+
+แต่ไม่เป็นที่รู้จักในต่างประเทศ
+
+ผลงานทางวิชาการ
+อาจเป็นที่รู้จักในกลุ่มนักวิจัย
+
+แต่ไม่จำเป็นต้องมีชื่อเสียงในกิลด์
+
+ไม่ให้ Reputation
+แทน Relationship โดยตรง
+
+ชื่อเสียงสูงไม่รับประกัน
+ความไว้วางใจส่วนตัว
+
+==================================================
+28. PUBLIC OPINION SYSTEM
+==================================================
+
+สร้าง Public Opinion Model
+ในระดับ Community และ Region
+
+ไม่ใช้ความคิดเห็นรวมค่าเดียว
+แทนคนทุกคนในสังคม
+
+Opinion Topics ตัวอย่าง:
+
+คุณภาพบริการสาธารณะ
+
+การเข้าถึงการศึกษา
+
+นโยบายเศรษฐกิจ
+
+ความเปลี่ยนแปลงทางเทคโนโลยี
+
+ความเชื่อมั่นต่อองค์กร
+
+บทบาทของ Hunter
+
+การใช้เวทมนตร์
+
+การพัฒนาชุมชน
+
+Public Opinion ต้องเกิดจาก:
+
+Actual Conditions
+
+Information Access
+
+Known Events
+
+Economic Changes
+
+Institutional Performance
+
+Individual Values
+
+Group Interests
+
+รองรับความคิดเห็นที่แตกต่างกัน
+
+ห้ามประชากรทุกคน
+เปลี่ยนความคิดพร้อมกัน
+
+ใช้ Aggregate Opinion Distribution
+เมื่อไม่จำเป็นต้องเก็บรายบุคคล
+
+ความคิดเห็นไม่ใช่ World Truth
+
+ข่าวลือเกี่ยวกับองค์กร
+ไม่ทำให้องค์กรสูญเสียทรัพย์สินจริงทันที
+
+ผลกระทบต้องผ่านพฤติกรรม
+หรือ Transaction ที่เกี่ยวข้อง
+
+==================================================
+29. SOCIAL COHESION & COMMUNITY TRUST
+==================================================
+
+สร้าง Derived Indicators
+จากข้อมูลสังคมที่มีอยู่จริง
+
+ตัวอย่าง:
+
+Community Trust
+
+Institutional Confidence
+
+Service Satisfaction
+
+Social Participation
+
+Economic Pressure
+
+Social Tension
+
+ห้ามทุก Indicator
+มีผลแบบ Global Modifier โดยตรง
+
+Community Trust สูง
+
+อาจสนับสนุนความร่วมมือ
+
+แต่แต่ละบุคคลยังตัดสินใจเอง
+
+Economic Pressure สูง
+
+อาจทำให้ครัวเรือนปรับค่าใช้จ่าย
+
+หรือค้นหาโอกาสใหม่
+
+แต่ไม่บังคับทุกคนเป็นศัตรูกัน
+
+Social Tension สูง
+
+อาจนำไปสู่:
+
+การอภิปราย
+
+การเจรจา
+
+โครงการช่วยเหลือ
+
+การเสนอเปลี่ยนนโยบาย
+
+การย้ายถิ่น
+
+หรือผลอื่นตามกลไกจริง
+
+ห้ามทุก Social Tension
+นำไปสู่วิกฤตรุนแรง
+
+โลกสามารถมีช่วงเวลาสงบได้
+
+==================================================
+30. DEMOGRAPHIC SIMULATION
+==================================================
+
+สร้างหรือปรับ Population Model เดิม
+
+รองรับ:
+
+Age Distribution
+
+Births
+
+Deaths
+
+Household Formation
+
+Population Growth
+
+Education Distribution
+
+Employment Distribution
+
+Migration
+
+Urbanization
+
+Life Expectancy ตาม Lore
+
+Species Lifecycle
+
+ใช้ Population Cohorts
+
+ตัวอย่าง:
+
+populationCohortId
+regionId
+ageBand
+speciesId
+populationCount
+educationDistribution
+employmentDistribution
+householdDistribution
+relevantCulturalAffiliations
+
+Cohort ใช้สำหรับประชากร
+ที่ไม่จำเป็นต้องมี Individual Identity
+
+ห้ามสร้าง NPC นับล้านคน
+เพื่อจำลองจำนวนประชากร
+
+Named NPC ต้องไม่ถูกนับซ้ำ
+กับ Aggregate Population
+
+เมื่อ Promote บุคคลจาก Cohort:
+
+สร้าง Character ID จริง
+
+ปรับการนับประชากรให้ถูกต้อง
+
+รักษาประวัติที่ทราบ
+
+ไม่สร้างความทรงจำร่วม
+หรือความสัมพันธ์ย้อนหลังปลอม
+
+ตรวจ Population Conservation:
+
+ประชากรปลายงวด
+
+=
+
+ประชากรต้นงวด
+
++ การเกิด
+
+- การเสียชีวิต
+
++ การย้ายเข้า
+
+- การย้ายออก
+
+รวมเฉพาะการเปลี่ยนแปลงอื่น
+ที่มีกฎของโลกชัดเจน
+
+==================================================
+31. MIGRATION & RELOCATION
+==================================================
+
+NPC และ Player สามารถย้ายถิ่นฐาน
+
+แรงจูงใจตัวอย่าง:
+
+Education Opportunity
+
+Career Opportunity
+
+Family
+
+Housing
+
+Business Opportunity
+
+Public Services
+
+Safety
+
+Personal Goals
+
+Cultural Interest
+
+Retirement
+
+Migration Decision ต้องตรวจ:
+
+Location
+
+Travel Route
+
+Travel Cost
+
+Travel Duration
+
+Available Housing
+
+Income
+
+Access Rights
+
+Family Obligations
+
+Known Opportunities
+
+NPC Goals
+
+ห้าม NPC ย้ายเมือง
+โดยไม่มี Action หรือเหตุผล
+
+Migration Record:
+
+migrationId
+actorOrCohortId
+originRegionId
+destinationRegionId
+reason
+startWorldMonth
+arrivalWorldMonth
+status
+resourceCosts
+historicalRecordIds
+
+ระหว่างเดินทาง:
+
+NPC ต้องมี Location State ถูกต้อง
+
+ห้ามอยู่ต้นทางและปลายทางพร้อมกัน
+
+เมื่อย้ายสำเร็จ:
+
+ปรับประชากร
+
+แรงงาน
+
+ครัวเรือน
+
+เครือข่าย
+
+การเข้าถึงสถาบัน
+
+ตามข้อมูลจริง
+
+==================================================
+32. URBANIZATION & SETTLEMENT DEVELOPMENT
+==================================================
+
+เมืองสามารถเปลี่ยนแปลงตามเวลา
+
+ปัจจัย:
+
+Population
+
+Employment
+
+Housing
+
+Infrastructure
+
+Trade
+
+Education
+
+Public Services
+
+Technology
+
+Political Conditions
+
+Settlement Development
+ต้องเกิดจาก:
+
+โครงการก่อสร้าง
+
+การลงทุน
+
+การผลิต
+
+การย้ายถิ่น
+
+นโยบาย
+
+ความต้องการของประชากร
+
+ห้ามเมืองเติบโต
+เพียงเพราะผู้เล่นมี Level สูงขึ้น
+
+ห้ามเมืองทุกแห่ง
+เติบโตเป็นมหานครโดยอัตโนมัติ
+
+รองรับ:
+
+Growing Settlement
+
+Stable Settlement
+
+Declining Settlement
+
+Regional Trade Center
+
+Academic Center
+
+Industrial Center
+
+สถานะเหล่านี้ต้องเป็น Derived State
+จากข้อมูลจริง
+
+ไม่ใช่ป้ายที่สุ่มเปลี่ยนทุกปี
+
+==================================================
+33. HOUSING & COST OF LIVING
+==================================================
+
+เชื่อม Housing Framework
+กับ Economy Engine เดิม
+
+รองรับ:
+
+Family Home
+
+Rental Housing
+
+Owned Housing
+
+Student Accommodation
+
+Organization Accommodation
+
+Temporary Residence
+
+Retirement Housing
+
+ตาม World Pack และระบบที่มีอยู่
+
+Housing ต้องพิจารณา:
+
+Availability
+
+Location
+
+Capacity
+
+Ownership
+
+Rent หรือ Maintenance Cost
+
+Household Resources
+
+Access to Services
+
+ห้ามสร้าง Asset ซ้ำ
+กับ Inventory หรือ Ownership Registry
+
+ผู้เล่นที่ย้ายไปเมืองใหญ่
+
+อาจเข้าถึงโอกาสมากขึ้น
+
+แต่มีต้นทุนชีวิตแตกต่างกัน
+
+ผลต้องเกิดจาก Market และ Supply
+ไม่ใช่เพิ่มค่าใช้จ่ายเพียงเพราะ
+ชื่อเมืองมีขนาดใหญ่
+
+==================================================
+34. CULTURAL DIFFUSION & EVOLUTION
+==================================================
+
+วัฒนธรรมสามารถเปลี่ยนแปลง
+เมื่อเวลาผ่านไป
+
+Cultural Changes อาจเกิดจาก:
+
+Migration
+
+Education
+
+Trade
+
+Communication
+
+Technology
+
+Political Changes
+
+Generational Replacement
+
+Intercultural Families
+
+Community Collaboration
+
+Cultural Practice ต้องมี:
+
+Origin
+
+Known Communities
+
+Adoption Conditions
+
+Knowledge Access
+
+Adoption History
+
+Current Prevalence
+
+ไม่บังคับ Culture ทุกแห่ง
+หลอมรวมเป็นวัฒนธรรมเดียว
+
+บางธรรมเนียมสามารถคงอยู่
+
+บางธรรมเนียมได้รับการปรับเปลี่ยน
+
+บางธรรมเนียมได้รับความนิยมน้อยลง
+
+บางธรรมเนียมแพร่ไปยังพื้นที่อื่น
+
+การเปลี่ยนแปลงควรเกิดค่อยเป็นค่อยไป
+ตามข้อมูลที่มีอยู่จริง
+
+ห้ามวัฒนธรรมเปลี่ยนทันที
+เพียงเพราะผู้เล่นทำกิจกรรมหนึ่งครั้ง
+
+==================================================
+35. SOCIAL CHANGE & COLLECTIVE INITIATIVES
+==================================================
+
+รองรับความเปลี่ยนแปลงทางสังคม
+
+ตัวอย่าง:
+
+การเสนอขยายโอกาสการศึกษา
+
+การสร้างมาตรฐานวิชาชีพ
+
+การพัฒนาสวัสดิการชุมชน
+
+การปรับปรุงระบบฝึกอาชีพ
+
+การพัฒนาความปลอดภัย
+
+การเปลี่ยนธรรมเนียมขององค์กร
+
+การพัฒนาสิทธิ์เข้าถึงบริการ
+
+ใช้ Social Initiative Framework
+ผ่าน Project และ Organization เดิม
+
+แต่ละ Initiative ต้องมี:
+
+Origin Record
+
+Participants
+
+Shared Objective
+
+Resources
+
+Public Support
+
+Relevant Authority
+
+Proposed Changes
+
+Negotiation Process
+
+Implementation Status
+
+Actual Outcomes
+
+ผู้เล่นสามารถ:
+
+สนับสนุน
+
+เสนอความคิดเห็น
+
+ร่วมโครงการ
+
+เป็นผู้ประสานงาน
+
+ดำเนินการตามตำแหน่ง
+
+หรือไม่เข้าร่วม
+
+ห้ามผู้เล่นเปลี่ยนกฎหมาย
+เพียงกดตัวเลือกเดียว
+โดยไม่มี Authority
+
+รองรับความเห็นต่าง
+และผลลัพธ์หลายรูปแบบ
+
+ห้ามทุกข้อเสนอสำเร็จโดยอัตโนมัติ
+
+==================================================
+36. NPC SOCIAL INTELLIGENCE INTEGRATION
+==================================================
+
+เชื่อม Society Domain
+กับ NPC Cognition จาก Phase 11.1
+
+NPC Planning ต้องพิจารณา:
+
+Personal Values
+
+Family Circumstances
+
+Available Institutions
+
+Community Membership
+
+Known Opportunities
+
+Regional Conditions
+
+Professional Network
+
+Cultural Knowledge
+
+Social Responsibilities
+
+Housing
+
+Education Access
+
+Public Services
+
+ตัวอย่าง:
+
+NPC ต้องการเป็นนักวิจัย
+
+พื้นที่ปัจจุบันไม่มีสถาบันวิจัย
+
+NPC สามารถ:
+
+ศึกษาทางเลือก
+
+สมัครเรียนต่างเมือง
+
+ค้นหาทุน
+
+เรียนรู้จากอาจารย์
+
+เปลี่ยนเป้าหมาย
+
+หรือดำเนินอาชีพอื่น
+
+ตามทรัพยากรและแรงจูงใจจริง
+
+ห้าม NPC ทุกคน
+เลือกย้ายเมืองเพียงเพราะ
+มีสถานศึกษาคุณภาพสูงกว่า
+
+ต้องคำนึงถึงครอบครัว
+บุคลิก ต้นทุน และข้อจำกัดด้วย
+
+==================================================
+37. SOCIAL STORYLET INTEGRATION
+==================================================
+
+ใช้ Narrative Framework
+จาก Phase 11.2
+
+สร้าง Storylets จาก Society State
+
+ตัวอย่าง:
+
+โรงเรียนใหม่เปิดในภูมิภาค
+
+เกิดโอกาสฝึกอาชีพ
+
+ครอบครัวกำลังวางแผนย้ายเมือง
+
+เพื่อนสมัครทุนการศึกษา
+
+ชุมชนจัดโครงการร่วมกัน
+
+อาจารย์ย้ายมาสอนในพื้นที่
+
+สถาบันกำลังรับผู้เชี่ยวชาญ
+
+ตลาดแรงงานเปลี่ยนแปลง
+
+เทศกาลมีการแสดงผลงาน
+
+องค์กรสร้างศูนย์ฝึกแห่งใหม่
+
+ทุก Storylet ต้องมี:
+
+Origin Record
+
+Actual Social Context
+
+Eligible Actors
+
+Relevant Motivation
+
+Meaningful Action
+
+Actual Outcome Contract
+
+Semantic Family
+
+Presentation Policy
+
+ห้ามสร้าง Social Event
+เพียงเพราะถึงเดือนที่กำหนด
+
+ห้ามสร้างโรงเรียนใหม่จากข้อความ
+หากไม่มี Institution Instance จริง
+
+ห้ามให้ทุก Community Project
+รอผู้เล่นเข้าร่วม
+
+==================================================
+38. PROTECT CHILDHOOD GAMEPLAY
+==================================================
+
+รักษา Hotfix 10.5.1 อย่างเคร่งครัด
+
+การเพิ่มสังคม วัฒนธรรม
+โรงเรียน และกิจกรรมชุมชน
+
+ต้องไม่ทำให้วัยเด็ก
+กลับมาเต็มไปด้วย Popup
+
+AGE 0-2:
+
+ผู้ปกครองตัดสินใจเป็นหลัก
+
+Routine Development
+
+AGE 3-5:
+
+Optional Decision
+ประมาณทุก 6-12 เดือน
+
+AGE 6-8:
+
+Optional Decision
+ประมาณทุก 4-8 เดือน
+
+AGE 9-11:
+
+Optional Decision
+ประมาณทุก 3-6 เดือน
+
+ความถี่เป็น Soft Targets
+
+ไม่บังคับให้เกิดครบจำนวน
+
+เป้าหมาย Optional Personal Decisions:
+
+ประมาณ 15-25 ครั้ง
+ตลอดช่วงอายุ 0-11 ปี
+สำหรับชีวิตวัยเด็กปกติ
+
+ให้โรงเรียน ครอบครัว
+ชุมชน และ NPC Simulation
+
+เสนอ Candidate
+ผ่าน Game Director เดียวกัน
+
+ห้ามแต่ละระบบเปิด Popup เอง
+
+Active Blocking Choice:
+
+สูงสุด 1 รายการในเวลาเดียวกัน
+
+Optional Personal Decision:
+
+สูงสุด 1 รายการต่อเดือน
+
+ห้ามสะสม Optional Queue
+
+ห้ามเปลี่ยน Event ทั่วไป
+เป็น Mandatory เพื่อข้าม Budget
+
+Required Event ต้องมีหลักฐาน
+ของ Milestone, Commitment,
+Deadline หรือ Consequence จริง
+
+ติดตามจำนวน Popup ที่ผู้เล่นเห็น
+รวมทุกประเภท
+
+ไม่ตรวจเฉพาะ Optional Count
+
+หาก Required Popup เพิ่มผิดปกติ:
+
+ตรวจการจัดประเภท
+และ Continuation Loop
+
+หากไม่มี Event เหมาะสม:
+
+NO_OPTIONAL_EVENT
+
+วัยเด็กสามารถดำเนินต่อ
+ด้วยกิจกรรมอัตโนมัติ
+
+พิธีรับพรอายุ 12 ปี
+ต้องไม่ถูก Pacing ปิดกั้น
+
+==================================================
+39. SOCIAL CONTENT PACK EXPANSION
+==================================================
+
+ตรวจ Content Registry เดิม
+
+เพิ่มหรือขยาย Content
+ตามช่องว่างที่ตรวจพบจริง
+
+เสนอเป้าหมายคลังเนื้อหารวม:
+
+12 Regional Society Profiles
+
+16 Culture Profiles
+
+24 Community Archetypes
+
+20 Social Institution Types
+
+40 Cultural Practices
+
+24 Festival Definitions
+
+36 Social Mobility Pathways
+
+30 Community Project Templates
+
+180 Social Storylet Archetypes
+
+24 Long-Term Social Story Arcs
+
+จำนวนทั้งหมดเป็น Content Targets
+
+รวมรายการเดิมที่ทำงานจริงได้
+
+ห้ามสร้างเมือง ประเทศ หรือวัฒนธรรมใหม่
+โดยเปลี่ยนแผนที่และ Lore เดิมโดยพลการ
+
+หากต้องเพิ่มพื้นที่:
+
+ใช้ World Pack Expansion
+ที่ผ่าน Compatibility Validation
+
+180 SOCIAL STORYLETS:
+
+COMMON:
+60 Archetypes
+
+ISEKAI:
+60 Archetypes
+
+HUNTER:
+60 Archetypes
+
+ทุก Storylet ต้องแตกต่าง
+ในระดับสถานการณ์และ Gameplay
+
+ห้ามสร้าง Text Variants
+เพื่อให้ครบจำนวน
+
+ห้ามเพิ่ม Popup Frequency
+ตามจำนวน Content ที่เพิ่ม
+
+==================================================
+40. SOCIAL STORY ARC LIBRARY
+==================================================
+
+ขยาย Long-Term Story Arcs
+
+เป้าหมายประมาณ 24 รูปแบบ
+
+COMMON — 8 ARCS
+
+01. เด็กจากครอบครัวธรรมดา
+    กับโอกาสทางการศึกษา
+
+02. การย้ายถิ่นเพื่อเริ่มชีวิตใหม่
+
+03. การค้นพบชุมชนที่เหมาะกับตนเอง
+
+04. การพัฒนาบ้านเกิด
+
+05. ความเปลี่ยนแปลงของครอบครัว
+
+06. การสร้างเครือข่ายทางวิชาชีพ
+
+07. ชีวิตท่ามกลางความต่างทางวัฒนธรรม
+
+08. การถ่ายทอดประสบการณ์
+    ให้คนรุ่นใหม่
+
+ISEKAI — 8 ARCS
+
+01. เด็กชนบทกับเส้นทางนักเวท
+
+02. การเดินทางเรียนรู้ต่างอาณาจักร
+
+03. ช่างฝีมือกับการสร้างชุมชนการผลิต
+
+04. การก่อตั้งสถานศึกษาในบ้านเกิด
+
+05. ชีวิตระหว่างธรรมเนียมและความฝัน
+
+06. การเปลี่ยนสถานะด้วยความเชี่ยวชาญ
+
+07. การเผยแพร่ความรู้เวทมนตร์
+
+08. เมืองการค้าที่เติบโตข้ามรุ่น
+
+HUNTER — 8 ARCS
+
+01. วัยเด็กก่อนโลกเปลี่ยนแปลง
+
+02. ครอบครัวในช่วง First Gate
+
+03. ชีวิตพลเรือนในสังคมยุค Hunter
+
+04. การเปลี่ยนอาชีพตามอุตสาหกรรมใหม่
+
+05. การพัฒนาสถาบันวิจัยท้องถิ่น
+
+06. ผู้เชี่ยวชาญไร้พลังที่สร้างผลงาน
+
+07. การย้ายเมืองเพื่อโอกาสในชีวิต
+
+08. สังคมที่เปลี่ยนไปในรุ่นลูกหลาน
+
+ทุก Arc ต้องมี:
+
+Real Context
+
+Persistent Actors
+
+Valid Social Institutions
+
+Meaningful Objectives
+
+Multiple Possible Paths
+
+Actual Consequences
+
+Termination Conditions
+
+ห้ามเรื่องราวเริ่มจากเหตุการณ์ปลอม
+
+ห้ามบังคับให้ผู้เล่นประสบความสำเร็จ
+ตามบทสรุปที่กำหนด
+
+NPC สามารถดำเนินเรื่องราวต่อเอง
+
+==================================================
+41. SOCIAL UI & PLAYER EXPERIENCE
+==================================================
+
+รักษาหน้าหลักแบบ Text-Based
+
+Full-Screen Life Log
+
+Focus Bar แถวเดียว
+
+Auto Play Controls
+
+Stats Popup
+
+Choice Popup
+
+ไม่เพิ่ม Dashboard สังคมขนาดใหญ่
+บนหน้าหลัก
+
+เพิ่มหรือขยายเมนูรอง:
+
+"โลกและสังคม"
+
+แสดงหมวด:
+
+ภูมิภาคปัจจุบัน
+
+วิถีชีวิต
+
+ชุมชน
+
+สถานศึกษา
+
+สถาบันและบริการ
+
+กิจกรรม
+
+โอกาสที่เข้าถึงได้
+
+วัฒนธรรมที่รู้จัก
+
+ประวัติศาสตร์ท้องถิ่น
+
+แสดงข้อมูลจาก Read Model จริง
+
+ข้อมูลที่ยังไม่ทราบ:
+
+แสดงว่าไม่ทราบ
+
+ไม่เปิดเผย Hidden Information
+
+สามารถเข้าดูโอกาส
+โดยไม่จำเป็นต้องรอ Popup
+
+แต่การตอบรับต้องผ่าน
+Command Processor
+
+ห้ามกดเปิดหน้า Community
+แล้วสร้าง NPC หรือ Event ใหม่
+
+==================================================
+42. SOCIAL PROFILE PRESENTATION
+==================================================
+
+ขยาย Character Profile เดิม
+
+แสดงข้อมูลที่เกี่ยวข้อง:
+
+บ้านเกิด
+
+ถิ่นที่อยู่ปัจจุบัน
+
+ครอบครัว
+
+ภูมิหลังทางวัฒนธรรม
+
+การศึกษา
+
+อาชีพ
+
+ภาษาและความรู้
+
+ชุมชนที่เป็นสมาชิก
+
+สถานะทางกฎหมาย หากเกี่ยวข้อง
+
+ชื่อเสียงที่ทราบ
+
+บทบาทต่อองค์กร
+
+ประสบการณ์การย้ายถิ่น
+
+ไม่แสดงตัวเลขความร่ำรวย
+หรือคะแนนคุณค่าทางสังคม
+เป็นตัวตัดสินคุณค่าของบุคคล
+
+ห้ามเปิดเผย:
+
+Private Beliefs
+
+Hidden Goals
+
+Private Financial Information
+
+ข้อมูลส่วนตัวของ NPC
+ที่ผู้เล่นไม่มีช่องทางรับรู้
+
+==================================================
+43. MULTI-GENERATIONAL SOCIAL EVOLUTION
+==================================================
+
+สังคมต้องดำเนินต่อ
+เมื่อผู้เล่นเสียชีวิต
+
+ตัวอย่าง:
+
+รุ่นที่ 1:
+
+เกิดในหมู่บ้านที่ไม่มีสถานศึกษา
+
+ได้เรียนรู้จากอาจารย์ท้องถิ่น
+
+เติบโตและสนับสนุนโรงเรียน
+
+รุ่นที่ 2:
+
+สามารถเข้าถึงโรงเรียน
+ที่ถูกสร้างขึ้นจริง
+
+สถาบันมีอาจารย์และทรัพยากร
+
+ประชากรมีโอกาสเรียนรู้มากขึ้น
+
+รุ่นที่ 3:
+
+โรงเรียนอาจขยายเป็นสถาบันใหญ่
+
+หรือปิดตัวหากขาดทรัพยากร
+
+ทุกผลต้องเกิดจาก Simulation
+
+ห้ามรับประกันการพัฒนาตลอดไป
+
+รักษา:
+
+World ID
+
+World Month
+
+Historical Records
+
+Culture History
+
+Institution History
+
+Community History
+
+Family Graph
+
+เมื่อเปลี่ยนผู้เล่นเป็นลูกหลาน:
+
+ไม่รีเซ็ตสังคม
+
+ไม่รีเซ็ตประชากร
+
+ไม่รีเซ็ต First Gate
+
+ไม่ย้อนกลับสู่ยุคเดิม
+
+==================================================
+44. PERFORMANCE & MULTI-SCALE SOCIETY
+==================================================
+
+รองรับโลกขนาดใหญ่
+ตาม Engine 2.0
+
+ใช้หลายระดับ:
+
+INDIVIDUAL SIMULATION
+
+ผู้เล่นและ NPC สำคัญ
+
+HOUSEHOLD SIMULATION
+
+ทรัพยากรและหน้าที่ครอบครัว
+
+COMMUNITY SIMULATION
+
+กิจกรรมและสถาบันในชุมชน
+
+REGIONAL AGGREGATION
+
+ประชากร เศรษฐกิจ และบริการ
+
+WORLD SIMULATION
+
+แนวโน้มและการเปลี่ยนแปลงระยะยาว
+
+ใช้ Simulation LOD เดิม
+
+ไม่สร้าง Named NPC
+ให้ทุกสมาชิกของประชากร
+
+ใช้:
+
+Population Cohort Indexes
+
+Spatial Indexes
+
+Institution Capacity Indexes
+
+Social Graph Indexes
+
+Migration Schedules
+
+Cultural Dependency Indexes
+
+Bounded Opinion Models
+
+Incremental Derived Metrics
+
+ห้ามสแกนทุกความสัมพันธ์
+ของ NPC ทุกคนทุกเดือน
+
+ห้ามสร้าง Social Timer แยก
+
+Quarterly และ Yearly Updates
+ต้องใช้ Monthly Kernel เดิม
+
+ห้ามข้ามเดือนเพื่อเพิ่มความเร็ว
+
+==================================================
+45. SAVE MIGRATION & COMPATIBILITY
+==================================================
+
+รักษา Save Slots ทั้ง 3 ช่อง
+
+ขยาย Schema เฉพาะที่จำเป็น
+
+ข้อมูลที่ต้องรักษา:
+
+World ID
+
+Character IDs
+
+NPC Names
+
+Family Graph
+
+Households
+
+Current Locations
+
+World Month
+
+Character Age
+
+Power History
+
+Blessing Results
+
+Awakening Results
+
+Career
+
+Education
+
+Money
+
+Assets
+
+Organizations
+
+Relationships
+
+Story Threads
+
+Pending Choices
+
+RNG State
+
+หาก Save เดิมไม่มี Culture Profile:
+
+Map จาก Region และ Family Data
+ที่มีหลักฐานจริง
+
+หากไม่สามารถระบุได้:
+
+ใช้ Unknown หรือ Unassigned
+
+อนุญาต Initialize จากปัจจุบัน
+เฉพาะข้อมูลใหม่ที่ไม่มีใน Save เดิม
+
+บันทึก Migration Origin
+
+ห้ามแต่งประวัติย้อนหลัง
+
+ห้ามสุ่มชื่อใหม่
+
+ห้ามสร้างชุมชนที่ผู้เล่น
+ไม่เคยเป็นสมาชิกในอดีต
+
+ห้ามเพิ่มทรัพย์สินย้อนหลัง
+
+สำรอง Last Valid Save
+ก่อน Migration
+
+หาก Migration ล้มเหลว:
+
+รักษาต้นฉบับ
+
+ไม่เขียนทับ Save เดิม
+
+==================================================
+46. SOCIETY INVARIANTS
+==================================================
+
+สร้าง Validation Rules
+
+ตรวจ:
+
+Stable Entity IDs
+
+Valid Culture References
+
+Valid Naming Profiles
+
+Valid Family Relationships
+
+Valid Community Membership
+
+Valid Institution Capacity
+
+Valid Population Counts
+
+Valid Migration Records
+
+Valid Housing Ownership
+
+Valid Resource Accounting
+
+Valid Social Authority
+
+Valid Calendar Occurrences
+
+ห้าม:
+
+ประชากรติดลบ
+
+Named NPC ถูกนับซ้ำ
+
+สมาชิกสถาบันเกินความจุ
+โดยไม่มีกฎรองรับ
+
+NPC อยู่หลายเมืองพร้อมกัน
+
+ทุนไม่มีแหล่งเงิน
+
+เทศกาลแจก Reward ซ้ำ
+
+Social Status เพิ่มจาก UI Rendering
+
+ผู้ตื่นพลังมีอำนาจที่ไม่ได้รับแต่งตั้ง
+
+Institution มีบริการ
+ทั้งที่ยังสร้างไม่เสร็จ
+
+สถาบัน Hunter เกิดก่อน First Gate
+
+เด็กได้รับพรพิเศษก่อนอายุ 12 ปี
+
+หากตรวจพบ Invalid State:
+
+ปฏิเสธ Transaction
+
+บันทึก Diagnostic
+
+รักษา Last Valid State
+
+ไม่แก้ด้วยการลบข้อมูลสำคัญ
+โดยไม่มีหลักฐาน
+
+==================================================
+47. SOCIETY DEBUGGER & AUTHORING TOOLS
+==================================================
+
+ขยาย Developer Tools เดิม
+
+ใช้เฉพาะ Development Mode
+
+รองรับ:
+
+Regional Society Inspector
+
+Population Cohort Inspector
+
+Culture Registry Browser
+
+Naming Profile Validator
+
+Community Inspector
+
+Institution Capacity Viewer
+
+Education Access Inspector
+
+Migration Trace
+
+Social Mobility Trace
+
+Public Opinion Viewer
+
+Social Storylet Validator
+
+ตัวอย่าง Trace:
+
+ครอบครัวอาศัยในหมู่บ้าน
+
+→ ไม่มีสถานศึกษาระดับสูง
+
+→ NPC ค้นหาโอกาสเรียนต่อ
+
+→ พบทุนในเมืองใกล้เคียง
+
+→ ตรวจคุณสมบัติ
+
+→ สมัครทุน
+
+→ ได้รับผลการพิจารณา
+
+→ ย้ายถิ่นหากเงื่อนไขครบ
+
+ต้องแสดงสาเหตุจาก Engine จริง
+
+ห้ามสร้าง Trace สมมติ
+เพื่อให้ Debugger ดูสมบูรณ์
+
+ใช้ Test Snapshot แยกจาก Save จริง
+
+==================================================
+48. REQUIRED SOCIETY REGRESSION TESTS
+==================================================
+
+TEST 01:
+Culture Definition ผ่าน Validation
+
+TEST 02:
+ชื่อและนามสกุลเข้ากับ Naming Profile
+
+TEST 03:
+ครอบครัวหลายวัฒนธรรมมีภูมิหลังรองรับ
+
+TEST 04:
+ย้ายเมืองแล้ว Character ID ไม่เปลี่ยน
+
+TEST 05:
+Culture ไม่กำหนดบุคลิกตายตัว
+
+TEST 06:
+Personal Values ส่งผลต่อพฤติกรรมจริง
+
+TEST 07:
+ฐานะทางเศรษฐกิจแยกจากอำนาจ
+
+TEST 08:
+ชาติกำเนิดไม่ล็อกอาชีพทั้งหมด
+
+TEST 09:
+ผู้ไม่มีพลังสามารถเพิ่มสถานะทางสังคม
+
+TEST 10:
+โรงเรียนใช้ Capacity จริง
+
+TEST 11:
+ทุนการศึกษามีแหล่งเงินจริง
+
+TEST 12:
+สมัครทุนไม่แจก Reward ซ้ำ
+
+TEST 13:
+สถานศึกษาไม่เพิ่มทักษะหากไม่ได้เรียน
+
+TEST 14:
+โรงเรียนใหม่เพิ่มโอกาสเมื่อเปิดจริง
+
+TEST 15:
+ชุมชนดำเนินโครงการโดยไม่มีผู้เล่น
+
+TEST 16:
+สมาชิกชุมชนใช้ Identity เดิม
+
+TEST 17:
+Population Cohorts ไม่ติดลบ
+
+TEST 18:
+Named NPC ไม่ถูกนับซ้ำ
+
+TEST 19:
+Birth และ Death ปรับประชากรถูกต้อง
+
+TEST 20:
+Migration ปรับต้นทางและปลายทางถูกต้อง
+
+TEST 21:
+NPC ไม่อยู่หลายสถานที่พร้อมกัน
+
+TEST 22:
+Housing ใช้ Ownership จริง
+
+TEST 23:
+ข่าวลือไม่เปลี่ยน World Truth
+
+TEST 24:
+ชื่อเสียงไม่แพร่ทั่วโลกโดยไม่มีช่องทาง
+
+TEST 25:
+Social Network ไม่ข้าม Career Eligibility
+
+TEST 26:
+Public Opinion ไม่บังคับ NPC ทุกคนคิดเหมือนกัน
+
+TEST 27:
+Festival เกิดตาม Calendar Rule
+
+TEST 28:
+Festival Reward ไม่เกิดซ้ำจาก Refresh
+
+TEST 29:
+ความเชื่อไม่แจกพลังฟรี
+
+TEST 30:
+พิธีรับพรเกิดตาม Milestone อายุ 12 ปี
+
+TEST 31:
+ไม่มี Hunter Institution ก่อน First Gate
+
+TEST 32:
+First Gate เกิดครั้งเดียวต่อโลก
+
+TEST 33:
+เด็กหลังยุค Gate ไม่ตื่นพลังก่อนอายุ
+
+TEST 34:
+Social Storylet มี Origin Record จริง
+
+TEST 35:
+Community Event ไม่สร้าง Popup โดยตรง
+
+TEST 36:
+Active Blocking Popup ไม่เกินหนึ่ง
+
+TEST 37:
+Optional Queue ไม่สะสม
+
+TEST 38:
+Childhood Decision Budget ไม่ถูกข้าม
+
+TEST 39:
+ไม่มี Semantic Event เดิมวนทุกเดือน
+
+TEST 40:
+Save Migration รักษาชื่อ NPC และ Culture
+
+TEST 41:
+Generational Transfer ไม่รีเซ็ตสังคม
+
+TEST 42:
+Manual และ Auto x10 ให้ผลเทียบเท่ากัน
+
+TEST 43:
+การเพิ่ม Culture Pack ไม่ต้องแก้ Kernel
+
+TEST 44:
+Social History ยังเข้าถึงได้หลัง Archive
+
+TEST 45:
+Production Build และ Core Integration ผ่าน
+
+==================================================
+49. CROSS-SYSTEM SOCIETY PLAYTEST
+==================================================
+
+สร้าง Vertical Slice
+ที่ทดสอบหลายระบบร่วมกัน
+
+SCENARIO 1 — EDUCATIONAL MOBILITY
+
+เด็กในครอบครัวทรัพยากรจำกัด
+
+เรียนตามโอกาสที่มี
+
+ค้นพบความสนใจ
+
+พบทุนการศึกษา
+
+สมัครตามคุณสมบัติ
+
+ศึกษาต่อหากได้รับทุน
+
+เริ่มต้นอาชีพ
+
+ตรวจ:
+
+Family Resources
+
+NPC Cognition
+
+Education
+
+Scholarship Funding
+
+Migration
+
+Career
+
+Causal History
+
+SCENARIO 2 — COMMUNITY DEVELOPMENT
+
+ผู้เล่นสนับสนุนโครงการโรงเรียน
+
+องค์กรจัดสรรงบประมาณ
+
+โครงการก่อสร้างดำเนินต่อ
+
+เปิดสถานศึกษาเมื่อเสร็จ
+
+มีผู้สอนและนักเรียนจริง
+
+ตรวจผลต่อ Education Access
+และโอกาสของประชากร
+
+SCENARIO 3 — HUNTER SOCIAL TRANSITION
+
+จำลองโลกก่อน First Gate
+
+First Gate เกิดขึ้นครั้งเดียว
+
+องค์กรเริ่มตอบสนอง
+
+นักวิจัยสร้างโครงการ
+
+เกิดอาชีพและสถาบันใหม่
+เมื่อมี Requirements ครบ
+
+ตรวจว่าผู้ไม่มีพลัง
+ยังมีเส้นทางชีวิตที่สมบูรณ์
+
+SCENARIO 4 — CULTURAL MIGRATION
+
+NPC ย้ายจากภูมิภาคหนึ่ง
+ไปยังอีกภูมิภาคหนึ่ง
+
+รักษาชื่อและ Identity เดิม
+
+สร้างเครือข่ายใหม่
+
+เรียนรู้วัฒนธรรมใหม่
+
+รักษาประสบการณ์เดิม
+
+SCENARIO 5 — GENERATIONAL CHANGE
+
+ผู้เล่นก่อตั้งสถาบันหรือกิจการ
+
+สังคมดำเนินต่อ
+
+ผู้เล่นเสียชีวิต
+
+เลือกผู้สืบทอดจริง
+
+ตรวจว่าโลกและสังคม
+ไม่ย้อนกลับไปจุดเริ่มต้น
+
+ทุก Scenario ต้องใช้ Engine จริง
+
+ห้าม Hardcode ผลลัพธ์สำเร็จ
+
+==================================================
+50. COUNTERFACTUAL SOCIAL TESTS
+==================================================
+
+ใช้ Initial State และ Seed เดียวกัน
+
+เปลี่ยนเฉพาะเงื่อนไขที่ทดสอบ
+
+CASE A:
+
+มีสถานศึกษาในภูมิภาค
+
+เทียบกับ
+
+ไม่มีสถานศึกษาที่เข้าถึงได้
+
+ตรวจ Education Paths
+
+NPC Planning
+
+Migration
+
+Skill Development
+
+CASE B:
+
+ครอบครัวสนับสนุนการศึกษา
+
+เทียบกับ
+
+ครอบครัวมีภาระทางการเงิน
+
+ตรวจการวางแผน
+
+ทุนการศึกษา
+
+ทางเลือกอาชีพ
+
+CASE C:
+
+ชุมชนมีโครงการขนส่งสำเร็จ
+
+เทียบกับ
+
+โครงการยังไม่เสร็จ
+
+ตรวจ Travel Access
+
+Public Services
+
+Employment Opportunities
+
+CASE D:
+
+NPC ได้รับข้อมูลที่ยืนยันแล้ว
+
+เทียบกับ
+
+NPC ได้รับข่าวลือ
+
+ตรวจ Opinion
+
+Knowledge
+
+Decision Utility
+
+CASE E:
+
+ผู้เล่นช่วยสนับสนุนสถาบัน
+
+เทียบกับ
+
+ผู้เล่นไม่เข้าร่วม
+
+ตรวจ Institutional Progress
+
+Resource Allocation
+
+NPC Autonomous Decisions
+
+ผลไม่จำเป็นต้องแตกต่างทุกตัวเลข
+
+แต่ต้องมีคำอธิบาย
+จากกลไกและ Causal Records จริง
+
+==================================================
+51. LONG-TERM SOCIETY SIMULATION
+==================================================
+
+ใช้ Headless Test Harness เดิม
+
+จำลองหลาย World Seeds
+
+เป้าหมาย:
+
+100 World Seeds ต่อโลก
+
+ช่วงทดสอบ:
+
+10 ปี
+
+50 ปี
+
+100 ปี
+
+300 ปี
+
+หาก Environment รองรับ:
+
+เพิ่ม 500 ปี และ 1,000 ปี
+
+ตรวจ:
+
+Population Growth
+
+Age Distribution
+
+Births and Deaths
+
+Migration
+
+Urbanization
+
+Institution Lifecycle
+
+Education Access
+
+Occupational Distribution
+
+Housing
+
+Social Mobility
+
+Cultural Changes
+
+Social Networks
+
+Public Services
+
+Historical Records
+
+ตรวจความผิดปกติ:
+
+ประชากรเพิ่มโดยไม่มีที่มา
+
+เมืองเติบโตไม่จำกัด
+
+ทุก NPC ย้ายไปเมืองเดียว
+
+โรงเรียนรับนักเรียนไม่จำกัด
+
+สังคมทุกแห่งมีลักษณะเหมือนกัน
+
+วัฒนธรรมทุกแห่งหายไป
+
+ไม่มีโอกาสเปลี่ยนฐานะ
+
+กลุ่มสังคมติดค้างถาวร
+จาก Balance Error
+
+ห้ามใช้ผลทดสอบ
+เป็นเหตุให้บังคับทุกภูมิภาค
+พัฒนาไปในทิศทางเดียวกัน
+
+==================================================
+52. CHILDHOOD REGRESSION GATE
+==================================================
+
+จำลองวัยเด็กทั้งสองโลก
+
+เป้าหมาย 500 ชีวิตต่อโลก
+
+รวม 1,000 ชีวิต
+
+ทดสอบ:
+
+ครอบครัวหลายฐานะ
+
+หลายภูมิภาค
+
+หลายวัฒนธรรม
+
+เด็กในเมือง
+
+เด็กในชนบท
+
+เด็กที่เข้าถึงสถานศึกษา
+
+เด็กที่ต้องใช้ทางเลือกอื่น
+
+Hunter ก่อน First Gate
+
+Hunter หลัง First Gate
+
+ผู้สืบทอดที่อายุยังไม่ถึง 12 ปี
+
+Focus หลายรูปแบบ
+
+ทดสอบ Manual และ Auto x10
+
+วัด:
+
+Total Popups Per Childhood
+
+Optional Popups
+
+Required Popups
+
+Continuation Popups
+
+Maximum Popups Per Month
+
+Maximum Simultaneous Popups
+
+Pending Queue Size
+
+Semantic Repetition Rate
+
+Distinct Storylet Families
+
+Invalid Age Event Count
+
+Missing Milestone Count
+
+ตรวจค่ากลางและ P95
+ของจำนวน Popup ตลอดวัยเด็ก
+
+ไม่ใช้ค่าเฉลี่ยอย่างเดียว
+จนมองไม่เห็นบางชีวิต
+ที่มี Event ซ้อนผิดปกติ
+
+หากมี Popup จำนวนมาก
+จากโรงเรียน ครอบครัว และชุมชน
+
+ต้องตรวจ Trigger Sources
+
+ห้ามแก้ด้วยการเพิ่ม Cooldown
+อย่างเดียวโดยไม่ตรวจ Root Cause
+
+หาก Event เดิมวนทุกเดือน:
+
+ถือเป็น Release Blocker
+
+==================================================
+53. FULL PHASE EXECUTION WORKFLOW
+==================================================
+
+ดำเนินงานภายใน Phase 11.3 เดียว
+
+1. Verify Engine 2.0 implementation.
+
+2. Verify NPC Intelligence.
+
+3. Verify Infinite Narrative Framework.
+
+4. Verify Childhood Event Hotfix.
+
+5. Protect existing saves.
+
+6. Establish social simulation baseline.
+
+7. Extend Society Domain contracts.
+
+8. Improve Regional Society Profiles.
+
+9. Integrate cultures and naming.
+
+10. Integrate cultural identity.
+
+11. Integrate language and communication.
+
+12. Implement social norms.
+
+13. Separate social status dimensions.
+
+14. Implement social mobility.
+
+15. Expand household origin.
+
+16. Integrate community simulation.
+
+17. Integrate community projects.
+
+18. Expand institutional simulation.
+
+19. Improve education access.
+
+20. Integrate scholarships.
+
+21. Integrate public services.
+
+22. Implement fictional belief systems.
+
+23. Protect Age 12 milestones.
+
+24. Integrate First Gate social transition.
+
+25. Implement cultural calendars.
+
+26. Expand regional lifestyles.
+
+27. Improve social networks.
+
+28. Implement scoped reputation.
+
+29. Implement public opinion.
+
+30. Integrate population cohorts.
+
+31. Implement migration.
+
+32. Integrate settlement development.
+
+33. Integrate housing.
+
+34. Implement cultural evolution.
+
+35. Integrate social initiatives.
+
+36. Connect NPC Cognition.
+
+37. Connect Narrative Framework.
+
+38. Protect player event pacing.
+
+39. Expand validated content.
+
+40. Improve social read models and UI.
+
+41. Implement developer diagnostics.
+
+42. Optimize measured bottlenecks.
+
+43. Migrate valid saves safely.
+
+44. Run regression tests.
+
+45. Run cross-system playtests.
+
+46. Run counterfactual tests.
+
+47. Run childhood regression tests.
+
+48. Run long-term world simulations.
+
+49. Validate production build.
+
+50. Fix discovered regressions.
+
+51. Deliver final development report.
+
+ทั้งหมดเป็น Internal Workflow
+
+ไม่ใช่ Subphases
+
+ไม่ต้องรอคำสั่งใหม่
+ระหว่างแต่ละระบบ
+
+หาก Environment มีข้อจำกัด:
+
+รักษา Last Verified Implementation
+
+รายงานสิ่งที่ทำสำเร็จจริง
+
+รายงาน Dependency ที่ยังขาด
+
+ห้ามสร้าง Placeholder
+เพื่อประกาศว่า Phase เสร็จแล้ว
+
+==================================================
+54. DEFINITION OF DONE
+==================================================
+
+CULTURAL DEPTH:
+
+- ภูมิภาคมีวัฒนธรรมแตกต่างกัน
+- ชื่อ NPC สอดคล้องกับภูมิหลัง
+- บุคคลมีความเชื่อและค่านิยมของตนเอง
+- วัฒนธรรมเปลี่ยนแปลงตามเวลาได้
+
+SOCIAL DEPTH:
+
+- ชาติกำเนิดส่งผลต่อโอกาสจริง
+- ฐานะไม่กำหนดอนาคตทั้งหมด
+- ผู้เล่นสามารถเปลี่ยนสถานะทางสังคม
+- ชุมชนและสถาบันมีหน้าที่จริง
+
+LIVING WORLD:
+
+- ประชากรเปลี่ยนแปลงตามเวลา
+- NPC สามารถย้ายถิ่น
+- เมืองเติบโตหรือเปลี่ยนแปลงได้
+- First Gate เปลี่ยนสังคมตามกลไกจริง
+
+NARRATIVE:
+
+- เหตุการณ์สังคมเกิดจาก Context
+- มีเรื่องราวที่เชื่อมครอบครัวและชุมชน
+- NPC ดำเนินเรื่องราวได้เอง
+- ไม่มีเหตุการณ์ซ้อนผิดปกติ
+- ไม่มี Event เดิมวนซ้ำทุกเดือน
+
+TECHNICAL:
+
+- ใช้ Simulation Kernel เดิม
+- ใช้ World Clock เดิม
+- ใช้ NPC Cognition เดิม
+- ใช้ Game Director เดิม
+- ใช้ Organization Framework เดิม
+- ใช้ Content Pack Framework เดิม
+- Save Migration ปลอดภัย
+- มีผลทดสอบจริง
+
+==================================================
+55. FINAL DEVELOPMENT REPORT
+==================================================
+
+สร้างรายงานภายในโปรเจ็กต์:
+
+PHASE_11_3_SOCIETY_REPORT.md
+
+SOCIETY_DOMAIN_ARCHITECTURE.md
+
+CULTURE_CONTENT_GUIDE.md
+
+SOCIAL_SIMULATION_TEST_REPORT.md
+
+รายงาน:
+
+1. Previous Phase Verification
+
+2. Existing Society Architecture
+
+3. Actual Architecture Changes
+
+4. Regional Society Profiles
+
+5. Cultural Simulation
+
+6. Cultural Naming Validation
+
+7. Social Norms Implementation
+
+8. Social Mobility Implementation
+
+9. Household Origin Improvements
+
+10. Community Simulation
+
+11. Institution Simulation
+
+12. Education Access
+
+13. Scholarship Implementation
+
+14. Public Service Implementation
+
+15. Festival Implementation
+
+16. Population Accounting
+
+17. Migration Implementation
+
+18. Settlement Development
+
+19. Public Opinion Implementation
+
+20. Cultural Evolution
+
+21. NPC Cognition Integration
+
+22. Narrative Framework Integration
+
+23. Actual Culture Definition Count
+
+24. Actual Community Archetype Count
+
+25. Actual Institution Type Count
+
+26. Actual Social Storylet Count
+
+27. Actual Social Story Arc Count
+
+28. Childhood Popup Before / After
+
+29. Semantic Repetition Before / After
+
+30. Population Integrity Test Results
+
+31. Social Mobility Test Results
+
+32. Counterfactual Test Results
+
+33. Save Migration Results
+
+34. Actual Simulated Worlds
+
+35. Actual Simulated Lives
+
+36. Longest World Duration Tested
+
+37. Performance Measurements
+
+38. Files Modified
+
+39. Tests Executed
+
+40. Tests Passed
+
+41. Tests Failed
+
+42. Tests Not Executed
+
+43. Production Build Result
+
+44. Known Limitations
+
+45. Remaining Technical Debt
+
+46. Overall Phase 11.3 Status
+
+สถานะ:
+
+COMPLETED
+
+INCOMPLETE
+
+BLOCKED
+
+ตามหลักฐานจริงเท่านั้น
+
+ห้ามนำ Content Targets
+มาแทนจำนวนที่ Implement แล้ว
+
+ห้ามสร้างผลการทดสอบปลอม
+
+==================================================
+56. PRESERVE ORIGINAL GAME VISION
+==================================================
+
+รักษาข้อกำหนดทั้งหมด:
+
+ONE LIFE, TWO WORLDS
+
+Living World Engine 2.0
+
+Text-Based Life Simulation RPG
+
+Mobile Portrait
+
+Isekai and Hunter
+
+Single Simulation Kernel
+
+One Month Per Tick
+
+Month Display 1-12
+
+Auto x1 x2 x4 x6 x8 x10
+
+Full-Screen Life Log
+
+Single-Row Focus Bar
+
+Read-Only Stats Popup
+
+Single Active Choice Popup
+
+HP-Based Health
+
+No Fatigue Meter
+
+Six Risk Levels
+
+Cultural NPC Naming
+
+Stable NPC Identity
+
+Age 12 Blessing
+
+Age 12 Talent Discovery
+
+First Gate Once Per World
+
+Hunter Awakening
+
+Power Evolution
+
+Custom Skills
+
+Autonomous NPC Intelligence
+
+Procedural Narrative
+
+Education and Careers
+
+Living Economy
+
+Organizations
+
+Relationships
+
+Family
+
+Personal Main Story
+
+World Main Story
+
+Butterfly Effect
+
+Generational Gameplay
+
+Inheritance
+
+Death and Legacy
+
+Three Save Slots
+
+Thai Localization
+
+No Runtime AI API
+
+ห้ามเปลี่ยนเกมเป็น
+City Building Simulator
+
+ห้ามบังคับผู้เล่นบริหารประชากร
+หรือจัดการชุมชนด้วยตนเอง
+
+สังคมต้องดำเนินการได้
+ผ่าน Autonomous Simulation
+
+ผู้เล่นสามารถเลือกมีบทบาท
+หรือใช้ชีวิตส่วนตัวได้อย่างอิสระ
+
+==================================================
+FINAL SOCIETY DESIGN PHILOSOPHY
+==================================================
+
+A world is more than its geography.
+
+A society is more than its population.
+
+วัฒนธรรมไม่ใช่เพียงชื่อของกลุ่มคน
+
+ชุมชนไม่ใช่เพียงจุดบนแผนที่
+
+โรงเรียนไม่ใช่เพียงสถานที่ฝึก Stats
+
+ครอบครัวไม่ใช่เพียงเงินเริ่มต้น
+
+ชนชั้นทางสังคม
+ไม่ใช่สิ่งที่กำหนดคุณค่าของบุคคล
+
+ทุกพื้นที่ควรมีประวัติ
+
+ทุกสถาบันควรมีหน้าที่
+
+ทุกชุมชนควรมีชีวิต
+
+ทุกตัวละครควรมีเส้นทางของตัวเอง
+
+การเกิดในครอบครัวธรรมดา
+
+ไม่ควรปิดกั้นความฝัน
+
+การเกิดในครอบครัวที่มีฐานะ
+
+ไม่ควรรับประกันความสำเร็จ
+
+ให้สังคมสร้างโอกาส
+
+ให้บุคคลเลือกเส้นทาง
+
+ให้ความรู้เดินทาง
+
+ให้วัฒนธรรมเปลี่ยนแปลง
+
+ให้เมืองเติบโต
+
+ให้ชุมชนพัฒนา
+
+และให้ทุกชั่วอายุคน
+
+ได้ใช้ชีวิตในโลกที่เปลี่ยนไปจริง
+
+==================================================
+FINAL EXECUTION COMMAND
+==================================================
+
+IMPLEMENT THE ENTIRE PHASE 11.3 NOW.
+
+EXTEND LIVING WORLD ENGINE 2.0.
+
+IMPLEMENT LIVING SOCIETIES.
+
+IMPLEMENT DYNAMIC CULTURAL SYSTEMS.
+
+IMPLEMENT MULTIDIMENSIONAL SOCIAL STATUS.
+
+IMPLEMENT REAL SOCIAL MOBILITY.
+
+IMPLEMENT LIVING COMMUNITIES.
+
+IMPLEMENT FUNCTIONAL SOCIAL INSTITUTIONS.
+
+IMPLEMENT REGIONAL EDUCATION ACCESS.
+
+IMPLEMENT POPULATION COHORT SIMULATION.
+
+IMPLEMENT MIGRATION AND SETTLEMENT DEVELOPMENT.
+
+IMPLEMENT CULTURAL EVOLUTION.
+
+IMPLEMENT CONTEXTUAL SOCIAL REPUTATION.
+
+IMPLEMENT SOCIAL NARRATIVE OPPORTUNITIES.
+
+CONNECT ADVANCED NPC INTELLIGENCE.
+
+CONNECT INFINITE NARRATIVE FRAMEWORK.
+
+MAKE EVERY REGION FEEL DISTINCT.
+
+MAKE EVERY ORIGIN MEANINGFUL.
+
+MAKE SOCIAL CHANGE CAUSALLY TRACEABLE.
+
+MAKE SOCIETY EVOLVE ACROSS GENERATIONS.
+
+PRESERVE CHILDHOOD EVENT PACING.
+
+PRESERVE AGE 12 MILESTONES.
+
+PRESERVE CULTURAL NPC NAMING.
+
+PRESERVE ALL VALID SAVES.
+
+DO NOT CREATE DUPLICATE ENGINES.
+
+DO NOT CREATE UNNECESSARY POPUPS.
+
+DO NOT FORCE REPETITIVE EVENTS.
+
+DO NOT CREATE FAKE POPULATIONS.
+
+DO NOT CREATE FAKE HISTORIES.
+
+DO NOT CREATE PLACEHOLDER SYSTEMS.
+
+DO NOT USE RUNTIME AI APIS.
+
+RUN REAL REGRESSION TESTS.
+
+RUN REAL LONG-TERM SOCIAL SIMULATIONS.
+
+REPORT ACTUAL IMPLEMENTATION RESULTS.
+
+START FULL PHASE 11.3 IMPLEMENTATION NOW.

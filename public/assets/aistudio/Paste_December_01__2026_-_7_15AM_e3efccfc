@@ -1,0 +1,1781 @@
+
+# PHASE 9.2.1 — CRITICAL BUG FIX
+# ONE LIFE, TWO WORLDS
+# NPC IDENTITY INTEGRITY
+# UNIQUE CHARACTER GENERATION
+# STRICT AGE VALIDATION
+# EVENT ELIGIBILITY ENFORCEMENT
+# SAVE DATA REPAIR
+# NO RUNTIME AI API
+
+ROLE:
+
+คุณคือทีมพัฒนาเกมระดับ Senior ประกอบด้วย:
+
+- Principal Simulation Architect
+- Senior NPC Systems Engineer
+- Procedural Generation Engineer
+- Narrative Systems Engineer
+- Game State Engineer
+- Senior TypeScript Developer
+- Automated QA Engineer
+
+จงตรวจสอบและแก้ไข Bug ในโปรเจ็กต์ปัจจุบัน
+ต่อจาก Phase 9.2
+
+ผู้เล่นพบปัญหาจริง:
+
+BUG 01:
+ชื่อ NPC ใน Event เป็นชื่อเดิมซ้ำ ๆ
+ทั้งพ่อ แม่ เพื่อน และบุคคลอื่น
+
+BUG 02:
+Event ที่ควรเกิดเมื่ออายุ 12 ปี
+กลับเกิดขึ้นตอนผู้เล่นอายุเพียง 6 ปี
+
+ปัญหาทั้งสองถือเป็น Critical Simulation Bugs
+
+ห้ามแก้เพียงข้อความบน UI
+ต้องตรวจสอบและแก้ไขที่ต้นเหตุ
+
+ห้ามสร้างโปรเจ็กต์ใหม่
+ห้ามลบระบบเดิม
+ห้ามรีเซ็ต Save โดยอัตโนมัติ
+ห้ามใช้ Runtime AI API
+
+====================================
+1. ROOT CAUSE AUDIT
+====================================
+
+ตรวจสอบ Source Code จริงก่อนแก้ไข
+
+ตรวจสอบระบบ:
+
+- World Genesis
+- NPC Generator
+- Name Generator
+- NPC Registry
+- Family Generator
+- Relationship Registry
+- Actor Binding
+- Narrative Template Resolver
+- Character Context
+- Age Calculation
+- Monthly Time Engine
+- Event Eligibility
+- Event Director
+- Event Queue
+- Story Thread Engine
+- Milestone Engine
+- Save / Load
+
+ค้นหาสาเหตุของชื่อ NPC ซ้ำ:
+
+A. Name Generator คืนชื่อเดิมเสมอ
+
+B. Seeded RNG ถูก Reset ก่อนสร้าง NPC ทุกคน
+
+C. NPC หลายคนใช้ ID เดียวกัน
+
+D. NPC Registry ถูกเขียนทับ
+
+E. พ่อ แม่ และเพื่อนใช้ Object Reference เดียวกัน
+
+F. Event ดึง NPC ตัวแรกใน Registry เสมอ
+
+G. Narrative Template ใช้ตัวแปรชื่อเดียวกัน
+แทน Actor ทุกบทบาท
+
+H. Cache ของ Actor Binding ไม่ได้แยกตาม Event
+
+I. Save Data มี NPC References ผิดพลาด
+
+J. NPC ถูกสร้างแบบ Shallow Copy
+จนแก้ข้อมูลคนหนึ่งแล้วกระทบทุกคน
+
+ค้นหาสาเหตุของ Event อายุผิด:
+
+A. เปรียบเทียบ ageMonths กับ ageYears
+
+B. ใช้อายุจาก NPC แทนอายุผู้เล่น
+
+C. Event Director ไม่เรียก Eligibility Validator
+
+D. Weighted Random เลือก Event ก่อนตรวจอายุ
+
+E. Story Follow-up ข้าม Age Requirements
+
+F. Focus Event ข้าม Age Requirements
+
+G. Milestone Event ถูกเรียกผิดเวลา
+
+H. Event Template ระบุช่วงอายุผิด
+
+I. Context Cache ใช้ข้อมูลอายุเก่า
+
+J. Event Queue แสดง Event ที่ไม่ผ่านเงื่อนไข
+
+K. ข้อความ Event เขียนอายุตายตัว
+ไม่ตรงกับเงื่อนไขจริง
+
+ต้องรายงานสาเหตุที่ตรวจพบจริง
+
+ห้ามสรุปสาเหตุจากการคาดเดา
+
+====================================
+2. SINGLE NPC REGISTRY
+====================================
+
+NPC ทุกคนต้องมีข้อมูลอยู่ใน
+Authoritative NPC Registry เพียงแห่งเดียว
+
+ตัวอย่าง:
+
+npcRegistry: Record<NpcId, NPC>
+
+NPC ต้องมี Stable Unique ID
+
+ตัวอย่าง:
+
+npc_000001 = พ่อ
+npc_000002 = แม่
+npc_000003 = พี่ชาย
+npc_000027 = เพื่อน
+npc_000041 = อาจารย์
+
+ห้าม NPC หลายคนใช้ ID เดียวกัน
+
+ห้ามใช้ชื่อบุคคลเป็น Primary Key
+
+ห้ามใช้ Array Index เป็น ID ถาวร
+
+NPC ID ต้องไม่เปลี่ยนเมื่อ:
+
+- โหลดเกม
+- อายุเพิ่ม
+- เปลี่ยนอาชีพ
+- เปลี่ยน Rank
+- แต่งงาน
+- เปลี่ยนนามสกุล
+- ย้ายเมือง
+- เสียชีวิต
+
+ห้ามสร้าง NPC ใหม่
+ทุกครั้งที่ต้องแสดงชื่อใน Event
+
+====================================
+3. NPC ID GENERATION
+====================================
+
+ปรับ NPC ID Generator
+
+ใช้ Stable ID Allocator
+หรือวิธีเทียบเท่าที่ไม่เกิด ID Collision
+
+ต้องเก็บสถานะการสร้าง ID ใน Save
+
+ตัวอย่าง:
+
+worldId
+nextNpcSequence
+
+เมื่อสร้าง NPC ใหม่:
+
+1. อ่านลำดับ ID ถัดไป
+2. ตรวจสอบว่า ID ยังไม่ถูกใช้งาน
+3. สร้าง NPC Object ใหม่
+4. Register NPC
+5. อัปเดตลำดับ ID
+
+NPC ที่เสียชีวิตแล้ว
+ยังคงมี Historical Record
+
+ห้ามนำ ID ของผู้เสียชีวิต
+กลับมาใช้กับ NPC คนใหม่
+
+Save Slots ทั้ง 3 ช่อง
+ต้องมี NPC Registry แยกจากกัน
+
+====================================
+4. FIX RANDOM NAME GENERATOR
+====================================
+
+ตรวจสอบ Name Generator เดิม
+
+ห้ามสุ่มชื่อด้วย Seed เดิม
+ซ้ำตั้งแต่ต้นทุกครั้งที่สร้าง NPC
+
+ตัวอย่างที่ผิด:
+
+generateName(seed) ถูกเรียก
+ด้วย seed เดียวกันสำหรับ NPC ทุกคน
+
+ทำให้ทุกคนได้รับชื่อเดียวกัน
+
+แนวทางที่ถูกต้อง:
+
+ใช้ RNG Stream ของ NPC Generation
+ที่มีสถานะเดินหน้าต่อเนื่อง
+
+หรือใช้ Subseed ที่ผูกกับ NPC ID
+
+ตัวอย่าง:
+
+nameSeed = deriveSeed(
+  worldSeed,
+  npcId,
+  "npc_name"
+)
+
+NPC แต่ละคนต้องได้รับ
+ผลสุ่มที่เป็นอิสระอย่างเหมาะสม
+
+รักษา Deterministic Generation
+
+World Seed เดิม
+และ Generation Version เดิม
+
+ต้องสร้างโลกเดิมได้
+เมื่อใช้เงื่อนไขเดียวกัน
+
+ห้ามใช้ Math.random()
+โดยตรงใน Core Simulation
+
+====================================
+5. EXPAND AND VALIDATE NAME POOLS
+====================================
+
+ตรวจสอบคลังชื่อ NPC ที่มีอยู่จริง
+
+เป้าหมายขั้นต่ำต่อโลก:
+
+- ชื่อบุคคล 300 รายการ
+- นามสกุลหรือชื่อสกุล 150 รายการ
+
+แบ่งตามวัฒนธรรม
+เผ่าพันธุ์ และภูมิภาคของโลก
+
+ISEKAI:
+
+ชื่อมนุษย์
+ชื่อเอลฟ์
+ชื่อคนแคระ
+ชื่อเผ่าสัตว์
+ชื่อเผ่าพันธุ์อื่นที่มีอยู่จริง
+
+HUNTER:
+
+ชื่อไทย
+ชื่อเกาหลี
+ชื่อญี่ปุ่น
+ชื่อจีนที่ถอดเสียงเป็นไทย
+ชื่อสากล
+ชื่อจากภูมิภาคอื่นที่เกมรองรับ
+
+ห้ามสร้างเผ่าพันธุ์หรือประเทศใหม่
+เพียงเพื่อเพิ่มคลังชื่อ
+
+ตรวจชื่อซ้ำภายใน Name Pool
+
+ห้ามมี:
+
+- ชื่อว่าง
+- NPC Name
+- Unknown Name
+- undefined
+- null
+- ชื่อที่มีตัวอักษรจีน
+- Placeholder
+
+ชื่อทุกคนต้องแสดงเป็นภาษาไทย
+ตามระบบ Localization เดิม
+
+====================================
+6. NPC NAME COLLISION PREVENTION
+====================================
+
+ชื่อซ้ำกันสามารถเกิดขึ้นได้ในโลกจริง
+
+แต่ห้ามให้ NPC สำคัญรอบตัวผู้เล่น
+มีชื่อเต็มซ้ำกันจำนวนมาก
+
+ตรวจสอบชื่อในกลุ่ม:
+
+- ครอบครัว
+- เพื่อน
+- เพื่อนร่วมชั้น
+- อาจารย์
+- เพื่อนร่วมงาน
+- สมาชิกทีม
+- คู่แข่ง
+- บุคคลสำคัญใน Story Thread
+
+กำหนด Local Name Uniqueness
+
+NPC ที่พบเจอบ่อย
+ควรมีชื่อเรียกที่แยกแยะได้
+
+หากชื่อเต็มซ้ำ:
+
+ให้เลือกชื่ออื่น
+ภายในจำนวนครั้งสุ่มที่จำกัด
+
+หากคลังชื่อไม่เพียงพอ:
+
+ใช้ชื่อสกุล ชื่อรอง
+หรือรูปแบบชื่อตามวัฒนธรรมที่รองรับ
+
+ห้ามเกิด Infinite Random Loop
+
+ไม่จำเป็นต้องบังคับ
+ให้ทุกคนในโลกมีชื่อไม่ซ้ำตลอดชีวิต
+
+ครอบครัวสามารถใช้นามสกุลเดียวกันได้
+
+====================================
+7. NPC OBJECT ISOLATION
+====================================
+
+ตรวจสอบว่าการสร้าง NPC แต่ละคน
+ไม่ได้แชร์ Mutable Object Reference
+
+ห้ามใช้ Template Object เดียวกัน
+เป็นข้อมูลของ NPC หลายคนโดยตรง
+
+ข้อมูลที่ต้องแยก:
+
+- Identity
+- Stats
+- Skills
+- Career
+- Relationships
+- Family
+- Memories
+- Inventory
+- Health
+- Personal Goals
+
+Static Definitions สามารถแชร์ได้
+หากเป็น Read-Only
+
+แต่ข้อมูลที่เปลี่ยนระหว่างเล่น
+ต้องเป็น State ของ NPC แต่ละคน
+
+TEST:
+
+แก้ชื่อ NPC A
+
+ชื่อ NPC B ต้องไม่เปลี่ยน
+
+แก้ HP ของพ่อ
+
+HP ของแม่และเพื่อนต้องไม่เปลี่ยน
+
+เพิ่ม Skill ให้ NPC A
+
+NPC B ต้องไม่ได้รับ Skill โดยอัตโนมัติ
+
+====================================
+8. FAMILY RELATIONSHIP INTEGRITY
+====================================
+
+แก้ระบบ Family Generator
+
+ข้อมูลครอบครัวต้องอ้างอิง NPC ID จริง
+
+ตัวอย่าง:
+
+player.family = {
+  fatherId: "npc_000001",
+  motherId: "npc_000002",
+  siblingIds: ["npc_000003"]
+}
+
+พ่อและแม่ต้องเป็นคนละ NPC ID
+
+พี่น้องต้องมี ID ของตัวเอง
+
+ห้ามสุ่ม NPC คนเดียว
+ไปใส่ในทุกบทบาทครอบครัว
+
+ห้าม NPC เป็นพ่อแม่ของตัวเอง
+
+ห้าม Circular Family Tree
+
+ตรวจสอบ:
+
+- อายุเมื่อมีบุตร
+- อายุปัจจุบัน
+- สถานะชีวิต
+- ความสัมพันธ์สองทาง
+- บทบาทผู้ปกครอง
+- ประวัติครอบครัว
+
+หากตัวละครเป็นเด็กกำพร้า:
+
+ห้ามสร้าง Event ที่กล่าวถึงพ่อแม่
+ราวกับว่ายังมีชีวิตอยู่
+
+หากมีผู้ดูแลแทน:
+
+ใช้ Guardian ID ที่ถูกต้อง
+
+ห้ามสร้างพ่อหรือแม่ขึ้นใหม่
+เพียงเพื่อให้ Event เกิดได้
+
+====================================
+9. FIX EVENT ACTOR BINDING
+====================================
+
+ส่วนนี้สำคัญที่สุดสำหรับ Bug ชื่อ NPC ซ้ำ
+
+ทุก Event ที่เกี่ยวข้องกับ NPC
+ต้องระบุ Actor Roles อย่างชัดเจน
+
+ตัวอย่าง:
+
+actorBindings: {
+  father: "npc_000001",
+  mother: "npc_000002",
+  friend: "npc_000027",
+  teacher: "npc_000041"
+}
+
+แต่ละบทบาทต้อง Resolve แยกกัน
+
+ตัวอย่าง Narrative Template:
+
+"{father.name} และ {mother.name}
+กำลังพูดคุยเกี่ยวกับการศึกษาของคุณ
+ก่อนที่ {teacher.name} จะมาเยี่ยมบ้าน"
+
+ผลลัพธ์:
+
+"อัลเฟรด และเซเรน่า
+กำลังพูดคุยเกี่ยวกับการศึกษาของคุณ
+ก่อนที่คาเอลจะมาเยี่ยมบ้าน"
+
+ห้ามใช้ npc.name ตัวเดียว
+แทน Actor ทุกบทบาท
+
+ห้าม Fallback ไปยัง NPC ตัวแรก
+ใน Registry
+
+ห้ามใช้ player.name
+แทนชื่อ NPC ที่หาไม่พบ
+
+ห้ามใช้ lastSelectedNpc
+แทน Actor ทุกคน
+
+หาก Event ต้องใช้หลายคน:
+
+ตรวจสอบ Distinct Actor Requirements
+
+เช่น:
+
+fatherId !== motherId
+
+teacherId !== studentId
+
+แต่อนุญาตให้ NPC คนเดียวมีหลายบทบาท
+เมื่อข้อมูลจริงรองรับ
+
+ตัวอย่าง:
+อาจารย์ของผู้เล่นเป็นญาติด้วย
+
+ห้ามบังคับแยก ID
+หากเป็นบุคคลเดียวกันจริง
+
+====================================
+10. PERSISTENT EVENT ACTORS
+====================================
+
+เมื่อ Event ถูกสร้างสำเร็จ
+
+ต้องบันทึก Actor Bindings
+ไว้ใน Event Instance
+
+EventInstance {
+  id
+  templateId
+  actorBindings
+  createdWorldMonth
+  playerAgeMonthsAtCreation
+  pendingChoices
+  status
+}
+
+เมื่อ Render Event:
+
+ใช้ Actor Binding เดิม
+
+เมื่อกด Choice:
+
+ใช้ Actor Binding เดิม
+
+เมื่อแสดง Result:
+
+ใช้ Actor Binding เดิม
+
+เมื่อ Save และ Load:
+
+ใช้ Actor Binding เดิม
+
+ห้ามสุ่ม NPC ใหม่ในแต่ละขั้นตอน
+
+ผลของตัวเลือกต้องถูก Apply
+ไปยัง NPC ที่เกี่ยวข้องจริง
+
+ตัวอย่าง:
+
+ผู้เล่นเลือกช่วยเพื่อนชื่อไอริส
+
+Relationship Effect
+ต้องถูกบันทึกให้ไอริส
+
+ห้ามไปเพิ่มความสัมพันธ์ของพ่อ
+เพราะอ่าน NPC ID ผิด
+
+====================================
+11. STORY THREAD ACTOR CONTINUITY
+====================================
+
+ทุก Story Chain ต้องเก็บ
+NPC IDs ที่เกี่ยวข้องตลอดเรื่อง
+
+ตัวอย่าง:
+
+อายุ 6 ปี:
+พบเพื่อนชื่อไอริส
+
+อายุ 8 ปี:
+ไอริสชวนไปเรียนด้วยกัน
+
+อายุ 12 ปี:
+ไอริสได้รับผลจากเหตุการณ์สำคัญ
+
+อายุ 20 ปี:
+พบไอริสอีกครั้งในเส้นทางอาชีพ
+
+ต้องเป็น NPC คนเดิมจริง
+
+ชื่อสามารถเปลี่ยนได้ตามเหตุการณ์
+เช่น เปลี่ยนนามสกุลหลังแต่งงาน
+
+แต่ NPC ID ต้องคงเดิม
+
+หากไอริสเสียชีวิต:
+
+Story Thread ต้องเปลี่ยนเส้นทาง
+หรือยุติเรื่องตามเงื่อนไข
+
+ห้ามสุ่มเพื่อนคนใหม่
+มาแทนโดยอ้างว่าเป็นเพื่อนคนเดิม
+
+====================================
+12. AUTHORITATIVE AGE SYSTEM
+====================================
+
+แก้ระบบอายุให้ใช้ข้อมูลหลักเพียงชุดเดียว
+
+ตัวแปรหลัก:
+
+player.ageMonths
+
+เป็นจำนวนเดือนที่มีชีวิตมาแล้ว
+
+ต้องเป็น Integer
+และมีค่าไม่ติดลบ
+
+สูตร:
+
+ageYears = Math.floor(ageMonths / 12)
+
+displayMonth = (ageMonths % 12) + 1
+
+ตัวอย่าง:
+
+ageMonths = 0
+อายุ 0 ปี เดือนที่ 1
+
+ageMonths = 72
+อายุ 6 ปี เดือนที่ 1
+
+ageMonths = 83
+อายุ 6 ปี เดือนที่ 12
+
+ageMonths = 143
+อายุ 11 ปี เดือนที่ 12
+
+ageMonths = 144
+อายุ 12 ปี เดือนที่ 1
+
+ageMonths = 155
+อายุ 12 ปี เดือนที่ 12
+
+ageMonths = 156
+อายุ 13 ปี เดือนที่ 1
+
+ห้ามใช้ displayMonth
+ในการคำนวณอายุสะสม
+
+ห้ามใช้ Age Label จาก UI
+เป็นแหล่งข้อมูลสำหรับ Engine
+
+ห้ามมี ageYears และ ageMonths
+ที่สามารถแก้ไขแยกกันได้
+
+ageYears ต้องเป็น Derived Value
+จาก ageMonths เสมอ
+
+====================================
+13. STANDARDIZE EVENT AGE REQUIREMENTS
+====================================
+
+ปรับ Event Registry ทั้งหมด
+
+ใช้หน่วยเดือนสำหรับ Age Requirements
+
+ตัวอย่าง:
+
+EventDefinition {
+  id
+  minAgeMonths
+  maxAgeMonthsExclusive
+  requirements
+  trigger
+}
+
+กำหนดขอบเขต:
+
+minAgeMonths = อายุขั้นต่ำรวมขอบเขต
+
+maxAgeMonthsExclusive =
+อายุสูงสุดแบบไม่รวมขอบเขต
+
+ตัวอย่าง:
+
+Event สำหรับวัย 6-11 ปี
+
+minAgeMonths = 72
+maxAgeMonthsExclusive = 144
+
+Event สำหรับอายุ 12 ปีเท่านั้น
+
+minAgeMonths = 144
+maxAgeMonthsExclusive = 156
+
+Event สำหรับวัย 12-14 ปี
+
+minAgeMonths = 144
+maxAgeMonthsExclusive = 180
+
+Event สำหรับผู้ใหญ่อายุ 18 ปีขึ้นไป
+
+minAgeMonths = 216
+maxAgeMonthsExclusive = undefined
+
+สูตร:
+
+isAgeEligible =
+  ageMonths >= minAgeMonths
+  &&
+  (
+    maxAgeMonthsExclusive ไม่มีค่า
+    ||
+    ageMonths < maxAgeMonthsExclusive
+  )
+
+ห้ามเปรียบเทียบ:
+
+ageMonths >= 12
+
+หากความหมายคืออายุ 12 ปี
+
+ต้องเปรียบเทียบ:
+
+ageMonths >= 144
+
+ตรวจสอบและแปลงข้อมูล Event เดิม
+ตามหน่วยที่ Content Schema ใช้จริง
+
+ห้ามคูณ 12 ซ้ำ
+กับ Event ที่ใช้หน่วยเดือนอยู่แล้ว
+
+====================================
+14. CENTRAL EVENT ELIGIBILITY GATE
+====================================
+
+สร้างหรือปรับ Central Eligibility Validator
+
+ทุก Event ต้องผ่าน Validator เดียวกัน
+
+ห้ามมี Event Path ที่ข้ามการตรวจสอบ
+
+ตรวจ:
+
+- World Type
+- Player Alive
+- Age Requirements
+- Life Stage
+- Gender / Role
+- Race
+- Location
+- Career
+- Education
+- Power Status
+- Skill Requirements
+- Rank
+- Family Status
+- NPC Availability
+- Story Flags
+- Past Choices
+- Current Situation
+- World Timeline
+- Event Cooldown
+- Unique Event Status
+
+ตัวอย่าง:
+
+function canTriggerEvent(event, context) {
+  if (!context.player.alive) return false;
+  if (!isWorldEligible(event, context)) return false;
+  if (!isAgeEligible(event, context)) return false;
+  if (!areRequirementsMet(event, context)) return false;
+  if (!areActorsAvailable(event, context)) return false;
+  if (!isTimelineEligible(event, context)) return false;
+
+  return true;
+}
+
+ปรับชื่อฟังก์ชันตาม Source Code จริง
+
+Age Requirement เป็น Hard Requirement
+
+ห้ามใช้:
+
+Priority
+Focus Weight
+Story Momentum
+Random Chance
+Rarity
+NPC Importance
+
+มาทำให้ Event ที่อายุไม่ถึงสามารถเกิดได้
+
+====================================
+15. STRICT EVENT SELECTION PIPELINE
+====================================
+
+แก้ Event Director ให้ทำงานตามลำดับ:
+
+1. อ่าน Game State ปัจจุบัน
+2. สร้าง Character Context
+3. อ่านอายุจริงจาก ageMonths
+4. โหลด Event Candidates
+5. ตรวจ Hard Requirements
+6. ตรวจ Age Requirements
+7. ตรวจ Actor Requirements
+8. ตรวจ World Timeline
+9. ตรวจ Story Continuity
+10. คำนวณ Focus Weight
+11. คำนวณ Event Priority
+12. เลือกจาก Eligible Events เท่านั้น
+13. Bind NPC Actors
+14. ตรวจ Narrative และ Choices
+15. สร้าง Event Instance
+16. แสดง Event
+
+ห้ามสุ่ม Event ก่อน
+แล้วพยายามแก้เงื่อนไขให้ผ่านภายหลัง
+
+หากไม่มี Event ที่เหมาะสม:
+
+ใช้ Life Log จากกิจกรรมจริง
+หรือเดินชีวิตตามระบบปกติ
+
+ห้ามดึง Event ของช่วงวัยอื่นมาใช้
+เพียงเพื่อให้มีเหตุการณ์เกิดขึ้น
+
+====================================
+16. APPLY AGE GATE TO EVERY EVENT SOURCE
+====================================
+
+ตรวจทุกแหล่งที่สามารถสร้าง Event
+
+- Random Events
+- Focus Events
+- Career Events
+- Family Events
+- Relationship Events
+- Power Events
+- Skill Events
+- Awakening Events
+- Blessing Events
+- Story Follow-up
+- Scheduled Consequences
+- NPC Initiated Events
+- Main Story
+- World Events
+- Gate / Dungeon Events
+- Mission Events
+- Special Events
+- Tutorial Events
+
+ทุก Event ที่สร้างใหม่
+ต้องผ่าน Central Eligibility Validator
+
+สำหรับ Scheduled Consequences
+ที่เป็นผลผูกพันจากการเลือกในอดีต:
+
+ให้ใช้เงื่อนไขของ Consequence จริง
+
+ห้ามลบภาระหน้าที่ที่มีอยู่แล้ว
+เพียงเพราะอายุเปลี่ยน
+
+แต่ Event ที่ใช้แสดงผล Consequence
+ต้องเลือก Template ที่เหมาะสมกับวัยปัจจุบัน
+
+====================================
+17. SEPARATE PLAYER AGE AND WORLD TIME
+====================================
+
+แยกข้อมูลเวลาให้ชัดเจน
+
+PLAYER AGE:
+อายุผู้เล่น
+
+NPC AGE:
+อายุของ NPC แต่ละคน
+
+WORLD MONTH:
+เวลาที่ผ่านไปของโลก
+
+BIRTH WORLD MONTH:
+เดือนที่ตัวละครแต่ละคนเกิด
+
+ห้ามใช้อายุ NPC แทนอายุผู้เล่น
+
+ตัวอย่าง:
+
+ผู้เล่นอายุ 6 ปี
+พ่ออายุ 34 ปี
+แม่อายุ 31 ปี
+
+Event ของผู้เล่น
+ต้องตรวจอายุผู้เล่น 72-83 เดือน
+
+ไม่ใช่อายุของพ่อหรือแม่
+
+หากเป็นเหตุการณ์ของพ่อ:
+
+สามารถตรวจอายุพ่อได้
+ตามบทบาทของพ่อ
+
+แต่ตัวเลือกของผู้เล่น
+ต้องเหมาะสมกับวัย 6 ปี
+
+ตัวอย่างที่อนุญาต:
+
+พ่อได้รับข้อเสนอเปลี่ยนอาชีพ
+และครอบครัวได้รับผลกระทบ
+
+ตัวอย่างที่ไม่อนุญาต:
+
+เด็กอายุ 6 ปี
+ไปสมัครงานเต็มเวลาแทนพ่อ
+
+====================================
+18. FIX FIRST GATE MILESTONE
+====================================
+
+โลก Hunter:
+
+First Gate เป็น World Milestone
+ไม่ใช่ Event ส่วนตัวที่สุ่มได้ทั่วไป
+
+ตาม Timeline ปัจจุบัน:
+
+First Gate เปิดเมื่อผู้เล่น
+มีอายุครบ 12 ปี
+
+กำหนดจาก World Timeline เริ่มต้น
+
+ต้องไม่เกิดก่อนผู้เล่นอายุ 144 เดือน
+สำหรับ New Game ตาม Scenario นี้
+
+เมื่อเดือนเปลี่ยนจาก:
+
+143 → 144
+
+ให้ตรวจ Milestone
+
+First Gate ต้องเกิดเพียงครั้งเดียว
+
+ใช้ Stable Milestone ID
+
+บันทึก:
+
+firstGateOccurred
+firstGateWorldMonth
+milestoneResolutionId
+
+หลัง First Gate เปิดแล้ว:
+
+NPC แต่ละคนสามารถตื่นพลัง
+ตามอายุและเงื่อนไขของตนเอง
+
+ห้าม NPC ทุกคนต้องรออายุ 12 ปี
+ของตัวเอง หากกฎโลกอนุญาตให้ผู้ใหญ่
+ตื่นพลังหลัง First Gate
+
+ห้ามสร้าง First Gate ใหม่
+ทุกครั้งที่ NPC อายุครบ 12 ปี
+
+====================================
+19. FIX AWAKENING AGE REQUIREMENTS
+====================================
+
+Awakening เป็น Character Milestone
+
+สำหรับผู้เล่น:
+
+ต้องอยู่ในโลก Hunter
+First Gate ต้องเกิดแล้ว
+และผ่านเงื่อนไขอายุจริง
+
+ก่อนอายุ 12 ปี:
+
+ห้ามเกิด Event การตื่นพลังจริง
+ตาม Scenario ปัจจุบัน
+
+สามารถเกิด Event เกี่ยวกับ:
+
+- ความสนใจ
+- พรสวรรค์ตามธรรมชาติ
+- การศึกษา
+- การฝึกร่างกาย
+
+แต่ห้ามบรรยายว่า:
+
+ผู้เล่นเป็น Hunter แล้ว
+ผู้เล่นใช้สกิลเหนือธรรมชาติแล้ว
+ผู้เล่นเคยลง Gate แล้ว
+
+หากยังไม่มีเหตุการณ์รองรับ
+
+การตื่นพลังเมื่ออายุครบ 12 ปี
+ต้องใช้ Awakening Engine เดิม
+
+ห้ามทำให้ทุกคนตื่นพลัง 100%
+
+====================================
+20. FIX ISEKAI BLESSING MILESTONE
+====================================
+
+โลก Isekai:
+
+ตรวจ Blessing Milestone ที่อายุ 12 ปี
+ตามกฎเดิมของเกม
+
+ห้ามเกิดพิธีรับพรอายุ 12 ปี
+ตอนตัวละครอายุเพียง 6 ปี
+
+หาก Lore เดิมอนุญาตให้เด็ก
+มีพรสวรรค์หรือพลังเวทก่อนอายุ 12 ปี:
+
+ให้แยกเป็นคนละระบบกับ Blessing
+
+ห้ามแสดงข้อความว่าได้รับพรแล้ว
+ถ้ายังไม่ผ่านพิธีหรือเงื่อนไขจริง
+
+รักษาความแตกต่างระหว่าง:
+
+Innate Talent
+Magic Potential
+Learned Magic
+Blessing
+
+====================================
+21. MILESTONE EXACTLY-ONCE PROCESSING
+====================================
+
+Milestone ที่ต้องเกิดตามเวลา
+ต้องไม่พึ่ง Random Event Pool
+
+ตรวจจากการเดินผ่าน Threshold
+
+ตัวอย่าง:
+
+previousAgeMonths < 144
+currentAgeMonths >= 144
+
+และยังไม่เคย Resolve Milestone
+
+หากมี Required Choice:
+
+บันทึกสถานะ Pending Milestone
+
+ห้ามถือว่า Milestone สำเร็จ
+จนกว่าจะ Resolve ตามกฎจริง
+
+เมื่อ Resolve แล้ว:
+
+บันทึก Resolution ID
+
+ป้องกันการเกิดซ้ำหลัง:
+
+- Reload
+- Save / Load
+- เปลี่ยน Focus
+- เปลี่ยน Speed
+- เปิด Character Stats
+- เข้าออก Main Menu
+
+สำหรับ Save เก่าที่เลยอายุ 12 ปีแล้ว:
+
+ตรวจสอบประวัติ Milestone จริง
+
+ห้ามสุ่มซ้ำถ้าเคยเกิดแล้ว
+
+หาก Milestone สูญหาย:
+ใช้ Recovery Event ที่เหมาะสม
+กับอายุปัจจุบัน
+
+ห้ามบรรยายว่าผู้เล่น
+เพิ่งอายุครบ 12 ปี
+ถ้าปัจจุบันอายุ 20 ปี
+
+====================================
+22. EVENT CONTENT AGE AUDIT
+====================================
+
+ตรวจ Event Registry ทั้งหมด
+ตั้งแต่ Phase 1 ถึง Phase 9.2
+
+สร้างรายงานแต่ละ Event:
+
+eventId
+category
+world
+minAgeMonths
+maxAgeMonthsExclusive
+requiredLifeStage
+requiredCareer
+requiredPower
+triggerSource
+
+ค้นหา:
+
+- Event ที่ไม่มี Age Requirement
+ทั้งที่จำเป็นต้องมี
+
+- Event ที่กำหนดช่วงอายุผิด
+
+- Event ที่ใช้หน่วยปีและเดือนปะปนกัน
+
+- Event ที่มีอายุในข้อความ
+ไม่ตรงกับเงื่อนไข
+
+- Event ที่มี Career Requirements
+แต่ไม่ตรวจอายุขั้นต่ำของอาชีพ
+
+- Event ที่มี Rank Requirements
+แต่ไม่ตรวจ Awakening หรือ License
+
+ตัวอย่าง:
+
+Event Title:
+พิธีรับพรเมื่ออายุ 12 ปี
+
+แต่ minAgeMonths = 72
+
+ต้องแก้เป็นเงื่อนไขที่ถูกต้อง
+
+ตรวจทั้ง Title, Description,
+Choices และ Result Narrative
+
+ห้ามแก้เฉพาะตัวเลขใน UI
+
+====================================
+23. REMOVE HARDCODED AGE TEXT
+====================================
+
+ข้อความ Event ทั่วไป
+ห้ามกำหนดอายุแบบตายตัวโดยไม่มีเหตุผล
+
+ตัวอย่างที่ผิด:
+
+"เมื่อคุณอายุครบ 12 ปี
+คุณได้รับโอกาสเข้าเรียน"
+
+หาก Event นี้สามารถเกิดได้
+ระหว่างอายุ 6-11 ปี
+
+ให้ใช้ข้อมูลอายุจริง:
+
+"เมื่อคุณอายุ {player.ageYears} ปี..."
+
+หรือใช้คำบรรยายที่ไม่ระบุอายุ
+หากอายุไม่ได้เป็นสาระสำคัญ
+
+สำหรับ Milestone ที่ระบุอายุเฉพาะ:
+
+สามารถเขียนอายุไว้ได้
+
+แต่ Event ต้องผ่าน Trigger
+ที่รับประกันอายุถูกต้อง
+
+ห้ามเปลี่ยนข้อความอายุ 12 เป็น 6
+เพื่อทำให้ Event ดูเหมือนถูกต้อง
+
+หากเนื้อหา Event ไม่เหมาะกับเด็ก 6 ปี
+ต้องไม่ให้ Event นั้นเกิดตั้งแต่แรก
+
+====================================
+24. PENDING EVENT REVALIDATION
+====================================
+
+ตรวจ Event ก่อนแสดง Popup
+
+หากเป็น Event ที่ยังไม่ได้ Resolve:
+
+ตรวจอีกครั้งว่า:
+
+- อายุถูกต้อง
+- NPC Binding ถูกต้อง
+- NPC ยังอยู่ในสถานะที่เหมาะสม
+- ตัวละครมีสิทธิ์เข้าถึงเหตุการณ์
+- Story Requirements ยังถูกต้อง
+
+หากไม่ผ่าน:
+
+ห้ามแสดง Event ที่ผิด
+
+ใช้ Alternative Event ที่มีเหตุผล
+หรือยกเลิกตามสถานะจริง
+
+สำหรับ Event ที่กำลังรอผู้เล่นเลือก:
+
+ห้ามสุ่ม Event ใหม่ทุกครั้งที่ Render
+
+รักษา Pending Event เดิม
+จนกว่าจะ Resolve หรือพบข้อผิดพลาดจริง
+
+สำหรับ Event ที่ Resolve แล้ว:
+
+ห้ามประมวลผลผลลัพธ์ซ้ำ
+
+====================================
+25. SAVE DATA REPAIR — NPC
+====================================
+
+ตรวจ Save เดิมทั้ง 3 ช่อง
+
+แยกประเภทปัญหา:
+
+CASE A:
+NPC ID ต่างกัน แต่ชื่อซ้ำ
+
+ตรวจว่ามาจาก Name Generator Bug
+หรือเป็นชื่อซ้ำตามปกติ
+
+หากเป็น Bug จริง:
+
+สามารถเสนอหรือใช้การซ่อมชื่อ
+ที่รักษา Identity เดิม
+
+ต้องเก็บ Old Name Mapping
+เพื่อให้ประวัติเดิมตรวจสอบได้
+
+ห้ามเปลี่ยนความสัมพันธ์
+หรือ NPC ID โดยไม่จำเป็น
+
+CASE B:
+NPC หลายบทบาทใช้ ID เดียวกัน
+
+ตรวจ Family Records,
+Relationship History และ Event History
+
+หากมีหลักฐานระบุตัวจริงได้:
+
+กู้คืน References ที่ถูกต้อง
+
+หากไม่มีหลักฐานเพียงพอ:
+
+ห้ามสร้างประวัติ NPC ปลอม
+หรือสุ่มแยกตัวละครโดยอัตโนมัติ
+
+ทำเครื่องหมายข้อมูลที่เสียหาย
+และแจ้งวิธีจัดการอย่างปลอดภัย
+
+CASE C:
+NPC Object ถูกเขียนทับ
+
+กู้คืนจาก Backup
+หรือ Historical Records ที่เชื่อถือได้
+
+ห้ามใช้ข้อมูลสมมติ
+แทนข้อมูลที่สูญหายโดยไม่แจ้ง
+
+CASE D:
+Actor Binding ผิด แต่ NPC Registry ถูกต้อง
+
+แก้ Binding และ Renderer
+
+ไม่จำเป็นต้องเปลี่ยนชื่อ NPC
+
+====================================
+26. SAVE DATA REPAIR — AGE EVENTS
+====================================
+
+ตรวจ Save ที่มี Event ผิดช่วงวัย
+
+กรณี Event ยังไม่ได้ Resolve:
+
+ยกเลิกหรือซ่อม Pending Event
+โดยไม่หักทรัพยากร
+
+ไม่ให้รางวัล
+และไม่เปลี่ยนความสัมพันธ์
+
+กรณี Event เคย Resolve ไปแล้ว:
+
+ตรวจผลกระทบที่เกิดขึ้นจริง
+
+เช่น:
+
+- ได้ Blessing ก่อนอายุ
+- ตื่นพลังผิดเวลา
+- มี Skill ที่ยังไม่ควรได้รับ
+- ได้ Career ผิดช่วงวัย
+- First Gate เกิดก่อน Timeline
+
+ห้ามลบผลทั้งหมดโดยอัตโนมัติ
+
+สร้าง Migration Plan
+ที่ตรวจ Dependency ของข้อมูลก่อนแก้
+
+หากย้อนผลได้อย่างปลอดภัย:
+
+ใช้ Transaction Records จริง
+
+หากย้อนผลแล้วทำให้ Story Chain
+หรือ World State เสียหาย:
+
+แจ้งผู้เล่นว่าข้อมูลเดิมมีความขัดแย้ง
+
+เสนอทางเลือก:
+
+- ใช้ Backup ก่อนเกิด Bug
+- ซ่อมข้อมูลเท่าที่ตรวจสอบได้
+- เก็บเซฟเดิมไว้เป็นข้อมูลสำรอง
+- เริ่มชีวิตใหม่ในช่องว่าง
+
+ห้ามบังคับให้ผู้เล่นเสียเซฟเดิม
+
+====================================
+27. DEVELOPER EVENT TRACE
+====================================
+
+เพิ่มข้อมูลตรวจสอบ Event
+ใน Developer Diagnostics เดิม
+
+เมื่อ Event ถูกเลือก ให้บันทึก:
+
+eventId
+eventTemplateId
+triggerSource
+playerAgeMonths
+playerAgeYears
+requiredMinAgeMonths
+requiredMaxAgeMonths
+eligibilityResult
+actorBindings
+selectedActorNames
+worldMonth
+relatedStoryThreadId
+rngState
+
+สามารถตรวจสอบได้ว่า:
+
+Event เกิดเพราะอะไร
+
+ผ่านเงื่อนไขอายุอย่างไร
+
+NPC คนใดถูกเลือก
+
+NPC ID ที่ใช้ตรงกับบทบาทหรือไม่
+
+ผลของ Choice ถูก Apply ไปที่ใคร
+
+หาก Event ไม่ผ่าน:
+
+บันทึก Reason Code
+
+ตัวอย่าง:
+
+AGE_TOO_LOW
+AGE_TOO_HIGH
+NPC_NOT_FOUND
+ACTOR_ROLE_MISMATCH
+DUPLICATE_ACTOR
+WORLD_TIMELINE_INVALID
+MILESTONE_ALREADY_RESOLVED
+
+ห้ามแสดง Debug Panel
+รบกวนหน้าเล่นปกติ
+
+====================================
+28. AUTOMATED NPC TESTS
+====================================
+
+TEST 01 — UNIQUE NPC ID
+
+สร้าง NPC จำนวน 100 คน
+
+ทุกคนต้องมี ID ไม่ซ้ำ
+
+TEST 02 — NAME DISTRIBUTION
+
+สร้าง NPC หลาย Seed
+
+ตรวจว่าชื่อมีความหลากหลาย
+และไม่คืนค่าเดิมทุกครั้ง
+
+TEST 03 — FAMILY IDENTITY
+
+ตรวจพ่อ แม่ พี่น้อง
+
+แต่ละคนมี NPC ID ที่ถูกต้อง
+
+TEST 04 — OBJECT ISOLATION
+
+แก้ข้อมูล NPC คนหนึ่ง
+
+NPC คนอื่นต้องไม่เปลี่ยน
+
+TEST 05 — ACTOR BINDING
+
+สร้าง Event ที่มีพ่อ แม่ และเพื่อน
+
+ตรวจว่าชื่อทุกคน
+ถูก Resolve จาก ID ของตนเอง
+
+TEST 06 — MISSING NPC
+
+ลบ Reference ใน Test Fixture
+
+Event ต้องถูก Reject
+หรือใช้ทางเลือกที่ถูกต้อง
+
+ห้ามแสดงชื่อ NPC คนแรกแทน
+
+TEST 07 — NPC MEMORY
+
+เลือกช่วยเพื่อน
+
+ตรวจว่าความทรงจำ
+ถูกบันทึกให้เพื่อนจริง
+
+ไม่ใช่พ่อหรือแม่
+
+TEST 08 — SAVE PERSISTENCE
+
+Save และ Load
+
+NPC ID, Name และ Relationships
+ต้องคงเดิม
+
+TEST 09 — STORY CONTINUITY
+
+จำลองเรื่องราวร่วมกับ NPC หลายปี
+
+ต้องอ้างอิงบุคคลเดิมตลอดเรื่อง
+
+TEST 10 — SLOT ISOLATION
+
+สลับเซฟทั้ง 3 ช่อง
+
+NPC ของแต่ละโลกต้องไม่ปะปนกัน
+
+====================================
+29. AUTOMATED AGE BOUNDARY TESTS
+====================================
+
+สร้าง Boundary Tests แบบเจาะจง
+
+Event อายุ 12 ปีเท่านั้น:
+
+ageMonths = 0
+ต้องไม่ผ่าน
+
+ageMonths = 72
+ต้องไม่ผ่าน
+
+ageMonths = 83
+ต้องไม่ผ่าน
+
+ageMonths = 143
+ต้องไม่ผ่าน
+
+ageMonths = 144
+ต้องผ่านเงื่อนไขอายุ
+
+ageMonths = 155
+ต้องผ่านเงื่อนไขอายุ
+
+ageMonths = 156
+ต้องไม่ผ่าน
+
+Event อายุ 12 ปีขึ้นไป:
+
+ageMonths = 143
+ต้องไม่ผ่าน
+
+ageMonths = 144
+ต้องผ่านเงื่อนไขอายุ
+
+ageMonths = 240
+ต้องผ่านเงื่อนไขอายุ
+
+แต่ยังต้องตรวจเงื่อนไขอื่น
+
+TEST — AGE UNIT MISMATCH
+
+ตัวละครอายุ 6 ปี
+
+ageMonths = 72
+ageYears = 6
+
+Event ที่กำหนดอายุขั้นต่ำ 12 ปี
+ต้องไม่เกิด
+
+TEST — NPC AGE CONTAMINATION
+
+ผู้เล่นอายุ 6 ปี
+พ่ออายุ 40 ปี
+
+ห้ามใช้พ่อเป็น Age Subject
+สำหรับ Event ส่วนตัวของผู้เล่น
+
+TEST — MONTH TRANSITION
+
+เดินเวลาจาก 143 ไป 144 เดือน
+
+Milestone อายุ 12 ปี
+ต้องเข้าสู่กระบวนการเพียงครั้งเดียว
+
+====================================
+30. AUTOMATED EVENT SOURCE TESTS
+====================================
+
+ทดสอบ Event ทุกช่องทาง
+
+ให้ตัวละครอายุ 6 ปี
+และมี Event สำหรับอายุ 12 ปี
+อยู่ใน Candidate Pool
+
+ทดสอบ:
+
+- Event Weight สูงมาก
+- ตรงกับ Focus
+- เป็น Story Follow-up
+- เป็น Scheduled Event
+- เป็น Event ของ NPC
+- เป็น Main Story Event
+- มี Priority สูง
+- เป็น Rare Event
+
+ทุกกรณีต้องไม่สามารถ
+ข้าม Hard Age Requirement ได้
+
+ข้อยกเว้น:
+
+เหตุการณ์โลกหรือเหตุการณ์ของ NPC
+ที่ไม่ได้กำหนดอายุผู้เล่นเป็นเงื่อนไข
+
+สามารถเกิดได้ตามกฎของโลก
+
+แต่ต้องไม่สร้างตัวเลือกหรือบทบาท
+ที่ขัดกับอายุผู้เล่น
+
+====================================
+31. FULL CHILDHOOD SIMULATION TEST
+====================================
+
+ทดสอบช่วงอายุ 0-12 ปีโดยเฉพาะ
+
+อย่างน้อย 200 Seeds ต่อโลก
+
+จำลองตั้งแต่:
+
+ageMonths = 0
+
+จนถึง:
+
+ageMonths = 144
+
+หรือจนผู้เล่นเสียชีวิตตามกฎจริง
+
+ตรวจทุก Event Instance
+
+เก็บข้อมูล:
+
+- อายุผู้เล่นขณะ Event เกิด
+- ช่วงอายุที่ Event อนุญาต
+- NPC IDs
+- Actor Names
+- Choice Requirements
+- Trigger Source
+- Milestone Status
+
+เป้าหมาย:
+
+0 Event ที่ผิดช่วงอายุ
+
+0 First Gate ที่เกิดก่อนกำหนด
+
+0 Blessing Milestone ที่เกิดก่อนกำหนด
+
+0 Awakening ที่ผิดเงื่อนไข
+
+0 Duplicate NPC IDs
+
+0 Invalid Actor Bindings
+
+0 Missing NPC Names
+
+0 NPC Placeholder
+
+ตัวเลข 0 คือเกณฑ์ที่ต้องการ
+ไม่ใช่ผลทดสอบที่ใส่ไว้ล่วงหน้า
+
+====================================
+32. AUTO PLAY REGRESSION TEST
+====================================
+
+ทดสอบด้วยความเร็ว:
+
+x1
+x2
+x4
+x6
+x8
+x10
+
+ใช้ Initial State และ Seed เดียวกัน
+พร้อม Decision Sequence เดียวกัน
+
+ผล Simulation ต้องเหมือนกัน
+โดยไม่รวมเวลาเล่นจริงและข้อมูล UI
+
+ตรวจ:
+
+- อายุไม่ข้ามเดือน
+- Milestone ไม่ถูกข้าม
+- Event ไม่เกิดผิดวัย
+- NPC ไม่เปลี่ยนชื่อเอง
+- Actor Binding ไม่เปลี่ยนเอง
+- ไม่มี Double Tick
+- ไม่มี Reward ซ้ำ
+- Save / Load ทำงาน
+
+ห้ามแก้ Bug
+ด้วยการปิด Auto Play
+
+====================================
+33. PRESERVE PREVIOUS SYSTEMS
+====================================
+
+รักษาฟีเจอร์ทั้งหมด:
+
+- โลก Isekai และ Hunter
+- Previous Life Prologue
+- World Genesis
+- Living NPC
+- Monthly Simulation
+- Month Display 1-12
+- Focus
+- Life Path Memory
+- Event Chains
+- True Consequences
+- Main Story
+- Butterfly Effect
+- Power Awakening
+- Blessing
+- Skills
+- Rank
+- Career
+- Family
+- Finance
+- Gate / Dungeon
+- Mission Simulation
+- Main Menu
+- Settings
+- Save Slots 3 ช่อง
+- Legacy Archive
+- Mobile Portrait
+- Full-Screen Life Log
+- Choice Popup
+- Stats Popup
+- Auto x1-x10
+
+รักษาการแก้ Generic Special Choices
+จาก Phase 9.1
+
+ห้ามนำตัวเลือกซ้ำ
+ที่ไม่สัมพันธ์กับสถานการณ์กลับมา
+
+ห้ามมีภาษาจีนใน Event
+
+ห้ามใช้ Runtime AI API
+
+====================================
+34. DEVELOPMENT ORDER
+====================================
+
+ดำเนินการตามลำดับ:
+
+STEP 1:
+สำรองข้อมูลและตรวจ Source Code
+
+STEP 2:
+ค้นหาสาเหตุชื่อ NPC ซ้ำ
+
+STEP 3:
+แก้ NPC Identity และ Object Reference
+
+STEP 4:
+แก้ Name Generator
+
+STEP 5:
+แก้ Family และ Relationship References
+
+STEP 6:
+แก้ Actor Binding และ Narrative Renderer
+
+STEP 7:
+ตรวจ Age Calculation
+
+STEP 8:
+ปรับ Event Age Requirements
+
+STEP 9:
+บังคับใช้ Central Eligibility Validator
+
+STEP 10:
+แก้ First Gate, Awakening และ Blessing
+
+STEP 11:
+ตรวจ Event Registry ทั้งหมด
+
+STEP 12:
+ซ่อม Save เก่าอย่างปลอดภัย
+
+STEP 13:
+Automated NPC Tests
+
+STEP 14:
+Age Boundary Tests
+
+STEP 15:
+Childhood Simulation Tests
+
+STEP 16:
+Auto Play และ Save Regression Tests
+
+STEP 17:
+รายงานผลจริง
+
+ห้ามเพิ่มฟีเจอร์ใหม่
+จนกว่าปัญหาหลักจะได้รับการแก้ไข
+
+====================================
+35. DEFINITION OF DONE
+====================================
+
+NPC BUG FIX:
+
+- NPC ทุกคนมี Stable ID
+- พ่อ แม่ เพื่อน ไม่ใช่ NPC คนเดียวกัน
+  จากการ Binding ผิด
+- ชื่อ NPC มีความหลากหลาย
+- NPC ไม่เปลี่ยนชื่อเองเมื่อ Reload
+- Event แสดงชื่อบุคคลถูกต้อง
+- ผลการตัดสินใจส่งผลต่อ NPC ที่ถูกคน
+- ไม่มีการแชร์ Mutable State ผิดพลาด
+
+AGE BUG FIX:
+
+- Event อายุ 12 ปี
+  ไม่เกิดตอนอายุ 6 ปี
+- ทุก Event Source ตรวจอายุ
+- ใช้หน่วย ageMonths อย่างสอดคล้อง
+- ไม่มี Age Unit Mismatch
+- First Gate เกิดตาม Timeline
+- Awakening เกิดตามเงื่อนไข
+- Blessing เกิดตามเงื่อนไข
+- Milestone ไม่เกิดซ้ำ
+- Auto x10 ไม่ข้ามการตรวจสอบ
+
+SAVE INTEGRITY:
+
+- Save เดิมไม่ถูกลบ
+- NPC Identity ไม่สูญหาย
+- Pending Choice ไม่ Resolve ซ้ำ
+- ไม่มีการสร้างประวัติย้อนหลังปลอม
+- Save 3 ช่องไม่ปะปนกัน
+
+QUALITY:
+
+- ไม่มี NPC Placeholder
+- ไม่มีภาษาจีน
+- ไม่มี Generic Special Choices
+- ผ่าน Tests ที่รันจริง
+- ไม่ทำลายฟีเจอร์เดิม
+
+====================================
+36. FINAL BUG FIX REPORT
+====================================
+
+หลังดำเนินการเสร็จ ให้รายงาน:
+
+1. สาเหตุจริงของชื่อ NPC ซ้ำ
+2. สาเหตุจริงของ Event ผิดอายุ
+3. ไฟล์ที่แก้ไข
+4. ฟังก์ชันที่แก้ไข
+5. จำนวนชื่อ NPC ที่ใช้งานได้จริง
+6. จำนวน Event ที่ตรวจสอบ
+7. จำนวน Event ที่มี Age Requirements ผิด
+8. จำนวน Event ที่แก้ไข
+9. ผลการตรวจ NPC References
+10. ผลการตรวจ Save เก่า
+11. จำนวน Seeds ที่จำลองจริง
+12. จำนวน Tests ที่รันจริง
+13. จำนวน Tests ที่ผ่านและไม่ผ่าน
+14. ปัญหาที่ยังเหลือ
+
+ห้ามรายงานว่าปัญหาถูกแก้แล้ว
+หากยังไม่มีผลทดสอบรองรับ
+
+FINAL INSTRUCTION:
+
+FIX THE ROOT CAUSE.
+
+NPC IDENTITY MUST BE PERSISTENT.
+
+EVERY EVENT MUST PASS AGE VALIDATION.
+
+NEVER SUBSTITUTE RANDOM NPC NAMES
+FOR BROKEN ACTOR REFERENCES.
+
+NEVER TRIGGER AGE-RESTRICTED EVENTS
+BEFORE THE REQUIRED AGE.
+
+PRESERVE ALL VALID GAME DATA.
+
+DO NOT ADD NEW GAMEPLAY FEATURES
+UNTIL THESE BUGS ARE RESOLVED.
+
+IMPLEMENT PHASE 9.2.1 NOW.

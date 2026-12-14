@@ -1,0 +1,1497 @@
+
+# PHASE 6.5 — TRUE LIFE REALISM & CONTEXTUAL EVENT ENGINE
+# ONE LIFE, TWO WORLDS
+# REALISTIC EVENT / CONTEXT AWARENESS / CAUSAL STORY
+# DYNAMIC CHOICES / LIFE CONTINUITY / NARRATIVE QUALITY
+# NO RUNTIME AI API
+
+ROLE:
+คุณคือ Senior Life Simulation Designer, Narrative Systems Architect, Game Logic Engineer, RPG Simulation Designer และ Senior React/TypeScript Developer
+
+จงปรับปรุงเกม ONE LIFE, TWO WORLDS ที่อยู่ในโปรเจ็กต์ปัจจุบัน
+
+นี่คือ PHASE 6.5 — REALISM & NARRATIVE REFINEMENT
+
+ไม่ใช่การสร้างเกมใหม่
+ไม่ใช่การเพิ่ม Event แบบสุ่มจำนวนมาก
+ไม่ใช่การเปลี่ยน UI ใหม่ทั้งหมด
+
+เป้าหมายสำคัญที่สุด:
+
+"ทำให้เหตุการณ์ทุกอย่างที่เกิดขึ้นในชีวิต
+สัมพันธ์กับตัวละคร ประวัติที่ผ่านมา
+สถานการณ์ปัจจุบัน และโลกโดยรอบ"
+
+การตัดสินใจของผู้เล่นต้องส่งผลจริง
+
+ทางเลือกต้องสอดคล้องกับสิ่งที่ผู้เล่น
+สามารถทำได้ภายใต้สถานการณ์นั้น
+
+เกมต้องมีความต่อเนื่องของเรื่องราว
+และให้ความรู้สึกเหมือนกำลังใช้ชีวิตจริง
+ภายในโลก Isekai หรือ Hunter
+
+ห้ามใช้ Gemini API หรือ AI API ระหว่างเล่นเกม
+
+====================================
+1. AUDIT EXISTING EVENT SYSTEM
+====================================
+
+ก่อนพัฒนา ให้ตรวจสอบโปรเจ็กต์ปัจจุบัน
+
+ตรวจสอบ:
+- Event Engine
+- Narrative Engine
+- Story Flags
+- Story Memory
+- Choice Engine
+- Consequence Engine
+- NPC Relationships
+- NPC Memory
+- World Simulation
+- Main Story Director
+- RPG & Career System
+- Family & Society
+- Life Log
+- Save System
+
+ค้นหาปัญหา:
+
+1. Event เกิดโดยไม่ตรงกับสถานะผู้เล่น
+2. Event ไม่สนใจเหตุการณ์ในอดีต
+3. NPC ปรากฏตัวผิดบริบท
+4. ตัวเลือกไม่สัมพันธ์กับอาชีพหรือพลัง
+5. ผลลัพธ์ไม่ตรงกับสิ่งที่เลือก
+6. เหตุการณ์ขัดแย้งกับประวัติชีวิต
+7. เนื้อเรื่องต่อเนื่องไม่ถูกเรียกกลับมา
+8. เหตุการณ์ซ้ำซาก
+9. Event หลายชนิดแย่งกันทำงาน
+10. ทางเลือกไม่มีผลระยะยาว
+11. ข้อความไม่ตรงกับ World State
+12. ผู้เล่นได้รับสิ่งที่ไม่สมควรได้รับ
+
+แก้ปัญหาที่ต้นเหตุของ Game Logic
+
+ห้ามใช้เพียงการเขียนข้อความให้ดูสมจริงขึ้น
+โดยไม่แก้กฎการเกิดเหตุการณ์
+
+====================================
+2. SINGLE SOURCE OF TRUTH
+====================================
+
+ทุกเหตุการณ์ต้องอ้างอิง Game State จริง
+
+ใช้ข้อมูลจากระบบเดิมเป็นหลัก
+
+ห้ามสร้าง Player State, NPC Registry
+หรือ World State ใหม่ซ้ำอีกชุด
+
+สร้าง Context Resolver ที่ดึงข้อมูล:
+
+PLAYER CONTEXT:
+- Age
+- World
+- Race
+- Origin
+- Traits
+- Stats
+- Health
+- Injuries
+- Career
+- Rank
+- Skills
+- Blessing / Awakening
+- Money
+- Assets
+- Debts
+- Education
+- Family
+- Relationships
+- Current Location
+- Faction
+- Life Goals
+
+HISTORY CONTEXT:
+- Previous Decisions
+- Important Life Events
+- Story Flags
+- NPC Memories
+- Career History
+- Relationship History
+- Previous Injuries
+- Completed / Failed Quests
+- Irreversible Consequences
+
+WORLD CONTEXT:
+- Current Era
+- Region
+- Economy
+- Stability
+- Active Crises
+- Gate Activity
+- Kingdom Conflicts
+- Guild Status
+- Faction Influence
+- Main Story Progress
+- Recent World Events
+
+ทุก Event ต้องตรวจสอบข้อมูลที่เกี่ยวข้องก่อนเกิด
+
+ไม่จำเป็นต้องใช้ทุกข้อมูลกับทุก Event
+แต่ห้ามละเมิดเงื่อนไขที่เกี่ยวข้อง
+
+====================================
+3. CONTEXTUAL EVENT ELIGIBILITY
+====================================
+
+ปรับ Event Engine ให้เป็น
+Context-Aware Event Selection
+
+Event จะเกิดได้ก็ต่อเมื่อผ่านเงื่อนไขจริง
+
+ตรวจสอบอย่างน้อย:
+
+AGE:
+เหตุการณ์เหมาะสมกับวัยหรือไม่
+
+CAREER:
+ตัวละครประกอบอาชีพที่เกี่ยวข้องหรือไม่
+
+POWER:
+มีพลังและทักษะเพียงพอหรือไม่
+
+RELATIONSHIP:
+รู้จัก NPC ที่เกี่ยวข้องจริงหรือไม่
+
+LOCATION:
+อยู่ในสถานที่ที่เหตุการณ์เกิดได้หรือไม่
+
+WORLD:
+สถานการณ์โลกเอื้อให้เกิดเหตุการณ์หรือไม่
+
+HISTORY:
+อดีตเปิดหรือปิดเส้นทางนี้หรือไม่
+
+RESOURCES:
+มีเงิน เวลา อุปกรณ์ และทรัพยากรเพียงพอหรือไม่
+
+STATUS:
+ตัวละครยังมีชีวิต ทำงานอยู่
+บาดเจ็บ หรือติดข้อจำกัดใดหรือไม่
+
+KNOWLEDGE:
+ผู้เล่นรับรู้ข้อมูลนั้นแล้วหรือยัง
+
+EVENT COOLDOWN:
+เหตุการณ์เคยเกิดแล้วหรือยัง
+และสามารถเกิดซ้ำได้หรือไม่
+
+หากเงื่อนไขไม่ผ่าน
+ห้ามเลือก Event นั้น
+
+ตัวอย่าง:
+
+ผู้เล่นอายุ 8 ปี:
+ห้ามเกิด Event เป็นผู้บริหารกิลด์
+
+ผู้เล่นไม่ตื่นพลัง:
+ห้ามเกิด Event ใช้ Skill Hunter
+
+ผู้เล่นเป็น Hunter Rank E:
+ห้ามได้รับข้อเสนอให้บัญชาการทีม Rank S
+โดยไม่มีเหตุการณ์พิเศษรองรับ
+
+ผู้เล่นไม่มีเงิน:
+ห้ามซื้อธุรกิจราคาแพงได้ทันที
+
+ผู้เล่นยังไม่ได้แต่งงาน:
+ห้ามเกิดเหตุการณ์คู่ครองขอหย่า
+
+NPC เสียชีวิต:
+ห้ามปรากฏตัวในเหตุการณ์ปัจจุบัน
+ในฐานะคนมีชีวิต
+
+ก่อน First Gate:
+ห้ามมีอุตสาหกรรม Hunter
+ที่ยังไม่เกิดขึ้นใน Timeline
+
+====================================
+4. CONTEXT SNAPSHOT SYSTEM
+====================================
+
+ก่อนสร้างเหตุการณ์สำคัญ
+ให้สร้าง Event Context Snapshot
+
+ประกอบด้วย:
+
+eventId
+worldMonth
+playerStateVersion
+worldStateVersion
+playerContext
+relevantNpcIds
+relevantFactionIds
+locationId
+historyReferences
+activeStoryFlags
+knownFacts
+availableResources
+
+Snapshot ใช้สำหรับ:
+- ตรวจสอบเงื่อนไข
+- สร้างข้อความ
+- ประเมินตัวเลือก
+- คำนวณผลลัพธ์
+- บันทึกเหตุการณ์
+
+ต้องแยก Current Facts กับ Historical Facts
+
+ตัวอย่าง:
+
+Historical Fact:
+ผู้เล่นเคยเป็น Hunter Rank B
+
+Current Fact:
+ผู้เล่นเกษียณแล้ว
+
+เหตุการณ์ต้องใช้สถานะปัจจุบัน
+แต่สามารถอ้างถึงอาชีพในอดีตได้
+
+ห้ามนำข้อมูลในอดีต
+มาแสดงเป็นสถานะปัจจุบันโดยผิดพลาด
+
+====================================
+5. TRUE LIFE CONTINUITY ENGINE
+====================================
+
+ทำให้ประวัติชีวิตมีผลต่อเหตุการณ์ใหม่
+
+การตัดสินใจสำคัญต้องสร้าง
+Consequences ที่ระบบนำไปใช้ภายหลังได้
+
+ตัวอย่าง:
+
+อายุ 12:
+ช่วยเด็กจากมอนสเตอร์
+
+อายุ 18:
+เด็กคนนั้นอาจกลับมาเป็นเพื่อน
+
+อายุ 25:
+NPC อาจชวนเข้ากิลด์
+
+อายุ 38:
+NPC อาจช่วยเหลือผู้เล่นในวิกฤต
+
+แต่เหตุการณ์เหล่านี้ไม่ใช่บทบังคับ
+
+หาก NPC:
+- เสียชีวิต
+- เปลี่ยนอาชีพ
+- ย้ายเมือง
+- กลายเป็นศัตรู
+- สูญเสียพลัง
+- เข้าร่วมกิลด์อื่น
+
+เหตุการณ์ต่อเนื่องต้องปรับตามสถานการณ์
+
+อาจ:
+- เปลี่ยนรูปแบบการพบกัน
+- เลื่อนเวลา
+- เปลี่ยนเป็นการติดต่อผ่านบุคคลอื่น
+- เปลี่ยนเป็นเหตุการณ์รำลึก
+- ยกเลิกเหตุการณ์
+- เปิดเส้นทางใหม่
+
+ห้ามให้ Event Chain เดินต่อเหมือนเดิม
+หากสถานะต้นเหตุเปลี่ยนไปอย่างมีนัยสำคัญ
+
+====================================
+6. DYNAMIC CHOICE GENERATION
+====================================
+
+ปรับ Choice Engine ให้สร้างชุดตัวเลือก
+ตามสถานะปัจจุบัน ไม่ใช้ตัวเลือกตายตัวทุกครั้ง
+
+หมายถึงเลือกและประกอบ Choice Templates
+จากข้อมูลในเกม ไม่ใช่ใช้ AI API
+
+แต่ละ Event มี Candidate Choices
+
+ระบบต้องตรวจสอบ:
+- Character Ability
+- Career
+- Skills
+- Money
+- Equipment
+- Relationship
+- Age
+- Health
+- Rank
+- Location
+- Story Flags
+- Available Time
+- World Conditions
+
+จากนั้นสร้าง Available Choices
+ที่เหมาะสมกับสถานการณ์
+
+ตัวอย่าง:
+
+เกิด Dungeon Break
+
+ผู้เล่นเป็น Hunter Rank A:
+อาจเข้าร่วมทีมต่อสู้
+นำทีมช่วยเหลือ
+หรือเลือกถอนตัว
+
+ผู้เล่นเป็น Hunter Rank E:
+อาจช่วยอพยพ
+ช่วยขนเสบียง
+หรือหลบหนี
+
+ผู้เล่นเป็นนักวิจัย:
+อาจวิเคราะห์ข้อมูล Gate
+สนับสนุนการวางแผน
+หรือช่วยจัดการระบบตรวจจับ
+
+ผู้เล่นเป็นพลเรือน:
+อาจดูแลครอบครัว
+อพยพ
+ช่วยชุมชน
+หรือเข้าที่หลบภัย
+
+ใช้สถานการณ์เดียวกัน
+แต่ตัวเลือกต้องแตกต่างตามชีวิตจริง
+
+====================================
+7. CHOICE REALISM RULES
+====================================
+
+ตัวเลือกทุกข้อที่กดได้ต้องมีเหตุผลรองรับ
+
+หลักการ:
+
+1. ผู้เล่นต้องมีความสามารถที่จะลองทำ
+2. ต้องมีทรัพยากรหรือโอกาสที่เหมาะสม
+3. ต้องไม่ขัดแย้งกับข้อเท็จจริง
+4. ต้องมีความเสี่ยงตามสถานการณ์
+5. ต้องมีผลลัพธ์ที่สมเหตุสมผล
+6. ต้องมีต้นทุนหรือข้อแลกเปลี่ยน
+7. NPC มีสิทธิ์ตอบรับหรือปฏิเสธ
+
+ตัวเลือกที่ทำไม่ได้:
+ให้ซ่อนหรือ Disable พร้อมบอกเหตุผล
+ตามความเหมาะสมกับการรับรู้ของผู้เล่น
+
+ตัวอย่าง:
+
+[ไม่สามารถเลือกได้]
+"ซื้อกิจการมูลค่า 100,000"
+เหตุผล: เงินไม่เพียงพอ
+
+[ไม่สามารถเลือกได้]
+"ใช้เวทรักษาขั้นสูง"
+เหตุผล: ยังไม่ได้เรียนทักษะนี้
+
+[ไม่สามารถเลือกได้]
+"สั่งกองทัพถอยทัพ"
+เหตุผล: ไม่มีอำนาจบัญชาการ
+
+ห้ามให้ผู้เล่นเลือกสิ่งที่เป็นไปไม่ได้
+แล้วประสบความสำเร็จเพราะสุ่มดวงดี
+
+ถ้าความสำเร็จยังพอเป็นไปได้จริง
+ให้ใช้ Risk Engine เดิมคำนวณ
+
+ต้องมีทางเลือกอย่างน้อยหนึ่งทาง
+ที่ทำให้เหตุการณ์ดำเนินต่อได้เสมอ
+
+เหตุการณ์ธรรมดาที่ไม่มีการตัดสินใจจริง
+ไม่จำเป็นต้องบังคับสร้างตัวเลือก
+
+====================================
+8. MEANINGFUL CHOICE DESIGN
+====================================
+
+แต่ละทางเลือกต้องต่างกันอย่างมีความหมาย
+
+ห้ามสร้างตัวเลือก 3 ข้อ
+แต่ทั้งหมดให้ผลลัพธ์เหมือนกัน
+
+ออกแบบทางเลือกจากแรงจูงใจ เช่น:
+
+- ความปลอดภัย
+- ความทะเยอทะยาน
+- ความสัมพันธ์
+- ผลประโยชน์
+- คุณธรรม
+- ความรู้
+- ความรับผิดชอบ
+- การหลีกเลี่ยงความเสี่ยง
+
+ตัวอย่าง:
+
+ผู้เล่นได้รับข้อเสนอเข้ากิลด์
+
+A. ตอบรับ
+ได้โอกาสเติบโต แต่มีภาระผูกพัน
+
+B. ขอเจรจาเงื่อนไข
+มีโอกาสได้ผลตอบแทนดีขึ้น
+แต่ข้อเสนออาจถูกปฏิเสธ
+
+C. ปฏิเสธ
+รักษาอิสระ แต่เสียโอกาสบางอย่าง
+
+ผลกระทบต้องแตกต่างจริง
+
+ไม่จำเป็นว่าทางเลือกหนึ่งจะดีที่สุดเสมอ
+
+ห้ามบังคับให้ผู้เล่นเก่งหรือดีขึ้นทุกครั้ง
+
+การตัดสินใจบางอย่าง
+อาจนำไปสู่ความผิดพลาด
+หรือความเสียใจในระยะยาว
+
+====================================
+9. CONTEXTUAL CONSEQUENCE SYSTEM
+====================================
+
+ผลลัพธ์ต้องคำนวณจาก:
+
+Player State
+NPC State
+World State
+Decision
+Risk
+Resources
+History
+Location
+Current Conditions
+
+แบ่งผลเป็น:
+
+IMMEDIATE:
+เกิดทันที
+
+SHORT TERM:
+เกิดในช่วงเดือนต่อ ๆ ไป
+
+LONG TERM:
+เกิดหลังผ่านหลายปี
+
+PERMANENT:
+ไม่สามารถย้อนกลับได้ตามปกติ
+
+ตัวอย่าง:
+
+ผู้เล่นลาออกจากงาน
+
+ผลทันที:
+ไม่มีสถานะพนักงานขององค์กรเดิม
+
+ผลระยะสั้น:
+รายได้ประจำหยุดลง
+ต้องหางานใหม่
+
+ผลระยะยาว:
+Career History เปลี่ยน
+อาจสูญเสียโอกาสเลื่อนตำแหน่ง
+หรือได้เริ่มอาชีพใหม่
+
+ผลต่อความสัมพันธ์:
+หัวหน้าหรือเพื่อนร่วมงาน
+อาจตอบสนองแตกต่างตามประวัติ
+
+ห้ามลาออกแล้วได้รับเงินเดือนเดิมต่อ
+หากไม่มีสัญญาหรือรายได้รูปแบบอื่นรองรับ
+
+====================================
+10. NPC AGENCY & SOCIAL REALISM
+====================================
+
+NPC ต้องไม่ใช่เครื่องมือที่ทำตามผู้เล่นเสมอ
+
+NPC มี:
+- Goals
+- Traits
+- Emotions / Mood
+- Relationships
+- Career
+- Wealth
+- Obligations
+- Personal Memories
+- Faction Loyalty
+
+เมื่อผู้เล่นขอความช่วยเหลือ
+NPC ต้องประเมินตามสถานะจริง
+
+ตัวอย่าง:
+
+ผู้เล่นขอยืมเงินเพื่อน
+
+เพื่อนร่ำรวยและไว้วางใจ:
+มีโอกาสช่วยสูง
+
+เพื่อนยากจน:
+อาจอยากช่วยแต่ไม่มีเงิน
+
+เพื่อนเคยถูกผู้เล่นโกง:
+อาจปฏิเสธ
+
+เพื่อนกำลังมีปัญหาครอบครัว:
+อาจช่วยไม่ได้ในเวลานี้
+
+NPC ต้องมีสิทธิ์:
+- ตอบรับ
+- ปฏิเสธ
+- ต่อรอง
+- เปลี่ยนใจ
+- จำเหตุการณ์
+- แสดงปฏิกิริยาในอนาคต
+
+ห้ามใช้คะแนนความสัมพันธ์
+เป็นเหตุผลเดียวที่ NPC ต้องทำทุกอย่าง
+
+====================================
+11. LOCATION & SITUATIONAL REALISM
+====================================
+
+ทุกเหตุการณ์ต้องสัมพันธ์กับสถานที่
+
+ตรวจสอบ:
+- Player Location
+- NPC Location
+- Event Location
+- Travel Accessibility
+- Regional Safety
+- World Conditions
+
+ตัวอย่าง:
+
+ผู้เล่นอยู่ในเมืองหลวง
+NPC อยู่ชายแดน
+
+ห้ามบรรยายว่าเดินเจอกันกลางถนน
+โดยไม่มีเหตุการณ์เดินทางรองรับ
+
+สามารถเปลี่ยนเป็น:
+- จดหมาย
+- ข่าวสาร
+- การติดต่อผ่านคนรู้จัก
+- NPC เดินทางมาหา
+- การนัดพบในอนาคต
+
+การเดินทางไกลควรมี:
+- ต้นทุน
+- ความเสี่ยง
+- ระยะเวลาเป็นเดือนตามความเหมาะสม
+
+ห้ามเพิ่ม Time Engine แบบวันหรือชั่วโมง
+
+การเดินทางและกิจกรรมต่าง ๆ
+ต้องทำงานภายใต้ Monthly Tick เดิม
+
+====================================
+12. CHARACTER LIMITATIONS
+====================================
+
+ผู้เล่นต้องมีข้อจำกัดจริง
+
+ข้อจำกัดอาจมาจาก:
+- อายุ
+- สุขภาพ
+- บาดเจ็บถาวร
+- ความรู้
+- พลัง
+- อาชีพ
+- เงิน
+- หนี้สิน
+- ความสัมพันธ์
+- สถานะทางสังคม
+- ชื่อเสียง
+- กฎหมายหรือกฎของโลกสมมติ
+
+ตัวอย่าง:
+
+ตัวละครบาดเจ็บขาขวาถาวร
+
+อาจ:
+- ต่อสู้ได้ยากขึ้น
+- วิ่งหนีได้ยากขึ้น
+- เปลี่ยนอาชีพ
+- ต้องใช้อุปกรณ์ช่วยเหลือ
+- ฝึกทักษะใหม่มาทดแทน
+- ได้รับการรักษาหากมีเงื่อนไขเหมาะสม
+
+ห้ามบาดเจ็บถาวร
+แต่ยังทำทุกกิจกรรมได้ตามปกติ
+โดยไม่มีผลต่อ Gameplay
+
+ข้อจำกัดต้องไม่ทำให้เกมหมดสนุก
+
+ต้องสามารถเลือกเส้นทางใหม่
+หรือปรับตัวตามสถานการณ์ได้
+
+====================================
+13. WORLD CONTEXT INTEGRATION
+====================================
+
+เหตุการณ์ชีวิตต้องได้รับอิทธิพลจากโลก
+
+ตัวอย่าง:
+
+WORLD ISEKAI:
+เกิดสงคราม
+
+อาจส่งผลต่อ:
+- ราคาสินค้า
+- การเดินทาง
+- การเกณฑ์ทหาร
+- ความปลอดภัย
+- การค้า
+- ครอบครัว
+- การจ้างงาน
+
+WORLD HUNTER:
+เกิด Dungeon Break
+
+อาจส่งผลต่อ:
+- ความปลอดภัย
+- เศรษฐกิจ
+- การอพยพ
+- ตลาดอุปกรณ์
+- งานวิจัย
+- รายได้ Hunter
+- การปิดกิจการบางแห่ง
+
+ไม่ใช่ทุก Event ต้องเกี่ยวกับวิกฤตโลก
+
+แต่เหตุการณ์ที่เกี่ยวข้อง
+ต้องใช้สถานะ World State จริง
+
+ห้ามบรรยายว่าเมืองสงบสุข
+ขณะที่เมืองกำลังถูกทำลายอย่างหนัก
+โดยไม่มีเหตุผลรองรับ
+
+====================================
+14. INFORMATION & KNOWLEDGE CONSISTENCY
+====================================
+
+แยก:
+WORLD FACTS
+PLAYER KNOWN FACTS
+NPC KNOWN FACTS
+
+ผู้เล่นไม่ควรรู้ทุกสิ่งที่เกิดขึ้นในโลกทันที
+
+ตัวอย่าง:
+
+NPC แอบทรยศกิลด์
+
+World State:
+การทรยศเกิดขึ้นแล้ว
+
+Player Knowledge:
+ยังไม่รู้ความจริง
+
+ห้าม Life Log บรรยายว่า
+ผู้เล่นรู้แล้วว่า NPC ทรยศ
+ถ้ายังไม่มีเหตุการณ์เปิดเผยข้อมูล
+
+สามารถแสดงเป็น:
+- ข่าวลือ
+- ความสงสัย
+- หลักฐานบางส่วน
+
+เมื่อได้รับข้อมูลใหม่:
+อัปเดต Known Facts
+
+Choice ที่ต้องใช้ข้อมูลลับ
+ห้ามแสดงโดยไม่มีเหตุผล
+
+NPC ก็ต้องมีข้อจำกัดด้านความรู้เช่นกัน
+
+====================================
+15. MAIN STORY CAUSAL CONSISTENCY
+====================================
+
+เชื่อม Event Realism กับ Main Story Phase 5
+
+เนื้อเรื่องหลักต้องไม่ดำเนินตามบทตายตัว
+โดยไม่สนใจสถานการณ์โลก
+
+ตัวอย่าง:
+
+ผู้นำกิลด์คนสำคัญเสียชีวิต
+
+เนื้อเรื่องต้องไม่เรียกเขากลับมาบัญชาการ
+
+อาณาจักรสูญเสียกองทัพหลัก
+
+ห้ามเข้าสู่สงครามครั้งใหม่
+ด้วยกำลังเต็มจำนวนโดยไม่มีการฟื้นฟู
+
+ผู้เล่นช่วยป้องกันวิกฤตสำเร็จ
+
+ห้ามบังคับให้เกิดหายนะเดิม
+โดยไม่มีกลไกใหม่รองรับ
+
+ทุก Story Node ต้องตรวจ:
+- Current Actors
+- Faction Status
+- Crisis Status
+- World History
+- Player Impact
+- Available Resources
+
+หากเงื่อนไขเปลี่ยน:
+ใช้ Alternative Route
+หรือยุติเส้นทางนั้นอย่างสมเหตุสมผล
+
+====================================
+16. EVENT PRIORITY & RELEVANCE
+====================================
+
+สร้าง Event Priority System
+โดยใช้ Event Engine เดิม
+
+ลำดับความสำคัญ:
+
+1. Pending Choice ที่ยังไม่จบ
+2. Consequence ที่ครบกำหนดและจำเป็น
+3. Required Life Milestone
+4. Urgent Personal / World Crisis
+5. Active Story Chain
+6. Contextual Personal Event
+7. Career / Relationship / Family Event
+8. General Life Event
+9. Safe Fallback Event
+
+ต้องใช้ Priority พร้อม Eligibility
+
+ห้ามเลือกเหตุการณ์ที่ไม่ผ่านเงื่อนไข
+เพียงเพราะ Priority สูง
+
+Scheduled Consequences
+ต้องไม่ถูกลืมเพราะ Event สุ่ม
+
+หากหลายเหตุการณ์เกิดพร้อมกัน:
+- Automatic Events ประมวลผลได้ตามกฎ
+- Choice Events เข้าคิว
+- แสดง Choice เพียงรายการเดียว
+- คงเหตุการณ์ที่ยังรอไว้
+
+ห้ามมี Choice Popup ซ้อนกัน
+
+====================================
+17. NARRATIVE PACING & FUN
+====================================
+
+ปรับจังหวะเหตุการณ์ให้สนุกต่อเนื่อง
+
+เกมไม่จำเป็นต้องมีเรื่องใหญ่ทุกเดือน
+
+ให้มีจังหวะ:
+- ชีวิตปกติ
+- ความก้าวหน้า
+- ปัญหาเล็ก
+- โอกาสใหม่
+- ความสัมพันธ์
+- จุดเปลี่ยนชีวิต
+- ผลจากอดีต
+- เหตุการณ์ระดับโลก
+
+หลีกเลี่ยง:
+- เหตุการณ์เดิมซ้ำถี่
+- ตัวเลือกเดิมทุกครั้ง
+- ฝึกฝนอย่างเดียวเป็นสิบปีโดยไม่มีความคืบหน้าที่น่าสนใจ
+- เกิดวิกฤตใหญ่ทุกเดือน
+- ทุกเหตุการณ์ให้รางวัล
+- ทุกเหตุการณ์เป็นเรื่องร้าย
+- เหตุการณ์ไม่เกี่ยวข้องกับชีวิต
+
+ใช้ Interest & Variety Scoring
+
+พิจารณา:
+- Recent Event Categories
+- Active Story Arcs
+- Player Goals
+- Career
+- Relationships
+- Recent Major Decisions
+- World Situation
+- Consequence Due Dates
+
+ลดน้ำหนัก Event ที่เพิ่งเกิดซ้ำ
+
+เพิ่มน้ำหนัก Event ที่เกี่ยวกับ
+ประเด็นสำคัญของชีวิตในช่วงนั้น
+
+แต่ไม่บังคับให้ทุกเดือนต้องเกิดเรื่องน่าตื่นเต้น
+
+====================================
+18. FOLLOW-UP EVENT INTELLIGENCE
+====================================
+
+เพิ่มระบบติดตามเรื่องที่ยังไม่จบ
+
+ทุก Major Choice สามารถสร้าง:
+- Open Story Thread
+- Scheduled Consequence
+- Relationship Obligation
+- Unresolved Conflict
+- Pending Opportunity
+
+ระบบต้องติดตามสถานะ:
+
+OPEN
+WAITING
+RESOLVED
+FAILED
+EXPIRED
+CANCELLED
+
+ตัวอย่าง:
+
+ผู้เล่นสมัครงาน
+
+Thread:
+job_application_001
+
+เดือนต่อมา:
+อาจได้รับคำตอบรับหรือปฏิเสธ
+
+หากบริษัทล้มละลายก่อน:
+ใบสมัครต้องถูกยกเลิกหรือเปลี่ยนสถานะ
+
+ห้ามมีบริษัทที่ล้มละลายแล้ว
+ส่งข้อเสนอรับเข้าทำงานตามปกติ
+
+Follow-up Events ต้องเกิดจาก
+ข้อมูลที่มีอยู่จริง
+
+ไม่ใช่การสุ่มเรื่องใหม่ที่ไม่เกี่ยวข้อง
+
+====================================
+19. RESULT & NARRATIVE ACCURACY
+====================================
+
+ข้อความบรรยายต้องตรงกับผลคำนวณ
+
+ลำดับ:
+1. Validate Context
+2. Validate Choice
+3. Resolve Outcome
+4. Apply Changes
+5. Build Result Narrative
+6. Add Life Log
+7. Schedule Consequences
+
+ห้ามสร้างข้อความผลลัพธ์ก่อนรู้ผลจริง
+แล้วนำข้อความนั้นมาบังคับให้ Engine เปลี่ยนตาม
+
+ตัวอย่าง:
+
+ผู้เล่นพยายามช่วย NPC
+
+ถ้าสำเร็จ:
+เล่าว่าช่วยสำเร็จ
+
+ถ้าล้มเหลว:
+เล่าผลล้มเหลวตามระบบ
+
+ถ้าหนีรอดแต่ช่วยไม่ได้:
+ต้องบันทึกผลนั้น
+
+ถ้า NPC เสียชีวิต:
+ต้องอัปเดต NPC State
+
+ห้าม NPC ยังมีชีวิตต่อ
+เพียงเพราะ Event ถัดไปต้องใช้ NPC คนนั้น
+
+====================================
+20. NARRATIVE TEMPLATE VARIATIONS
+====================================
+
+ไม่ใช้ AI API
+
+สร้าง Contextual Templates
+เพื่อให้ข้อความหลากหลาย
+
+Template สามารถเปลี่ยนตาม:
+- Traits
+- Mood
+- Health
+- Relationship
+- Career
+- Rank
+- World Situation
+- Previous Choices
+- Event Outcome
+
+ตัวอย่าง:
+
+เหตุการณ์:
+เพื่อนได้รับการเลื่อน Rank
+
+หากความสัมพันธ์ดี:
+"คุณรู้สึกยินดีกับความสำเร็จของเพื่อน"
+
+หากเป็นคู่แข่ง:
+"ข่าวการเลื่อน Rank ของเขากระตุ้นให้คุณกลับมาทบทวนเส้นทางของตนเอง"
+
+หากความสัมพันธ์แตกหัก:
+"คุณได้ยินข่าวผ่านคนรู้จัก แม้จะไม่ได้ติดต่อกันมานาน"
+
+ข้อความต้องตรงกับความสัมพันธ์จริง
+
+สร้าง Template Variation จากบริบท
+ไม่ใช่สุ่มคำใหม่โดยไม่มีเหตุผล
+
+====================================
+21. REALISM VALIDATION ENGINE
+====================================
+
+สร้าง Event Consistency Validator
+
+ก่อน Event ถูกแสดง:
+ตรวจสอบความสอดคล้อง
+
+Validation Groups:
+
+A. TIME CONSISTENCY
+อายุ เดือน และ Timeline
+
+B. CHARACTER CONSISTENCY
+สถานะและความสามารถผู้เล่น
+
+C. NPC CONSISTENCY
+ชีวิต อาชีพ และสถานะ NPC
+
+D. RELATIONSHIP CONSISTENCY
+ความรู้จักและประวัติร่วมกัน
+
+E. LOCATION CONSISTENCY
+สถานที่และการเดินทาง
+
+F. WORLD CONSISTENCY
+เหตุการณ์โลกและองค์กร
+
+G. STORY CONSISTENCY
+Flags, Story Nodes, Consequences
+
+H. RESOURCE CONSISTENCY
+เงิน อุปกรณ์ หนี้ และทรัพย์สิน
+
+I. KNOWLEDGE CONSISTENCY
+ข้อมูลที่แต่ละตัวละครรับรู้
+
+J. OUTCOME CONSISTENCY
+ผลลัพธ์กับการคำนวณจริง
+
+หาก Validation ไม่ผ่าน:
+- Reject Event
+- Log Reason ใน Developer Diagnostics
+- เลือก Event อื่นที่ผ่านเงื่อนไข
+- หรือใช้ Safe Fallback
+
+ห้ามแสดง Error ขณะเล่นเป็นข้อความเนื้อเรื่อง
+
+ห้ามให้ Event ผิด Logic ผ่านไป
+เพียงเพราะไม่พบ Event อื่น
+
+====================================
+22. CONTEXTUAL STORY DIAGNOSTICS
+====================================
+
+เพิ่มระบบ Developer Diagnostics
+เฉพาะสำหรับการทดสอบ
+
+ต้องดูได้ว่า:
+
+ทำไม Event นี้เกิดขึ้น?
+
+Event ผ่านเงื่อนไขใด?
+
+NPC คนใดเกี่ยวข้อง?
+
+อ้างอิง History รายการไหน?
+
+ทำไม Choice นี้เลือกได้?
+
+ทำไม Choice นี้เลือกไม่ได้?
+
+ผลลัพธ์คำนวณจากอะไร?
+
+สร้าง Consequence อะไรไว้?
+
+Event Chain ปัจจุบันอยู่ขั้นไหน?
+
+Diagnostic ต้องไม่แสดงให้ผู้เล่นทั่วไป
+และต้องไม่เปิดเผยข้อมูลลับในหน้าปกติ
+
+เก็บ Trace แบบจำกัดขนาด
+เพื่อป้องกัน Save ใหญ่เกินไป
+
+ห้ามสร้าง Developer Mode ที่เปลี่ยน Game State
+โดยไม่ผ่านระบบควบคุม
+
+====================================
+23. MONTHLY ENGINE INTEGRATION
+====================================
+
+ห้ามสร้าง Time Engine ใหม่
+
+ใช้ Monthly Tick เดิมเท่านั้น
+
+ลำดับการทำงาน:
+
+1. Advance Month
+2. Update Player Status
+3. Apply Monthly Focus
+4. Education / Career / Finance
+5. NPC Simulation
+6. Faction / World Simulation
+7. Main Story Progress
+8. Scheduled Consequences
+9. Build Current Context
+10. Evaluate Event Eligibility
+11. Rank Valid Events
+12. Select Event
+13. Validate Context Again
+14. Resolve Automatic Events
+15. Queue Required Choice
+16. Update Life Log
+17. Death Validation
+18. Save
+
+หากระบบเดิมมีขั้นตอนเหล่านี้
+ให้ขยายฟังก์ชันเดิม ไม่เรียกซ้ำ
+
+ทุก Event ต้องมี Unique ID
+
+ทุก Choice ต้อง Resolve ได้เพียงครั้งเดียว
+
+ห้าม Duplicate Consequences
+
+====================================
+24. AUTO PLAY COMPATIBILITY
+====================================
+
+รักษาระบบ Auto Play เดิม
+
+Speed:
+x1 x2 x4 x6 x8 x10
+
+Auto เดินต่อเนื่อง
+
+ห้ามหยุดจาก:
+- Ordinary Event
+- World News
+- NPC Progress
+- Career Progress
+- Relationship Changes
+- Story Progress ที่ไม่ต้องตัดสินใจ
+
+หยุดเฉพาะ:
+1. Player Pause
+2. Required Choice Event
+3. Navigation
+4. Player Death
+
+Choice Event ใช้ Popup เดิม
+
+เมื่อ Popup ปรากฏ:
+Pause ก่อน Tick ถัดไป
+
+เก็บ Event Snapshot ไว้
+
+เมื่อผู้เล่นเลือก:
+Resolve เพียงครั้งเดียว
+
+หลังยืนยันผล:
+Resume ตามสถานะก่อนหน้า
+
+Character Stats Popup:
+ยังไม่ต้องหยุด Auto
+
+หากมี Choice Event ขณะ Stats เปิด:
+Choice Popup ต้องมี Priority สูงกว่า
+
+====================================
+25. UI — CONTEXTUAL CHOICES
+====================================
+
+รักษา UI สีสันสดใส
+
+ISEKAI:
+Colorful Fantasy
+
+HUNTER:
+Neon Gate / Manhwa
+
+รักษา:
+- Mobile Portrait
+- Full-Screen Life Log
+- Compact Header
+- Stats Popup
+- Choice Popup
+- Speed Controls
+
+ปรับ Choice Popup ให้แสดง:
+
+EVENT TITLE
+STORY DESCRIPTION
+RELEVANT NPC
+CURRENT SITUATION
+
+AVAILABLE CHOICES:
+- ข้อความตัวเลือก
+- Risk Level
+- เงื่อนไขสำคัญ
+- ต้นทุนที่ทราบได้
+- ข้อจำกัด
+
+ห้ามเปิดเผยผลลัพธ์ในอนาคตที่ยังไม่รู้
+
+ตัวอย่าง:
+
+"ขอให้เรนช่วยแนะนำเข้ากิลด์"
+
+Requirements:
+รู้จักเรน
+มีความสัมพันธ์เพียงพอ
+เรนยังมีชีวิต
+เรนมีช่องทางติดต่อกับกิลด์
+
+หากไม่ผ่าน:
+ปิดตัวเลือกพร้อมเหตุผลที่ตัวละครรับรู้ได้
+
+ห้ามให้ Popup แสดงตัวเลือกที่ไม่สัมพันธ์กับสถานการณ์
+
+====================================
+26. MONTH DISPLAY COMPATIBILITY
+====================================
+
+รักษา HOTFIX การแสดงเดือน 1-12
+
+ภายใน Engine:
+ageMonths นับจาก 0
+
+UI:
+displayMonth = ageMonths % 12 + 1
+
+ห้ามแสดงเดือน 0
+
+ห้ามแก้ Milestone อายุเดิม
+
+อายุ 12 ปี:
+ageMonths = 144
+
+ห้ามเกิด Off-by-One
+
+====================================
+27. SAVE & STATE INTEGRITY
+====================================
+
+รักษา Save เดิม
+
+เพิ่มข้อมูลเท่าที่จำเป็น เช่น:
+
+openStoryThreads
+pendingConsequences
+contextReferences
+eventResolutionHistory
+knownFacts
+eventValidationVersion
+
+ใช้ Schema Migration
+
+ห้ามลบ:
+- Story Flags
+- NPC History
+- World History
+- Career
+- Family
+- Assets
+- Main Story Progress
+
+Pending Choice ต้อง Save ได้
+
+หาก Refresh ระหว่าง Choice:
+เหตุการณ์เดิมยังอยู่
+
+ห้ามสุ่ม Event ใหม่
+หรือให้รางวัลซ้ำ
+
+ใช้ Seeded Random เดิม
+
+====================================
+28. AUTOMATED REALISM TESTS
+====================================
+
+สร้าง Tests สำหรับ:
+
+1. Event Eligibility
+2. Character Context
+3. NPC Context
+4. Relationship Memory
+5. Location Validation
+6. World State Validation
+7. Historical Flags
+8. Career Requirements
+9. Rank Requirements
+10. Resource Requirements
+11. Knowledge Validation
+12. Choice Availability
+13. Risk Calculation
+14. Consequence Resolution
+15. Follow-up Scheduling
+16. Story Chain Consistency
+17. Dead NPC Prevention
+18. Irreversible Consequences
+19. No Duplicate Rewards
+20. Save / Load
+21. Auto Play x10
+22. Month Display 1-12
+
+====================================
+29. REALISTIC LIFE SCENARIO TESTS
+====================================
+
+CASE A:
+ผู้เล่นเคยช่วย NPC ในวัยเด็ก
+
+NPC ต้องจดจำ
+และสามารถเกิดเหตุการณ์ต่อเนื่องได้
+
+CASE B:
+NPC ที่เคยช่วยเสียชีวิตไปแล้ว
+
+ห้าม NPC กลับมาหาผู้เล่นในปัจจุบัน
+
+CASE C:
+ผู้เล่นเป็น Hunter Rank E
+
+ห้ามได้รับอำนาจบัญชาการ Rank S
+โดยไม่มีเหตุผลรองรับ
+
+CASE D:
+ผู้เล่นมีบาดเจ็บถาวร
+
+Choice และ Risk ต้องได้รับผลกระทบ
+
+CASE E:
+ผู้เล่นตกงานและมีหนี้
+
+เหตุการณ์ต้องสัมพันธ์กับการเงิน
+และไม่จ่ายเงินเดือนจากงานเก่า
+
+CASE F:
+ผู้เล่นแต่งงานและมีลูก
+
+Event ครอบครัวต้องอ้างอิงสมาชิกจริง
+ไม่สุ่มคู่ครองหรือลูกใหม่ผิดสถานะ
+
+CASE G:
+ผู้เล่นเป็นพ่อค้าในโลก Isekai
+
+Career Event ต้องเกี่ยวกับ
+การค้า เศรษฐกิจ และความสัมพันธ์ทางธุรกิจ
+
+CASE H:
+โลกกำลังเกิดสงคราม
+
+Personal Events ที่เกี่ยวข้อง
+ต้องได้รับผลจากสงครามตามบริบท
+
+CASE I:
+ผู้เล่นไม่เคยรู้ความลับของ Gate
+
+Choice และ Life Log
+ห้ามเปิดเผยความลับโดยไม่มีที่มา
+
+CASE J:
+ผู้เล่นเลือกปฏิเสธเข้ากิลด์
+
+ห้ามเกิด Event เลื่อนตำแหน่งในกิลด์นั้น
+จนกว่าจะเข้าร่วมจริง
+
+CASE K:
+ผู้เล่นขอความช่วยเหลือจาก NPC
+
+NPC สามารถตอบรับหรือปฏิเสธ
+ตามทรัพยากร เป้าหมาย และความสัมพันธ์
+
+CASE L:
+ผู้เล่นออกจากเมืองไปอยู่ภูมิภาคอื่น
+
+เหตุการณ์พบ NPC ต้องตรวจสอบสถานที่
+หรือใช้ช่องทางติดต่อที่สมเหตุสมผล
+
+CASE M:
+ผู้เล่นตัดสินใจเรื่องใหญ่เมื่ออายุ 20 ปี
+
+เมื่ออายุ 30-40 ปี
+ผลของเรื่องนั้นอาจกลับมาได้
+ตามเงื่อนไขที่ยังมีผลอยู่
+
+CASE N:
+ผู้เล่นใช้ชีวิตธรรมดาโดยไม่เป็น Hunter
+
+เหตุการณ์ต้องสนุกและต่อเนื่อง
+โดยไม่บังคับเข้าสายต่อสู้
+
+CASE O:
+Auto x10 เป็นเวลา 1,000 เดือน
+
+ห้าม:
+- Duplicate Tick
+- Impossible Events
+- Duplicate Consequences
+- Forgotten Pending Choices
+- Dead NPC Acting
+- Story Contradictions
+- Invalid Rank Changes
+
+====================================
+30. QUALITY METRICS
+====================================
+
+ทำ Simulation Test อย่างน้อย
+100 ชีวิตต่อโลก
+
+เพิ่มเติม Stress Test
+รวมไม่น้อยกว่า 10,000 เดือนต่อโลก
+
+วัด:
+
+- Invalid Event Count
+- Contradictory Event Count
+- Invalid Choice Count
+- Duplicate Outcome Count
+- Broken Event Chain Count
+- Unresolved Scheduled Consequences
+- Dead NPC Reference Errors
+- Incorrect Career Event Count
+- Timeline Errors
+- Save / Load Errors
+
+เป้าหมายสำหรับความผิดพลาดที่ตรวจจับได้:
+0 Invalid Events
+0 Story Contradictions
+0 Duplicate Outcomes
+0 Broken Critical Chains
+0 Timeline Errors
+
+รายงานจำนวนจริงจากการทดสอบ
+
+ไม่ใช่ใส่ค่า 0 โดยไม่มีการตรวจสอบ
+
+หากตรวจพบความผิดพลาด:
+ให้บันทึก Event ID, Seed, State
+และเหตุผลของปัญหาเพื่อแก้ไขซ้ำได้
+
+====================================
+31. DEVELOPMENT PRIORITY
+====================================
+
+STEP 1:
+Audit Event & Story Systems
+
+STEP 2:
+Build Context Resolver
+
+STEP 3:
+Improve Event Eligibility
+
+STEP 4:
+Contextual Choice Filtering
+
+STEP 5:
+NPC / Relationship Context
+
+STEP 6:
+Historical Decision Integration
+
+STEP 7:
+World & Location Consistency
+
+STEP 8:
+Consequences & Follow-up Threads
+
+STEP 9:
+Narrative Template Refinement
+
+STEP 10:
+Event Priority & Story Pacing
+
+STEP 11:
+Consistency Validation
+
+STEP 12:
+UI Popup Integration
+
+STEP 13:
+Automated Scenario Testing
+
+STEP 14:
+Game Balance & Narrative QA
+
+หลังแต่ละ Step เกมต้องยังเล่นได้
+
+ห้ามทำลายระบบเดิม
+
+====================================
+32. DEFINITION OF DONE
+====================================
+
+Phase 6.5 สำเร็จเมื่อ:
+
+- Event สอดคล้องกับสถานะผู้เล่น
+- Event อ้างอิงอดีตได้ถูกต้อง
+- NPC จำความสัมพันธ์และการกระทำได้
+- Choice เหมาะสมกับความสามารถ
+- Choice เหมาะสมกับอาชีพ
+- Choice เหมาะสมกับ Rank
+- Choice เหมาะสมกับเงินและทรัพยากร
+- Choice สัมพันธ์กับสถานการณ์โลก
+- Event ไม่ขัดแย้งกับ Timeline
+- Event ไม่ใช้ NPC ที่เสียชีวิต
+- Event ไม่ละเมิด Location
+- เรื่องราวมี Follow-up จริง
+- ทางเลือกมีผลระยะยาว
+- ผลลัพธ์สอดคล้องกับการคำนวณ
+- มี Event Consistency Validator
+- มี Narrative Pacing ที่ดีขึ้น
+- Life Log ลดความซ้ำซาก
+- Main Story เชื่อมกับชีวิตจริง
+- NPC มีอิสระในการตัดสินใจ
+- Auto x1-x10 ทำงาน
+- Choice Popup ทำงาน
+- Mobile Portrait ทำงาน
+- Month Display 1-12 ถูกต้อง
+- Save / Load ทำงาน
+- ไม่มี Runtime AI API
+- ไม่มี Runtime Error ที่ตรวจพบ
+
+FINAL PHILOSOPHY:
+
+"ผู้เล่นไม่ได้แค่เลือกคำตอบ
+แต่กำลังใช้ชีวิตในโลกที่มีเหตุและผล"
+
+ทุกเหตุการณ์ต้องมีที่มา
+ทุกทางเลือกต้องสมเหตุสมผล
+ทุกผลลัพธ์ต้องมีความหมาย
+และทุกอดีตต้องมีโอกาสส่งผลต่ออนาคต
+
+ห้ามใช้เพียงข้อความสุ่มสร้างภาพลวงตา
+ว่าโลกกำลังมีชีวิต
+
+ให้ระบบ Game State, NPC, World
+และ Causal History
+เป็นตัวกำหนดเรื่องราวที่เกิดขึ้นจริง
+
+IMPLEMENT PHASE 6.5 INTO THE EXISTING PROJECT NOW.

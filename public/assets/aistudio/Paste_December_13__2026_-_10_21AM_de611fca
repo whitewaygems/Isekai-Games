@@ -1,0 +1,5616 @@
+
+# PHASE 11.7 — GLOBAL ECONOMY & INDUSTRIAL SIMULATION
+# ONE LIFE, TWO WORLDS
+# LIVING WORLD ENGINE 2.0
+# ADVANCED ECONOMIC SIMULATION
+# DYNAMIC GLOBAL MARKETS
+# INDUSTRIAL PRODUCTION
+# GLOBAL SUPPLY CHAINS
+# CORPORATE MANAGEMENT
+# BANKING AND CREDIT
+# INVESTMENT AND OWNERSHIP
+# INTERNATIONAL TRADE
+# INTELLECTUAL PROPERTY
+# ECONOMIC CYCLES
+# MULTI-GENERATIONAL BUSINESS EMPIRES
+# NO RUNTIME AI API
+
+==================================================
+ROLE & EXECUTION INSTRUCTION
+==================================================
+
+Act as a professional AAA game development team:
+
+- Executive Game Director
+- Principal Game Architect
+- Lead Economic Simulation Engineer
+- Industrial Systems Designer
+- Supply Chain Simulation Engineer
+- Corporate Management Systems Designer
+- Financial Simulation Engineer
+- RPG Progression Designer
+- NPC Cognitive Systems Engineer
+- World Simulation Engineer
+- Procedural Narrative Designer
+- Senior TypeScript Developer
+- Database Architect
+- Mobile Performance Engineer
+- Gameplay Balance Engineer
+- Automated QA Engineer
+
+Continue developing the EXISTING project:
+
+ONE LIFE, TWO WORLDS
+ชีวิตเดียว สองโลก
+
+Continue directly after:
+
+Phase 11.6 — Dynamic Civilization & Era Evolution
+
+Use Living World Engine 2.0.
+
+Implement the ENTIRE Phase 11.7
+as one integrated development task.
+
+DO NOT split into user-facing subphases.
+
+DO NOT require another continuation prompt.
+
+DO NOT deliver only an economic design document.
+
+Inspect the actual existing source code.
+
+Extend the existing Economy Domain.
+
+Implement functional economic mechanisms.
+
+Integrate all relevant gameplay systems.
+
+Preserve all valid existing saves.
+
+Run actual regression tests.
+
+ระบบการเงินทั้งหมดใน Phase นี้
+เป็นระบบจำลองภายในเกมสมมติ
+
+ไม่เชื่อมต่อบัญชีธนาคารจริง
+
+ไม่ใช้ข้อมูลการลงทุนจริง
+
+ไม่ดำเนินธุรกรรมเงินจริง
+
+ห้ามสร้างโปรเจ็กต์ใหม่
+ห้ามสร้าง Economy Engine ซ้ำ
+ห้ามสร้าง Banking Engine ที่ขัดกับ Ledger เดิม
+ห้ามสร้าง Simulation Kernel ซ้ำ
+ห้ามสร้าง Scheduler ซ้ำ
+ห้ามรีเซ็ตโลกเดิม
+ห้ามลบ Feature ที่ใช้งานได้
+ห้ามใช้ Runtime AI API
+
+==================================================
+1. GLOBAL ECONOMY DESIGN VISION
+==================================================
+
+เปลี่ยนระบบเศรษฐกิจจาก:
+
+SALARY + ITEM PRICE + BUSINESS INCOME
+
+เป็น:
+
+FULLY CONNECTED LIVING ECONOMY
+
+เศรษฐกิจต้องสามารถดำเนินงานได้
+ในหลายระดับ:
+
+INDIVIDUAL ECONOMY
+เศรษฐกิจส่วนบุคคล
+
+HOUSEHOLD ECONOMY
+เศรษฐกิจครัวเรือน
+
+COMMUNITY ECONOMY
+เศรษฐกิจชุมชน
+
+BUSINESS ECONOMY
+เศรษฐกิจธุรกิจ
+
+INDUSTRIAL ECONOMY
+เศรษฐกิจอุตสาหกรรม
+
+REGIONAL ECONOMY
+เศรษฐกิจภูมิภาค
+
+NATIONAL ECONOMY
+เศรษฐกิจประเทศ
+
+GLOBAL ECONOMY
+เศรษฐกิจโลก
+
+ทุกระดับต้องเชื่อมโยงกัน
+ผ่านกลไกที่ตรวจสอบได้
+
+เงินเดือนมาจากนายจ้าง
+
+กำไรมาจากกิจกรรมธุรกิจ
+
+สินค้าเกิดจากการผลิตหรือแหล่งที่ถูกต้อง
+
+การลงทุนต้องใช้เงินทุนจริง
+
+ทรัพย์สินต้องมีเจ้าของ
+
+หนี้สินต้องมีเจ้าหนี้และลูกหนี้
+
+รายได้ต้องไม่เกิดซ้ำ
+
+NPC และองค์กรต้องสามารถ
+ดำเนินกิจกรรมเศรษฐกิจได้เอง
+
+แม้ผู้เล่นไม่เข้าร่วม
+
+==================================================
+2. VERIFY EXISTING ENGINE
+==================================================
+
+ตรวจ Implementation จาก:
+
+Phase 6 — Career and Economy
+
+Phase 9.3 — Organization Management
+
+Phase 9.5 — Advanced Economy
+
+Phase 9.6 — Political Simulation
+
+Phase 9.7 — Dynasty and Inheritance
+
+Phase 11 — Living World Engine 2.0
+
+Phase 11.1 — NPC Intelligence
+
+Phase 11.2 — Infinite Narrative Framework
+
+Phase 11.3 — Living Society
+
+Hotfix 11.3.1 — Milestone Popup
+
+Phase 11.4 — Advanced Careers
+
+Phase 11.5 — Ultimate Power System
+
+Phase 11.6 — Dynamic Civilization
+
+ตรวจระบบจริง:
+
+Economy Ledger
+
+Resource Registry
+
+Commodity Registry
+
+Inventory
+
+Market Registry
+
+Production Recipes
+
+Business Registry
+
+Organization Registry
+
+Employment Contracts
+
+Ownership Records
+
+Banking
+
+Loans
+
+Investment
+
+Trade Routes
+
+Technology Adoption
+
+Infrastructure
+
+NPC Goals and Plans
+
+Population Cohorts
+
+Causal History
+
+Game Director
+
+Modal Manager
+
+Simulation Pause Locks
+
+Save Manager
+
+จัดทำ Baseline Report
+
+แยกสถานะ:
+
+IMPLEMENTED_AND_VERIFIED
+
+IMPLEMENTED_UNVERIFIED
+
+PARTIAL
+
+BROKEN
+
+MISSING
+
+DUPLICATED
+
+ห้ามสร้างระบบใหม่ทับของเดิม
+เพื่อหลีกเลี่ยงการตรวจ Architecture
+
+หาก Dependency ยังไม่สมบูรณ์:
+
+แก้เฉพาะส่วนที่จำเป็น
+
+รักษา Canonical State
+
+เพิ่ม Regression Tests
+
+==================================================
+3. ECONOMIC DOMAIN ARCHITECTURE
+==================================================
+
+ขยาย Economy Domain เดิม
+
+รองรับ Entity Types:
+
+Currency Definition
+
+Financial Account
+
+Economic Transaction
+
+Commodity Definition
+
+Commodity Batch
+
+Inventory Account
+
+Market
+
+Market Order
+
+Trade Contract
+
+Trade Route
+
+Shipment
+
+Production Recipe
+
+Production Facility
+
+Business Entity
+
+Corporate Group
+
+Ownership Record
+
+Employment Contract
+
+Financial Institution
+
+Deposit Account
+
+Loan Agreement
+
+Investment Instrument
+
+Public Budget
+
+Tax Obligation
+
+Economic Indicator
+
+Economic History
+
+ทุก Entity ต้องมี Stable ID
+
+แยก:
+
+Immutable Definition
+
+Runtime Instance
+
+Historical Record
+
+Derived Read Model
+
+กำหนด State Ownership ชัดเจน
+
+Economy Domain:
+เงิน ทรัพยากร ธุรกรรม ตลาด
+
+Organization Domain:
+องค์กรและอำนาจบริหาร
+
+Career Domain:
+อาชีพและการจ้างงาน
+
+Society Domain:
+ครอบครัว ประชากรและความต้องการ
+
+Civilization Domain:
+เทคโนโลยีและโครงสร้างพื้นฐาน
+
+Political Domain:
+กฎหมาย นโยบายและอำนาจรัฐ
+
+NPC Domain:
+เป้าหมายและการตัดสินใจ
+
+ห้ามเก็บยอดเงินหรือ Inventory
+เป็น Authoritative State หลายชุด
+
+ทุกการเปลี่ยนแปลงผ่าน:
+
+Command Processor
+
+Transaction Engine
+
+Domain Event Bus
+
+Causal History
+
+==================================================
+4. UNIFIED ECONOMIC LEDGER
+==================================================
+
+รักษา Ledger กลางเพียงชุดเดียว
+
+ทุกธุรกรรมต้องสามารถตรวจสอบได้
+
+Transaction Record:
+
+transactionId
+idempotencyKey
+worldId
+worldMonth
+transactionType
+currencyId
+accountEntries
+resourceEntries
+originRecordIds
+relatedContractIds
+status
+stateRevision
+
+แยกบัญชี:
+
+Personal Account
+
+Household Account
+
+Business Account
+
+Organization Account
+
+Bank Account
+
+Government Account
+
+Escrow Account
+
+Transit Account
+
+Investment Account
+
+ใช้ Balanced Accounting Entries
+หรือกลไกเดิมที่ตรวจสอบเทียบเท่าได้
+
+สำหรับเงินแต่ละสกุล:
+
+ผลรวม Debit และ Credit
+ต้องสมดุลตามประเภทบัญชี
+
+สำหรับสินค้าและทรัพยากร:
+
+ตรวจ Stock Movement แยกต่างหาก
+
+การสร้างหรือทำลายทรัพยากร
+ต้องมี Production, Consumption
+Extraction, Regeneration หรือ Loss Record
+
+การออกเงินใหม่และการถอนเงินออก
+จากระบบต้องผ่าน Monetary Rules
+ที่มี Authority รองรับ
+
+ห้ามใช้การปรับราคา
+เป็นเหตุให้ยอดเงินสดเพิ่มขึ้น
+
+ห้ามธุรกรรมเดิม Commit ซ้ำ
+เมื่อ Refresh หรือ Load Save
+
+ใช้ Atomic Transaction
+
+หาก Validation ไม่ผ่าน:
+
+Reject หรือ Rollback ตาม Kernel Contract
+
+รักษา Last Valid State
+
+==================================================
+5. PERSONAL FINANCE & HOUSEHOLD ECONOMY
+==================================================
+
+ขยายระบบการเงินส่วนบุคคล
+
+แสดง:
+
+เงินสดที่ใช้ได้
+
+เงินฝาก
+
+รายได้ประจำ
+
+รายได้จากกิจการ
+
+รายได้จากการลงทุน
+
+ค่าใช้จ่ายประจำ
+
+ค่าใช้จ่ายตามเหตุการณ์
+
+หนี้สิน
+
+ทรัพย์สิน
+
+มูลค่าทรัพย์สินสุทธิ
+
+แยก:
+
+Personal Wealth
+
+Household Wealth
+
+Business Equity
+
+Organization Treasury
+
+ห้ามใช้เงินครอบครัว
+เป็นเงินส่วนตัวทั้งหมด
+
+เด็กสามารถมีเงินส่วนตัว
+ตามกฎครอบครัวและช่วงวัย
+
+รายได้และค่าใช้จ่ายครัวเรือน
+ต้องสัมพันธ์กับ:
+
+จำนวนสมาชิก
+
+ค่าครองชีพ
+
+สถานที่
+
+ที่อยู่อาศัย
+
+การศึกษา
+
+สุขภาพ
+
+ภาระผูกพัน
+
+รายได้ของสมาชิก
+
+รองรับ Financial Goals:
+
+เงินสำรอง
+
+ทุนการศึกษา
+
+ซื้อบ้าน
+
+ก่อตั้งกิจการ
+
+ชำระหนี้
+
+วางแผนเกษียณ
+
+ทุก Goal ต้องใช้ข้อมูลจริง
+
+ไม่สร้างเงินเพื่อให้ Goal สำเร็จ
+
+==================================================
+6. FINANCIAL STATEMENTS & NET WORTH
+==================================================
+
+สร้าง Derived Financial Read Models
+
+สำหรับบุคคล ครัวเรือน และกิจการ
+
+BALANCE SHEET:
+
+Cash
+
+Deposits
+
+Receivables
+
+Inventory
+
+Equipment
+
+Property
+
+Investments
+
+Other Valid Assets
+
+Liabilities
+
+Equity หรือ Net Worth
+
+INCOME STATEMENT:
+
+Operating Revenue
+
+Cost of Goods Sold
+
+Operating Expenses
+
+Interest Expense
+
+Taxes
+
+Other Income and Expenses
+
+Net Profit
+
+CASH FLOW:
+
+Operating Cash Flow
+
+Investment Cash Flow
+
+Financing Cash Flow
+
+แยก:
+
+Revenue != Profit
+
+Profit != Cash Flow
+
+Asset Value != Available Cash
+
+Business Equity != Business Cash
+
+ราคาหุ้นเพิ่มขึ้น
+ไม่ได้หมายความว่าได้เงินสดทันที
+
+ห้ามนับสินทรัพย์บริษัท
+และมูลค่าหุ้นของบริษัท
+ซ้ำในการรวมความมั่งคั่ง
+
+รองรับ Consolidated Reports
+สำหรับ Corporate Groups
+
+ตัดธุรกรรมระหว่างบริษัทในเครือ
+ออกจากรายงานรวมตามความเหมาะสม
+
+ไม่สร้างยอดเงินใหม่จาก Read Model
+
+==================================================
+7. CURRENCY & MONETARY FRAMEWORK
+==================================================
+
+รองรับสกุลเงินตาม World Pack
+
+ISEKAI:
+
+ใช้ระบบเงินเดิมตาม Lore
+
+ตัวอย่าง:
+
+เหรียญทองแดง
+
+เหรียญเงิน
+
+เหรียญทอง
+
+สกุลเงินของอาณาจักร
+
+หากเหรียญหลายชนิดเป็นเพียง
+หน่วยย่อยของสกุลเดียวกัน
+
+ใช้ Currency Unit เดียว
+และ Conversion Rules ที่ชัดเจน
+
+HUNTER:
+
+ใช้สกุลเงินสมัยใหม่
+ตามประเทศใน World Pack
+
+หาก Engine เดิมใช้สกุลเงินเดียว:
+
+รักษา Compatibility
+
+ไม่บังคับเพิ่มหลายสกุลเงิน
+หากระบบยังไม่รองรับ
+
+เมื่อรองรับ Foreign Exchange:
+
+ตรวจ Supply
+
+Demand
+
+Available Exchange Liquidity
+
+Exchange Fees
+
+Legal Access
+
+Currency Precision
+
+Exchange Rates ต้องมีที่มา
+
+ห้าม Arbitrage Loop
+ที่สร้างเงินไม่จำกัดจากการปัดเศษ
+
+ใช้ Integer Minor Units
+หรือ Fixed-Precision Decimal
+ตาม Architecture ที่เหมาะสม
+
+ห้าม NaN และ Infinity
+
+ห้ามเปลี่ยนมูลค่าเงินเดิม
+ระหว่าง Migration โดยไม่มี Mapping
+
+==================================================
+8. COMMODITY & PRODUCT REGISTRY
+==================================================
+
+ขยาย Commodity Definitions
+
+CommodityDefinition:
+
+commodityId
+version
+nameTh
+worldScope
+eraRequirements
+categoryId
+unitType
+baseValue
+qualityGrades
+storageRequirements
+transportRequirements
+shelfLife หากมี
+substituteCommodityIds
+productionRecipeIds
+consumptionRules
+resourceOriginType
+marketAvailabilityRules
+
+หมวด COMMON:
+
+อาหาร
+
+น้ำ
+
+วัสดุก่อสร้าง
+
+เครื่องมือ
+
+สิ่งทอ
+
+ผลิตภัณฑ์การเกษตร
+
+ทรัพยากรพลังงาน
+
+สินค้าครัวเรือน
+
+บริการ
+
+หมวด ISEKAI:
+
+สมุนไพรเวท
+
+แร่เวท
+
+คริสตัลพลังเวท
+
+วัสดุอาคม
+
+ตำรา
+
+อุปกรณ์เวท
+
+ศาสตราเวท
+
+ผลิตภัณฑ์ปรุงแต่งเวท
+
+หมวด HUNTER:
+
+วัสดุจาก Gate
+
+ผลึกพลังงานต่างมิติ
+
+อุปกรณ์ตรวจวัด
+
+วัสดุสำหรับอุปกรณ์ Hunter
+
+เทคโนโลยีสนับสนุนภารกิจ
+
+ผลิตภัณฑ์อุตสาหกรรมขั้นสูง
+
+ทุก Commodity ต้องมี:
+
+แหล่งที่มา
+
+หน่วยนับ
+
+วิธีจัดหา
+
+วิธีใช้งาน
+
+ข้อจำกัดการซื้อขาย
+
+ห้ามสร้าง Commodity
+ที่ไม่มีวิธีเข้าสู่ระบบจริง
+
+==================================================
+9. STOCK-FLOW RESOURCE ACCOUNTING
+==================================================
+
+สินค้าและทรัพยากรต้องมี Accounting
+
+สำหรับแต่ละ Commodity
+ในแต่ละ Inventory Scope:
+
+Ending Stock
+
+=
+
+Opening Stock
+
++ Production
+
++ Extraction
+
++ Arrivals
+
++ Valid Returns
+
+- Consumption
+
+- Departures
+
+- Spoilage
+
+- Recorded Losses
+
+รวมการแปลงและการเคลื่อนย้าย
+ผ่าน Transaction ที่ถูกต้อง
+
+ห้ามมี Negative Inventory
+
+ห้ามขายสินค้า
+ที่ถูกจองให้สัญญาอื่นแล้ว
+
+แยก:
+
+Available Stock
+
+Reserved Stock
+
+In-Production Stock
+
+In-Transit Stock
+
+Damaged Stock
+
+ใช้ Commodity Batches
+เมื่อคุณภาพและอายุสินค้ามีความสำคัญ
+
+ไม่จำเป็นต้องสร้าง Item Instance
+สำหรับสินค้าทั่วไปทุกหน่วย
+
+ใช้ Aggregate Inventory
+สำหรับอุตสาหกรรมขนาดใหญ่
+
+รักษา Item Instance เดิม
+สำหรับอุปกรณ์เฉพาะตัว
+
+==================================================
+10. DYNAMIC REGIONAL MARKETS
+==================================================
+
+ทุกภูมิภาคสามารถมีตลาดของตนเอง
+
+Market Record:
+
+marketId
+locationId
+currencyId
+availableCommodityIds
+activeBuyOrders
+activeSellOrders
+inventoryAccess
+recentTradeVolume
+referencePrices
+marketLiquidity
+marketRules
+tradingStatus
+
+ราคาแต่ละภูมิภาค
+สามารถแตกต่างกันได้จาก:
+
+Available Supply
+
+Effective Demand
+
+Production Cost
+
+Transport Cost
+
+Market Competition
+
+Taxes
+
+Quality
+
+Seasonal Conditions
+
+Technology Adoption
+
+Economic Conditions
+
+ห้ามทุกเมืองใช้ราคาสินค้า
+เท่ากันทั้งหมดโดยไม่มีเหตุผล
+
+ห้ามสร้างตลาดที่มีผู้ซื้อไม่จำกัด
+
+ห้าม Market Maker
+มีเงินและ Inventory ไม่จำกัด
+
+หากไม่มีผู้ซื้อจริง:
+
+สินค้าอาจขายไม่ได้
+
+หากไม่มีสินค้า:
+
+คำสั่งซื้ออาจไม่สำเร็จ
+
+หรือเข้าสู่ Backorder
+เมื่อกฎตลาดรองรับ
+
+==================================================
+11. SUPPLY & DEMAND ENGINE
+==================================================
+
+คำนวณอุปสงค์จาก:
+
+Population Consumption
+
+Household Purchasing Power
+
+Business Requirements
+
+Industrial Input Demand
+
+Infrastructure Projects
+
+Government Procurement
+
+Mission Requirements
+
+Seasonal Consumption
+
+Replacement Demand
+
+แยก:
+
+Desired Demand
+ความต้องการทั้งหมด
+
+Effective Demand
+ความต้องการที่มีความสามารถจ่าย
+
+Actual Purchases
+ปริมาณที่ซื้อสำเร็จ
+
+คำนวณอุปทานจาก:
+
+Available Inventory
+
+Production Output
+
+Incoming Shipments
+
+Imports
+
+Valid Resource Extraction
+
+Existing Seller Orders
+
+ห้ามนับ Reserved Stock ซ้ำ
+
+ห้าม Incoming Shipment
+ถูกนับเป็นสินค้าที่ซื้อได้ทันที
+ก่อน Arrival ตามกฎตลาด
+
+NPC ที่ไม่มีเงินเพียงพอ
+ต้องปรับแผนการใช้จ่าย
+
+ธุรกิจที่ไม่มีวัตถุดิบ
+ต้องลดหรือหยุดกำลังการผลิต
+
+ไม่สร้าง Demand และ Supply ปลอม
+เพื่อรักษาราคาให้คงที่
+
+==================================================
+12. DYNAMIC PRICE FORMATION
+==================================================
+
+ตรวจสูตรราคาที่มีอยู่ก่อน
+
+ใช้ Price Formation Model
+ที่มีขอบเขตและตรวจสอบได้
+
+หากต้องปรับสูตร:
+
+ใช้แนวคิด Reference Price
+ร่วมกับ Supply-Demand Pressure
+
+ตัวอย่างสูตรเสนอ:
+
+pressure =
+log((effectiveDemand + epsilon) /
+    (availableSupply + epsilon))
+
+targetPrice =
+referencePrice
+* exp(elasticity * boundedPressure)
+
+nextPrice =
+previousPrice
++ smoothingFactor
+* (targetPrice - previousPrice)
+
+กำหนด:
+
+epsilon > 0
+
+Elasticity ตามประเภทสินค้า
+
+Pressure Bounds
+
+Positive Price Bounds
+
+Smoothing Factor ระหว่าง 0 และ 1
+
+ใช้ค่าหน่วยที่เทียบเคียงกัน
+ภายในช่วงเวลาเดียวกัน
+
+สูตรเป็นแนวทาง
+ไม่ใช่ค่าที่ผ่าน Balance Test แล้ว
+
+หากระบบเดิมมี Order Matching:
+
+สามารถใช้ราคาธุรกรรมจริง
+ร่วมกับ Reference Price ได้
+
+แยก:
+
+Indicative Price
+
+Bid Price
+
+Ask Price
+
+Actual Executed Price
+
+ห้ามราคา Quote
+ถือเป็นการซื้อขายสำเร็จ
+
+ห้ามคูณ Inflation ซ้ำ
+เมื่อ Reference Price รวมต้นทุน
+และการเปลี่ยนแปลงราคาแล้ว
+
+Price Floor และ Ceiling
+ต้องเป็น Balance Safeguards
+หรือกฎนโยบายที่ชัดเจน
+
+ไม่ใช้ Price Bounds
+เพื่อสร้างสินค้าที่ขาดแคลนขึ้นเอง
+
+==================================================
+13. MARKET ORDER & TRADE EXECUTION
+==================================================
+
+รองรับ:
+
+Immediate Buy Order
+
+Immediate Sell Order
+
+Limit Order หากระบบรองรับ
+
+Bulk Procurement
+
+Long-Term Supply Contract
+
+Preorder ตามเงื่อนไข
+
+Market Order:
+
+orderId
+ownerId
+marketId
+commodityId
+quantity
+limitPrice
+reservedFunds
+reservedInventory
+createdWorldMonth
+expiryWorldMonth
+filledQuantity
+status
+
+สถานะ:
+
+OPEN
+
+PARTIALLY_FILLED
+
+FILLED
+
+CANCELLED
+
+EXPIRED
+
+REJECTED
+
+Order Execution ต้องตรวจ:
+
+Available Funds
+
+Available Inventory
+
+Market Rules
+
+Trade Access
+
+Matching Counterparty
+
+Quantity
+
+Price
+
+Fees
+
+Delivery Conditions
+
+รองรับ Partial Fill
+
+ห้ามคำสั่งซื้อทุกครั้ง
+สำเร็จเต็มจำนวน
+
+เมื่อยกเลิกคำสั่ง:
+
+คืน Reserved Resources
+เฉพาะส่วนที่ยังไม่ได้ใช้
+
+ห้ามคืนเงินหรือสินค้าซ้ำ
+
+ห้าม Refresh
+ทำให้ Market Order ถูก Fill ซ้ำ
+
+==================================================
+14. INDUSTRIAL PRODUCTION FRAMEWORK
+==================================================
+
+ขยาย Production Engine เดิม
+
+ProductionRecipe:
+
+recipeId
+worldScope
+requiredTechnologyIds
+requiredFacilityTypes
+inputCommodities
+requiredSkills
+laborRequirements
+energyRequirements
+productionDuration
+outputCommodities
+byproducts
+qualityRules
+wasteRules
+maintenanceRequirements
+
+Production Facility:
+
+facilityId
+ownerId
+operatorId
+locationId
+facilityDefinitionId
+installedTechnologyIds
+equipmentCapacity
+availableLabor
+operationalCapacity
+inputInventory
+outputInventory
+condition
+maintenanceState
+activeProductionOrders
+
+Production Output ต้องไม่เกิน:
+
+Installed Capacity
+
+Operational Capacity
+
+Available Inputs
+
+Available Labor
+
+Available Energy
+
+Actual Time Allocation
+
+ใช้ Constraint ที่จำกัดที่สุด
+ตาม Production Model
+
+ห้ามเทคโนโลยีใหม่
+เพิ่มผลผลิตโดยไม่ใช้จริง
+
+ห้ามโรงงานผลิตสินค้า
+โดยไม่มีวัตถุดิบ
+
+ห้ามทรัพยากรชุดเดียว
+ถูกใช้ในหลาย Production Orders
+
+==================================================
+15. INDUSTRIAL SECTOR SIMULATION
+==================================================
+
+รองรับอุตสาหกรรมหลายประเภท
+
+COMMON INDUSTRIES:
+
+Agriculture
+
+Food Processing
+
+Construction
+
+Textiles
+
+Craft Manufacturing
+
+Transportation
+
+Commerce
+
+Healthcare Services
+
+Education Services
+
+Research Services
+
+ISEKAI INDUSTRIES:
+
+Magical Agriculture
+
+Alchemy
+
+Magical Equipment
+
+Enchantment
+
+Magical Materials
+
+Potion Manufacturing
+
+Magical Transportation
+
+Mana Infrastructure
+
+Arcane Research
+
+HUNTER INDUSTRIES:
+
+Dimensional Materials Processing
+
+Hunter Equipment Manufacturing
+
+Gate Detection Technology
+
+Hunter Medical Support
+
+Gate Logistics
+
+Power Research
+
+Dimensional Energy Applications
+
+Advanced Materials
+
+Gate Safety Services
+
+ก่อน First Gate:
+
+ห้าม Gate Industry เกิดขึ้น
+
+หลัง First Gate:
+
+ยังต้องตรวจ:
+
+Research
+
+Technology Availability
+
+Materials
+
+Facilities
+
+Labor
+
+Demand
+
+Institutional Support
+
+อุตสาหกรรมไม่ได้ปลดล็อก
+เพียงเพราะ Era เปลี่ยนชื่อ
+
+==================================================
+16. SUPPLY CHAIN & LOGISTICS
+==================================================
+
+สร้างหรือขยาย Supply Chain Model
+
+เชื่อม:
+
+Resource Source
+
+Supplier
+
+Processing Facility
+
+Manufacturer
+
+Warehouse
+
+Distributor
+
+Retailer
+
+Consumer
+
+Trade Route:
+
+routeId
+originLocationId
+destinationLocationId
+transportMode
+capacity
+travelDuration
+operatingCost
+infrastructureRequirements
+availability
+riskProfile
+
+Shipment:
+
+shipmentId
+ownerId
+senderId
+recipientId
+routeId
+commodityBatches
+departureMonth
+expectedArrivalMonth
+actualArrivalMonth
+transportCost
+insuranceContractId หากมี
+status
+
+สถานะ:
+
+PREPARING
+
+IN_TRANSIT
+
+DELAYED
+
+ARRIVED
+
+PARTIALLY_LOST
+
+FAILED
+
+CANCELLED
+
+เมื่อส่งสินค้า:
+
+ย้ายจากต้นทางเข้าสู่ Transit Account
+
+เมื่อถึงปลายทาง:
+
+ย้ายสินค้าออกจาก Transit Account
+เข้าสู่ปลายทางเพียงครั้งเดียว
+
+ห้ามมีสินค้าพร้อมใช้
+ทั้งต้นทางและปลายทางพร้อมกัน
+
+ความล่าช้าและความเสียหาย
+ต้องมีเหตุผลจาก Route และ World State
+
+==================================================
+17. SUPPLY CHAIN DISRUPTION & RECOVERY
+==================================================
+
+รองรับเหตุการณ์:
+
+Resource Shortage
+
+Supplier Closure
+
+Transport Disruption
+
+Infrastructure Damage
+
+Demand Surge
+
+Production Breakdown
+
+Labor Shortage
+
+Trade Restriction
+
+Technology Failure
+
+ผลกระทบต้องเกิดจาก State จริง
+
+ตัวอย่าง:
+
+วัสดุจาก Gate ลดลง
+
+→ Supply ลดลง
+
+→ คำสั่งซื้อบางส่วนไม่สำเร็จ
+
+→ โรงงานลดกำลังผลิต
+
+→ ราคาหรือเวลาส่งมอบเปลี่ยน
+
+→ ธุรกิจปรับแผน
+
+NPC สามารถ:
+
+ค้นหาผู้จัดหาทางเลือก
+
+ใช้ Inventory สำรอง
+
+ปรับ Production Recipe
+
+พัฒนาวัสดุทดแทน
+
+เจรจาสัญญาใหม่
+
+ลดกำลังการผลิต
+
+เปลี่ยนตลาด
+
+ห้ามทุกปัญหา
+นำไปสู่การล้มละลายทันที
+
+ห้ามสร้าง Supply Chain Crisis
+เพียงเพราะผู้เล่นทำกำไรมาก
+
+==================================================
+18. ADVANCED BUSINESS LIFECYCLE
+==================================================
+
+ขยาย Business Registry
+
+Business Lifecycle:
+
+CONCEPT
+
+PLANNING
+
+FUNDING
+
+ESTABLISHING
+
+OPERATING
+
+GROWING
+
+MATURE
+
+RESTRUCTURING
+
+DISTRESSED
+
+INSOLVENT
+
+CLOSED
+
+Business Entity:
+
+businessId
+organizationId
+businessTypeId
+founderIds
+ownerIds
+locationIds
+operatingStatus
+financialAccountIds
+facilityIds
+employeeIds
+activeContracts
+inventoryAccountIds
+ownershipRecordIds
+businessStrategy
+historicalRecordIds
+
+การก่อตั้งธุรกิจต้องมี:
+
+Age Eligibility
+
+Legal Requirements
+
+Starting Capital
+
+Actual Business Model
+
+Required Facilities
+
+Relevant Qualifications
+
+Available Resources
+
+ห้ามก่อตั้งกิจการ
+แล้วได้รับรายได้ทันที
+
+ธุรกิจต้องเริ่มดำเนินงานจริง
+
+รองรับธุรกิจขนาดเล็ก
+ที่ไม่ต้องขยายเป็นบริษัทใหญ่
+
+==================================================
+19. BUSINESS STRATEGY SYSTEM
+==================================================
+
+ผู้เล่นและ NPC
+สามารถกำหนด Business Strategy
+
+ตัวอย่าง:
+
+Cost Efficiency
+
+Product Quality
+
+Innovation
+
+Market Expansion
+
+Customer Service
+
+Specialized Production
+
+Premium Products
+
+Mass Production
+
+Local Community Focus
+
+Research Investment
+
+Financial Stability
+
+Long-Term Growth
+
+Strategy ต้องมีผลต่อ:
+
+Budget Allocation
+
+Production Priorities
+
+Hiring
+
+Pricing
+
+Research
+
+Inventory Management
+
+Investment
+
+Supplier Selection
+
+Market Selection
+
+ห้าม Strategy เป็นเพียง Label
+
+ไม่บังคับให้ทุกกิจการ
+เลือกกำไรระยะสั้นสูงสุด
+
+NPC Business Owners
+ใช้ Personal Values และ Goals
+ประกอบการตัดสินใจ
+
+ห้ามการเปลี่ยน Strategy
+รีเซ็ตต้นทุนหรือข้อจำกัดทั้งหมด
+
+==================================================
+20. BUSINESS AUTOMATION & DELEGATION
+==================================================
+
+เกมยังคงเป็น Life Simulation
+
+ไม่ใช่ Accounting Simulator
+
+ผู้เล่นสามารถ:
+
+บริหารด้วยตนเอง
+
+แต่งตั้งผู้จัดการ
+
+กำหนดงบประมาณ
+
+กำหนดขอบเขตอำนาจ
+
+กำหนดเป้าหมาย
+
+ตรวจผลการดำเนินงาน
+
+เปลี่ยน Strategy
+
+ขยายหรือยุติกิจการ
+
+Delegation Record:
+
+delegationId
+delegatorId
+delegateId
+organizationId
+authorityScope
+budgetLimit
+allowedActions
+reportingSchedule
+revocationRules
+
+ผู้จัดการต้องเป็น NPC จริง
+
+มีคุณสมบัติ
+
+มีเวลาทำงาน
+
+มี Employment หรือ Appointment จริง
+
+ผู้จัดการดำเนินงานอัตโนมัติ
+ภายในขอบเขตที่ได้รับ
+
+ห้ามผู้จัดการใช้ทรัพย์สินส่วนตัว
+ของผู้เล่นโดยไม่มีสิทธิ์
+
+ห้าม AI Manager
+รับประกันผลกำไร
+
+ให้ Routine Business Operations
+เกิดผ่าน Monthly Kernel
+
+เฉพาะการตัดสินใจที่สำคัญ
+จึงเสนอ Player Choice
+
+==================================================
+21. CORPORATE OWNERSHIP & EQUITY
+==================================================
+
+รองรับธุรกิจตามรูปแบบที่ Lore อนุญาต:
+
+Sole Proprietorship
+
+Partnership
+
+Family Business
+
+Private Company
+
+Public Company
+
+Cooperative
+
+Guild-Owned Enterprise
+
+State-Owned Enterprise
+
+Ownership Record:
+
+ownershipId
+ownerId
+entityId
+ownershipType
+shareClassId
+shareUnits
+votingRights
+economicRights
+acquisitionRecordId
+
+ทุก Ownership ต้องมีที่มา
+
+ตรวจ:
+
+จำนวนหุ้นทั้งหมด
+
+จำนวนหุ้นที่ถือครอง
+
+Treasury Shares หากมี
+
+Voting Rights
+
+Economic Rights
+
+ห้าม Ownership เกินจำนวนหุ้น
+ที่ออกและมีสิทธิ์จริง
+
+ห้ามหุ้นถูกสร้างฟรี
+เมื่อโอนเจ้าของ
+
+แยก:
+
+Primary Issuance
+เงินทุนเข้าสู่กิจการ
+
+Secondary Trading
+เงินหมุนเวียนระหว่างผู้ซื้อและผู้ขาย
+
+ห้ามการซื้อหุ้นจากผู้ถือหุ้นเดิม
+เพิ่ม Cash ของบริษัทโดยอัตโนมัติ
+
+การถือหุ้น
+ไม่เท่ากับมีอำนาจบริหารทุกอย่าง
+
+==================================================
+22. CORPORATE GROUPS & HOLDING COMPANIES
+==================================================
+
+รองรับ Corporate Group
+เมื่อระบบกฎหมายและยุคสมัยอนุญาต
+
+ผู้เล่นสามารถสร้าง:
+
+Parent Company
+
+Subsidiary
+
+Joint Venture
+
+Holding Company
+
+Business Network
+
+การซื้อหรือก่อตั้งบริษัทในเครือ
+ต้องมี:
+
+Ownership Transaction
+
+Funding
+
+Legal Authority
+
+Required Approvals
+
+Governance Rules
+
+Consolidated Accounting
+
+ห้าม Circular Ownership
+ในเส้นทางที่ทำให้การประเมินมูลค่า
+และอำนาจควบคุมวนไม่สิ้นสุด
+
+ห้าม Parent Company
+ใช้เงินของ Subsidiary ได้ทั้งหมด
+โดยไม่มีธุรกรรมที่ถูกต้อง
+
+รองรับ:
+
+Dividend Distribution
+
+Intercompany Loans
+
+Intercompany Trade
+
+Management Contracts
+
+Shared Services
+
+แต่ต้องบันทึกใน Ledger
+
+Consolidated Reports
+ต้องตัด Internal Transactions
+ตาม Accounting Model
+
+รักษาสินทรัพย์และหนี้สิน
+ของแต่ละ Legal Entity แยกกัน
+
+==================================================
+23. CORPORATE GOVERNANCE
+==================================================
+
+ใช้ Organization Governance เดิม
+
+รองรับ:
+
+Founder
+
+Owner
+
+Shareholder
+
+Board Member
+
+Executive
+
+Chief Executive
+
+Department Manager
+
+Professional Staff
+
+อำนาจขึ้นอยู่กับ:
+
+Ownership Rights
+
+Appointment
+
+Voting Rules
+
+Organization Charter
+
+Legal Framework
+
+ห้ามผู้ถือหุ้นทุกราย
+สามารถสั่งถอนเงินบริษัทได้
+
+การตัดสินใจสำคัญอาจต้องใช้:
+
+Owner Approval
+
+Board Approval
+
+Shareholder Vote
+
+Authorized Management Decision
+
+ตาม Governance ที่ใช้งานจริง
+
+รองรับ:
+
+Executive Appointment
+
+Budget Approval
+
+Major Investment
+
+Expansion
+
+Merger
+
+Restructuring
+
+Dividend Declaration
+
+Leadership Succession
+
+ห้ามการเปิด Governance UI
+เปลี่ยนผลการลงคะแนน
+
+NPC สามารถเสนอทางเลือก
+และลงคะแนนตามเป้าหมายของตนเอง
+
+==================================================
+24. MARKET COMPETITION
+==================================================
+
+ให้ NPC Businesses แข่งขันจริง
+
+แข่งขันผ่าน:
+
+Price
+
+Product Quality
+
+Delivery Reliability
+
+Production Efficiency
+
+Technology
+
+Customer Preference
+
+Brand Recognition
+
+Distribution Access
+
+Professional Reputation
+
+Available Supply
+
+ไม่สร้าง Competitor
+เพียงเพื่อขัดขวางผู้เล่น
+
+กิจการสามารถ:
+
+แย่งส่วนแบ่งตลาด
+
+ร่วมมือ
+
+เป็นคู่ค้า
+
+พัฒนาสินค้าทดแทน
+
+เปลี่ยนกลุ่มลูกค้า
+
+ลดขนาดกิจการ
+
+ถอนตัวจากตลาด
+
+Market Share คำนวณจาก
+ยอดซื้อขายจริงใน Scope ที่กำหนด
+
+ห้ามส่วนแบ่งตลาดรวมเกิน 100%
+สำหรับตลาดและตัวหารเดียวกัน
+
+ห้ามธุรกิจหนึ่งชนะทุกตลาด
+เพียงเพราะเจ้าของมี Fame สูง
+
+==================================================
+25. PRODUCT DEVELOPMENT & BRAND EQUITY
+==================================================
+
+เชื่อม Research และ Crafting
+
+Product Development:
+
+Identify Customer Need
+
+Design
+
+Prototype
+
+Testing
+
+Quality Validation
+
+Cost Estimation
+
+Production
+
+Market Launch
+
+Customer Feedback
+
+Improvement
+
+Product Definition ต้องมี:
+
+Actual Function
+
+Production Recipe
+
+Quality Rules
+
+Target Consumers
+
+Price Factors
+
+Technology Requirements
+
+Usage Limitations
+
+Brand Recognition ต้องเกิดจาก:
+
+Actual Sales
+
+Product Quality
+
+Customer Experience
+
+Market Presence
+
+Known Achievements
+
+Marketing Activities
+
+ห้าม Brand Fame
+สร้างยอดขายฟรีโดยไม่มีสินค้า
+
+ห้าม Marketing เพิ่ม Purchasing Power
+ของประชากรโดยอัตโนมัติ
+
+Marketing สามารถเปลี่ยน
+การรับรู้และความสนใจได้
+
+แต่ Actual Purchase
+ยังตรวจงบประมาณและความต้องการจริง
+
+==================================================
+26. INTELLECTUAL PROPERTY & LICENSING
+==================================================
+
+รองรับสิทธิ์ในผลงาน
+ตามกฎหมายของ World Pack
+
+ตัวอย่าง:
+
+Research Publication
+
+Production Blueprint
+
+Custom Skill Manual
+
+Magical Formula
+
+Technology Patent หาก Lore รองรับ
+
+Industrial Method
+
+Trade Secret
+
+Software หรือ Equipment Design
+
+Intellectual Property Record:
+
+ipId
+creatorIds
+rightsHolderIds
+originRecordIds
+relatedTechnologyIds
+relatedSkillIds
+jurisdictionId
+protectionType
+accessRules
+validFrom
+expiry หากมี
+status
+
+License Agreement:
+
+licenseId
+rightsHolderId
+licenseeId
+licensedDefinitionIds
+usageScope
+paymentRules
+royaltyRules
+duration
+transferRules
+terminationRules
+
+รองรับ:
+
+One-Time License Fee
+
+Recurring License Fee
+
+Royalty Per Actual Sale
+
+Shared Research Rights
+
+Open Publication
+
+Exclusive License ตามกฎ
+
+ห้ามคิด Royalty
+จากยอดขายที่ยังไม่เกิดขึ้น
+
+ห้ามผู้คิดค้น
+รับรายได้จากทุกการใช้เทคโนโลยี
+ทั่วโลกโดยอัตโนมัติ
+
+ต้องมีสิทธิ์และสัญญาจริง
+
+การหมดอายุของสิทธิ์
+ไม่ลบเครดิตผู้คิดค้นออกจากประวัติศาสตร์
+
+==================================================
+27. BANKING & DEPOSIT SYSTEM
+==================================================
+
+ขยายระบบธนาคารเดิม
+
+ใช้เฉพาะ Financial Institutions
+ที่ยุคสมัยและ Lore รองรับ
+
+ISEKAI อาจมี:
+
+สถาบันรับฝากทรัพย์สิน
+
+สมาคมพ่อค้า
+
+ผู้ให้สินเชื่อ
+
+ธนาคารตามยุคที่พัฒนาแล้ว
+
+HUNTER อาจมี:
+
+Commercial Banks
+
+Savings Institutions
+
+Investment Institutions
+
+ตามโครงสร้างเศรษฐกิจ
+
+แยก:
+
+Customer Deposit Balance
+
+Bank Cash and Reserves
+
+Bank Loan Assets
+
+Bank Liabilities
+
+Bank Equity
+
+เงินฝากของลูกค้า
+เป็นสิทธิเรียกร้องต่อสถาบัน
+
+ไม่ใช่ Cash Asset ของธนาคาร
+ที่สามารถนับซ้ำได้
+
+รองรับ:
+
+Deposit
+
+Withdrawal
+
+Transfer
+
+Interest Accrual
+
+Account Fees หากมีกฎรองรับ
+
+ธนาคารต้องมีงบดุลที่สอดคล้องกัน
+
+ห้ามการฝากเงิน
+ทำให้เงินสดส่วนตัวเพิ่มขึ้น
+
+ห้ามเงินฝากและเงินสด
+ถูกนับเป็นเงินที่พร้อมใช้พร้อมกัน
+
+==================================================
+28. CREDIT & LOAN FRAMEWORK
+==================================================
+
+Loan Agreement:
+
+loanId
+borrowerId
+lenderId
+currencyId
+principal
+outstandingPrincipal
+interestRules
+paymentSchedule
+collateralIds
+startMonth
+maturityMonth
+creditConditions
+defaultRules
+status
+
+รองรับ:
+
+Personal Loan
+
+Education Loan
+
+Business Loan
+
+Equipment Financing
+
+Property Financing
+
+Project Financing
+
+Credit Line หากระบบรองรับ
+
+การอนุมัติสินเชื่อต้องพิจารณา:
+
+Income
+
+Cash Flow
+
+Existing Debt
+
+Repayment History
+
+Collateral
+
+Project Viability
+
+Lender Risk Policy
+
+Liquidity และ Capital Constraints
+
+ห้ามทุกคำขอสินเชื่อได้รับอนุมัติ
+
+รองรับ Payment Allocation:
+
+Interest Due
+
+Principal Due
+
+Fees ตามสัญญา
+
+Outstanding Balance
+
+ตรวจการบันทึกดอกเบี้ย
+ไม่ให้เกิดซ้ำในเดือนเดียว
+
+การสร้างสินเชื่อสามารถใช้:
+
+Funded Lending Model
+
+หรือ
+
+Bank Credit Creation Model
+
+ตาม Architecture เดิม
+
+หากใช้ Bank Credit Creation:
+
+ต้องสร้าง Loan Asset
+และ Deposit Liability ที่สัมพันธ์กัน
+
+ตรวจ Capital, Liquidity
+และ Monetary Accounting
+
+ห้ามผสมสอง Model
+จนเงินกู้ถูกสร้างซ้ำ
+
+==================================================
+29. CREDIT RISK & FINANCIAL DISTRESS
+==================================================
+
+รองรับสถานะ:
+
+CURRENT
+
+LATE
+
+DELINQUENT
+
+RESTRUCTURED
+
+DEFAULTED
+
+SETTLED
+
+CLOSED
+
+เมื่อผู้กู้มีปัญหา:
+
+ตรวจรายได้จริง
+
+ตรวจเงินสด
+
+ตรวจหนี้ที่ถึงกำหนด
+
+ตรวจสิทธิ์ตามสัญญา
+
+ให้มีทางเลือก:
+
+เจรจาปรับโครงสร้าง
+
+ชำระบางส่วนตามกฎ
+
+ขายทรัพย์สิน
+
+ลดค่าใช้จ่าย
+
+ระดมทุน
+
+ยุติกิจการ
+
+ดำเนินกระบวนการล้มละลาย
+
+ห้าม Default
+ลบหนี้ทั้งหมดโดยอัตโนมัติ
+
+ห้ามยึดทรัพย์สิน
+ที่ไม่ได้เป็นหลักประกัน
+หรือไม่มีสิทธิ์ตามกฎโลก
+
+บันทึก Loss และ Recovery
+ของเจ้าหนี้จริง
+
+ห้ามธนาคาร
+รับผลกำไรจากดอกเบี้ยที่ยังไม่ได้รับ
+เป็นเงินสดทันที
+
+==================================================
+30. INVESTMENT FRAMEWORK
+==================================================
+
+สร้างหรือขยายการลงทุนในเกม
+
+รองรับตาม World Pack:
+
+Private Business Investment
+
+Equity Investment
+
+Public Shares
+
+Bonds หรือ Debt Instruments
+
+Property Investment
+
+Production Asset Investment
+
+Research Funding
+
+Trade Partnerships
+
+Investment Record:
+
+investmentId
+investorId
+instrumentId
+quantity
+acquisitionCost
+acquisitionMonth
+ownershipRights
+incomeRights
+holdingRestrictions
+currentStatus
+
+แยก:
+
+Cost Basis
+
+Current Estimated Value
+
+Realized Gain or Loss
+
+Unrealized Gain or Loss
+
+Cash Distributions
+
+การลงทุนต้องมีความเสี่ยง
+
+ไม่มีผลตอบแทนที่รับประกัน
+หากสัญญาและสถานการณ์ไม่รองรับ
+
+ห้ามสร้าง Investment Instrument
+ที่ไม่มี Underlying Entity
+
+ห้ามราคาสินทรัพย์ขึ้น
+เพียงเพราะเวลาผ่านไป
+
+ห้ามขายสินทรัพย์ทันที
+หากไม่มีผู้ซื้อหรือ Liquidity
+
+ไม่จำเป็นต้องให้ทุก World Pack
+มีระบบตลาดหุ้นสมัยใหม่
+
+==================================================
+31. SIMULATED STOCK MARKET
+==================================================
+
+เปิดใช้งานเฉพาะยุคและประเทศ
+ที่มีกฎรองรับจริง
+
+Stock Instrument:
+
+instrumentId
+issuerBusinessId
+shareClassId
+issuedShares
+tradableShares
+tradingMarketId
+listingRequirements
+tradingStatus
+
+ราคาหุ้นอาจเปลี่ยนตาม:
+
+Business Earnings
+
+Cash Flow
+
+Assets and Liabilities
+
+Growth Expectations
+
+Actual Investor Orders
+
+Market Liquidity
+
+Known Business Information
+
+Economic Conditions
+
+แยก:
+
+Estimated Fundamental Value
+
+Quoted Market Price
+
+Actual Trade Price
+
+ห้ามใช้ Net Worth Formula
+สร้างราคาที่ซื้อขายได้แน่นอน
+
+ห้าม NPC Investor
+รู้ข้อมูลภายในที่ยังไม่เข้าถึง
+
+ห้ามทุกบริษัท
+มีหุ้นซื้อขายในตลาด
+
+รองรับ:
+
+Listing
+
+Delisting
+
+Trading Suspension
+
+Share Issuance
+
+Share Repurchase
+
+Dividend
+
+Stock Split หากระบบรองรับ
+
+Stock Split เปลี่ยนจำนวนหน่วย
+และราคาต่อหน่วยตามสัดส่วน
+
+ไม่เพิ่มมูลค่ารวมของกิจการโดยตรง
+
+==================================================
+32. DIVIDENDS & INVESTMENT RETURNS
+==================================================
+
+Dividend ต้องมี:
+
+Actual Business Cash
+
+Eligible Shareholders
+
+Distribution Authorization
+
+Legal and Contractual Conditions
+
+Declared Amount
+
+Payment Record
+
+ห้ามแจกเงินปันผล
+เพียงเพราะราคาหุ้นสูงขึ้น
+
+ห้ามบริษัทจ่าย Dividend
+เกินเงินและสิทธิ์ที่มี
+
+หากใช้กำไรสะสมเป็นเงื่อนไข:
+
+ต้องตรวจ Accounting จริง
+
+เจ้าของกิจการอาจรับรายได้ผ่าน:
+
+Salary ตาม Employment Contract
+
+Dividend ตาม Ownership Rights
+
+Contract Payment
+
+Sale of Ownership
+
+Valid Expense Reimbursement
+
+ห้ามนับรายได้ซ้ำจากหลายประเภท
+
+ห้ามธุรกิจประกาศกำไร
+แล้วเพิ่มเงินส่วนตัวของเจ้าของทันที
+
+==================================================
+33. BUSINESS VALUATION
+==================================================
+
+แยกการประเมินมูลค่ากิจการ
+ออกจากยอดเงินสด
+
+Valuation Factors อาจประกอบด้วย:
+
+Net Asset Value
+
+Historical Earnings
+
+Expected Cash Flow
+
+Debt
+
+Business Risk
+
+Market Demand
+
+Ownership Rights
+
+Technology
+
+Actual Comparable Transactions
+
+ใช้ Valuation Model
+ที่เหมาะกับข้อมูลของเกม
+
+หากข้อมูลไม่เพียงพอ:
+
+แสดง Estimated Range
+
+หรือ Unknown
+
+ไม่สร้างมูลค่าที่แม่นยำเกินจริง
+
+ห้ามประเมินกิจการที่มีรายได้ 0
+เป็นมูลค่ามหาศาลโดยไม่มีสาเหตุ
+
+ห้ามนำ Brand Value
+ไปบวกซ้ำหากรวมอยู่ใน Valuation แล้ว
+
+Valuation เป็น Derived Read Model
+
+ไม่สร้าง Cash Transaction
+
+==================================================
+34. MERGERS & ACQUISITIONS
+==================================================
+
+รองรับการซื้อขายกิจการ
+
+กระบวนการ:
+
+Identify Opportunity
+
+Evaluate Available Information
+
+Due Diligence
+
+Negotiation
+
+Funding
+
+Required Approval
+
+Ownership Transfer
+
+Post-Acquisition Integration
+
+ตรวจ:
+
+Actual Ownership
+
+Seller Consent
+
+Buyer Funds
+
+Debt Obligations
+
+Existing Contracts
+
+Employee Status
+
+Intellectual Property Rights
+
+Competition Rules หากมี
+
+ห้ามซื้อกิจการ
+จาก NPC ที่ไม่ได้เป็นเจ้าของ
+
+ห้ามทุกการเสนอซื้อได้รับการยอมรับ
+
+การควบรวมกิจการต้องจัดการ:
+
+สินทรัพย์
+
+หนี้สิน
+
+หุ้น
+
+พนักงาน
+
+สัญญา
+
+ทรัพยากร
+
+ใบอนุญาต
+
+Historical Identity
+
+ห้าม Asset ถูกนับซ้ำ
+ในบริษัทเดิมและบริษัทใหม่
+
+==================================================
+35. INTERNATIONAL TRADE
+==================================================
+
+เชื่อม Trade กับ Political Domain
+
+รองรับ:
+
+Domestic Trade
+
+Interregional Trade
+
+International Trade
+
+Long-Term Trade Agreements
+
+Import Contracts
+
+Export Contracts
+
+ตรวจ:
+
+Trade Routes
+
+Available Transport
+
+Currency
+
+Taxes
+
+Tariffs
+
+Border Rules
+
+Licenses
+
+Diplomatic Agreements
+
+Legal Restrictions
+
+สินค้าบางประเภท
+อาจมีข้อจำกัดตาม Lore
+
+แต่ข้อจำกัดต้องมี Rule จริง
+
+ห้ามประเทศทุกแห่ง
+ซื้อขายกันได้ทุกสินค้าเสมอ
+
+การค้าระหว่างประเทศต้องมี:
+
+Shipment Record
+
+Financial Transaction
+
+Customs หรือ Trade Charges ตามกฎ
+
+Arrival Record
+
+Inventory Transfer
+
+ห้าม Import เพิ่มสินค้า
+โดยไม่มีผู้ส่งหรือแหล่งต้นทาง
+
+==================================================
+36. GOVERNMENT BUDGET & TAXATION
+==================================================
+
+ใช้ Government และ Political Domain เดิม
+
+รองรับภาษีตามระบบโลก:
+
+Income Tax
+
+Business Tax
+
+Trade Tariff
+
+Consumption Tax
+
+Property Tax
+
+Service Fees
+
+Tribute หรือ Levy ตาม Lore
+
+ไม่จำเป็นต้องมีทุกประเภท
+
+Tax Rule ต้องระบุ:
+
+Jurisdiction
+
+Eligible Tax Base
+
+Applicable Rate
+
+Exemptions
+
+Collection Schedule
+
+Responsible Authority
+
+ห้ามเก็บภาษีซ้ำ
+จาก Transaction เดิม
+
+ห้ามเก็บภาษีจากเงินที่ยังไม่เกิด
+หากกฎภาษีไม่รองรับ
+
+Public Budget:
+
+Tax Revenue
+
+Other Public Revenue
+
+Public Spending
+
+Infrastructure Spending
+
+Education Spending
+
+Healthcare Spending
+
+Debt Service
+
+Reserves
+
+Fiscal Balance
+
+รายจ่ายรัฐต้องมี Funding Source
+
+หากมีการกู้เงิน:
+
+สร้าง Debt Record จริง
+
+หากมีการออกเงินใหม่:
+
+ใช้ Monetary Authority Rules
+
+ห้าม Public Project
+สร้างงบประมาณฟรี
+
+==================================================
+37. MACROECONOMIC INDICATORS
+==================================================
+
+สร้าง Derived Indicators
+จากข้อมูลเศรษฐกิจจริง
+
+ตัวอย่าง:
+
+Price Index
+
+Inflation Rate
+
+Employment Rate
+
+Unemployment Rate
+
+Real Household Income
+
+Industrial Output
+
+Trade Volume
+
+Business Formation Rate
+
+Business Closure Rate
+
+Credit Growth
+
+Public Debt
+
+Household Debt
+
+Resource Availability
+
+Economic Activity
+
+กำหนด:
+
+Calculation Scope
+
+Measurement Period
+
+Data Sources
+
+Base Period
+
+Valid Denominators
+
+Price Index สามารถใช้
+ตะกร้าสินค้าตัวแทนที่กำหนดไว้
+
+แยก:
+
+Nominal Income
+
+Real Purchasing Power
+
+Price Level
+
+Inflation Rate
+
+ไม่ใช้ GDP Label
+หากการคำนวณยังไม่ใช่ GDP ที่สอดคล้องกัน
+
+หากใช้ Value Added:
+
+ห้ามนับวัตถุดิบและสินค้าขั้นสุดท้าย
+ซ้ำตลอดห่วงโซ่การผลิต
+
+ใช้ Unknown หรือ Not Available
+เมื่อข้อมูลไม่เพียงพอ
+
+ห้าม Indicator
+เป็น Modifier ที่สร้างรายได้โดยตรง
+
+==================================================
+38. ECONOMIC CYCLE SIMULATION
+==================================================
+
+รองรับภาวะเศรษฐกิจ:
+
+EXPANSION
+เศรษฐกิจขยายตัว
+
+STABLE
+เศรษฐกิจทรงตัว
+
+SLOWDOWN
+เศรษฐกิจชะลอตัว
+
+RECESSION
+เศรษฐกิจถดถอยตามเกณฑ์เกม
+
+RECOVERY
+เศรษฐกิจฟื้นตัว
+
+ใช้เป็น Derived Economic Regime
+จากข้อมูลหลายช่วงเวลา
+
+พิจารณา:
+
+Production Trends
+
+Employment
+
+Consumption
+
+Investment
+
+Credit Conditions
+
+Trade
+
+Price Changes
+
+Business Health
+
+ห้ามสุ่มภาวะถดถอยทุก 10 ปี
+
+ห้ามบังคับโลก
+เข้าสู่เศรษฐกิจรุ่งเรืองตามปี
+
+ใช้ Sustain Conditions
+เพื่อป้องกัน Regime Flapping
+
+ภาวะถดถอยอาจส่งผลต่อ:
+
+การเปิดรับพนักงาน
+
+รายได้
+
+ความต้องการสินค้า
+
+สินเชื่อ
+
+การลงทุน
+
+การดำเนินโครงการ
+
+NPC และองค์กรสามารถปรับแผน
+
+การฟื้นตัวต้องเกิดจาก
+กิจกรรมและเงื่อนไขจริง
+
+==================================================
+39. ECONOMIC CRISIS & BANKRUPTCY
+==================================================
+
+รองรับปัญหาเศรษฐกิจหลายระดับ
+
+Personal Financial Distress
+
+Household Financial Distress
+
+Business Insolvency
+
+Industrial Disruption
+
+Bank Liquidity Crisis
+
+Regional Economic Downturn
+
+Fiscal Crisis ตาม Lore
+
+ตรวจสาเหตุจริง
+
+ห้ามธุรกิจล้มละลาย
+เพียงเพราะมีผลขาดทุนหนึ่งเดือน
+
+แยก:
+
+Profitability Problem
+
+Cash Flow Problem
+
+Liquidity Problem
+
+Solvency Problem
+
+Bankruptcy Process อาจประกอบด้วย:
+
+Financial Review
+
+Negotiation
+
+Restructuring
+
+Asset Sale
+
+Debt Settlement
+
+Legal Closure
+
+ตามกฎของโลก
+
+ห้ามล้มละลายแล้ว
+ทรัพย์สินและหนี้หายทั้งหมด
+
+รักษาสิทธิ์ของผู้มีส่วนเกี่ยวข้อง
+
+ผู้เล่นยังสามารถดำเนินชีวิตต่อ
+
+เปลี่ยนอาชีพ
+
+เรียนรู้ใหม่
+
+เริ่มกิจการใหม่ตามคุณสมบัติ
+
+ห้าม Financial Failure
+เป็น Game Over โดยอัตโนมัติ
+
+==================================================
+40. INSURANCE & ECONOMIC RISK SHARING
+==================================================
+
+เพิ่มหรือขยาย Insurance Framework
+เมื่อ World Pack รองรับ
+
+ตัวอย่าง:
+
+Cargo Protection
+
+Property Protection
+
+Professional Protection
+
+Mission Coverage
+
+Health Coverage ตาม Lore
+
+Insurance Contract ต้องมี:
+
+Insurer
+
+Policyholder
+
+Covered Risks
+
+Premium
+
+Coverage Limit
+
+Exclusions
+
+Validity Period
+
+Claim Conditions
+
+การจ่าย Claim ต้องตรวจ:
+
+Valid Contract
+
+Actual Covered Event
+
+Verified Loss
+
+Available Compensation
+
+Prior Claims
+
+Deductible หากมี
+
+ห้าม Claim เดิมเกิดซ้ำ
+
+ห้ามการซื้อ Insurance
+หลังเกิดความเสียหาย
+คุ้มครองเหตุการณ์ย้อนหลัง
+โดยไม่มีสัญญารองรับ
+
+ผู้ให้ประกันต้องมีงบและภาระจริง
+
+ห้าม Insurance
+สร้างเงินชดเชยไม่จำกัด
+
+หากระบบเดิมไม่รองรับ:
+
+ทำ Functional Vertical Slice
+เฉพาะผลิตภัณฑ์ที่จำเป็นก่อน
+
+==================================================
+41. AUTONOMOUS NPC ECONOMIC INTELLIGENCE
+==================================================
+
+เชื่อม NPC Cognition
+จาก Phase 11.1
+
+NPC สามารถ:
+
+วางแผนรายได้และค่าใช้จ่าย
+
+ออมเงิน
+
+สมัครงาน
+
+ซื้อสินค้า
+
+เลือกที่อยู่อาศัย
+
+ศึกษาต่อ
+
+กู้เงินตามเงื่อนไข
+
+ลงทุน
+
+ก่อตั้งกิจการ
+
+บริหารกิจการ
+
+วางแผนเกษียณ
+
+ใช้ข้อมูลที่ NPC รับรู้จริง
+
+พิจารณา:
+
+Personal Goals
+
+Financial Needs
+
+Family Responsibilities
+
+Risk Preferences
+
+Known Opportunities
+
+Available Resources
+
+Market Conditions
+
+Existing Commitments
+
+ห้าม NPC ทุกคน
+เลือกเป็นนักลงทุน
+
+ห้าม NPC ทุกคน
+เลือกกิจการที่ให้กำไรสูงสุดเหมือนกัน
+
+ห้าม NPC ได้รับเงินทุนฟรี
+เพื่อแข่งขันกับผู้เล่น
+
+ห้าม NPC รู้ราคาหรือเหตุการณ์ในอนาคต
+
+โลกต้องหมุนเวียนเศรษฐกิจได้
+แม้ผู้เล่นไม่ซื้อขายเลย
+
+==================================================
+42. TECHNOLOGY & INDUSTRIAL EVOLUTION
+==================================================
+
+เชื่อม Phase 11.5 และ Phase 11.6
+
+เมื่อมีเทคโนโลยีใหม่:
+
+Research Discovery
+
+→ Validated Prototype
+
+→ Production Readiness
+
+→ Capital Investment
+
+→ Facility Installation
+
+→ Worker Training
+
+→ Operational Adoption
+
+→ Actual Production Effect
+
+ห้าม Discovery เพิ่มกำไรทันที
+
+เทคโนโลยีสามารถเปลี่ยน:
+
+Production Cost
+
+Output Capacity
+
+Product Quality
+
+Energy Requirements
+
+Labor Demand
+
+Maintenance Cost
+
+Transportation Cost
+
+Supply Chain Structure
+
+Career Opportunities
+
+อุตสาหกรรมเดิมสามารถปรับตัวได้
+
+แรงงานสามารถเรียนรู้ทักษะใหม่
+
+ห้ามทุกกิจการเก่า
+ปิดตัวทันทีเมื่อเกิดเทคโนโลยีใหม่
+
+ห้ามอุปกรณ์รุ่นเดิม
+เปลี่ยนเป็นรุ่นใหม่โดยอัตโนมัติ
+
+รักษา Technology Version
+และ Asset Identity
+
+==================================================
+43. ECONOMIC GAMEPLAY WITHOUT MICRO-MANAGEMENT
+==================================================
+
+ผู้เล่นต้องสามารถกำหนด
+ระดับการมีส่วนร่วมทางเศรษฐกิจ
+
+PERSONAL FINANCE:
+
+ใช้ชีวิต ทำงาน ออมเงิน
+และจัดการทรัพย์สินส่วนตัว
+
+PASSIVE OWNERSHIP:
+
+ถือครองทรัพย์สินหรือหุ้น
+โดยไม่บริหารกิจการทุกเดือน
+
+DELEGATED BUSINESS:
+
+กำหนด Strategy และ Budget
+ให้ NPC Manager ดำเนินงาน
+
+ACTIVE ENTREPRENEUR:
+
+ตัดสินใจเกี่ยวกับธุรกิจโดยตรง
+ในจุดที่มีความหมาย
+
+CORPORATE LEADERSHIP:
+
+บริหารหลายกิจการ
+ตาม Authority และ Governance
+
+ไม่สร้าง Game Mode แยกที่รีเซ็ตโลก
+
+ใช้ Role และ Access Policy เดิม
+
+ไม่บังคับผู้เล่นตรวจ:
+
+ราคาสินค้าทุกชิ้น
+
+เงินเดือนพนักงานทุกคน
+
+คำสั่งซื้อทุกครั้ง
+
+ธุรกรรมรายเดือนทั้งหมด
+
+ใช้ Automation และ Summary Reports
+
+การตัดสินใจสำคัญ
+เช่น การลงทุนขนาดใหญ่หรือสัญญาใหม่
+
+ต้องได้รับความยินยอมจากผู้เล่น
+หรืออยู่ใน Delegation Scope ที่อนุมัติแล้ว
+
+==================================================
+44. ECONOMIC DYNASTY & INHERITANCE
+==================================================
+
+เชื่อม Dynasty Framework เดิม
+
+ทรัพย์สินที่สามารถสืบทอดได้:
+
+Cash
+
+Deposits
+
+Property
+
+Equipment
+
+Business Shares
+
+Eligible Contracts
+
+Intellectual Property Rights
+
+Investment Assets
+
+Family-Owned Business
+
+ตามกฎหมายและสิทธิ์จริง
+
+เมื่อผู้เล่นเสียชีวิต:
+
+Freeze Personal Transactions ที่ไม่ควรดำเนินต่อ
+
+Create Estate Record
+
+Identify Assets and Liabilities
+
+Settle Obligations ตามกฎ
+
+Determine Legal Heirs
+
+Distribute Remaining Assets
+
+Transfer Ownership Rights
+
+Update Governance
+
+Archive Historical Records
+
+ห้ามผู้สืบทอด
+ได้รับทรัพย์สินทั้งหมดโดยอัตโนมัติ
+หากมีทายาทหรือภาระอื่น
+
+ห้ามคัดลอก Company Treasury
+ไปเป็นเงินสดส่วนตัว
+
+ห้ามถือว่าเจ้าของหุ้น
+มีความเชี่ยวชาญบริหารกิจการทันที
+
+หากผู้สืบทอดยังเป็นเด็ก:
+
+ใช้ Guardian หรือ Management Rules
+ที่ Lore รองรับ
+
+ไม่มอบอำนาจบริหารผู้ใหญ่ให้เด็ก
+
+ห้ามการเปลี่ยนรุ่น
+ทำให้ธุรกิจหรือระบบเศรษฐกิจรีเซ็ต
+
+==================================================
+45. ECONOMIC NARRATIVE INTEGRATION
+==================================================
+
+ใช้ Infinite Narrative Framework
+
+สร้าง Storylets จาก:
+
+Financial Goals
+
+Market Opportunities
+
+Business Proposals
+
+Supplier Changes
+
+Research Commercialization
+
+Career Income Changes
+
+Investment Outcomes
+
+Family Financial Decisions
+
+Infrastructure Development
+
+Business Expansion
+
+Corporate Succession
+
+Economic Recovery
+
+ตัวอย่าง:
+
+เพื่อนวัยเด็กกลายเป็นผู้ประกอบการ
+
+และเสนอให้ผู้เล่นร่วมโครงการจริง
+
+ผู้เล่นสามารถ:
+
+ขอข้อมูล
+
+ประเมินเงื่อนไข
+
+เจรจา
+
+ตอบรับ
+
+ปฏิเสธ
+
+เสนอความร่วมมือรูปแบบอื่น
+
+ทุก Choice ต้องมี:
+
+Actual Opportunity
+
+Bound Actor IDs
+
+Known Information
+
+Resource Requirements
+
+Authority
+
+Risk
+
+Actual Transaction หรือ Outcome
+
+ห้าม Generic Event เช่น:
+
+"พบโอกาสลงทุนครั้งใหญ่"
+
+โดยไม่มีกิจการหรือสินทรัพย์จริง
+
+ห้าม NPC เสนอการลงทุนเดิม
+ซ้ำทุกเดือนหลังถูกปฏิเสธ
+
+==================================================
+46. LONG-TERM ECONOMIC STORY ARCS
+==================================================
+
+ขยายเรื่องราวเศรษฐกิจระยะยาว
+
+COMMON — 12 ARCS
+
+01. การสร้างความมั่นคงจากรายได้ประจำ
+
+02. การออมเพื่อเป้าหมายชีวิต
+
+03. จากพนักงานสู่เจ้าของกิจการ
+
+04. การสร้างร้านค้าแห่งแรก
+
+05. การร่วมธุรกิจกับเพื่อนเก่า
+
+06. การพัฒนาผลิตภัณฑ์ใหม่
+
+07. การขยายกิจการอย่างยั่งยืน
+
+08. การเริ่มต้นใหม่หลังธุรกิจล้มเหลว
+
+09. การบริหารกิจการผ่านผู้จัดการ
+
+10. การลงทุนเพื่ออนาคต
+
+11. การเตรียมเกษียณ
+
+12. การส่งต่อธุรกิจให้คนรุ่นใหม่
+
+ISEKAI — 12 ARCS
+
+01. พ่อค้าแห่งเมืองชายแดน
+
+02. การสร้างเครือข่ายการค้าต่างอาณาจักร
+
+03. ช่างฝีมือผู้ก่อตั้งสำนักผลิต
+
+04. การพัฒนาตลาดสมุนไพร
+
+05. การสร้างธุรกิจอุปกรณ์เวท
+
+06. การคิดค้นเครื่องมือเพื่อเกษตรกรรม
+
+07. การค้าตำราและศาสตร์วิชา
+
+08. การลงทุนในเส้นทางการค้า
+
+09. การสร้างสถาบันการเงินตาม Lore
+
+10. การเปลี่ยนผ่านสู่อุตสาหกรรมเวท
+
+11. ความร่วมมือระหว่างอาณาจักร
+
+12. ตระกูลพ่อค้าข้ามชั่วอายุคน
+
+HUNTER — 12 ARCS
+
+01. ชีวิตการทำงานก่อน First Gate
+
+02. เศรษฐกิจในช่วงการปรับตัว
+
+03. ธุรกิจที่เกิดจากวัสดุต่างมิติ
+
+04. การก่อตั้งบริษัทอุปกรณ์ Hunter
+
+05. นักวิจัยกับการนำผลงานสู่ตลาด
+
+06. การสร้างเครือข่ายขนส่งวัสดุ
+
+07. การเปลี่ยนจาก Hunter สู่ผู้ประกอบการ
+
+08. ผู้ไม่ตื่นพลังกับธุรกิจนวัตกรรม
+
+09. การขยายกิจการระหว่างประเทศ
+
+10. การฟื้นฟูอุตสาหกรรมหลังวิกฤต
+
+11. การสร้างเครือบริษัทเทคโนโลยี
+
+12. มรดกทางธุรกิจของครอบครัว
+
+ทุก Arc ต้องมี:
+
+Entry Conditions
+
+Actual Actors
+
+Real Economic Entities
+
+Meaningful Development
+
+Branching Options
+
+Actual Financial Consequences
+
+Termination Conditions
+
+ไม่บังคับให้ทุก Arc
+จบลงด้วยความร่ำรวย
+
+==================================================
+47. ECONOMY CONTENT PACK TARGETS
+==================================================
+
+ตรวจ Content Registry เดิม
+
+เพิ่มเฉพาะช่องว่างจริง
+
+เสนอเป้าหมายคลังเนื้อหารวม:
+
+240 Commodity Definitions
+
+120 Production Recipes
+
+60 Industry Definitions
+
+80 Business Archetypes
+
+60 Trade and Logistics Patterns
+
+40 Financial Instrument Definitions
+
+60 Economic Project Templates
+
+40 Intellectual Property Patterns
+
+240 Economic Storylet Archetypes
+
+36 Long-Term Economic Story Arcs
+
+Commodity Distribution:
+
+COMMON:
+80 Definitions
+
+ISEKAI:
+80 Definitions
+
+HUNTER:
+80 Definitions
+
+Economic Storylet Distribution:
+
+COMMON:
+80 Archetypes
+
+ISEKAI:
+80 Archetypes
+
+HUNTER:
+80 Archetypes
+
+จำนวนทั้งหมดเป็น Content Targets
+
+รวมของเดิมที่ผ่านการตรวจสอบได้
+
+ห้ามนับ Text Variants
+หรือชื่อสินค้าที่เปลี่ยนเล็กน้อย
+เป็นกลไกใหม่
+
+ทุก Content ต้องมี Handler จริง
+
+หากระบบยังไม่รองรับ:
+
+ระบุ Deferred Content
+
+ให้ Priority กับ Functional Coverage
+และ Vertical Slices ก่อนปริมาณ
+
+==================================================
+48. ECONOMIC UI & FINANCIAL DASHBOARD
+==================================================
+
+รักษาหน้าหลัก:
+
+Full-Screen Life Log
+
+Focus Bar แถวเดียว
+
+Auto x1 x2 x4 x6 x8 x10
+
+Read-Only Stats Popup
+
+Exclusive Blocking Popup
+
+เพิ่มหรือขยายเมนูรอง:
+
+"การเงินและเศรษฐกิจ"
+
+หมวด:
+
+PERSONAL FINANCE
+การเงินส่วนบุคคล
+
+HOUSEHOLD
+การเงินครอบครัว
+
+ASSETS AND LIABILITIES
+ทรัพย์สินและหนี้สิน
+
+BUSINESSES
+กิจการ
+
+INVESTMENTS
+การลงทุน
+
+MARKET
+ตลาดสินค้า
+
+TRADE
+การค้า
+
+FINANCIAL REPORTS
+รายงานการเงิน
+
+ECONOMIC OVERVIEW
+ภาพรวมเศรษฐกิจ
+
+ใช้ Read Models จาก State จริง
+
+แสดงประวัติย้อนหลัง:
+
+6 เดือน
+
+12 เดือน
+
+36 เดือน
+
+ตามข้อมูลที่บันทึกไว้จริง
+
+กรณีเพิ่งเริ่มเกม:
+
+ไม่สร้างกราฟประวัติย้อนหลังปลอม
+
+ข้อมูลที่ยังไม่ทราบ:
+
+แสดง Unknown
+
+ไม่เปิดเผย Private Financial Data ของ NPC
+ที่ผู้เล่นไม่มีสิทธิ์เข้าถึง
+
+การเปิดหน้าตลาด
+ต้องไม่สร้าง Market Order
+
+การเปิดหน้า Portfolio
+ต้องไม่เปลี่ยนราคาสินทรัพย์
+
+==================================================
+49. BUSINESS MANAGEMENT UI
+==================================================
+
+รองรับ Business Profile
+
+แสดง:
+
+ชื่อกิจการ
+
+รูปแบบธุรกิจ
+
+สถานะ
+
+ผู้บริหาร
+
+สัดส่วนความเป็นเจ้าของ
+
+รายได้
+
+กำไรหรือขาดทุน
+
+เงินสด
+
+หนี้สิน
+
+จำนวนพนักงาน
+
+สินค้าคงคลัง
+
+กำลังการผลิต
+
+สัญญาสำคัญ
+
+โครงการที่กำลังดำเนินอยู่
+
+Strategy
+
+ผู้เล่นสามารถกำหนด:
+
+Operating Budget
+
+Research Budget
+
+Expansion Priority
+
+Hiring Policy
+
+Inventory Policy
+
+Debt Policy
+
+Delegated Authority
+
+การเปลี่ยน Strategy และ Budget
+ต้องผ่าน Command Processor
+
+ห้าม UI บันทึกค่า
+เกินสิทธิ์หรือทรัพยากร
+
+การตัดสินใจทางการเงิน
+ที่ใช้ Blocking Navigation
+
+ต้องหยุดเวลา
+ตาม Hotfix 11.3.1
+
+หน้า Report แบบ Read-Only
+สามารถทำงานตาม Policy เดิม
+
+รองรับ Mobile Portrait 320-430px
+
+==================================================
+50. MILESTONE POPUP & TIME LOCK PROTECTION
+==================================================
+
+CRITICAL REQUIREMENT
+
+รักษา Hotfix 11.3.1
+
+เมื่อผู้เล่นกำลังอ่าน:
+
+Blessing Result
+
+Awakening Result
+
+Non-Awakening Result
+
+First Gate
+
+Second Awakening
+
+Major Power Evolution
+
+Major Breakthrough
+
+Important Result Screen
+
+ต้องรักษา Blocking Presentation
+
+Acquire Simulation Pause Lock
+ก่อนเปิด Popup
+
+Prevent New Monthly Tick
+
+Invalidate Stale Timer Callbacks
+
+ระหว่าง Blocking Popup:
+
+World Month ไม่เปลี่ยน
+
+Character AgeMonths ไม่เปลี่ยน
+
+NPC Age ไม่เปลี่ยน
+
+Salary ไม่เพิ่ม
+
+Interest ไม่เพิ่ม
+
+Dividends ไม่ถูกจ่ายเพิ่ม
+
+Production ไม่เดินหน้า
+
+Shipment ไม่เดินทางต่อ
+
+Market Orders ไม่ Execute
+จาก Monthly Tick ใหม่
+
+Research ไม่เดินหน้า
+
+Economic Cycle ไม่ประมวลผลรอบใหม่
+
+ห้าม Economic Event Popup แทรก
+
+ห้าม Business Offer Popup แทรก
+
+ห้าม Investment Popup แทรก
+
+ห้าม Career Popup แทรก
+
+ห้าม Auto Dismiss
+
+ห้าม Tick Catch-Up
+
+หากมี Required Presentation รออยู่:
+
+แสดงทีละรายการ
+
+รักษา Pause Lock ต่อเนื่อง
+
+ไม่เริ่มเดือนใหม่ระหว่าง Popup
+
+หลังผู้เล่นกดรับทราบ:
+
+Resume Playback เดิม
+เฉพาะเมื่อไม่มี Blocking Reason อื่น
+
+Manual ยังคง Manual
+
+User Pause ยังคง User Pause
+
+Auto x10 กลับ Auto x10
+เมื่อเงื่อนไขอนุญาต
+
+ห้ามปุ่มรับทราบ
+Trigger Transaction หรือ Reward ซ้ำ
+
+==================================================
+51. CHILDHOOD & AGE 12 PROTECTION
+==================================================
+
+รักษากฎเดิมทั้งหมด
+
+AGE 12 = 144 CHARACTER AGE MONTHS
+
+ISEKAI:
+
+Mandatory Blessing Ceremony
+ตามอายุและ Lore
+
+ห้ามพรพิเศษก่อนกำหนด
+
+HUNTER:
+
+First Gate เกิดครั้งเดียวต่อโลก
+
+World Month 144
+ใน Scenario เริ่มต้นเดิม
+
+Awakening ตรวจอายุและ World Era
+
+ห้าม Gate Materials
+เข้าสู่เศรษฐกิจก่อน Gate เกิดจริง
+
+ห้าม Hunter Industry
+เกิดก่อนผ่าน Requirements
+
+เด็กต้องมี Economic Eligibility
+ตามช่วงวัยและกฎหมายโลก
+
+ห้ามเด็กเป็นผู้บริหารหรือผู้กู้เงิน
+โดยข้ามข้อกำหนด
+
+รักษา Childhood Pacing:
+
+AGE 0-2:
+
+Automatic Development
+
+AGE 3-5:
+
+Optional Decision
+ประมาณทุก 6-12 เดือน
+
+AGE 6-8:
+
+Optional Decision
+ประมาณทุก 4-8 เดือน
+
+AGE 9-11:
+
+Optional Decision
+ประมาณทุก 3-6 เดือน
+
+เป็น Soft Targets
+
+เป้าหมายประมาณ 15-25
+Optional Personal Decisions
+ตลอดวัยเด็กปกติก่อนอายุ 12 ปี
+
+ไม่บังคับให้เกิดครบจำนวน
+
+ค่าใช้จ่ายครอบครัว
+
+เงินค่าขนม
+
+รายได้ของพ่อแม่
+
+ราคาสินค้า
+
+กิจกรรมการเงินทั่วไป
+
+ให้ประมวลผลอัตโนมัติ
+
+ไม่สร้าง Popup ทุกเดือน
+
+Optional Personal Decision:
+
+สูงสุด 1 รายการต่อเดือน
+รวมทุก Domain
+
+ห้าม Optional Queue สะสม
+
+ห้ามจัด Economic Event เป็น Required
+เพื่อหลบ Decision Budget
+
+ตรวจ Semantic Anti-Repetition
+
+==================================================
+52. ECONOMIC SIMULATION PERFORMANCE
+==================================================
+
+ใช้ Engine 2.0 และ Simulation LOD
+
+ไม่สร้าง Economic Timer แยก
+
+ใช้ Monthly Kernel เดียว
+
+สำหรับ Detailed Actors:
+
+ประมวลผลบัญชี สัญญา
+และการตัดสินใจที่เกี่ยวข้องโดยละเอียด
+
+สำหรับ Standard Actors:
+
+ใช้ Financial Activity ที่จำเป็น
+
+สำหรับ Aggregate Population:
+
+จำลอง Household Demand
+Income Distribution
+Labor Supply และ Consumption
+ระดับกลุ่ม
+
+ห้ามนับ Named NPC
+ซ้ำใน Aggregate Population
+
+ใช้:
+
+Indexed Financial Accounts
+
+Commodity Inventory Index
+
+Active Contract Index
+
+Due Payment Index
+
+Market Order Index
+
+Active Production Index
+
+Shipment Arrival Index
+
+Ownership Graph Index
+
+Technology Adoption Index
+
+Sparse Trade Network
+
+Incremental Financial Aggregation
+
+Bounded Market Matching
+
+Deterministic Economic Work Budgets
+
+ไม่จำลองทุกธุรกรรมรายย่อย
+ของประชากรนับล้านแบบรายบุคคล
+
+Aggregate Transactions
+ต้องยังผ่าน Accounting Rules
+
+Quarterly และ Yearly Reports
+ใช้ World Clock เดิม
+
+ไม่ใช้เวลาจริงในการคำนวณดอกเบี้ย
+หรือดำเนินธุรกรรมขณะออกจากเกม
+
+หาก Auto x10 ประมวลผลไม่ทัน:
+
+ใช้ Scheduler Backpressure
+
+ห้ามข้ามเดือน
+
+ห้ามข้ามธุรกรรมถึงกำหนด
+
+==================================================
+53. DETERMINISTIC ECONOMIC PROCESSING
+==================================================
+
+กำหนด Monthly Economic Pipeline
+ร่วมกับ Kernel เดิม
+
+ตัวอย่างลำดับ:
+
+1. ตรวจ Due Obligations
+
+2. ตรวจ Resource Availability
+
+3. ประมวลผล Household และ NPC Plans
+
+4. จัดสรรแรงงานและทรัพยากร
+
+5. ประมวลผล Production ที่ถึงกำหนด
+
+6. ประมวลผล Shipment Arrivals
+
+7. สร้าง Valid Market Orders
+
+8. Match Orders
+
+9. Commit Trade Transactions
+
+10. ประมวลผล Contract Payments
+
+11. ประเมิน Financial Distress
+
+12. อัปเดต Derived Indicators
+
+13. สร้าง Causal Records
+
+14. ส่ง Presentation Candidates
+    เข้าสู่ Game Director
+
+ลำดับเป็นแนวทาง
+
+ต้องปรับตาม Dependency
+และ Transaction Contract จริง
+
+ห้ามเงินเดือนหรือดอกเบี้ย
+เกิดซ้ำจาก Pipeline หลายส่วน
+
+ห้ามใช้ทรัพยากรชุดเดียว
+ในกิจกรรมที่ขัดแย้งกัน
+
+ใช้ Stable Ordering
+
+ใช้ Seeded RNG
+
+ใช้ Snapshot หรือ Reservation
+เพื่อจัดการการแข่งขันอย่างสม่ำเสมอ
+
+Manual และ Auto x10
+ต้องให้ Canonical State เทียบเท่ากัน
+
+เมื่อใช้ Seed, Version
+และ Command Sequence เดียวกัน
+
+==================================================
+54. ECONOMIC INVARIANTS & ANTI-EXPLOIT
+==================================================
+
+ตรวจ Invariants:
+
+Balanced Financial Ledger
+
+Valid Commodity Stock Movement
+
+Valid Ownership
+
+Valid Loan Balances
+
+Valid Share Counts
+
+Valid Market Orders
+
+Valid Production Inputs
+
+Valid Shipment States
+
+Valid Resource Reservations
+
+Valid Authority
+
+Valid Historical References
+
+ป้องกัน:
+
+Duplicate Salary
+
+Duplicate Interest
+
+Duplicate Dividends
+
+Duplicate Loan Disbursement
+
+Duplicate Insurance Claim
+
+Duplicate Market Fill
+
+Duplicate Inventory
+
+Duplicate Business Valuation
+
+Infinite Currency Conversion Loop
+
+Infinite Credit Loop
+
+Infinite Buy-Sell Profit Loop
+
+Negative Inventory
+
+Unauthorized Withdrawal
+
+Circular Ownership Exploit
+
+Free Production
+
+Free Technology Adoption
+
+Invalid Price
+
+NaN
+
+Infinity
+
+หาก Currency มี Conversion หลายเส้นทาง:
+
+ตรวจ Round-Trip Conversion
+รวมค่าธรรมเนียมและการปัดเศษ
+
+หากมี Buy และ Sell Price:
+
+ตรวจ Spread และ Transaction Costs
+
+ห้ามสร้างกำไรไร้ขีดจำกัด
+จากการซื้อขายที่ไม่มีการเปลี่ยน State จริง
+
+หากพบ Invalid Transaction:
+
+Reject
+
+Rollback ตาม Engine Contract
+
+รักษา Last Valid State
+
+บันทึก Diagnostic
+
+==================================================
+55. SAVE MIGRATION & ECONOMIC PERSISTENCE
+==================================================
+
+รักษา Save Slots จำนวน 3 ช่อง
+
+สำรอง Last Valid Save
+
+รักษา:
+
+World ID
+
+Character IDs
+
+NPC Names
+
+Family Graph
+
+World Month
+
+Character Age
+
+Cash
+
+Deposits
+
+Assets
+
+Inventory
+
+Business Ownership
+
+Employment Contracts
+
+Organizations
+
+Financial Transactions
+
+Debts
+
+Investments
+
+Technology History
+
+Research Projects
+
+Custom Skills
+
+Pending Economic Contracts
+
+Active Shipments
+
+Active Market Orders
+
+Story Threads
+
+Pending Choices
+
+Pending Milestone Presentations
+
+Acknowledgement Status
+
+RNG State
+
+หาก Save เดิม
+ยังไม่มี Detailed Ledger History:
+
+สามารถสร้าง Opening Balance Record
+จากยอดที่ยืนยันได้ ณ เวลา Migration
+
+ห้ามแต่งประวัติรายรับรายจ่ายย้อนหลัง
+
+ห้ามสร้างเจ้าหนี้ปลอม
+
+ห้ามสุ่มเปลี่ยนเจ้าของกิจการ
+
+ห้ามเพิ่มเงินเพื่อให้ Accounting ผ่าน
+
+หากข้อมูลเดิมไม่สมบูรณ์:
+
+แยก Unknown Legacy Data
+
+ระบุข้อจำกัด
+
+รักษาต้นฉบับ
+
+ไม่เปิดธุรกรรมที่ไม่ปลอดภัย
+
+Migration ต้องมี Version
+และทำงานแบบ Idempotent
+
+ห้าม Import หรือ Refresh
+เพิ่มยอดเงินซ้ำ
+
+ห้าม Save ที่ถูกลบกลับมา
+
+==================================================
+56. ECONOMY DEVELOPER TOOLS
+==================================================
+
+ขยาย Developer Tools เดิม
+
+รองรับ:
+
+Ledger Inspector
+
+Financial Account Inspector
+
+Money Supply Reconciliation
+
+Commodity Stock Reconciliation
+
+Market Inspector
+
+Order Matching Trace
+
+Supply Chain Viewer
+
+Production Constraint Inspector
+
+Shipment Inspector
+
+Business Financial Inspector
+
+Ownership Graph Viewer
+
+Loan Schedule Inspector
+
+Bank Balance Sheet Inspector
+
+Investment Valuation Inspector
+
+Economic Cycle Inspector
+
+Historical Transaction Trace
+
+Milestone Pause Inspector
+
+ตัวอย่าง Trace:
+
+NPC Business receives order
+
+→ Validate counterparty
+
+→ Reserve inventory
+
+→ Reserve buyer funds
+
+→ Match quantity and price
+
+→ Commit financial transaction
+
+→ Create delivery obligation
+
+→ Process shipment
+
+→ Confirm arrival
+
+→ Close contract
+
+ทุกขั้นต้องแสดง Record ID จริง
+
+ห้าม Debugger สร้างข้อมูลปลอม
+เพื่อให้รายงานดูสมบูรณ์
+
+ใช้ Test Snapshot แยกจาก Save จริง
+
+ห้ามแสดง Developer Tools
+ใน Production UI ปกติ
+
+==================================================
+57. REQUIRED ECONOMY REGRESSION TESTS
+==================================================
+
+ACCOUNTING:
+
+01. Ledger Entries สมดุล
+
+02. เงินส่วนตัวแยกจากเงินครัวเรือน
+
+03. เงินบริษัทแยกจากเงินเจ้าของ
+
+04. Asset Value ไม่กลายเป็น Cash ฟรี
+
+05. Salary เกิดครั้งเดียวต่อรอบ
+
+06. Interest Accrual ไม่เกิดซ้ำ
+
+07. Dividend ไม่เกินสิทธิ์และเงินที่มี
+
+08. Currency Conversion ไม่มี Infinite Loop
+
+09. ไม่มี NaN หรือ Infinity
+
+10. Opening Balance Migration ไม่เพิ่มเงินซ้ำ
+
+MARKET AND PRODUCTION:
+
+11. Commodity Definitions ผ่าน Validation
+
+12. ราคาสินค้าเปลี่ยนจาก Supply และ Demand จริง
+
+13. ไม่มีสินค้าขายเกิน Available Stock
+
+14. ไม่มีคำสั่งซื้อเกิน Available Funds
+
+15. Partial Fill จัดการ Reserved Funds ถูกต้อง
+
+16. Cancel Order คืนทรัพยากรครั้งเดียว
+
+17. Production ใช้วัตถุดิบจริง
+
+18. Production ไม่เกิน Operational Capacity
+
+19. เทคโนโลยีไม่เพิ่มผลผลิตก่อน Adoption
+
+20. Shipment ไม่สร้าง Inventory ซ้ำ
+
+21. Shipment Arrival Resolve ครั้งเดียว
+
+22. สินค้าสูญหายมี Loss Record
+
+23. Supply Shortage กระทบการผลิตจริง
+
+24. NPC สามารถปรับ Supplier ได้
+
+BUSINESS AND INVESTMENT:
+
+25. Business Formation ใช้เงินทุนจริง
+
+26. Business Revenue ไม่ใช่ Personal Income
+
+27. Business มี Employment Contracts จริง
+
+28. Manager ไม่เกิน Delegated Authority
+
+29. Ownership ไม่เกิน Issued Shares
+
+30. Primary และ Secondary Trading แยกถูกต้อง
+
+31. Corporate Group ไม่ Double Count Assets
+
+32. Valuation ไม่สร้าง Cash
+
+33. Investment Sale ต้องมีผู้ซื้อ
+
+34. Stock Split ไม่สร้างมูลค่ารวมฟรี
+
+35. Royalty เกิดจากสัญญาและยอดจริง
+
+36. Merger ไม่ทำสินทรัพย์ซ้ำ
+
+37. NPC Competitors ไม่ได้รับเงินฟรี
+
+BANKING AND POLICY:
+
+38. Deposit Balance ตรงกับ Bank Liability
+
+39. Loan Disbursement มี Accounting ถูกต้อง
+
+40. Repayment ลดหนี้ตามกฎจริง
+
+41. Default ไม่ลบหนี้ฟรี
+
+42. Insurance Claim ไม่เกิดซ้ำ
+
+43. Bank Financial Distress มีเหตุผลจริง
+
+44. Tax ไม่ถูกเก็บซ้ำ
+
+45. Public Spending มี Funding Source
+
+46. Macro Indicators ใช้ข้อมูลจริง
+
+47. Economic Regime ไม่สุ่มตามปฏิทิน
+
+48. Economic Recovery เกิดจาก Action จริง
+
+WORLD AND DYNASTY:
+
+49. ไม่มี Gate Industry ก่อน First Gate
+
+50. เด็กไม่ข้าม Economic Eligibility
+
+51. ผู้ไม่ตื่นพลังมีเส้นทางเศรษฐกิจที่สมบูรณ์
+
+52. NPC Economy ดำเนินได้เอง
+
+53. Estate Accounting รักษาทรัพย์สินและหนี้
+
+54. ผู้สืบทอดไม่รับ Company Treasury ฟรี
+
+55. Generational Transfer ไม่รีเซ็ตเศรษฐกิจ
+
+56. ธุรกิจดำเนินต่อหลังเจ้าของเสียชีวิตได้
+
+POPUP AND SAVE:
+
+57. ไม่มี Economic Popup ซ้อน
+
+58. ไม่มี Optional Economic Queue สะสม
+
+59. Blessing Popup หยุดเวลาที่ Auto x10
+
+60. Economic Event ไม่แทรก Blessing Popup
+
+61. ไม่มี Salary หรือ Interest ระหว่างอ่าน 60 วินาที
+
+62. ไม่มี Monthly Tick ใหม่ระหว่าง Blocking Popup
+
+63. Resume กลับสู่ Playback เดิม
+
+64. Save / Load รักษา Pending Financial State
+
+65. Refresh ไม่ทำธุรกรรมซ้ำ
+
+66. Delete Save ไม่ทำให้ข้อมูลการเงินเดิมกลับมา
+
+67. Manual และ Auto x10 ให้ผลเทียบเท่ากัน
+
+68. Childhood Pacing ไม่มี Regression
+
+69. ไม่มี Runtime AI API
+
+70. Production Build และ Integration ผ่าน
+
+ทุก Core Integration Test
+ต้องใช้ Engine จริง
+
+ห้ามใช้ Mock เป็นหลักฐาน
+แทนการทำงานของ Core Mechanics
+
+==================================================
+58. FUNCTIONAL ECONOMIC VERTICAL SLICES
+==================================================
+
+SLICE 01 — ORDINARY HOUSEHOLD
+
+ศึกษา
+
+เริ่มทำงาน
+
+รับเงินเดือนจริง
+
+จ่ายค่าใช้จ่าย
+
+ออมเงิน
+
+ดูแลครอบครัว
+
+เกษียณตามเงื่อนไข
+
+ตรวจ Personal Ledger
+และ Household Ledger
+
+SLICE 02 — ISEKAI MERCHANT
+
+ซื้อสินค้าจากผู้ผลิต
+
+จัดสรรเงินทุน
+
+ขนส่ง
+
+ขายสินค้าในตลาดอื่น
+
+จ่ายต้นทุน
+
+ตรวจผลกำไรสุทธิ
+
+ขยายหรือปรับแผนกิจการ
+
+SLICE 03 — MAGICAL MANUFACTURER
+
+เข้าถึงเทคโนโลยีเวท
+
+จัดหาวัสดุ
+
+สร้าง Facility
+
+จ้างแรงงาน
+
+ผลิตสินค้า
+
+ตรวจคุณภาพ
+
+ขายให้ผู้ซื้อจริง
+
+SLICE 04 — HUNTER INDUSTRY
+
+First Gate เกิดแล้ว
+
+มีวัสดุจาก Gate จริง
+
+องค์กรวิจัยสร้างเทคโนโลยี
+
+บริษัทลงทุนกำลังการผลิต
+
+ผลิตอุปกรณ์
+
+กิลด์จัดซื้อ
+
+ตรวจผลต่อ Mission System
+
+SLICE 05 — NON-AWAKENED ENTREPRENEUR
+
+ผู้เล่นไม่ตื่นพลัง
+
+ศึกษาต่อ
+
+ก่อตั้งกิจการ
+
+จ้างผู้เชี่ยวชาญ
+
+สร้างสินค้า
+
+ทำธุรกรรม
+
+สร้างรายได้และชื่อเสียง
+
+SLICE 06 — BANKING AND CREDIT
+
+ฝากเงิน
+
+ขอสินเชื่อ
+
+ประเมินคุณสมบัติ
+
+อนุมัติหรือปฏิเสธ
+
+จ่ายเงินตาม Contract
+
+ชำระหนี้
+
+ตรวจ Bank และ Borrower Accounts
+
+SLICE 07 — INVESTMENT AND OWNERSHIP
+
+ลงทุนในกิจการจริง
+
+สร้าง Ownership Record
+
+ติดตาม Valuation
+
+รับ Dividend หากมีสิทธิ์
+
+ขายหรือถือครองต่อ
+
+ตรวจ Realized และ Unrealized Returns
+
+SLICE 08 — CORPORATE GROUP
+
+ก่อตั้งกิจการ
+
+สร้างหรือซื้อบริษัทในเครือ
+
+แต่งตั้งผู้จัดการ
+
+จัดสรรงบประมาณ
+
+ตรวจรายงานแต่ละบริษัท
+
+ตรวจ Consolidated Accounting
+
+SLICE 09 — ECONOMIC DOWNTURN
+
+เกิด Supply หรือ Demand Shock จริง
+
+กิจการปรับแผน
+
+บางกิจการลดกำลังผลิต
+
+บางกิจการเปลี่ยนตลาด
+
+ตรวจ Debt, Employment และ Recovery
+
+SLICE 10 — BUSINESS DYNASTY
+
+ผู้เล่นก่อตั้งกิจการ
+
+สร้างทรัพย์สิน
+
+เสียชีวิต
+
+จัดการ Estate
+
+โอนสิทธิ์ให้ทายาทตามกฎ
+
+เลือกผู้สืบทอดจริง
+
+กิจการดำเนินต่อโดยไม่ Reset
+
+ทุก Slice ต้องใช้ Engine จริง
+
+ไม่ Hardcode ให้ทุกธุรกิจสำเร็จ
+
+ใช้ Validated Test Fixtures
+เมื่อจำเป็นต้องทดสอบกรณีเฉพาะ
+
+แยก Fixture Results
+ออกจากชีวิตที่สุ่มตามปกติ
+
+==================================================
+59. COUNTERFACTUAL ECONOMIC TESTS
+==================================================
+
+ใช้ Initial State และ Seed
+ที่เทียบเคียงได้
+
+CASE A — SUPPLY SHOCK
+
+Supply วัตถุดิบปกติ
+
+เทียบกับ
+
+Supply ลดลงจากสาเหตุจริง
+
+ตรวจ:
+
+Price
+
+Production
+
+Inventory
+
+Business Response
+
+CASE B — TECHNOLOGY ADOPTION
+
+ค้นพบเทคโนโลยีแต่ยังไม่ใช้
+
+เทียบกับ
+
+ติดตั้งและใช้งานจริง
+
+ตรวจ:
+
+Production Cost
+
+Output
+
+Labor Demand
+
+Profit
+
+CASE C — BUSINESS STRATEGY
+
+เน้นคุณภาพ
+
+เทียบกับ
+
+เน้นต้นทุนต่ำ
+
+ตรวจ:
+
+Target Customers
+
+Sales
+
+Production Cost
+
+Market Share
+
+CASE D — DEBT FINANCING
+
+ขยายกิจการด้วยเงินทุนตนเอง
+
+เทียบกับ
+
+กู้เงินตามเงื่อนไข
+
+ตรวจ:
+
+Cash Flow
+
+Debt
+
+Interest
+
+Business Risk
+
+CASE E — LOGISTICS
+
+มีเส้นทางขนส่งที่ใช้งานได้
+
+เทียบกับ
+
+เส้นทางหยุดชะงัก
+
+ตรวจ:
+
+Arrival Time
+
+Transport Cost
+
+Regional Availability
+
+Market Prices
+
+CASE F — PLAYER INFLUENCE
+
+ผู้เล่นลงทุนในโครงการ
+
+เทียบกับ
+
+ผู้เล่นไม่เข้าร่วม
+
+ตรวจ:
+
+Actual Capital
+
+Project Progress
+
+Alternative Funding
+
+NPC Decisions
+
+CASE G — BUSINESS SUCCESSION
+
+มีการเตรียมผู้บริหารสืบทอด
+
+เทียบกับ
+
+ไม่มีแผนสืบทอด
+
+ตรวจ:
+
+Governance
+
+Business Continuity
+
+Ownership
+
+Estate Settlement
+
+ติดตามผลหลัง:
+
+1 ปี
+
+5 ปี
+
+10 ปี
+
+25 ปี
+
+50 ปี
+
+ตามบริบท
+
+ผลไม่จำเป็นต้องแตกต่างทุกค่า
+
+แต่ต้องมี Causal Records
+อธิบายผลที่เกิดขึ้นจริง
+
+==================================================
+60. MASS ECONOMIC SIMULATION
+==================================================
+
+ใช้ Headless Test Harness เดิม
+
+เสนอเป้าหมาย:
+
+100,000 Financial Transactions
+
+50,000 Market Order Cases
+
+20,000 Production Resolution Cases
+
+10,000 Loan and Repayment Cases
+
+10,000 Shipment Resolution Cases
+
+5,000 Ownership Transfer Cases
+
+1,000 ชีวิตในโลก Isekai
+
+1,000 ชีวิตในโลก Hunter
+
+แยก Unit และ Property-Based Tests
+ออกจาก Full Lifetime Simulations
+
+ตรวจ:
+
+Money Supply Reconciliation
+
+Ledger Integrity
+
+Commodity Conservation
+
+Inventory Integrity
+
+Market Liquidity
+
+Price Stability
+
+Price Diversity
+
+Production Utilization
+
+Business Survival
+
+Income Distribution
+
+Debt Burden
+
+Default Frequency
+
+Investment Outcomes
+
+Economic Cycle Frequency
+
+Industry Diversity
+
+Civilian Career Viability
+
+Player and NPC Wealth Distribution
+
+ห้ามปรับ RNG
+เพื่อให้ผลทดสอบตรงเป้าพอดี
+
+ห้ามบังคับทุกกิจการมีกำไร
+
+ห้ามบังคับทุก NPC
+มีรายได้หรือทรัพย์สินเท่ากัน
+
+ตรวจความผิดปกติที่เกิดจาก Engine
+
+แยกออกจากผลขาดทุน
+หรือความล้มเหลวที่ถูกต้องตามเกม
+
+==================================================
+61. LONG-WORLD ECONOMIC STRESS TEST
+==================================================
+
+ทดสอบทั้งสองโลก
+
+ช่วงเวลา:
+
+10 ปี
+
+50 ปี
+
+100 ปี
+
+300 ปี
+
+500 ปี
+
+1,000 ปี
+
+หาก Environment รองรับ:
+
+5,000 ปี
+
+10,000 ปี
+
+เป้าหมาย Standard Test:
+
+100 Seeds ต่อโลก
+
+เป้าหมาย Long-World Test:
+
+อย่างน้อย 10 Seeds ต่อโลก
+
+Extended Stress Test:
+
+ใช้ Seed ที่ระบุและทำซ้ำได้
+
+ตรวจ:
+
+Wealth Accumulation
+
+Business Generations
+
+Financial Institution Stability
+
+Population Consumption
+
+Production Capacity
+
+Resource Reserves
+
+Technology Adoption
+
+Market Stability
+
+Inflation Trends
+
+Debt Sustainability
+
+Historical Ledger Growth
+
+Save Size Growth
+
+Monthly Tick Performance
+
+ตรวจว่า:
+
+เงินไม่เพิ่มแบบไม่มีเหตุผล
+
+ทรัพยากรไม่เพิ่มโดยไม่มีแหล่ง
+
+ธุรกิจไม่ขยายแบบไร้ขีดจำกัด
+
+ราคาไม่เกิด NaN หรือ Infinity
+
+บริษัทไม่สะสมกำไร
+จาก Duplicate Transactions
+
+ผู้เล่นไม่จำเป็นต้องมีชีวิตอยู่
+เพื่อให้โลกดำเนินการต่อ
+
+ใช้ World-Only Fixture
+เมื่อสายตระกูลสิ้นสุด
+
+ไม่สร้างทายาทปลอม
+
+รายงานจำนวนปีและ Seed ที่รันจริง
+
+==================================================
+62. CHILDHOOD & MILESTONE RELEASE GATE
+==================================================
+
+ทดสอบวัยเด็กทั้งสองโลก
+
+เป้าหมาย:
+
+200 Childhood Runs ต่อโลก
+
+ตรวจ:
+
+Total Popup Count
+
+Optional Popup Count
+
+Required Popup Count
+
+Continuation Popup Count
+
+Acknowledgement Popup Count
+
+Semantic Repetition
+
+Invalid Age Events
+
+Invalid Economic Actions
+
+Premature Power Unlocks
+
+Missing Milestones
+
+ทดสอบ Critical Scenario:
+
+เปิด Auto x10
+
+ดำเนินชีวิตจนได้รับพร
+
+เปิด Blessing Result Popup
+
+ค้างไว้ 60 วินาที
+
+ให้ Scheduler ได้รับ Timer Callback
+ที่เคยถูกตั้งไว้ก่อนเปิด Popup
+
+EXPECTED:
+
+World Month Delta = 0
+
+Character AgeMonths Delta = 0
+
+Monthly Tick Count = 0
+
+Salary Transaction Count = 0
+
+Interest Transaction Count = 0
+
+Dividend Transaction Count = 0
+
+New Monthly Market Fill Count = 0
+
+Popup Interruption Count = 0
+
+Duplicate Reward Count = 0
+
+พรและ Presentation ID ไม่เปลี่ยน
+
+ทดสอบเพิ่ม:
+
+Refresh
+
+Save / Load
+
+Main Menu
+
+Save Slot Transition
+
+Double Acknowledgement
+
+Manual Play
+
+User Pause
+
+Speed Change
+
+หาก Critical Test ไม่ผ่าน:
+
+ห้ามประกาศ Phase 11.7 COMPLETED
+
+==================================================
+63. FULL PHASE EXECUTION WORKFLOW
+==================================================
+
+ดำเนินงานทั้งหมดภายใน Phase 11.7 เดียว
+
+1. Audit existing Economy Domain.
+
+2. Verify previous Engine phases.
+
+3. Verify Hotfix 11.3.1.
+
+4. Protect all valid saves.
+
+5. Establish economic baseline.
+
+6. Consolidate financial accounting.
+
+7. Improve household finance.
+
+8. Improve financial read models.
+
+9. Validate currency rules.
+
+10. Expand commodity definitions.
+
+11. Consolidate stock-flow accounting.
+
+12. Upgrade regional markets.
+
+13. Improve supply and demand.
+
+14. Validate price formation.
+
+15. Improve market order execution.
+
+16. Expand industrial production.
+
+17. Integrate industry sectors.
+
+18. Improve supply chains.
+
+19. Integrate logistics and disruption.
+
+20. Expand business lifecycle.
+
+21. Implement business strategies.
+
+22. Improve delegation.
+
+23. Integrate ownership and equity.
+
+24. Implement corporate groups.
+
+25. Integrate corporate governance.
+
+26. Improve market competition.
+
+27. Integrate product development.
+
+28. Implement intellectual property rights.
+
+29. Upgrade banking.
+
+30. Integrate credit and repayment.
+
+31. Implement financial distress.
+
+32. Expand investment mechanics.
+
+33. Integrate simulated securities markets.
+
+34. Implement valuation and distributions.
+
+35. Integrate acquisition and restructuring.
+
+36. Expand international trade.
+
+37. Integrate government budgets and taxation.
+
+38. Implement macroeconomic indicators.
+
+39. Integrate economic cycles.
+
+40. Implement crisis and recovery.
+
+41. Integrate insurance where supported.
+
+42. Connect autonomous NPC economic decisions.
+
+43. Connect technology adoption.
+
+44. Improve player automation.
+
+45. Integrate economic dynasty.
+
+46. Connect Narrative Framework.
+
+47. Expand validated content gaps.
+
+48. Improve financial UI.
+
+49. Protect milestone pause locks.
+
+50. Protect childhood event pacing.
+
+51. Validate accounting invariants.
+
+52. Add developer diagnostics.
+
+53. Optimize measured bottlenecks.
+
+54. Migrate valid saves safely.
+
+55. Run economic regression tests.
+
+56. Run functional vertical slices.
+
+57. Run counterfactual tests.
+
+58. Run mass economic simulations.
+
+59. Run long-world stress tests.
+
+60. Run milestone pause tests.
+
+61. Validate production build.
+
+62. Fix discovered regressions.
+
+63. Deliver final development report.
+
+ทั้งหมดเป็น Internal Workflow
+
+ไม่ใช่ Subphases
+
+ไม่ต้องรอคำสั่งใหม่ระหว่าง Module
+
+รักษา Working Implementation
+ตลอดการพัฒนา
+
+หาก Environment มีข้อจำกัด:
+
+รักษา Last Verified Checkpoint
+
+รายงานสิ่งที่สำเร็จจริง
+
+รายงานสิ่งที่ยังไม่สำเร็จ
+
+ระบุ Technical Blockers
+
+ห้ามสร้าง Placeholder
+เพื่อประกาศว่า Phase เสร็จแล้ว
+
+==================================================
+64. DEFINITION OF DONE
+==================================================
+
+ECONOMIC DEPTH:
+
+- เงินและทรัพยากรมี Accounting จริง
+- ราคาตลาดตอบสนองต่อสถานการณ์
+- สินค้ามีแหล่งที่มาและการใช้งาน
+- การผลิตมีต้นทุนและข้อจำกัด
+- ห่วงโซ่อุปทานดำเนินงานจริง
+
+BUSINESS DEPTH:
+
+- กิจการมี Lifecycle จริง
+- รายได้และกำไรแยกกัน
+- NPC สามารถบริหารกิจการได้
+- ผู้เล่นสามารถมอบหมายงาน
+- Ownership และ Authority ถูกต้อง
+- ธุรกิจสามารถส่งต่อข้ามรุ่นได้
+
+FINANCIAL DEPTH:
+
+- เงินฝากและสินเชื่อมี Accounting
+- การลงทุนเชื่อมสินทรัพย์จริง
+- ผลตอบแทนไม่ถูกสร้างฟรี
+- ความเสี่ยงและการขาดทุนมีเหตุผล
+- เศรษฐกิจสามารถถดถอยและฟื้นตัวได้
+
+LIVING WORLD:
+
+- NPC Economy ดำเนินได้เอง
+- เทคโนโลยีเปลี่ยนอุตสาหกรรมจริง
+- ภูมิภาคมีเศรษฐกิจแตกต่างกัน
+- ผู้ไม่มีพลังสามารถสร้างความมั่นคง
+- ลูกหลานพบเศรษฐกิจที่เปลี่ยนไป
+
+PLAYER EXPERIENCE:
+
+- ไม่บังคับ Micro-Management
+- มีชีวิตพลเรือนที่สมบูรณ์
+- ไม่มี Economic Event Spam
+- ไม่มี Popup ซ้อน
+- Blessing Popup หยุดเวลาจริง
+
+TECHNICAL:
+
+- ใช้ Single Simulation Kernel
+- ใช้ Single World Clock
+- ใช้ Canonical Economy Ledger
+- ไม่มี Duplicate Transactions
+- ไม่มี Infinite Money Exploit
+- Save Migration ปลอดภัย
+- Critical Regression Tests ผ่านจริง
+- ไม่มี P0/P1 Blocker คงเหลือ
+- Production Build ผ่านจริง
+
+ห้ามประกาศ COMPLETED
+หาก Core Requirements ยังไม่ทำงาน
+
+หาก Critical Test ยังไม่ได้รัน:
+
+รายงาน NOT_EXECUTED
+
+ห้ามนับเป็นผลทดสอบผ่าน
+
+==================================================
+65. FINAL DEVELOPMENT REPORT
+==================================================
+
+สร้างรายงานภายในโปรเจ็กต์:
+
+PHASE_11_7_ECONOMY_REPORT.md
+
+ECONOMIC_DOMAIN_ARCHITECTURE.md
+
+LEDGER_AND_RESOURCE_INTEGRITY_REPORT.md
+
+INDUSTRY_AND_MARKET_SIMULATION_REPORT.md
+
+ECONOMIC_BALANCE_TEST_REPORT.md
+
+รายงาน:
+
+1. Previous Phase Verification
+
+2. Hotfix 11.3.1 Verification
+
+3. Original Economic Architecture
+
+4. Identified Problems
+
+5. Actual Architecture Changes
+
+6. Ledger Implementation
+
+7. Personal Finance Improvements
+
+8. Household Economy
+
+9. Commodity Registry
+
+10. Market Implementation
+
+11. Supply and Demand Model
+
+12. Actual Price Formation Rules
+
+13. Industrial Production
+
+14. Supply Chain Implementation
+
+15. Logistics Implementation
+
+16. Business Lifecycle
+
+17. Business Delegation
+
+18. Corporate Ownership
+
+19. Corporate Governance
+
+20. Market Competition
+
+21. Intellectual Property
+
+22. Banking Implementation
+
+23. Credit Implementation
+
+24. Investment Implementation
+
+25. Valuation Model
+
+26. Government Budget
+
+27. Taxation
+
+28. Economic Cycles
+
+29. Financial Distress and Recovery
+
+30. NPC Economic Intelligence
+
+31. Technology Integration
+
+32. Economic Dynasty
+
+33. Actual Commodity Definition Count
+
+34. Actual Production Recipe Count
+
+35. Actual Business Archetype Count
+
+36. Actual Financial Instrument Count
+
+37. Actual Economic Storylet Count
+
+38. Actual Economic Story Arc Count
+
+39. Functional Vertical Slice Results
+
+40. Counterfactual Test Results
+
+41. Ledger Reconciliation Results
+
+42. Commodity Conservation Results
+
+43. Actual Financial Transactions Tested
+
+44. Actual Simulated Lives
+
+45. Actual Simulated World Years
+
+46. Economic Balance Results
+
+47. Performance Measurements
+
+48. Save Size Growth
+
+49. Save Migration Results
+
+50. Childhood Popup Regression Results
+
+51. Blessing Popup Pause Result
+
+52. Economic Transactions During Popup
+
+53. Popup Interruption Count
+
+54. Files Modified
+
+55. Tests Executed
+
+56. Tests Passed
+
+57. Tests Failed
+
+58. Tests Not Executed
+
+59. Production Build Result
+
+60. Remaining P0 and P1 Issues
+
+61. Known Limitations
+
+62. Deferred Content
+
+63. Remaining Technical Debt
+
+64. Overall Phase 11.7 Status
+
+สถานะ:
+
+COMPLETED
+
+INCOMPLETE
+
+BLOCKED
+
+รายงานตามหลักฐานจริงเท่านั้น
+
+ห้ามนำ Content Targets
+มาแทนจำนวนที่ Implement สำเร็จ
+
+ห้ามสร้างผลกำไรจำลองปลอม
+เพื่อแสดงว่า Economy ทำงาน
+
+ห้ามสร้าง Benchmark ปลอม
+
+ห้ามใช้คำว่า Verified
+หากยังไม่ได้ตรวจสอบจริง
+
+==================================================
+66. PRESERVE ORIGINAL GAME VISION
+==================================================
+
+รักษาข้อกำหนดทั้งหมด:
+
+ONE LIFE, TWO WORLDS
+
+Living World Engine 2.0
+
+Text-Based Life Simulation RPG
+
+Mobile Portrait
+
+Isekai and Hunter
+
+Single Simulation Kernel
+
+Single World Clock
+
+One Month Per Tick
+
+Month Display 1-12
+
+Auto x1 x2 x4 x6 x8 x10
+
+Full-Screen Life Log
+
+Single-Row Focus Bar
+
+Read-Only Stats Popup
+
+Single Active Blocking Popup
+
+Centralized Pause Locks
+
+HP-Based Health
+
+No Fatigue Meter
+
+Six Risk Levels
+
+Cultural NPC Naming
+
+Stable Character Identity
+
+Age 12 Blessing
+
+Age 12 Talent Discovery
+
+First Gate Once Per World
+
+Hunter Awakening
+
+Unique Power Evolution
+
+Custom Skills
+
+Autonomous NPC Intelligence
+
+Infinite Narrative Framework
+
+Living Society
+
+Advanced Career Simulation
+
+Dynamic Civilization
+
+Living Economy
+
+Organizations
+
+Politics
+
+Relationships
+
+Family
+
+Personal Main Story
+
+World Main Story
+
+Butterfly Effect
+
+Generational Gameplay
+
+Inheritance
+
+Death and Legacy
+
+Three Save Slots
+
+Thai Localization
+
+No Runtime AI API
+
+ห้ามเปลี่ยนเกมเป็น:
+
+Stock Trading Simulator
+
+Accounting Simulator
+
+Factory Management Simulator
+
+Tycoon Game ที่บังคับทุกคนทำธุรกิจ
+
+Real-Time Strategy Game
+
+ให้ผู้เล่นเลือกวิถีชีวิตของตนเอง
+
+เศรษฐกิจเป็นส่วนหนึ่งของโลก
+
+ไม่ใช่ระบบที่บังคับผู้เล่น
+ต้องแสวงหาความร่ำรวยตลอดเวลา
+
+==================================================
+FINAL ECONOMIC DESIGN PHILOSOPHY
+==================================================
+
+An economy is not a number.
+
+An economy is a network of lives.
+
+เงินทุกจำนวนต้องมีที่มา
+
+สินค้าทุกชิ้นต้องมีแหล่งกำเนิด
+
+ทุกกิจการต้องมีผู้ดำเนินงาน
+
+ทุกการลงทุนต้องมีผลลัพธ์ที่เป็นไปได้
+
+ทุกความสำเร็จต้องมีเหตุผล
+
+เกษตรกรสามารถผลิตอาหาร
+
+ช่างฝีมือสามารถสร้างเครื่องมือ
+
+นักวิจัยสามารถสร้างเทคโนโลยี
+
+พ่อค้าสามารถเชื่อมโยงตลาด
+
+ผู้ประกอบการสามารถสร้างงาน
+
+ผู้บริหารสามารถพัฒนาสถาบัน
+
+นักลงทุนสามารถสนับสนุนกิจการ
+
+คนธรรมดาสามารถสร้างความมั่นคง
+ให้ตนเองและครอบครัวได้
+
+กิจการหนึ่งที่เริ่มจากร้านค้าเล็ก ๆ
+
+อาจเติบโตกลายเป็นเครือธุรกิจ
+
+หรืออาจคงเป็นกิจการครอบครัว
+
+หรืออาจล้มเหลวและเปิดโอกาส
+ให้เจ้าของเริ่มต้นชีวิตใหม่
+
+ทุกเส้นทางควรเป็นไปได้
+ตามกลไกที่มีอยู่จริง
+
+ให้เศรษฐกิจเปลี่ยนตามสังคม
+
+ให้เทคโนโลยีเปลี่ยนอุตสาหกรรม
+
+ให้ NPC สร้างโอกาสของตนเอง
+
+ให้ธุรกิจดำเนินต่อหลังผู้ก่อตั้งเสียชีวิต
+
+ให้มรดกทางเศรษฐกิจมีทั้งโอกาส
+และความรับผิดชอบ
+
+และให้ผู้เล่นสามารถเลือกได้ว่า
+
+ความมั่งคั่งมีความหมายอย่างไร
+
+ต่อชีวิตของตนเอง
+
+==================================================
+FINAL EXECUTION COMMAND
+==================================================
+
+IMPLEMENT THE ENTIRE PHASE 11.7 NOW.
+
+EXTEND LIVING WORLD ENGINE 2.0.
+
+UPGRADE THE EXISTING ECONOMY DOMAIN.
+
+IMPLEMENT A UNIFIED ECONOMIC LEDGER.
+
+IMPLEMENT STOCK-FLOW RESOURCE ACCOUNTING.
+
+IMPLEMENT DYNAMIC REGIONAL MARKETS.
+
+IMPLEMENT REAL SUPPLY AND DEMAND.
+
+IMPLEMENT FUNCTIONAL PRICE FORMATION.
+
+IMPLEMENT INDUSTRIAL PRODUCTION.
+
+IMPLEMENT GLOBAL SUPPLY CHAINS.
+
+IMPLEMENT REAL LOGISTICS.
+
+IMPLEMENT ADVANCED BUSINESS LIFECYCLES.
+
+IMPLEMENT BUSINESS STRATEGY AND DELEGATION.
+
+IMPLEMENT CORPORATE OWNERSHIP.
+
+IMPLEMENT CORPORATE GOVERNANCE.
+
+IMPLEMENT INTELLECTUAL PROPERTY AND LICENSING.
+
+IMPLEMENT BANKING AND CREDIT.
+
+IMPLEMENT SIMULATED INVESTMENT MECHANICS.
+
+IMPLEMENT INTERNATIONAL TRADE.
+
+IMPLEMENT GOVERNMENT BUDGETS AND TAXATION.
+
+IMPLEMENT ECONOMIC CYCLES.
+
+IMPLEMENT ECONOMIC CRISIS AND RECOVERY.
+
+IMPLEMENT AUTONOMOUS NPC ECONOMIES.
+
+IMPLEMENT MULTI-GENERATIONAL BUSINESS LEGACIES.
+
+CONNECT DYNAMIC CIVILIZATION.
+
+CONNECT TECHNOLOGY ADOPTION.
+
+CONNECT ADVANCED CAREERS.
+
+CONNECT THE ULTIMATE POWER SYSTEM.
+
+CONNECT NPC INTELLIGENCE.
+
+CONNECT LIVING SOCIETY.
+
+CONNECT THE INFINITE NARRATIVE FRAMEWORK.
+
+MAKE EVERY ECONOMIC TRANSACTION TRACEABLE.
+
+MAKE EVERY BUSINESS FUNCTIONAL.
+
+MAKE EVERY RESOURCE ACCOUNTABLE.
+
+MAKE EVERY INVESTMENT STATE-BASED.
+
+MAKE THE ECONOMY EVOLVE INDEPENDENTLY.
+
+PRESERVE ALL VALID PLAYER SAVES.
+
+PRESERVE CULTURAL NPC NAMING.
+
+PRESERVE AGE 12 MILESTONES.
+
+PRESERVE FIRST GATE WORLD RULES.
+
+PRESERVE CHILDHOOD EVENT PACING.
+
+PRESERVE HOTFIX 11.3.1.
+
+NEVER INTERRUPT BLESSING RESULT POPUPS.
+
+NEVER ADVANCE TIME WHILE READING
+BLOCKING MILESTONE RESULTS.
+
+DO NOT CREATE DUPLICATE ENGINES.
+
+DO NOT CREATE DUPLICATE SCHEDULERS.
+
+DO NOT CREATE DUPLICATE TRANSACTIONS.
+
+DO NOT CREATE INFINITE MONEY.
+
+DO NOT CREATE INFINITE RESOURCES.
+
+DO NOT FORCE REPETITIVE ECONOMIC EVENTS.
+
+DO NOT CREATE FAKE BUSINESS REVENUE.
+
+DO NOT CREATE FAKE FINANCIAL HISTORIES.
+
+DO NOT CREATE PLACEHOLDER SYSTEMS.
+
+DO NOT USE RUNTIME AI APIS.
+
+RUN REAL ACCOUNTING INTEGRITY TESTS.
+
+RUN REAL ECONOMIC REGRESSION TESTS.
+
+RUN REAL INDUSTRIAL SIMULATIONS.
+
+RUN REAL MILESTONE PAUSE TESTS.
+
+REPORT ACTUAL IMPLEMENTATION RESULTS.
+
+START FULL PHASE 11.7 IMPLEMENTATION NOW.

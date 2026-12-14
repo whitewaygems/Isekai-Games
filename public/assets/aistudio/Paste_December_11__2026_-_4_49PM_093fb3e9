@@ -1,0 +1,4670 @@
+
+# PHASE 11.5 — ULTIMATE POWER SYSTEM & EVOLUTION ENGINE
+# ONE LIFE, TWO WORLDS
+# LIVING WORLD ENGINE 2.0
+# ADVANCED DIVINE BLESSING
+# ADVANCED HUNTER AWAKENING
+# UNIQUE ABILITY ARCHITECTURE
+# MULTIDIMENSIONAL POWER PROGRESSION
+# DYNAMIC POWER EVOLUTION
+# CUSTOM SKILL CREATION
+# SKILL FUSION & SYNERGY
+# MAGICAL AND DIMENSIONAL RESEARCH
+# LEGENDARY POWER DEVELOPMENT
+# MULTI-GENERATIONAL POWER LEGACY
+# NO RUNTIME AI API
+
+==================================================
+ROLE & EXECUTION INSTRUCTION
+==================================================
+
+Act as a professional AAA game development team:
+
+- Executive Game Director
+- Principal Game Architect
+- Lead RPG Systems Designer
+- Power Systems Architect
+- Progression Systems Engineer
+- Magic System Designer
+- Combat Simulation Designer
+- Procedural Ability Designer
+- Gameplay Balance Engineer
+- NPC Cognitive Systems Engineer
+- Narrative Systems Designer
+- Senior TypeScript Developer
+- Mobile UI/UX Engineer
+- Performance Engineer
+- Automated QA Engineer
+
+Continue developing the EXISTING project:
+
+ONE LIFE, TWO WORLDS
+ชีวิตเดียว สองโลก
+
+Continue directly after:
+
+Phase 11.4 — Advanced Career Simulation
+
+Use Living World Engine 2.0.
+
+Implement the ENTIRE Phase 11.5
+as one integrated development task.
+
+DO NOT split into user-facing subphases.
+
+DO NOT require another continuation prompt.
+
+DO NOT deliver only a power system design document.
+
+Inspect the actual source code.
+
+Extend the existing Power Framework.
+
+Implement actual gameplay mechanics.
+
+Integrate every relevant existing system.
+
+Preserve all valid player saves.
+
+Run actual regression tests.
+
+ห้ามสร้างโปรเจ็กต์ใหม่
+ห้ามสร้าง Power Engine ซ้ำ
+ห้ามสร้าง Combat Engine ซ้ำ
+ห้ามสร้าง Simulation Kernel ซ้ำ
+ห้ามสร้าง Scheduler ซ้ำ
+ห้ามรีเซ็ต Save เดิม
+ห้ามลบ Feature ที่ใช้งานได้
+ห้ามใช้ Runtime AI API
+
+==================================================
+1. ULTIMATE POWER SYSTEM VISION
+==================================================
+
+เปลี่ยนระบบพลังจาก:
+
+STATIC POWER + RARITY + LEVEL
+
+เป็น:
+
+EVOLVING INDIVIDUAL POWER ECOSYSTEM
+
+พลังทุกชนิดควรมี:
+
+Identity
+
+Origin
+
+Mechanics
+
+Potential
+
+Strengths
+
+Limitations
+
+Compatibility
+
+Mastery
+
+Evolution Possibilities
+
+Professional Applications
+
+Research Possibilities
+
+Narrative Implications
+
+ผู้เล่นสามารถ:
+
+ค้นพบพรสวรรค์
+
+ตื่นพลัง
+
+ฝึกฝน
+
+พัฒนาความชำนาญ
+
+เลือกสายเชี่ยวชาญ
+
+ค้นพบการประยุกต์ใช้
+
+วิวัฒนาการพลัง
+
+คิดค้นสกิลใหม่
+
+ผสมผสานศาสตร์
+
+พัฒนาเทคนิคเฉพาะตัว
+
+สร้างศาสตร์แขนงใหม่
+
+ถ่ายทอดความรู้
+
+สร้างสถาบันหรือสำนัก
+
+ทิ้งผลงานให้คนรุ่นหลัง
+
+ห้ามทุกพลัง
+มีความแตกต่างเพียงชื่อและตัวเลข Damage
+
+ห้ามทุกเส้นทางพลัง
+ลงเอยด้วยการเพิ่มพลังโจมตี
+
+พลังสนับสนุน การรักษา การผลิต
+การวิเคราะห์ การวิจัย และการศึกษา
+
+ต้องสามารถมีความลึก
+เทียบเคียงกับพลังสายต่อสู้
+
+==================================================
+2. VERIFY EXISTING ENGINE
+==================================================
+
+ตรวจ Implementation จาก:
+
+Phase 3 — Advanced Stats and Power
+
+Phase 8.7 — Awakening and Skill Expansion
+
+Phase 9.8 — Unique Power Evolution
+
+Phase 11 — Living World Engine 2.0
+
+Phase 11.1 — NPC Intelligence
+
+Phase 11.2 — Infinite Narrative Framework
+
+Phase 11.3 — Living Society
+
+Hotfix 11.3.1 — Milestone Popup and Time Pause
+
+Phase 11.4 — Advanced Career Simulation
+
+ตรวจระบบจริง:
+
+Power Registry
+
+Blessing Registry
+
+Awakening Handler
+
+Skill Registry
+
+Custom Skill Registry
+
+Skill Effect Handlers
+
+Evolution Graph
+
+Research Projects
+
+Progression Framework
+
+Combat and Mission Resolver
+
+Shared Risk Engine
+
+NPC Cognition
+
+Career System
+
+Knowledge and Memory
+
+Universal Action System
+
+Command Processor
+
+Transaction Engine
+
+Game Director
+
+Modal Manager
+
+Simulation Pause Lock
+
+Save Manager
+
+สร้าง Baseline Report
+
+แยกสถานะ:
+
+IMPLEMENTED_AND_VERIFIED
+
+IMPLEMENTED_UNVERIFIED
+
+PARTIAL
+
+BROKEN
+
+MISSING
+
+DUPLICATED
+
+ห้ามสร้างระบบใหม่ทับของเดิม
+เพื่อหลีกเลี่ยงการตรวจ Architecture
+
+หาก Dependency ยังไม่สมบูรณ์:
+
+แก้เฉพาะส่วนที่จำเป็น
+
+รักษา Canonical State
+
+เพิ่ม Regression Tests
+
+==================================================
+3. POWER DOMAIN ARCHITECTURE
+==================================================
+
+ขยาย Power Domain เดิม
+
+แยก Entity และ Definition:
+
+PowerDefinition
+
+PowerInstance
+
+PowerSource
+
+BlessingDefinition
+
+AwakeningProfile
+
+AffinityDefinition
+
+AbilityDefinition
+
+SkillDefinition
+
+SkillInstance
+
+SkillComponent
+
+EffectDefinition
+
+EvolutionNode
+
+EvolutionGraph
+
+MasteryRecord
+
+BreakthroughRecord
+
+ResearchProject
+
+CustomSkillDefinition
+
+PowerAssessment
+
+ProfessionalCertification
+
+KnowledgeRecord
+
+PowerHistory
+
+ทุก Entity ต้องมี Stable ID
+
+ห้ามใช้ชื่อพลังเป็น Primary Key
+
+แยก:
+
+IMMUTABLE DEFINITION
+
+ข้อมูลต้นแบบที่มี Version
+
+RUNTIME INSTANCE
+
+ข้อมูลพลังของตัวละคร
+
+HISTORICAL RECORD
+
+ผลลัพธ์และการเปลี่ยนแปลงในอดีต
+
+DERIVED READ MODEL
+
+ค่าที่คำนวณเพื่อแสดงผล
+
+ห้ามเก็บค่าพลังที่คำนวณแล้ว
+หลายตำแหน่งจนขัดแย้งกัน
+
+ทุกการเปลี่ยนแปลงพลัง
+ต้องผ่าน Command Processor
+
+ไม่ให้ UI แก้ Gameplay State โดยตรง
+
+==================================================
+4. UNIVERSAL POWER CONTRACT
+==================================================
+
+สร้างหรือปรับ PowerDefinition
+
+ตัวอย่าง:
+
+PowerDefinition {
+  id
+  version
+  nameTh
+  descriptionTh
+  worldScope
+  sourceType
+  powerFamilyId
+  rarity
+  affinityTags
+  capabilityTags
+  allowedEffectIds
+  activationRequirements
+  resourceModelId
+  scalingRules
+  limitations
+  masteryProfileId
+  evolutionGraphId
+  compatibleComponentIds
+  incompatibleComponentIds
+  professionalApplications
+  knowledgeRequirements
+  narrativeTags
+}
+
+PowerInstance {
+  instanceId
+  ownerId
+  definitionId
+  definitionVersion
+  acquisitionRecordId
+  acquiredWorldMonth
+  currentStatus
+  discoveredCapabilities
+  activeEvolutionNodes
+  masteryReferences
+  limitations
+  modificationHistory
+}
+
+ใช้ Interface ที่เหมาะสม
+กับ Source Code จริง
+
+ห้าม PowerDefinition เป็นเพียง:
+
+name
+rarity
+damageMultiplier
+
+ทุกพลังที่เปิดให้ใช้งาน
+ต้องมี Effect Handler จริง
+
+หาก Power Definition ถูกสร้าง
+แต่ไม่มี Handler รองรับ:
+
+ไม่อนุญาตให้เข้าสู่ Gameplay
+
+==================================================
+5. POWER SOURCE & ORIGIN
+==================================================
+
+แยกต้นกำเนิดของพลัง
+
+ISEKAI:
+
+Divine Blessing
+
+Innate Magical Affinity
+
+Learned Magic
+
+Ancient Knowledge
+
+Artifact-Based Ability
+
+Contract-Based Ability
+
+Research-Derived Technique
+
+Species-Specific Ability
+
+ใช้เฉพาะ Source ที่ Lore รองรับ
+
+HUNTER:
+
+First Awakening
+
+Innate Awakened Ability
+
+Developed Hunter Technique
+
+Second Awakening
+
+Power Evolution
+
+Equipment-Assisted Capability
+
+Dimensional Research
+
+Learned Professional Technique
+
+COMMON:
+
+Physical Training
+
+Knowledge
+
+Craftsmanship
+
+Perception
+
+Strategic Skills
+
+Professional Skills
+
+ห้ามทุกความสามารถ
+ถูกนับเป็นพลังเหนือธรรมชาติ
+
+แยกทักษะทั่วไป
+ออกจากพลังที่ต้องผ่าน Milestone
+
+World Pack ต้องกำหนด
+ว่าพลังประเภทใดเกิดขึ้นได้
+
+ห้ามนำกฎ Divine Blessing
+ไปใช้กับ Hunter โดยตรง
+
+ห้ามนำ Hunter Awakening
+ไปใช้ใน Isekai โดยไม่มี Lore รองรับ
+
+==================================================
+6. POWER STATUS & AVAILABILITY
+==================================================
+
+รักษาการแยกสถานะเดิม
+
+ตัวอย่าง Power Status:
+
+NOT_ELIGIBLE
+
+PENDING_DISCOVERY
+
+UNAWAKENED
+
+NO_BLESSING
+
+AVAILABLE
+
+ACTIVE
+
+DORMANT
+
+RESTRICTED
+
+SEALED
+
+LOST
+
+UNKNOWN
+
+ใช้เฉพาะสถานะที่ Lore
+และระบบเดิมรองรับจริง
+
+แยก:
+
+มีพลังหรือไม่
+
+ทราบว่ามีพลังหรือไม่
+
+มีสิทธิ์ใช้พลังหรือไม่
+
+สามารถใช้ได้ในขณะนี้หรือไม่
+
+มีใบรับรองวิชาชีพหรือไม่
+
+ตัวอย่าง:
+
+ผู้เล่นตื่นพลังแล้ว
+แต่ได้รับบาดเจ็บ
+
+อาจมีพลังอยู่
+
+แต่ไม่สามารถใช้งานเต็มประสิทธิภาพ
+
+ผู้เล่นมีพรด้านเวทมนตร์
+
+แต่ยังไม่ได้เรียนรู้เวทเฉพาะชนิด
+
+ไม่ควรใช้เวทนั้นได้โดยอัตโนมัติ
+
+ห้ามแสดงพลังระดับ F
+สำหรับผู้ไม่ตื่นพลังโดยไม่มีเหตุผล
+
+ห้ามถือว่าทุกคนในโลก Hunter
+เป็น Hunter
+
+==================================================
+7. AGE 12 MILESTONE PROTECTION
+==================================================
+
+CRITICAL GAME RULE
+
+12 YEARS = 144 CHARACTER AGE MONTHS
+
+ก่อนอายุครบ 12 ปี:
+
+อนุญาต:
+
+บุคลิก
+
+ความสนใจ
+
+ความถนัดทั่วไป
+
+ทักษะพื้นฐาน
+
+การเรียนรู้
+
+การพัฒนาร่างกาย
+
+ความรู้ทฤษฎีที่เหมาะสมตามวัย
+
+ไม่อนุญาต:
+
+การเปิดเผยพรสวรรค์พิเศษก่อนกำหนด
+
+การได้รับ Divine Blessing ก่อนกำหนด
+
+การใช้พลังที่ต้องผ่าน Awakening
+
+การแสดง Hidden Potential ที่ยังไม่ค้นพบ
+
+การได้รับ Special Skill
+จากระบบพรที่ยังไม่ปลดล็อก
+
+เมื่อถึง Character AgeMonths 144:
+
+ISEKAI:
+
+เข้าสู่ Mandatory Blessing Milestone
+
+หากยังเข้าพิธีไม่ได้ตาม Lore:
+
+เก็บ Pending Milestone
+
+ห้ามสุ่มทิ้ง
+
+HUNTER:
+
+ตรวจว่า First Gate เกิดแล้วหรือไม่
+
+เข้าสู่ Awakening Evaluation
+ตามเงื่อนไขของโลก
+
+First Gate เป็น World Milestone
+
+เกิดเมื่อ World Month 144
+ใน Scenario เริ่มต้นเดิม
+
+เพียงครั้งเดียวต่อโลก
+
+ห้าม World Month ถูก Reset
+เมื่อเปลี่ยนผู้สืบทอด
+
+NPC ทุกคนต้องใช้กฎเดียวกัน
+
+==================================================
+8. DIVINE BLESSING SYSTEM 2.0
+==================================================
+
+โลก Isekai
+
+ขยาย Divine Blessing
+ให้มีความหมายหลายด้าน
+
+ตัวอย่าง Blessing Families:
+
+Elemental Affinity
+
+Magical Control
+
+Physical Enhancement
+
+Healing
+
+Regeneration
+
+Perception
+
+Knowledge
+
+Wisdom
+
+Craftsmanship
+
+Alchemy
+
+Nature
+
+Summoning
+
+Spirit Communication
+
+Spatial Affinity
+
+Protection
+
+Leadership
+
+Agriculture
+
+Artistic Creation
+
+Learning Efficiency
+
+Magical Research
+
+พรแต่ละประเภทต้องมี:
+
+Blessing Identity
+
+Specific Capabilities
+
+Affinity
+
+Passive Effects
+
+Active Effects หากมี
+
+Development Path
+
+Limitations
+
+Compatible Skills
+
+Professional Applications
+
+Evolution Conditions
+
+ตัวอย่าง:
+
+พรแห่งปัญญา
+
+สนับสนุนการเรียนรู้และการวิเคราะห์
+
+ไม่ได้ทำให้รู้ทุกศาสตร์โดยอัตโนมัติ
+
+พรแห่งช่างศักดิ์สิทธิ์
+
+สนับสนุนการสร้างและปรับปรุงผลงาน
+
+ยังต้องใช้วัสดุ แบบแปลน
+เครื่องมือ และความชำนาญจริง
+
+พรแห่งเปลวเพลิง
+
+อาจมีศักยภาพด้านการควบคุมไฟ
+
+แต่ต้องฝึกการควบคุม
+และเรียนรู้เทคนิคที่เกี่ยวข้อง
+
+ห้ามทุกพร
+แจกสกิลระดับสูงทันที
+
+==================================================
+9. BLESSING ACQUISITION & RARITY
+==================================================
+
+รักษาระบบ Rarity เดิม
+หากมี Canonical Scale อยู่แล้ว
+
+หากต้องขยาย:
+
+สามารถรองรับแนวคิด:
+
+COMMON
+
+UNCOMMON
+
+RARE
+
+EPIC
+
+LEGENDARY
+
+MYTHIC
+
+DIVINE
+
+ไม่บังคับเพิ่มทุกระดับ
+หากขัดกับ Balance เดิม
+
+ตรวจ Probability Distribution
+ของ Blessing Registry
+
+ทุกระดับต้องมี:
+
+Rarity Meaning
+
+Availability Conditions
+
+Potential Range
+
+Unique Capability Rules
+
+Balancing Limitations
+
+ห้าม Rarity ถูกใช้เป็น
+Damage Multiplier เพียงอย่างเดียว
+
+ห้ามครอบครัวร่ำรวย
+ได้รับพรหายากโดยอัตโนมัติ
+
+ห้ามผู้เล่นได้รับพร Legendary
+เพียงเพราะเป็นตัวละครหลัก
+
+ใช้ Seeded RNG
+
+Resolve ผลเพียงครั้งเดียว
+
+บันทึก:
+
+Milestone ID
+
+Character ID
+
+Blessing Definition ID
+
+Rarity
+
+Acquisition Month
+
+RNG Reference
+
+Resolution Record
+
+ห้าม Refresh หรือ Save / Load
+ทำให้สุ่มพรใหม่
+
+==================================================
+10. HUNTER AWAKENING SYSTEM 2.0
+==================================================
+
+โลก Hunter
+
+ขยาย Awakening Handler เดิม
+
+Awakening ต้องพิจารณา:
+
+Character Eligibility
+
+World Era
+
+Age Requirements
+
+Lore-Specific Conditions
+
+Existing Awakening History
+
+Awakening Outcome สามารถเป็น:
+
+ไม่ได้ตื่นพลัง
+
+ตื่นพลังทั่วไป
+
+ตื่นพลังเฉพาะทาง
+
+ตื่นพลังหายาก
+
+ผลอื่นที่มีอยู่ตาม Lore
+
+ห้ามทุกคนตื่นพลังสำเร็จ
+
+ห้ามแก้ Awakening Probability
+โดยไม่มีการทดสอบ Balance
+
+ผู้ที่ไม่ตื่นพลัง
+ยังสามารถเรียนรู้ทักษะทั่วไป
+
+เข้าสู่อาชีพพลเรือน
+
+พัฒนาเทคโนโลยี
+
+บริหารองค์กร
+
+ทำงานวิจัย
+
+และสร้างความเปลี่ยนแปลงในโลกได้
+
+หาก Lore เดิมรองรับ
+Late Awakening หรือ Second Awakening:
+
+ใช้ Milestone และ Handler เดิม
+
+ห้ามประเมินซ้ำทุกเดือน
+เพื่อเพิ่มโอกาสจนทุกคนตื่นพลัง
+
+==================================================
+11. HUNTER POWER FAMILY LIBRARY
+==================================================
+
+ขยายคลังพลังให้หลากหลาย
+
+ตัวอย่าง Power Families:
+
+01. Physical Enhancement
+เสริมสมรรถภาพร่างกาย
+
+02. Speed and Mobility
+ความเร็วและการเคลื่อนที่
+
+03. Defensive Abilities
+การป้องกัน
+
+04. Elemental Manipulation
+ควบคุมธาตุ
+
+05. Energy Manipulation
+ควบคุมพลังงาน
+
+06. Healing and Restoration
+การรักษาและฟื้นฟู
+
+07. Sensory Abilities
+การรับรู้
+
+08. Detection and Analysis
+การตรวจจับและวิเคราะห์
+
+09. Spatial Manipulation
+การควบคุมพื้นที่
+
+10. Gravity Manipulation
+การควบคุมแรงโน้มถ่วง
+
+11. Force Manipulation
+การควบคุมแรง
+
+12. Barrier Creation
+การสร้างเขตป้องกัน
+
+13. Summoning
+การอัญเชิญ
+
+14. Construct Creation
+การสร้างสิ่งประกอบจากพลัง
+
+15. Support and Enhancement
+การสนับสนุน
+
+16. Resource Manipulation
+การจัดการทรัพยากรเฉพาะทาง
+
+17. Material Manipulation
+การควบคุมวัสดุ
+
+18. Environmental Adaptation
+การปรับตัวต่อสภาพแวดล้อม
+
+19. Information-Based Abilities
+ความสามารถด้านข้อมูล
+
+20. Anomalous Abilities
+พลังผิดปกติตาม Lore
+
+แต่ละ Family ต้องมี
+Capability Contract แตกต่างกัน
+
+ไม่จำเป็นต้องมีทุก Family
+หาก Engine ยังไม่มี Handler รองรับ
+
+พลังที่ยังไม่มีระบบทำงานจริง
+ต้องอยู่ใน Development Registry
+
+ห้ามเปิดให้สุ่มได้รับใน Production
+
+==================================================
+12. UNIQUE INDIVIDUAL POWER IDENTITY
+==================================================
+
+ให้พลังประเภทเดียวกัน
+สามารถพัฒนาแตกต่างกันรายบุคคล
+
+ตัวอย่าง:
+
+NPC A ได้พลังควบคุมไฟ
+
+พัฒนาด้านอุณหภูมิ
+
+NPC B ได้พลังควบคุมไฟ
+
+พัฒนาด้านความแม่นยำ
+
+NPC C ได้พลังควบคุมไฟ
+
+พัฒนาด้านการสร้างและรักษารูปแบบ
+
+ความแตกต่างเกิดจาก:
+
+Training History
+
+Mastery Distribution
+
+Known Techniques
+
+Research Experience
+
+Evolution Choices
+
+Mentors
+
+Professional Experience
+
+Compatible Skills
+
+Current Limitations
+
+ห้ามสุ่ม Modifier จำนวนมาก
+จน Power Identity ไม่มีเหตุผล
+
+ห้ามสร้างชื่อพลังใหม่
+แล้วนับว่าเป็นพลังเฉพาะตัว
+หากกลไกเหมือนเดิมทั้งหมด
+
+ให้ Unique Identity เกิดจาก
+ความสามารถและประวัติการพัฒนาจริง
+
+ไม่จำเป็นต้องให้ทุก NPC
+มีพลังที่ไม่มีใครเหมือน
+
+==================================================
+13. MULTIDIMENSIONAL POWER ATTRIBUTES
+==================================================
+
+แยกมิติของพลัง
+
+OUTPUT
+กำลังของผลลัพธ์
+
+CONTROL
+ความแม่นยำในการควบคุม
+
+EFFICIENCY
+ประสิทธิภาพในการใช้ทรัพยากร
+
+CAPACITY
+ความสามารถในการรองรับหรือเก็บพลัง
+ตาม Resource Model ของพลังนั้น
+
+RANGE
+ระยะที่ความสามารถทำงานได้
+
+DURATION
+ระยะเวลาที่รักษาผลไว้ได้
+
+STABILITY
+ความมั่นคงของการใช้พลัง
+
+VERSATILITY
+ความหลากหลายในการประยุกต์
+
+MASTERY
+ความชำนาญจริง
+
+ไม่บังคับทุกพลัง
+ต้องมีทุก Attribute
+
+ตัวอย่าง:
+
+พลังรับรู้ข้อมูล
+
+อาจไม่ต้องมี Damage Output
+
+แต่มี:
+
+Information Accuracy
+
+Detection Range
+
+Processing Capacity
+
+Information Limitations
+
+ใช้ Derived Attributes
+จาก Canonical Stats และ Power State
+
+ห้ามสร้างระบบ Stats ใหม่
+ที่เพิ่มโบนัสซ้ำกับ Stats เดิม
+
+==================================================
+14. POWER RESOURCE & LIMITATION MODEL
+==================================================
+
+ใช้ Resource Model ที่มีอยู่จริง
+
+ตัวอย่าง:
+
+Mana Attribute
+
+Usable Mana
+
+Ability Resource
+
+Activation Cost
+
+Maintenance Cost
+
+Cooldown
+
+Usage Limit
+
+Equipment Requirements
+
+Concentration Requirements
+
+แยก MANA Attribute
+ออกจากทรัพยากรที่ใช้พลังได้จริง
+
+ผู้ไม่มีพลังเหนือธรรมชาติ
+
+อาจมีค่า Attribute ตามระบบเดิม
+
+แต่ไม่ได้หมายความว่า
+สามารถใช้เวทหรือพลังได้
+
+ไม่เพิ่ม Fatigue Meter
+
+ไม่เพิ่ม Resource Bar ใหม่
+โดยไม่มีความจำเป็น
+
+หากพลังไม่ใช้ Mana:
+
+ใช้ข้อจำกัดที่ Lore รองรับ
+
+ตัวอย่าง:
+
+จำนวนการใช้งาน
+
+ระยะ
+
+ความจุ
+
+เวลา
+
+อุปกรณ์
+
+เงื่อนไขเป้าหมาย
+
+การใช้พลังต้องมีต้นทุนจริง
+ตาม Effect Contract
+
+ห้าม Resource Recovery
+มากกว่า Consumption แบบวนซ้ำ
+จนสร้างทรัพยากรไม่จำกัด
+
+==================================================
+15. MASTERING POWER THROUGH PRACTICE
+==================================================
+
+Mastery ต้องเกิดจากกิจกรรมจริง
+
+Mastery Sources:
+
+Training
+
+Mentorship
+
+Practical Usage
+
+Mission Experience
+
+Research
+
+Experimentation
+
+Professional Work
+
+Observation
+
+Knowledge Study
+
+Relevant Projects
+
+การฝึกฝนต้องสัมพันธ์กับ:
+
+Power Type
+
+Skill Definition
+
+Current Mastery
+
+Training Quality
+
+Available Resources
+
+Learning Affinity
+
+Mentor Capability
+
+Activity Allocation
+
+ให้ Mastery แต่ละชนิด
+เติบโตแตกต่างกัน
+
+ตัวอย่าง:
+
+ผู้เล่นใช้พลังรักษาในวิชาชีพ
+
+อาจพัฒนาความแม่นยำ
+และประสิทธิภาพการรักษา
+
+ผู้เล่นใช้พลังเดียวกัน
+ในการสนับสนุนภารกิจ
+
+อาจพัฒนาความเร็ว
+และการใช้งานหลายเป้าหมาย
+
+ไม่เพิ่ม Mastery ของทุกสกิล
+พร้อมกันจากการฝึกหนึ่งครั้ง
+
+ไม่เพิ่ม Mastery จากข้อความ Log
+
+ห้ามการเปิด Stats Popup
+ทำให้พลังเพิ่มขึ้น
+
+==================================================
+16. ADVANCED TRAINING & DIMINISHING RETURNS
+==================================================
+
+รักษาความก้าวหน้าระยะยาว
+
+การฝึกขั้นพื้นฐาน
+อาจมีอัตราการพัฒนาแตกต่าง
+จากการฝึกขั้นสูง
+
+ใช้ Diminishing Returns
+ตามความเหมาะสมของระบบเดิม
+
+เมื่อ Mastery สูงขึ้น:
+
+อาจต้องใช้โจทย์ที่ซับซ้อนขึ้น
+
+ความรู้เฉพาะทาง
+
+อุปกรณ์ที่เหมาะสม
+
+ผู้สอนที่มีความเชี่ยวชาญ
+
+ประสบการณ์ภาคปฏิบัติ
+
+การวิจัยเพิ่มเติม
+
+ห้ามสร้างกำแพงการพัฒนา
+ที่ไม่มีทางผ่าน
+
+ต้องมีหลายเส้นทาง
+เพื่อพัฒนาความเชี่ยวชาญ
+
+ตัวอย่าง:
+
+เรียนจากอาจารย์
+
+ศึกษาด้วยตนเอง
+
+ทดลองตามความรู้
+
+ร่วมโครงการ
+
+แลกเปลี่ยนเทคนิค
+
+ห้ามการฝึกทุกเดือน
+เปิด Choice เดิมซ้ำ ๆ
+
+ให้ Focus และ Activity System
+ดำเนินกิจกรรมอัตโนมัติ
+
+==================================================
+17. DYNAMIC POWER EVOLUTION GRAPH
+==================================================
+
+ขยาย Evolution Graph เดิม
+
+EvolutionNode {
+  nodeId
+  graphId
+  sourcePowerIds
+  requiredNodeIds
+  forbiddenNodeIds
+  masteryRequirements
+  knowledgeRequirements
+  experienceRequirements
+  researchRequirements
+  resourceRequirements
+  worldRequirements
+  ageRequirements
+  unlockActions
+  addedCapabilities
+  modifiedEffects
+  limitations
+  compatibilityRules
+  reversibilityRules
+}
+
+รองรับเส้นทาง:
+
+LINEAR EVOLUTION
+
+พัฒนาตามลำดับ
+
+BRANCHING EVOLUTION
+
+เลือกสายเชี่ยวชาญแตกต่างกัน
+
+CONVERGENT EVOLUTION
+
+บางสายสามารถมาบรรจบกัน
+
+HYBRID EVOLUTION
+
+ผสมความรู้หรือเทคนิคที่เข้ากันได้
+
+CONDITIONAL EVOLUTION
+
+ปลดล็อกจากเงื่อนไขเฉพาะ
+
+ห้ามทุก Evolution
+เป็นเพียงเพิ่ม Damage
+
+Evolution สามารถเปลี่ยน:
+
+Control
+
+Range
+
+Targeting
+
+Efficiency
+
+Utility
+
+Resource Model ตามกฎ
+
+Professional Applications
+
+แต่ต้องมี Effect Handler รองรับ
+
+ห้าม Evolution Graph มี Infinite Cycle
+ที่สร้างโบนัสสะสมไม่จำกัด
+
+==================================================
+18. EVOLUTION REQUIREMENTS & DISCOVERY
+==================================================
+
+การวิวัฒนาการต้องมีที่มา
+
+ตัวอย่าง Requirements:
+
+Mastery Threshold
+
+Known Theory
+
+Relevant Practical Experience
+
+Compatible Ability
+
+Successful Research
+
+Suitable Training Environment
+
+Actual Breakthrough
+
+Specific Artifact Access
+
+Mentor Knowledge
+
+ใช้เฉพาะเงื่อนไขที่เหมาะกับพลัง
+
+ห้ามทุกพลัง
+ใช้ Requirements เดียวกัน
+
+ตัวอย่าง:
+
+พลังแรงโน้มถ่วงสายสนับสนุน
+
+ต้องพัฒนาความแม่นยำ
+และการลดผลกระทบต่อเป้าหมาย
+
+พลังแรงโน้มถ่วงสายควบคุม
+
+อาจต้องศึกษาการปรับทิศทาง
+และการรักษาความเสถียรของสนาม
+
+Evolution ที่ยังไม่ค้นพบ:
+
+ไม่เปิดเผยชื่อและผลทั้งหมด
+
+แสดงเพียงข้อมูลที่ตัวละครทราบ
+
+ผู้เล่นสามารถค้นพบแนวทางใหม่
+ผ่านการศึกษาและประสบการณ์
+
+ห้าม Evolution เกิด
+เพียงเพราะอายุเพิ่มขึ้น
+
+==================================================
+19. BREAKTHROUGH SYSTEM
+==================================================
+
+สร้างหรือขยาย Breakthrough Framework
+
+Breakthrough คือการเปลี่ยนแปลง
+ความสามารถในระดับที่มีความหมาย
+
+อาจเกิดจาก:
+
+ความเข้าใจใหม่
+
+การฝึกฝนที่ถึงเกณฑ์
+
+การแก้ข้อจำกัดเดิม
+
+การค้นพบทางวิจัย
+
+ประสบการณ์ประยุกต์ใช้
+
+ความเข้ากันได้ของเทคนิค
+
+Breakthrough Record:
+
+breakthroughId
+characterId
+sourcePowerId
+relatedSkillIds
+requirementsSnapshot
+originRecordIds
+resultingChanges
+worldMonth
+resolutionStatus
+
+หากมีความเสี่ยง:
+
+ใช้ Shared Risk Engine
+
+ไม่สร้างสูตรสุ่มแยก
+
+ผลที่เป็นไปได้:
+
+สำเร็จ
+
+สำเร็จบางส่วน
+
+ต้องศึกษาเพิ่มเติม
+
+ยังไม่สามารถทะลวงได้
+
+เกิดข้อจำกัดชั่วคราวตาม Lore
+
+ห้ามล้มเหลวแล้วสูญเสียทุกอย่าง
+หากไม่ได้ระบุความเสี่ยงที่สมเหตุสมผล
+
+ห้ามเพิ่มพลังซ้ำ
+จาก Breakthrough Record เดิม
+
+==================================================
+20. SECOND AWAKENING & RARE TRANSFORMATION
+==================================================
+
+รักษา Lore เดิมของโลก Hunter
+
+Second Awakening
+ต้องแตกต่างจากการฝึกทั่วไป
+
+ตรวจ:
+
+Existing Awakening Status
+
+Power History
+
+Eligible Conditions
+
+Unique Trigger
+
+World Rules
+
+Previous Second Awakening Records
+
+หาก Lore ไม่อนุญาต:
+
+ไม่สร้าง Second Awakening ใหม่
+
+หากอนุญาต:
+
+สามารถเปลี่ยน:
+
+Power Potential
+
+Ability Access
+
+Core Characteristics
+
+Available Evolution Paths
+
+ตาม Rules ที่มีอยู่จริง
+
+ห้าม Second Awakening
+รับประกันการเพิ่ม Rank
+
+ต้องประเมินผลใหม่
+จากความสามารถจริง
+
+ห้าม NPC ได้ Second Awakening
+เพราะผู้เล่นแข็งแกร่งขึ้น
+
+ห้ามผู้เล่น Refresh
+เพื่อสุ่ม Second Awakening ซ้ำ
+
+ผลสำคัญต้องใช้
+BLOCKING_ACKNOWLEDGEMENT
+
+หยุดเวลาและรอผู้เล่นรับทราบ
+
+==================================================
+21. COMPONENT-BASED SKILL SYSTEM
+==================================================
+
+ยกระดับ Skill Definition
+ให้ประกอบจาก Components ที่ตรวจสอบได้
+
+SKILL SOURCE
+
+แหล่งพลังหรือความรู้
+
+SKILL DELIVERY
+
+วิธีส่งผลของความสามารถ
+
+SKILL TARGET
+
+ประเภทเป้าหมาย
+
+SKILL EFFECT
+
+ผลที่เกิดขึ้นจริง
+
+SKILL SCOPE
+
+ขอบเขตการใช้งาน
+
+SKILL RESOURCE
+
+ต้นทุนทรัพยากร
+
+SKILL DURATION
+
+ระยะเวลา
+
+SKILL CONDITION
+
+เงื่อนไขก่อนใช้งาน
+
+SKILL LIMITATION
+
+ข้อจำกัด
+
+SKILL SCALING
+
+กฎการเพิ่มประสิทธิภาพ
+
+ตัวอย่าง:
+
+SOURCE:
+Elemental Fire
+
+DELIVERY:
+Directed Projection
+
+TARGET:
+Single Target
+
+EFFECT:
+Thermal Damage
+
+LIMITATION:
+Requires Controlled Activation
+
+หรือ:
+
+SOURCE:
+Gravity Manipulation
+
+DELIVERY:
+Area Field
+
+TARGET:
+Eligible Objects
+
+EFFECT:
+Weight Reduction
+
+LIMITATION:
+Maximum Mass Capacity
+
+ทุก Component ต้องมี:
+
+Stable ID
+
+Compatibility Rules
+
+Typed Parameters
+
+Validation Rules
+
+Allowed Effect Handlers
+
+Cost Calculation Rules
+
+ห้ามนำข้อความธรรมชาติ
+ไป Execute เป็น Code
+
+==================================================
+22. TYPED EFFECT HANDLER REGISTRY
+==================================================
+
+ใช้ Effect Handler กลางเพียงชุดเดียว
+
+ตัวอย่าง Effect Types:
+
+MODIFY_ATTRIBUTE
+
+MODIFY_RESOURCE
+
+RESTORE_HEALTH
+
+APPLY_STATUS
+
+REMOVE_STATUS
+
+MODIFY_MOVEMENT
+
+MODIFY_DETECTION
+
+CREATE_BARRIER
+
+ABSORB_DAMAGE
+
+CHANGE_DAMAGE_TYPE
+
+MODIFY_ENVIRONMENT
+
+MODIFY_ITEM_PROPERTY
+
+SUPPORT_PRODUCTION
+
+SUPPORT_RESEARCH
+
+SUPPORT_LEARNING
+
+CREATE_VALID_CONSTRUCT
+
+SUMMON_REGISTERED_ENTITY
+
+ใช้เฉพาะประเภท
+ที่ Engine รองรับจริง
+
+ทุก Effect ต้องระบุ:
+
+Valid Targets
+
+Required Capability
+
+Parameter Bounds
+
+Duration Rules
+
+Stacking Policy
+
+Resource Cost
+
+Resolution Rules
+
+Removal Rules
+
+ห้าม Effect แก้ State
+นอกขอบเขตที่อนุญาต
+
+ห้ามสร้าง Arbitrary Script
+
+ห้าม eval
+
+ห้าม Runtime Code Generation
+
+ห้าม Effect เรียก Effect เดิม
+วนไม่สิ้นสุด
+
+ห้าม Custom Skill
+เรียก Command ที่ไม่ได้รับอนุญาต
+
+==================================================
+23. SKILL CREATION FRAMEWORK
+==================================================
+
+ให้ผู้เล่นและ NPC
+สามารถคิดค้นสกิลเฉพาะตัว
+
+ใช้ Research Project Framework
+
+กระบวนการ:
+
+1. กำหนดวัตถุประสงค์ของสกิล
+
+2. เลือกศาสตร์หรือพลังต้นกำเนิด
+
+3. เลือก Components ที่เข้ากันได้
+
+4. ตรวจความรู้และความชำนาญ
+
+5. ประเมินความเป็นไปได้
+
+6. กำหนดต้นทุนและข้อจำกัด
+
+7. เริ่ม Research Project
+
+8. ทดลองผ่าน Gameplay Simulation
+
+9. ประเมินผลการทดลอง
+
+10. ปรับปรุงต้นแบบ
+
+11. Validate Skill Definition
+
+12. บันทึก Custom Skill เมื่อสำเร็จจริง
+
+Custom Skill Record:
+
+customSkillId
+creatorIds
+nameTh
+descriptionTh
+sourcePowerIds
+componentIds
+validatedParameters
+effectHandlerIds
+researchRecordIds
+version
+limitations
+accessRules
+createdWorldMonth
+
+ผู้เล่นสามารถตั้งชื่อสกิลได้
+
+แต่ชื่อไม่มีผลต่อความแข็งแกร่ง
+
+ห้ามตั้งชื่อว่า:
+
+"พลังไร้ขีดจำกัด"
+
+แล้วได้รับพลังไม่จำกัดจริง
+
+ใช้ Structured Skill Builder
+
+หากมีช่องกรอกคำอธิบายอิสระ:
+
+ให้เป็นข้อมูลประกอบเท่านั้น
+
+ไม่แปลงข้อความอิสระ
+เป็น Gameplay Logic โดยอัตโนมัติ
+
+==================================================
+24. CUSTOM SKILL DEVELOPMENT STAGES
+==================================================
+
+รองรับหลายระดับของงานวิจัย
+
+CONCEPT
+
+แนวคิดเบื้องต้น
+
+THEORETICAL DESIGN
+
+ออกแบบจากความรู้ที่มี
+
+PROTOTYPE
+
+ต้นแบบที่ยังมีข้อจำกัด
+
+CONTROLLED TESTING
+
+ทดลองตามกฎ
+
+VALIDATED TECHNIQUE
+
+เทคนิคที่ผ่านการยืนยัน
+
+REFINED TECHNIQUE
+
+ปรับปรุงจากการใช้งานจริง
+
+STANDARDIZED TECHNIQUE
+
+สามารถถ่ายทอดหรือผลิตซ้ำ
+เมื่อมีเงื่อนไขครบ
+
+Prototype สามารถล้มเหลว
+
+ผลทดลองสามารถ:
+
+ให้ข้อมูลใหม่
+
+พบข้อจำกัด
+
+พบว่า Components ไม่เข้ากัน
+
+ลดขอบเขตความสามารถ
+
+เพิ่มประสิทธิภาพ
+
+ต้องวิจัยเพิ่มเติม
+
+ห้ามทุก Research Project
+สร้าง Skill สำเร็จทันที
+
+ห้ามเปิด Prototype ที่ไม่ผ่าน Validation
+ให้ใช้งานเป็นสกิลปกติ
+
+==================================================
+25. SKILL FUSION ENGINE
+==================================================
+
+ขยายระบบ Skill Fusion เดิม
+
+รองรับ:
+
+Technique Combination
+
+Component Integration
+
+Multi-Affinity Technique
+
+Utility Hybrid
+
+Advanced Application
+
+ตัวอย่าง:
+
+เวทธาตุลม
++ การควบคุมทิศทาง
+
+อาจสร้างเทคนิคเคลื่อนที่เฉพาะทาง
+
+พลังตรวจจับ
++ ความรู้ด้านการวิเคราะห์
+
+อาจสร้างเทคนิคประเมินสถานการณ์
+
+ความรู้วัสดุศาสตร์
++ ความสามารถเสริมคุณสมบัติวัสดุ
+
+อาจสร้างเทคนิคการผลิตใหม่
+
+Fusion ต้องตรวจ:
+
+Source Skills Learned
+
+Source Skills Usable
+
+Component Compatibility
+
+Knowledge Requirements
+
+Mastery Requirements
+
+Resource Requirements
+
+Target Compatibility
+
+Effect Conflict Rules
+
+ห้ามนำ Rarity มาบวกกัน
+
+ห้าม Damage Multiplier
+คูณทับกันทุกขั้นโดยไม่มีขอบเขต
+
+ห้าม Fusion แบบ Recursive
+เพื่อเพิ่มพลังไม่จำกัด
+
+ต้องรักษา Source Definition References
+
+การหลอมรวมไม่ทำให้สกิลต้นฉบับหาย
+เว้นแต่ Lore หรือกฎที่แสดงล่วงหน้า
+กำหนดให้มีผลเช่นนั้นจริง
+
+==================================================
+26. POWER SYNERGY SYSTEM
+==================================================
+
+รองรับการใช้ความสามารถร่วมกัน
+
+SELF SYNERGY
+
+สกิลหลายชนิดของบุคคลเดียว
+
+TEAM SYNERGY
+
+ความสามารถของสมาชิกทีม
+
+EQUIPMENT SYNERGY
+
+พลังร่วมกับอุปกรณ์
+
+PROFESSIONAL SYNERGY
+
+พลังร่วมกับความรู้วิชาชีพ
+
+ENVIRONMENTAL SYNERGY
+
+พลังร่วมกับสภาพแวดล้อม
+
+ตัวอย่าง:
+
+Hunter สายป้องกัน
+ร่วมกับ Hunter สายรักษา
+
+อาจเพิ่มความสามารถ
+ในการปฏิบัติภารกิจระยะยาว
+
+นักเวทด้านการควบคุมอุณหภูมิ
+ร่วมกับช่างฝีมือ
+
+อาจปรับปรุงคุณภาพการผลิต
+
+ผล Synergy ต้องเกิดจาก:
+
+Actual Compatible Effects
+
+Team Roles
+
+Relevant Skills
+
+Shared Activities
+
+Available Resources
+
+Valid Target Conditions
+
+ห้าม Team Bonus
+เกิดจากการอยู่ในทีมเดียวกันเท่านั้น
+
+ห้ามนับโบนัสของสมาชิกซ้ำ
+
+==================================================
+27. EFFECT STACKING & ANTI-EXPLOIT
+==================================================
+
+กำหนด Stacking Policy ชัดเจน
+
+ตัวอย่าง:
+
+EXCLUSIVE
+
+ใช้ Effect ที่กำหนดได้เพียงหนึ่ง
+
+HIGHEST_ONLY
+
+ใช้ผลที่สูงที่สุดในกลุ่ม
+
+ADDITIVE_CAPPED
+
+บวกภายในเพดานที่กำหนด
+
+MULTIPLICATIVE_BOUNDED
+
+คูณโดยมีขอบเขต
+
+REFRESH_DURATION
+
+ต่ออายุโดยไม่เพิ่มความแรง
+
+INDEPENDENT
+
+แยกผลกันเมื่อมีเหตุผลจริง
+
+Effect Pipeline ต้องมีลำดับแน่นอน
+
+แยก:
+
+Base Attribute
+
+Equipment Modifier
+
+Power Modifier
+
+Skill Modifier
+
+Temporary Effect
+
+Contextual Modifier
+
+Final Effective Value
+
+ไม่ใช้ค่าที่คำนวณแล้ว
+กลับไปเป็น Base Attribute
+
+ป้องกัน:
+
+Infinite Healing
+
+Infinite Mana
+
+Infinite Damage
+
+Infinite Resource Generation
+
+Recursive Summoning
+
+Permanent Unlimited Buffs
+
+Duplicate Passive Effects
+
+Zero-Cost Infinite Skill Usage
+
+NaN
+
+Infinity
+
+Negative Resource Costs
+
+Effect ที่ใช้ทรัพยากรเป็นศูนย์
+สามารถมีได้ตาม Lore
+
+แต่ต้องมี Usage Rules
+ที่ไม่สร้างช่องโหว่
+
+==================================================
+28. POWER COUNTER & RESISTANCE SYSTEM
+==================================================
+
+สร้างหรือขยาย Counter Framework
+
+พลังไม่ควรมีประสิทธิภาพ
+เท่ากันในทุกสถานการณ์
+
+พิจารณา:
+
+Target Properties
+
+Resistance
+
+Immunity ตาม Lore
+
+Environmental Conditions
+
+Range
+
+Control
+
+Mobility
+
+Detection
+
+Barrier Compatibility
+
+Available Resources
+
+Team Support
+
+Counter ไม่ใช่การรับประกันชนะ
+
+ตัวอย่าง:
+
+ความสามารถตรวจจับสูง
+อาจช่วยประเมินภัยได้ดี
+
+แต่ไม่ได้เพิ่มความเสียหายโดยตรง
+
+Barrier ที่เหมาะกับพลังงานประเภทหนึ่ง
+อาจมีข้อจำกัดกับผลประเภทอื่น
+
+ผู้เล่นที่มีพลังโจมตีสูง
+อาจไม่เหมาะกับภารกิจช่วยเหลือ
+ที่ต้องใช้ความแม่นยำมากกว่า Output
+
+ห้ามใช้ Counter Table แบบตายตัว
+โดยไม่พิจารณาบริบท
+
+ห้ามสร้างศัตรูที่มี Counter
+เพื่อขัดขวางผู้เล่นโดยอัตโนมัติ
+
+ใช้ข้อมูลศัตรูและภารกิจจริง
+
+==================================================
+29. EFFECTIVE POWER & COMBAT ASSESSMENT
+==================================================
+
+ใช้ Combat Rating เดิมเป็นฐาน
+หากมีระบบที่ผ่านการตรวจสอบแล้ว
+
+แยก:
+
+Base Physical Capability
+
+Supernatural Capability
+
+Skill Mastery
+
+Equipment
+
+Current Health
+
+Resource Availability
+
+Environmental Suitability
+
+Team Support
+
+Target Compatibility
+
+Combat Rating เป็นการประเมินทั่วไป
+
+Effective Power เป็นประสิทธิภาพ
+สำหรับสถานการณ์เฉพาะ
+
+ห้าม Combat Rating ค่าเดียว
+ตัดสินทุกผลลัพธ์
+
+ภารกิจต่างประเภท
+ต้องใช้ Capability ต่างกัน
+
+เช่น:
+
+Exploration
+
+Defense
+
+Rescue
+
+Research
+
+Support
+
+Combat
+
+ใช้ Shared Risk Engine
+ของเกมเดิม
+
+รักษา Risk 6 ระดับ:
+
+แน่นอน
+
+น่าจะสำเร็จ
+
+เสี่ยง
+
+เสี่ยงสูง
+
+แทบเป็นไปไม่ได้
+
+เป็นไปไม่ได้
+
+ตรวจ Hard Requirements ก่อน
+
+หาก Action เป็นไปไม่ได้จริง:
+
+ไม่อนุญาตให้ดำเนินการ
+เพียงเพราะสุ่มได้ผลดี
+
+==================================================
+30. HUNTER RANK & POWER CERTIFICATION
+==================================================
+
+รักษาระดับ Rank เดิม
+
+F
+
+E
+
+D
+
+C
+
+B
+
+A
+
+S
+
+SS
+
+SSS
+
+หาก Lore ใช้ Rank Scale ต่างออกไป:
+
+รักษากฎเดิม
+
+ห้ามเพิ่ม Rank ใหม่
+โดยไม่มีเหตุผลหรือการปรับสมดุล
+
+แยก:
+
+POWER RARITY
+
+ความหายาก
+
+ESTIMATED COMBAT RATING
+
+การประเมินกำลังโดยประมาณ
+
+EFFECTIVE CAPABILITY
+
+ประสิทธิภาพจริงในสถานการณ์
+
+CERTIFIED HUNTER RANK
+
+ระดับที่ได้รับการรับรอง
+
+HUNTER LICENSE
+
+สิทธิ์ประกอบวิชาชีพ
+
+Rank Certification ต้องมี:
+
+Assessment Authority
+
+Age Eligibility
+
+Awakened Status
+
+Relevant Qualification
+
+Assessment Criteria
+
+Observed Performance
+
+Assessment Record
+
+ผู้ตื่นพลังไม่จำเป็นต้องมี Rank
+
+ผู้ไม่มีใบอนุญาต
+ไม่ควรได้รับสถานะ Hunter อัตโนมัติ
+
+ผู้เล่นอาจมีศักยภาพ
+สูงกว่า Rank ที่ได้รับการรับรอง
+
+แต่ Rank ต้องเปลี่ยนผ่าน
+การประเมินตามกฎจริง
+
+ตรวจว่า Rank สูงสุดในระบบ
+สามารถเข้าถึงได้ตามสูตรจริง
+
+ไม่ใช่ Rank ที่มีแต่ชื่อใน UI
+
+==================================================
+31. LEGENDARY POWER DEVELOPMENT
+==================================================
+
+รองรับพลังขั้นสูงอย่างมีความหมาย
+
+Legendary Development
+สามารถเกิดจาก:
+
+ความสามารถหายากตั้งต้น
+
+ความเชี่ยวชาญระดับสูง
+
+ผลงานวิจัยที่มีความสำคัญ
+
+การประยุกต์ศาสตร์ใหม่
+
+Evolution ที่ซับซ้อน
+
+ความสำเร็จที่มีหลักฐานจริง
+
+ห้ามเปลี่ยน Rarity ดั้งเดิม
+ทุกครั้งที่ Mastery เพิ่ม
+
+หาก Power Evolution
+เปลี่ยนระดับความหายากได้ตาม Lore:
+
+บันทึกทั้ง Original Rarity
+และ Current Classification
+
+ห้ามคำว่า Legendary
+ทำให้ชนะทุกสถานการณ์
+
+พลังระดับตำนานยังต้องมี:
+
+ต้นทุน
+
+ข้อจำกัด
+
+ขอบเขต
+
+Compatibility Rules
+
+ความเสี่ยงตามสถานการณ์
+
+ไม่สร้างพลังที่:
+
+แก้ State ได้ตามใจ
+
+เพิ่มเงินไม่จำกัด
+
+เพิ่มอายุขัยโดยไม่มีเพดาน
+
+ฟื้น NPC ที่เสียชีวิตแล้ว
+โดยไม่มีระบบ Lore รองรับ
+
+ปลดล็อกทุกสกิลทันที
+
+ลบข้อจำกัดของ Engine
+
+==================================================
+32. POWER APPLICATION BEYOND COMBAT
+==================================================
+
+พลังต้องสามารถประยุกต์ใช้
+กับระบบอาชีพจาก Phase 11.4
+
+ตัวอย่าง:
+
+FIRE CONTROL
+
+การผลิต
+
+การควบคุมอุณหภูมิ
+
+งานช่าง
+
+WATER AFFINITY
+
+เกษตรกรรม
+
+การดูแลทรัพยากร
+
+งานผลิตตาม Lore
+
+GRAVITY CONTROL
+
+การขนส่ง
+
+การเคลื่อนย้ายวัสดุ
+
+การสนับสนุนภารกิจ
+
+HEALING
+
+การรักษาผ่าน Health Framework
+
+การฟื้นฟูตามข้อจำกัด
+
+SENSORY POWER
+
+การตรวจสอบ
+
+การค้นหา
+
+การวิเคราะห์สภาพแวดล้อม
+
+KNOWLEDGE BLESSING
+
+การศึกษา
+
+การวิจัย
+
+การสร้างความรู้
+
+ทุก Professional Application
+ต้องมี Actual Action Handler
+
+ห้ามเพิ่ม Income
+เพียงเพราะมีพลังเหมาะกับอาชีพ
+
+ต้องมีการทำงานจริง
+
+ความต้องการของตลาดจริง
+
+ทรัพยากรจริง
+
+คุณสมบัติวิชาชีพจริง
+
+==================================================
+33. ADVANCED MAGICAL & DIMENSIONAL RESEARCH
+==================================================
+
+ขยาย Research Domain เดิม
+
+ISEKAI RESEARCH:
+
+Magic Theory
+
+Elemental Interaction
+
+Mana Properties
+
+Enchantment
+
+Alchemy
+
+Ancient Techniques
+
+Healing Arts
+
+Magical Materials
+
+Spatial Theory ตาม Lore
+
+HUNTER RESEARCH:
+
+Awakening Analysis
+
+Dimensional Energy
+
+Gate Environment
+
+Power Interactions
+
+Ability Limitations
+
+Hunter Equipment
+
+Dimensional Materials
+
+Detection Technology
+
+Research ต้องมี:
+
+Question
+
+Knowledge Prerequisites
+
+Research Method
+
+Qualified Participants
+
+Resources
+
+Duration
+
+Experiment Records
+
+Evaluation Criteria
+
+Actual Results
+
+การค้นพบอาจสร้าง:
+
+New Knowledge
+
+New Skill Component
+
+New Evolution Requirement
+
+Improved Technique
+
+New Equipment Blueprint
+
+Technology Record
+
+แต่ผลต้องผ่าน Validation
+
+ห้ามทุกการทดลอง
+สร้างพลังใหม่สำเร็จ
+
+ห้ามใช้วัสดุจาก Gate
+ก่อน First Gate เกิดขึ้นจริง
+
+==================================================
+34. MAGIC SCHOOLS & POWER INSTITUTIONS
+==================================================
+
+เชื่อม Power System
+กับ Living Society และ Organizations
+
+รองรับ:
+
+Magic Academies
+
+Training Schools
+
+Martial Schools ตาม Lore
+
+Research Institutes
+
+Hunter Training Centers
+
+Guild Training Programs
+
+Professional Certification Bodies
+
+สถาบันต้องมี:
+
+Qualified Teachers
+
+Students
+
+Curriculum
+
+Resources
+
+Training Facilities
+
+Admission Rules
+
+Capacity
+
+Operating Budget
+
+Knowledge Access Rules
+
+ผู้เล่นและ NPC สามารถ:
+
+สมัครเรียน
+
+เรียนรู้เทคนิค
+
+ฝึกกับอาจารย์
+
+เข้าร่วมงานวิจัย
+
+พัฒนาหลักสูตร
+
+สอนลูกศิษย์
+
+สร้างสำนักหรือสถาบัน
+
+ห้ามสถาบันแจก Mastery
+โดยไม่มีการเรียน
+
+ห้ามสร้าง Hunter Institution
+ก่อนเงื่อนไขยุค Gate
+
+==================================================
+35. POWER TEACHING & KNOWLEDGE TRANSFER
+==================================================
+
+แยก:
+
+รู้ว่าสกิลมีอยู่
+
+เข้าใจทฤษฎี
+
+เรียนรู้วิธีการ
+
+มีคุณสมบัติใช้สกิล
+
+ใช้ได้จริง
+
+มีความชำนาญ
+
+ผู้เล่นสามารถถ่ายทอด:
+
+ตำรา
+
+แบบฝึก
+
+เทคนิค
+
+งานวิจัย
+
+หลักสูตร
+
+Skill Components
+
+ผ่าน Knowledge Framework เดิม
+
+ผู้รับการสอนต้องมี:
+
+Access Rights
+
+Learning Requirements
+
+Compatible Power
+
+Relevant Knowledge
+
+Available Time
+
+Training Resources
+
+ห้ามถ่ายทอด Innate Power
+เพียงเพราะสอนวิชา
+
+ตัวอย่าง:
+
+นักเวทสามารถสอน
+ทฤษฎีเวทมนตร์ให้ผู้ไม่มีพลัง
+
+แต่ผู้เรียนจะใช้เวทได้หรือไม่
+ต้องตรวจคุณสมบัติของตนเอง
+
+ห้ามคัดลอก Mastery ของอาจารย์
+ไปให้ลูกศิษย์โดยตรง
+
+==================================================
+36. POWER LEGACY ACROSS GENERATIONS
+==================================================
+
+รักษา Dynasty System เดิม
+
+ความสามารถที่สืบทอดได้
+ต้องแยกเป็น:
+
+Genetic or Innate Potential
+ตามกฎโลกที่รองรับ
+
+Inherited Resources
+
+Inherited Equipment
+
+Accessible Knowledge
+
+Family Training Tradition
+
+Institutional Opportunities
+
+ไม่รับประกันลูกหลาน
+มีพรหรือ Rarity เหมือนบรรพบุรุษ
+
+ลูกหลานต้องได้รับ Milestone
+เมื่อมีอายุและคุณสมบัติครบเอง
+
+ตัวอย่าง:
+
+บรรพบุรุษคิดค้นศาสตร์เวท
+
+ลูกหลานอาจมีตำรา
+
+หากตำรายังมีอยู่จริง
+และมีสิทธิ์เข้าถึง
+
+ลูกหลานยังต้องศึกษา
+
+ยังต้องมีคุณสมบัติ
+
+ยังต้องฝึกฝน
+
+ห้ามรับ:
+
+Mastery ฟรี
+
+Hunter Rank ฟรี
+
+Private Memory
+
+Evolution Nodes ฟรี
+
+พลังที่ยังไม่ผ่านเงื่อนไข
+
+ห้ามผู้สืบทอดได้รับพรซ้ำ
+
+รักษา World Month เดิม
+
+==================================================
+37. AUTONOMOUS NPC POWER DEVELOPMENT
+==================================================
+
+NPC ใช้ Power Framework เดียวกัน
+
+NPC สามารถ:
+
+เลือกสายพัฒนา
+
+ฝึกสกิล
+
+หาอาจารย์
+
+สมัครเรียน
+
+ทำภารกิจ
+
+วิจัย
+
+คิดค้นวิชา
+
+ผสมผสานเทคนิค
+
+ถ่ายทอดความรู้
+
+สร้างสำนัก
+
+NPC Cognition ต้องพิจารณา:
+
+Personal Goals
+
+Personality
+
+Interests
+
+Known Power Capabilities
+
+Available Resources
+
+Career
+
+Health
+
+Risk Preferences
+
+Existing Commitments
+
+NPC ไม่จำเป็นต้องเลือก
+เส้นทางพลังสูงสุดเสมอ
+
+NPC ที่ได้รับพรต่อสู้
+อาจเลือกชีวิตพลเรือน
+
+NPC ที่มีพลังระดับธรรมดา
+อาจพัฒนาเทคนิคที่มีคุณภาพสูง
+
+NPC สามารถคิดค้นศาสตร์ใหม่
+ที่ผู้เล่นไม่เคยรู้จัก
+
+เมื่อ NPC คิดค้นสำเร็จ:
+
+บันทึก Creator ID จริง
+
+Research Record จริง
+
+Skill Definition จริง
+
+World History จริง
+
+ไม่แต่งประวัติย้อนหลังปลอม
+
+ห้าม NPC ได้รับพลังฟรี
+เพื่อสร้างคู่แข่งกับผู้เล่น
+
+==================================================
+38. POWER-DRIVEN NARRATIVE
+==================================================
+
+เชื่อมกับ Phase 11.2
+
+สร้าง Storylets จาก Power State จริง
+
+ตัวอย่าง:
+
+ค้นพบข้อจำกัดของความสามารถ
+
+ได้รับโอกาสฝึกกับอาจารย์
+
+พบเทคนิคที่เหมาะกับอาชีพ
+
+ได้รับคำแนะนำจากผู้เชี่ยวชาญ
+
+มีโครงการวิจัยที่เกี่ยวข้อง
+
+พบการประยุกต์ใช้รูปแบบใหม่
+
+เกิดความร่วมมือระหว่างผู้ใช้พลัง
+
+มีผู้สนใจเรียนรู้ศาสตร์ที่คิดค้น
+
+องค์กรต้องการความเชี่ยวชาญเฉพาะทาง
+
+ทุก Storylet ต้องมี:
+
+Actual Context
+
+Bound Actor IDs
+
+Known Information
+
+Origin Record
+
+Feasible Choices
+
+Actual Consequences
+
+Semantic Signature
+
+ห้ามทุก Event เสนอ:
+
+ฝึกพลังเพิ่ม
+
+ใช้พรสวรรค์พิเศษ
+
+ปลดปล่อยพลังที่ซ่อนอยู่
+
+โดยไม่มีสถานการณ์เฉพาะ
+
+ห้ามสร้าง Storylet
+จาก Power ที่ยังไม่ปลดล็อก
+
+==================================================
+39. POWER PERSONAL STORY ARCS
+==================================================
+
+ขยายเรื่องราวระยะยาว
+
+ตัวอย่าง COMMON:
+
+การค้นหาความถนัด
+
+จากผู้เรียนสู่ผู้สอน
+
+การประยุกต์ความรู้ข้ามศาสตร์
+
+การพัฒนาจุดอ่อนของตนเอง
+
+การสร้างเทคนิคเฉพาะตัว
+
+การถ่ายทอดความรู้ก่อนเกษียณ
+
+ตัวอย่าง ISEKAI:
+
+พรธรรมดากับศาสตร์ที่ยิ่งใหญ่
+
+ผู้ค้นคว้าความลับแห่งเวทมนตร์
+
+นักเวทผู้พัฒนาศาสตร์เฉพาะทาง
+
+การสร้างตำราเวทรุ่นใหม่
+
+การร่วมมือระหว่างนักเวทและช่างฝีมือ
+
+การก่อตั้งสำนักแห่งศาสตร์ใหม่
+
+ตัวอย่าง HUNTER:
+
+พลังที่ไม่เหมาะกับการต่อสู้โดยตรง
+
+การค้นพบรูปแบบใช้งานใหม่
+
+การพัฒนาสกิลเฉพาะตัว
+
+การเรียนรู้ขีดจำกัดของ Awakening
+
+การเปลี่ยนสายเชี่ยวชาญ
+
+การร่วมวิจัยกับผู้ไม่ตื่นพลัง
+
+ทุก Arc ต้องสามารถ:
+
+สำเร็จ
+
+ล้มเหลว
+
+เปลี่ยนแผน
+
+เลื่อนออกไป
+
+หรือยุติลง
+
+ห้าม Arc บังคับให้ผู้เล่น
+ได้รับพลังระดับตำนาน
+
+==================================================
+40. POWER CONTENT PACK TARGETS
+==================================================
+
+ตรวจ Content Registry เดิม
+
+ใช้ Versioned Content Packs
+จาก Engine 2.0
+
+เสนอเป้าหมายคลังเนื้อหารวม:
+
+80 Divine Blessing Definitions
+
+120 Hunter Power Definitions
+
+360 Skill Definitions
+
+160 Evolution Nodes
+
+100 Skill Components
+
+60 Fusion Compatibility Patterns
+
+60 Power Research Templates
+
+180 Power Storylet Archetypes
+
+30 Long-Term Power Story Arcs
+
+แบ่ง Skill Definitions เบื้องต้น:
+
+COMMON:
+60 Skills
+
+ISEKAI:
+150 Skills
+
+HUNTER:
+150 Skills
+
+ตัวเลขเป็น Content Targets
+
+รวม Definition เดิมที่ตรวจสอบแล้วได้
+
+ห้ามสร้าง Definition ซ้ำ
+เพื่อเพิ่มจำนวน
+
+ห้ามนับ:
+
+ชื่อที่เปลี่ยน
+
+คำอธิบายที่เปลี่ยน
+
+ตัวเลข Damage ที่ต่างกันเล็กน้อย
+
+เป็นระบบพลังใหม่โดยไม่มีความหมาย
+
+ให้ Priority กับ Functional Coverage
+
+ก่อนเพิ่มจำนวนมาก
+
+หาก Environment รองรับไม่ครบ:
+
+พัฒนากลไกหลักและ Vertical Slices
+ที่ใช้งานได้จริงก่อน
+
+รายงาน Content ที่ยัง Deferred
+
+==================================================
+41. POWER EXPLORER & STATUS UI
+==================================================
+
+รักษาหน้าหลักเดิม:
+
+Full-Screen Life Log
+
+Focus Bar แถวเดียว
+
+Auto x1 x2 x4 x6 x8 x10
+
+Read-Only Stats Popup
+
+เพิ่มหรือขยายเมนูรอง:
+
+"พลังและศาสตร์วิชา"
+
+แสดง:
+
+พรสวรรค์ที่ได้รับ
+
+สถานะพลัง
+
+ระดับความหายาก
+
+ความสามารถที่ค้นพบแล้ว
+
+ความชำนาญ
+
+ข้อจำกัด
+
+ทรัพยากรที่เกี่ยวข้อง
+
+สกิลที่เรียนรู้
+
+สกิลที่ใช้งานได้
+
+Evolution ที่ค้นพบ
+
+งานวิจัยที่กำลังดำเนินอยู่
+
+ผลงานที่คิดค้น
+
+ข้อมูลต้องอ่านจาก Read Model จริง
+
+ไม่แสดง Hidden Potential
+
+ไม่เปิดเผยทุก Evolution Node
+ที่ตัวละครยังไม่ค้นพบ
+
+หาก Skill ใช้ไม่ได้:
+
+แสดงเหตุผลที่ทราบ
+
+เช่น:
+
+ทรัพยากรไม่เพียงพอ
+
+ยังไม่เชี่ยวชาญ
+
+ขาดคุณสมบัติ
+
+อยู่ระหว่างฟื้นฟู
+
+ห้ามแสดง Rank หรือ Mastery ปลอม
+
+==================================================
+42. CUSTOM SKILL BUILDER UI
+==================================================
+
+สร้างหรือขยายหน้าต่าง
+สำหรับคิดค้นสกิล
+
+ใช้ Structured Component Selection
+
+STEP FLOW:
+
+เลือกวัตถุประสงค์
+
+เลือกพลังต้นกำเนิด
+
+เลือกวิธีใช้งาน
+
+เลือกเป้าหมาย
+
+เลือก Effect
+
+กำหนด Parameters ที่อนุญาต
+
+ตรวจต้นทุนและข้อจำกัด
+
+ตรวจความเข้ากันได้
+
+ตั้งชื่อสกิล
+
+เริ่มวิจัย
+
+สามารถแสดง:
+
+Compatible Components
+
+Missing Requirements
+
+Estimated Development Cost
+
+Estimated Research Duration
+
+Known Limitations
+
+Potential Applications
+
+ไม่แสดงผลสำเร็จแน่นอน
+หากยังไม่ได้วิจัย
+
+ให้ผู้เล่นแก้ Blueprint ได้
+
+แต่ห้ามเปิด UI
+แล้วสร้าง Skill ใน Registry ทันที
+
+Skill Builder ต้องใช้
+Blocking Navigation Policy
+
+ห้ามเวลาเดินต่อ
+ระหว่างผู้เล่นกำลังออกแบบสกิล
+ในหน้าต่างที่ต้องตัดสินใจ
+
+==================================================
+43. MILESTONE POPUP & TIME LOCK PROTECTION
+==================================================
+
+CRITICAL REQUIREMENT
+
+รักษา Hotfix 11.3.1 อย่างเคร่งครัด
+
+เหตุการณ์สำคัญ:
+
+Blessing Ceremony
+
+Blessing Result
+
+Talent Discovery
+
+First Gate
+
+Awakening Result
+
+Non-Awakening Result
+
+Second Awakening
+
+Major Power Evolution
+
+Major Breakthrough
+
+Major Custom Skill Creation
+
+Important Rank Certification
+
+ต้องใช้ Blocking Presentation
+ตามประเภทที่เหมาะสม
+
+BLOCKING_DECISION
+สำหรับเหตุการณ์ที่ต้องเลือก
+
+BLOCKING_ACKNOWLEDGEMENT
+สำหรับผลลัพธ์สำคัญที่ต้องอ่าน
+
+เมื่อสร้าง Blocking Presentation:
+
+Acquire Simulation Pause Lock
+
+Prevent New Monthly Ticks
+
+Invalidate Stale Timer Callbacks
+
+Commit Result and Pending Presentation
+
+Persist Required Checkpoint
+
+Open Exclusive Blocking Popup
+
+รอผู้เล่นกดรับทราบหรือเลือกคำตอบ
+
+ระหว่างอ่าน:
+
+World Month ไม่เปลี่ยน
+
+Character AgeMonths ไม่เปลี่ยน
+
+NPC Age ไม่เปลี่ยน
+
+ไม่มี Monthly Training เพิ่ม
+
+ไม่มี Salary เพิ่ม
+
+ไม่มี Optional Event ใหม่
+
+ไม่มี Event Popup แทรก
+
+ไม่มี Auto Dismiss
+
+ไม่มี Tick Catch-Up
+
+ห้ามเปิด Evolution Popup
+ทับ Blessing Popup
+
+ห้ามเปิด Career Popup
+ทับ Awakening Popup
+
+กรณีมี Required Presentations หลายรายการ:
+
+แสดงทีละรายการ
+
+รักษา Pause Lock ต่อเนื่อง
+
+ไม่มี Monthly Tick แทรก
+
+หลังผู้เล่นกดรับทราบ:
+
+Resume Playback เดิม
+เฉพาะเมื่อทุก Blocking Reason ถูกปลด
+
+Manual ต้องยังเป็น Manual
+
+User Pause ต้องยังคงอยู่
+
+Auto x10 ต้องกลับ Auto x10
+หากไม่มี Pause Reason อื่น
+
+ห้ามการกดรับทราบ
+แจกพลังหรือ Reward ซ้ำ
+
+Save / Load ต้องรักษาผลลัพธ์
+และ Pending Presentation
+
+==================================================
+44. POWER EVENT PACING & CHILDHOOD PROTECTION
+==================================================
+
+รักษา Hotfix 10.5.1
+
+ทุก Power Event
+เข้าสู่ Game Director กลาง
+
+ไม่เปิด Popup โดยตรง
+
+ก่อนอายุ 12 ปี:
+
+เน้นการเรียนรู้พื้นฐาน
+
+ไม่สร้าง Special Power Events
+ที่ผิดเงื่อนไข
+
+Routine Training:
+
+ดำเนินอัตโนมัติผ่าน Focus
+
+แสดงผลจริงใน Life Log
+
+Minor Skill Progress:
+
+ไม่ต้องเปิด Popup ทุกครั้ง
+
+Minor Mastery Increase:
+
+แสดงใน Log หรือ Notification
+
+Major Decisions:
+
+เปิด Choice เมื่อมีความหมาย
+
+Optional Personal Decision:
+
+สูงสุด 1 รายการต่อเดือน
+รวมทุก Domain
+
+ห้ามเพิ่ม Optional Budget
+แยกสำหรับ Power System
+
+Required Continuations
+ต้องมี Origin Record และเหตุผลจริง
+
+รักษา Semantic Cooldown
+
+ห้ามถามเรื่องฝึกพลังเดิมซ้ำทุกเดือน
+
+หากไม่มี Event เหมาะสม:
+
+NO_OPTIONAL_EVENT
+
+ให้ Simulation เดินต่อ
+ตาม Playback Policy
+
+==================================================
+45. BALANCE & POWER CREEP CONTROL
+==================================================
+
+สร้าง Balance Profile กลาง
+
+ตรวจ:
+
+Damage Scaling
+
+Healing Scaling
+
+Control Scaling
+
+Resource Efficiency
+
+Skill Cost
+
+Mastery Growth
+
+Evolution Benefits
+
+Rarity Distribution
+
+Career Benefits
+
+Mission Risk
+
+Training Time
+
+Cross-System Stacking
+
+ห้ามทุก Evolution
+เพิ่มทุก Attribute พร้อมกัน
+
+รองรับ Trade-offs ตามธรรมชาติ
+
+ตัวอย่าง:
+
+เพิ่ม Output
+แต่อาจใช้ทรัพยากรมากขึ้น
+
+เพิ่ม Range
+แต่อาจต้องการ Control สูงขึ้น
+
+เพิ่ม Efficiency
+แต่อาจต้องศึกษาเพิ่มเติม
+
+เพิ่ม Versatility
+แต่อาจใช้เวลาฝึกหลายด้าน
+
+ไม่บังคับทุก Evolution
+ต้องมีข้อเสียใหม่ที่ไม่สมเหตุสมผล
+
+พลังที่พัฒนาขึ้น
+ควรให้ความรู้สึกก้าวหน้าจริง
+
+แต่ไม่ทำลายระบบอื่น
+
+ห้าม Enemy Scaling
+เพิ่มพลังศัตรูตามผู้เล่น
+โดยไม่มีเหตุผลของโลก
+
+ห้ามผู้ไม่มีพลัง
+กลายเป็นเส้นทางที่เล่นไม่ได้
+
+==================================================
+46. SIMULATION PERFORMANCE
+==================================================
+
+ใช้ Engine 2.0 เดิม
+
+ไม่สร้าง Power Timer แยก
+
+ใช้ Monthly Kernel
+
+รองรับ:
+
+Indexed Power Definitions
+
+Skill Effect Registry
+
+Compiled Effect Contracts
+
+Evolution Dependency Index
+
+Mastery Activity Index
+
+Relevant Research Index
+
+Dirty Derived Stats
+
+Bounded Synergy Evaluation
+
+NPC Simulation LOD
+
+ไม่คำนวณทุก Skill Combination
+ของ NPC ทุกคนทุกเดือน
+
+Custom Skill ที่ผ่าน Validation
+สามารถใช้ Compiled Definition
+ตาม Version ที่กำหนด
+
+Invalidate Cache เมื่อ:
+
+Power State เปลี่ยน
+
+Skill Version เปลี่ยน
+
+Equipment เปลี่ยน
+
+Relevant Context เปลี่ยน
+
+ห้ามใช้ Cache เก่า
+จนแสดงค่าพลังผิด
+
+หาก Auto x10 ประมวลผลไม่ทัน:
+
+ใช้ Backpressure
+
+ไม่ข้าม Tick
+
+ไม่ลดความถูกต้องของผลลัพธ์
+
+==================================================
+47. SAVE MIGRATION & POWER PERSISTENCE
+==================================================
+
+รักษา Save Slots จำนวน 3 ช่อง
+
+สำรอง Last Valid Save ก่อน Migration
+
+รักษา:
+
+World ID
+
+Character IDs
+
+NPC Names
+
+AgeMonths
+
+World Month
+
+Blessing Result
+
+Awakening Result
+
+Original Rarity
+
+Current Power State
+
+Known Skills
+
+Skill Mastery
+
+Custom Skill Definitions
+
+Evolution History
+
+Research Projects
+
+Qualification Records
+
+Hunter Rank
+
+Knowledge Access
+
+Pending Choices
+
+Pending Milestone Presentations
+
+Acknowledgement Status
+
+RNG State
+
+หาก Definition ถูกปรับ Version:
+
+ใช้ Explicit Migration Mapping
+
+ห้ามสุ่มพลังเดิมใหม่
+
+ห้ามลบสกิลที่ผู้เล่นคิดค้น
+โดยไม่มี Migration ที่เหมาะสม
+
+ห้ามแจก Reward ย้อนหลัง
+
+ห้ามเพิ่ม Mastery ย้อนหลัง
+จากการคาดเดา
+
+หากไม่สามารถ Map ได้อย่างปลอดภัย:
+
+รักษาข้อมูลเดิมและ Backup
+
+ระบุ Incompatible Definition
+
+หยุดเฉพาะส่วนที่ไม่ปลอดภัย
+ตาม Recovery Policy
+
+ห้ามลบ Save เพื่อให้ Migration ผ่าน
+
+ห้าม Save ที่ถูกลบกลับมา
+
+==================================================
+48. POWER INVARIANTS & CONTENT VALIDATION
+==================================================
+
+ตรวจข้อกำหนด:
+
+ทุก Power Instance มี Definition จริง
+
+ทุก Skill มี Handler จริง
+
+ทุก Effect Parameter อยู่ในขอบเขต
+
+ทุก Evolution ผ่าน Requirements
+
+ทุก Research Outcome มี Origin Record
+
+ทุก Rank มี Assessment ตามกฎ
+
+ทุก Skill Creation มี Creator ID
+
+ทุก Power Milestone Resolve ครั้งเดียว
+
+ตรวจ:
+
+Missing References
+
+Duplicate IDs
+
+Invalid Rarity
+
+Invalid Age Requirements
+
+Invalid World Requirements
+
+Invalid Resource Model
+
+Unbounded Effect Stacking
+
+Recursive Skill Fusion
+
+Unreachable Evolution Nodes
+
+Invalid Target Types
+
+Infinite Research Rewards
+
+Hidden Information Leaks
+
+Unauthorized Skill Usage
+
+หาก Validation ไม่ผ่าน:
+
+Reject Transaction
+
+Rollback ตาม Engine Contract
+
+รักษา Last Valid State
+
+บันทึก Diagnostic
+
+ห้ามแก้ด้วยการเพิ่มพลัง
+หรือลบข้อมูลสำคัญโดยไม่มีหลักฐาน
+
+==================================================
+49. POWER DEVELOPER TOOLS
+==================================================
+
+ขยาย Developer Tools เดิม
+
+รองรับ:
+
+Power Definition Browser
+
+Blessing Registry Inspector
+
+Awakening Distribution Analyzer
+
+Evolution Graph Viewer
+
+Skill Component Validator
+
+Custom Skill Compiler
+
+Effect Trace Viewer
+
+Stacking Inspector
+
+Mastery Progress Analyzer
+
+Power Counter Simulator
+
+Rank Threshold Analyzer
+
+Research Project Inspector
+
+Milestone Pause Inspector
+
+ตัวอย่าง Effect Trace:
+
+Skill Activated
+
+→ Validate Actor
+
+→ Validate Target
+
+→ Check Power Availability
+
+→ Reserve Resources
+
+→ Evaluate Context
+
+→ Resolve Effects
+
+→ Apply Stacking Rules
+
+→ Validate State Diff
+
+→ Commit Transaction
+
+→ Record Outcome
+
+ต้องแสดงผลจาก Engine จริง
+
+ไม่สร้างค่า Mock
+เพื่อให้ Debugger ดูสมบูรณ์
+
+ใช้ Test Snapshot แยกจาก Save จริง
+
+==================================================
+50. REQUIRED POWER REGRESSION TESTS
+==================================================
+
+TEST 01:
+ทุก Power Definition ผ่าน Validation
+
+TEST 02:
+ทุก Skill Definition มี Effect Handler จริง
+
+TEST 03:
+ก่อนอายุ 12 ปีไม่มีพรพิเศษก่อนกำหนด
+
+TEST 04:
+Age 12 Blessing เกิดตามกฎ
+
+TEST 05:
+First Gate เกิดครั้งเดียวต่อโลก
+
+TEST 06:
+ไม่มี Awakening ก่อนผ่านเงื่อนไข
+
+TEST 07:
+ผู้ไม่ตื่นพลังไม่ถูกระบุเป็น Hunter
+
+TEST 08:
+Rarity แยกจาก Mastery และ Rank
+
+TEST 09:
+Refresh ไม่สุ่มผลพรใหม่
+
+TEST 10:
+Refresh ไม่สุ่ม Awakening ใหม่
+
+TEST 11:
+Mastery เกิดจากกิจกรรมจริง
+
+TEST 12:
+Training ไม่เพิ่ม Mastery ซ้ำ
+
+TEST 13:
+Power Resource ไม่ติดลบ
+
+TEST 14:
+ไม่สามารถใช้สกิลที่ยังไม่เรียน
+
+TEST 15:
+Evolution ตรวจ Requirements จริง
+
+TEST 16:
+Evolution Branch มีผลต่างกันจริง
+
+TEST 17:
+Hidden Evolution ไม่ถูกเปิดเผยก่อนเวลา
+
+TEST 18:
+Breakthrough ไม่แจกโบนัสซ้ำ
+
+TEST 19:
+Second Awakening ไม่เกิดซ้ำผิดกฎ
+
+TEST 20:
+Skill Components ตรวจ Compatibility
+
+TEST 21:
+Custom Skill ไม่ถูกสร้างก่อน Research สำเร็จ
+
+TEST 22:
+Custom Skill ใช้ Typed Effect Handler
+
+TEST 23:
+การตั้งชื่อสกิลไม่เปลี่ยน Effect
+
+TEST 24:
+Skill Fusion ไม่มี Recursive Exploit
+
+TEST 25:
+Passive Effects ไม่ถูกนับซ้ำ
+
+TEST 26:
+Healing ไม่เกิน Bounds ที่กำหนด
+
+TEST 27:
+Summoned Entity มี Identity และ Lifecycle จริง
+
+TEST 28:
+Resource Recovery ไม่มี Infinite Loop
+
+TEST 29:
+Team Synergy ไม่ใช้โบนัสซ้ำ
+
+TEST 30:
+Counter System ใช้ Context จริง
+
+TEST 31:
+Shared Risk Engine ตรวจ Hard Requirements
+
+TEST 32:
+Rank Certification มี Assessment จริง
+
+TEST 33:
+Rank สูงสุดมีเส้นทางเข้าถึงได้จริง
+
+TEST 34:
+พลังสามารถใช้กับอาชีพที่เกี่ยวข้อง
+
+TEST 35:
+Research ไม่สร้างผลลัพธ์ปลอม
+
+TEST 36:
+การสอนไม่แจก Mastery ฟรี
+
+TEST 37:
+NPC คิดค้นสกิลผ่านกลไกเดียวกับผู้เล่น
+
+TEST 38:
+NPC ไม่ได้รับพลังฟรีตาม Player Level
+
+TEST 39:
+ลูกหลานไม่ได้รับพรของบรรพบุรุษฟรี
+
+TEST 40:
+Generational Transfer รักษา Power History
+
+TEST 41:
+Power Event ไม่ข้าม Childhood Budget
+
+TEST 42:
+ไม่มี Generic Special Choice
+
+TEST 43:
+ไม่มี Optional Event Queue สะสม
+
+TEST 44:
+Blessing Popup หยุดเวลาจริง
+
+TEST 45:
+Awakening Popup หยุดเวลาจริง
+
+TEST 46:
+Evolution Popup ไม่ซ้อนกัน
+
+TEST 47:
+ค้างอ่านผลพลัง 60 วินาที
+ไม่มี Monthly Tick ใหม่
+
+TEST 48:
+กดรับทราบซ้ำไม่แจกพลังซ้ำ
+
+TEST 49:
+Resume กลับสู่ Auto Speed เดิม
+
+TEST 50:
+User Pause ไม่ถูกยกเลิกจาก Popup
+
+TEST 51:
+Save / Load รักษา Custom Skill Definition
+
+TEST 52:
+Save / Load รักษา Pending Milestone
+
+TEST 53:
+Manual และ Auto x10 ให้ผลเทียบเท่ากัน
+
+TEST 54:
+ไม่มี Runtime AI API
+
+TEST 55:
+Production Build และ Integration ผ่าน
+
+ใช้ Engine จริงในการทดสอบ
+
+ห้ามใช้ Mock เป็นหลักฐาน
+แทนการทำงานของ Core System
+
+==================================================
+51. FUNCTIONAL POWER VERTICAL SLICES
+==================================================
+
+สร้างสถานการณ์ทดสอบครบวงจร
+
+SLICE 01 — ELEMENTAL MAGE
+
+เกิดในโลก Isekai
+
+ศึกษาพื้นฐาน
+
+รับพรอายุ 12 ปี
+
+เรียนรู้เวท
+
+ฝึก Mastery
+
+เลือก Evolution Branch
+
+วิจัยเทคนิคใหม่
+
+ใช้ในภารกิจ
+
+ถ่ายทอดศาสตร์
+
+SLICE 02 — KNOWLEDGE BLESSING
+
+ได้รับพรด้านความรู้
+
+ศึกษาต่อ
+
+เข้าสู่อาชีพนักวิจัย
+
+ทำโครงการจริง
+
+ค้นพบ Skill Component
+
+พัฒนาองค์ความรู้
+
+สอน NPC
+
+SLICE 03 — GRAVITY HUNTER
+
+ผ่าน First Gate
+
+ตื่นพลังตามกฎ
+
+พัฒนาการควบคุม
+
+เลือกสายสนับสนุนหรือควบคุม
+
+ผ่านการรับรอง
+
+ใช้งานในภารกิจ
+
+วิจัยเทคนิคเฉพาะตัว
+
+SLICE 04 — NON-AWAKENED INNOVATOR
+
+ไม่ตื่นพลัง
+
+ศึกษาวิทยาศาสตร์
+
+เข้าสู่อาชีพวิจัย
+
+ร่วมมือกับผู้ใช้พลัง
+
+พัฒนาอุปกรณ์
+
+สร้างผลต่อภารกิจจริง
+
+SLICE 05 — MAGICAL CRAFTSMAN
+
+เรียนรู้วัสดุ
+
+พัฒนาความรู้ด้านเวท
+
+สร้าง Blueprint
+
+ผลิตอุปกรณ์
+
+ทดสอบคุณภาพ
+
+สร้างเทคนิคการผลิตใหม่
+
+SLICE 06 — CUSTOM SKILL CREATOR
+
+กำหนด Concept
+
+เลือก Components
+
+ตรวจ Compatibility
+
+เริ่ม Research
+
+ทดสอบ Prototype
+
+Validate Definition
+
+เรียนรู้ Custom Skill
+
+ใช้ Skill ในสถานการณ์จริง
+
+Save / Load
+
+SLICE 07 — NPC INDEPENDENT INVENTOR
+
+NPC มี Goal ด้านการวิจัย
+
+ศึกษาความรู้
+
+สร้างโครงการเอง
+
+ทดลอง
+
+คิดค้นศาสตร์
+
+เผยแพร่หรือเก็บไว้ตามสิทธิ์
+
+ผู้เล่นเข้าถึงได้
+เมื่อมีช่องทางจริง
+
+SLICE 08 — POWER LEGACY
+
+ผู้เล่นคิดค้นวิชา
+
+เขียนตำราหรือสร้างสถาบัน
+
+ถ่ายทอดความรู้
+
+เสียชีวิต
+
+เลือกผู้สืบทอด
+
+ตรวจสิทธิ์เข้าถึงผลงาน
+
+ศึกษาตามคุณสมบัติของผู้สืบทอด
+
+ห้าม Hardcode ให้ทุก Slice สำเร็จ
+
+ใช้ Fixture ที่ Validated
+สำหรับทดสอบพลังเฉพาะประเภท
+
+แยกผลจากชีวิตที่สุ่มตามปกติ
+
+==================================================
+52. POWER COUNTERFACTUAL & BALANCE TESTS
+==================================================
+
+ใช้ Initial State ที่เทียบเคียงได้
+
+CASE A:
+
+พลังระดับ Common
+ที่มี Mastery สูง
+
+เทียบกับ
+
+พลังระดับ Legendary
+ที่มี Mastery ต่ำ
+
+ตรวจ:
+
+Output
+
+Control
+
+Efficiency
+
+Contextual Capability
+
+Mission Outcomes
+
+ห้ามบังคับให้ฝ่ายใดชนะทุกครั้ง
+
+CASE B:
+
+พลังต้นกำเนิดเดียวกัน
+
+เลือก Evolution คนละสาย
+
+ตรวจ:
+
+Unlocked Capabilities
+
+Skill Compatibility
+
+Professional Applications
+
+Resource Costs
+
+ข้อได้เปรียบตามสถานการณ์
+
+CASE C:
+
+ผู้เล่นเรียนรู้ด้วยตนเอง
+
+เทียบกับ
+
+ได้รับการสอนจากอาจารย์
+
+ตรวจ:
+
+Development Time
+
+Actual Learning Activities
+
+Knowledge Access
+
+Training Costs
+
+CASE D:
+
+Custom Skill แบบ Output สูง
+
+เทียบกับ
+
+Custom Skill แบบ Efficiency สูง
+
+ตรวจผลในหลายบริบท
+
+ห้าม Build หนึ่งดีที่สุดทุกด้าน
+โดยไม่มี Trade-off
+
+CASE E:
+
+ผู้เล่นมีพลังแต่ขาดใบรับรอง
+
+เทียบกับ
+
+ผู้เล่นผ่านการรับรองแล้ว
+
+ตรวจ Career Access
+และ Mission Eligibility
+
+CASE F:
+
+ผู้เล่นถ่ายทอดตำราให้ลูกหลาน
+
+เทียบกับ
+
+ไม่มีการถ่ายทอด
+
+ตรวจ Knowledge Access
+และการเรียนรู้จริง
+
+ทดสอบผลระยะสั้นและระยะยาว
+
+บันทึก Causal Records
+
+==================================================
+53. MASS POWER SIMULATION
+==================================================
+
+ใช้ Headless Test Harness เดิม
+
+เป้าหมาย:
+
+10,000 Blessing Resolutions
+
+10,000 Awakening Evaluations
+
+5,000 Custom Skill Validation Cases
+
+5,000 Fusion Compatibility Cases
+
+10,000 Effect Resolution Cases
+
+1,000 ชีวิตในโลก Isekai
+
+1,000 ชีวิตในโลก Hunter
+
+แยก Sample Tests
+ออกจาก Full Lifetime Simulation
+
+ตรวจ:
+
+Rarity Distribution
+
+Awakening Distribution
+
+Power Family Diversity
+
+Mastery Growth
+
+Evolution Unlock Rate
+
+Skill Compatibility
+
+Invalid Effect Count
+
+Resource Integrity
+
+Rank Distribution
+
+Time to Qualification
+
+Power Creep
+
+NPC Power Diversity
+
+Civilian Career Viability
+
+Custom Skill Success and Failure
+
+ห้ามปรับ Probability
+เพียงเพื่อให้ผล Sample ตรงเป้าพอดี
+
+รายงาน Sample Size จริง
+
+ระบุความแตกต่างระหว่าง:
+
+Expected Probability
+
+Observed Sample Frequency
+
+Stress Fixture Outcomes
+
+ไม่สร้างผลการทดสอบปลอม
+
+==================================================
+54. CHILDHOOD & MILESTONE REGRESSION GATE
+==================================================
+
+ทดสอบช่วงอายุ 0-12 ปี
+
+เป้าหมายเพิ่มเติม:
+
+200 Childhood Runs ต่อโลก
+
+ทดสอบ:
+
+Manual
+
+Auto x1
+
+Auto x10
+
+Save / Load
+
+ผู้สืบทอดก่อนอายุ 12 ปี
+
+Hunter ก่อน First Gate
+
+Hunter หลัง First Gate
+
+ตรวจ:
+
+Invalid Age Events
+
+Premature Power Unlocks
+
+Hidden Potential Leaks
+
+Semantic Repetition
+
+Total Popup Count
+
+Required Popup Count
+
+Optional Popup Count
+
+Continuation Popup Count
+
+Missing Milestones
+
+ทดสอบ Blessing Result Popup
+และ Awakening Result Popup
+
+เปิด Auto x10
+
+ดำเนินจนถึง Milestone
+
+ค้างอ่าน 60 วินาที
+
+EXPECTED:
+
+World Month Delta = 0
+
+Character AgeMonths Delta = 0
+
+New Monthly Tick Count = 0
+
+Popup Interruption Count = 0
+
+Duplicate Reward Count = 0
+
+เมื่อรับทราบ:
+
+Resume ตาม Playback Policy เดิม
+
+ทดสอบระหว่างค้าง Popup:
+
+Refresh
+
+Save / Load
+
+กด Play
+
+กด Step Month
+
+เปลี่ยนความเร็ว
+
+กลับ Main Menu
+
+เปลี่ยน Save Slot
+
+ห้าม Regression ของ Hotfix 11.3.1
+
+หาก Critical Test ไม่ผ่าน:
+
+Phase 11.5 ห้ามเป็น COMPLETED
+
+==================================================
+55. FULL PHASE EXECUTION WORKFLOW
+==================================================
+
+ดำเนินงานภายใน Phase 11.5 เดียว
+
+1. Audit current Power Domain.
+
+2. Verify Engine 2.0 dependencies.
+
+3. Verify Phase 11.4 career integration.
+
+4. Verify Hotfix 11.3.1.
+
+5. Protect all valid saves.
+
+6. Establish power balance baseline.
+
+7. Consolidate Power Definitions.
+
+8. Consolidate Power Instance contracts.
+
+9. Validate power sources and world rules.
+
+10. Protect age 12 milestones.
+
+11. Upgrade Divine Blessing.
+
+12. Upgrade Hunter Awakening.
+
+13. Expand validated power families.
+
+14. Implement individual power identity.
+
+15. Improve multidimensional attributes.
+
+16. Integrate resource models.
+
+17. Improve mastery progression.
+
+18. Upgrade evolution graphs.
+
+19. Implement breakthrough contracts.
+
+20. Integrate rare transformations.
+
+21. Expand skill components.
+
+22. Consolidate typed effect handlers.
+
+23. Implement custom skill creation.
+
+24. Integrate research stages.
+
+25. Upgrade skill fusion.
+
+26. Implement contextual synergy.
+
+27. Protect effect stacking rules.
+
+28. Integrate power counters.
+
+29. Improve effective power assessment.
+
+30. Validate Hunter ranks.
+
+31. Expand non-combat applications.
+
+32. Connect professional careers.
+
+33. Connect research institutions.
+
+34. Implement knowledge transfer.
+
+35. Integrate power legacy.
+
+36. Integrate NPC power development.
+
+37. Connect Narrative Framework.
+
+38. Expand validated content gaps.
+
+39. Improve power read models and UI.
+
+40. Implement structured skill builder.
+
+41. Protect milestone time locks.
+
+42. Protect childhood pacing.
+
+43. Validate power content compiler.
+
+44. Optimize measured bottlenecks.
+
+45. Migrate saves safely.
+
+46. Run power regression tests.
+
+47. Run functional vertical slices.
+
+48. Run counterfactual balance tests.
+
+49. Run mass power simulations.
+
+50. Run milestone pause tests.
+
+51. Validate production build.
+
+52. Fix discovered regressions.
+
+53. Deliver final development report.
+
+ทั้งหมดเป็น Internal Workflow
+
+ไม่ใช่ Subphases
+
+ไม่ต้องรอคำสั่งต่อจากผู้ใช้
+ระหว่างแต่ละ Module
+
+หาก Environment มีข้อจำกัด:
+
+รักษา Last Verified Checkpoint
+
+รายงานระบบที่พัฒนาสำเร็จจริง
+
+รายงานระบบที่ยังไม่สมบูรณ์
+
+ระบุ Blocker ที่ตรวจพบ
+
+ห้ามสร้าง Placeholder
+เพื่อประกาศว่า Phase เสร็จแล้ว
+
+==================================================
+56. DEFINITION OF DONE
+==================================================
+
+POWER DEPTH:
+
+- พลังแต่ละประเภทมีกลไกจริง
+- มีจุดแข็งและข้อจำกัดเฉพาะตัว
+- Rarity ไม่ใช่ตัวกำหนดทุกอย่าง
+- Mastery เกิดจากกิจกรรมจริง
+- Evolution มีหลายเส้นทาง
+
+SKILL CREATIVITY:
+
+- คิดค้นสกิลผ่าน Research ได้
+- Custom Skills มี Effect จริง
+- Fusion ตรวจ Compatibility
+- Synergy มีผลตามบริบท
+- ไม่มี Infinite Effect Exploit
+
+LIVING WORLD:
+
+- NPC พัฒนาพลังได้เอง
+- NPC คิดค้นวิชาได้เอง
+- ศาสตร์วิชาถูกถ่ายทอดได้
+- สถาบันมีบทบาทจริง
+- ผู้ไม่มีพลังมีเส้นทางที่สมบูรณ์
+
+NARRATIVE:
+
+- เรื่องราวพลังมี Context จริง
+- มีเส้นทางชีวิตที่แตกต่างกัน
+- ไม่มี Generic Special Choices
+- ไม่มี Event เดิมวนผิดปกติ
+- ผลกระทบระยะยาวตรวจสอบได้
+
+MILESTONE PROTECTION:
+
+- พรเกิดตามกฎอายุ 12 ปี
+- First Gate เกิดครั้งเดียว
+- ไม่มีพลังพิเศษก่อนกำหนด
+- Popup สำคัญหยุดเวลาจริง
+- ไม่มี Event แทรก
+- ไม่มีการแจกพรซ้ำ
+
+TECHNICAL:
+
+- ใช้ Simulation Kernel เดิม
+- ใช้ Power Domain เดิม
+- ใช้ Shared Risk Engine
+- ใช้ Modal Manager เดิม
+- Save Migration ปลอดภัย
+- Critical Regression Tests ผ่าน
+- Production Build ผ่านจริง
+
+==================================================
+57. FINAL DEVELOPMENT REPORT
+==================================================
+
+สร้างรายงานภายในโปรเจ็กต์:
+
+PHASE_11_5_POWER_SYSTEM_REPORT.md
+
+POWER_DOMAIN_ARCHITECTURE.md
+
+SKILL_COMPONENT_AUTHORING_GUIDE.md
+
+POWER_BALANCE_TEST_REPORT.md
+
+รายงาน:
+
+1. Previous Phase Verification
+
+2. Original Power Architecture
+
+3. Problems Discovered
+
+4. Actual Architecture Changes
+
+5. Blessing System Improvements
+
+6. Awakening System Improvements
+
+7. Unique Power Identity Implementation
+
+8. Power Attribute Model
+
+9. Resource and Limitation Model
+
+10. Mastery Progression
+
+11. Evolution Graph Implementation
+
+12. Breakthrough Implementation
+
+13. Second Awakening Implementation
+
+14. Skill Component Framework
+
+15. Effect Handler Registry
+
+16. Custom Skill Creation
+
+17. Skill Fusion
+
+18. Power Synergy
+
+19. Stacking and Exploit Protection
+
+20. Power Counter Framework
+
+21. Hunter Rank Assessment
+
+22. Professional Power Applications
+
+23. Research Integration
+
+24. NPC Autonomous Power Development
+
+25. Power Knowledge Transfer
+
+26. Generational Power Legacy
+
+27. Actual Blessing Definition Count
+
+28. Actual Hunter Power Definition Count
+
+29. Actual Functional Skill Count
+
+30. Actual Evolution Node Count
+
+31. Actual Skill Component Count
+
+32. Actual Research Template Count
+
+33. Actual Power Storylet Count
+
+34. Actual Power Story Arc Count
+
+35. Functional Vertical Slice Results
+
+36. Rarity Distribution Results
+
+37. Awakening Distribution Results
+
+38. Mastery and Evolution Balance
+
+39. Actual Custom Skill Validation Cases
+
+40. Exploit Test Results
+
+41. Actual Simulated Lives
+
+42. Childhood Regression Results
+
+43. Blessing Popup Pause Result
+
+44. Awakening Popup Pause Result
+
+45. Tick Count While Reading Popup
+
+46. Popup Interruption Count
+
+47. Save Migration Results
+
+48. Performance Measurements
+
+49. Files Modified
+
+50. Tests Executed
+
+51. Tests Passed
+
+52. Tests Failed
+
+53. Tests Not Executed
+
+54. Production Build Result
+
+55. Remaining P0 and P1 Issues
+
+56. Known Limitations
+
+57. Remaining Technical Debt
+
+58. Overall Phase 11.5 Status
+
+สถานะ:
+
+COMPLETED
+
+INCOMPLETE
+
+BLOCKED
+
+รายงานตามหลักฐานจริง
+
+ห้ามนำ Content Targets
+มาแทนจำนวนที่ Implement แล้ว
+
+ห้ามใช้คำว่า Verified
+หากยังไม่ได้ตรวจสอบจริง
+
+==================================================
+58. PRESERVE ORIGINAL GAME VISION
+==================================================
+
+รักษาข้อกำหนดทั้งหมด:
+
+ONE LIFE, TWO WORLDS
+
+Living World Engine 2.0
+
+Text-Based Life Simulation RPG
+
+Mobile Portrait
+
+Isekai and Hunter
+
+Single Simulation Kernel
+
+Single World Clock
+
+One Month Per Tick
+
+Month Display 1-12
+
+Auto x1 x2 x4 x6 x8 x10
+
+Full-Screen Life Log
+
+Single-Row Focus Bar
+
+Read-Only Stats Popup
+
+Single Active Blocking Popup
+
+Centralized Pause Locks
+
+HP-Based Health
+
+No Fatigue Meter
+
+Six Risk Levels
+
+Cultural NPC Naming
+
+Stable NPC Identity
+
+Age 12 Blessing
+
+Age 12 Talent Discovery
+
+First Gate Once Per World
+
+Hunter Awakening
+
+Autonomous NPC Intelligence
+
+Infinite Narrative Framework
+
+Living Society
+
+Advanced Career Simulation
+
+Living Economy
+
+Organizations
+
+Politics
+
+Relationships
+
+Family
+
+Personal Main Story
+
+World Main Story
+
+Butterfly Effect
+
+Generational Gameplay
+
+Inheritance
+
+Death and Legacy
+
+Three Save Slots
+
+Thai Localization
+
+No Runtime AI API
+
+ห้ามเปลี่ยนเกมเป็น Action RPG
+
+ห้ามเพิ่ม Real-Time Combat
+
+ห้ามบังคับผู้เล่น
+กดใช้สกิลทุกครั้งในการต่อสู้
+
+ให้การใช้พลังตามปกติ
+ดำเนินผ่าน Simulation
+
+ผู้เล่นกำหนดแนวทาง
+
+เลือกกลยุทธ์
+
+พัฒนาศาสตร์
+
+และตัดสินใจในจุดที่มีความหมาย
+
+==================================================
+FINAL POWER SYSTEM PHILOSOPHY
+==================================================
+
+Power is not merely a number.
+
+Power is a possibility.
+
+พรสวรรค์เป็นเพียงจุดเริ่มต้น
+
+ความหายากไม่ใช่บทสรุปชีวิต
+
+ผู้ที่ได้รับพรธรรมดา
+
+อาจสร้างศาสตร์ที่ไม่เคยมีมาก่อน
+
+ผู้ที่ได้รับพลังระดับตำนาน
+
+อาจเลือกใช้ชีวิตอย่างสงบ
+
+นักเวทไม่จำเป็นต้องเป็นนักรบ
+
+Hunter ไม่จำเป็นต้องเป็นผู้แข็งแกร่งที่สุด
+
+นักวิจัยไม่จำเป็นต้องตื่นพลัง
+
+ช่างฝีมือสามารถสร้างผลงาน
+
+ที่แม้แต่ผู้มีพลังสูงยังต้องการ
+
+ให้พลังพัฒนาไปตามประสบการณ์
+
+ให้ความรู้เปิดเส้นทางใหม่
+
+ให้การฝึกฝนมีความหมาย
+
+ให้การคิดค้นมีข้อจำกัดและเหตุผล
+
+ให้ NPC สร้างศาสตร์ของตนเอง
+
+ให้ผลงานของคนรุ่นหนึ่ง
+
+กลายเป็นพื้นฐานของคนรุ่นถัดไป
+
+ทุกพลังควรมีเอกลักษณ์
+
+ทุกความสามารถควรมีที่มา
+
+ทุกศาสตร์ควรสามารถพัฒนาได้
+
+และทุกชีวิตควรมีเสรีภาพ
+
+ในการเลือกว่าจะใช้ความสามารถของตน
+
+เพื่อสร้างอนาคตแบบใด
+
+==================================================
+FINAL EXECUTION COMMAND
+==================================================
+
+IMPLEMENT THE ENTIRE PHASE 11.5 NOW.
+
+EXTEND LIVING WORLD ENGINE 2.0.
+
+IMPLEMENT THE ULTIMATE POWER SYSTEM.
+
+UPGRADE DIVINE BLESSING.
+
+UPGRADE HUNTER AWAKENING.
+
+IMPLEMENT UNIQUE INDIVIDUAL POWER IDENTITIES.
+
+IMPLEMENT MULTIDIMENSIONAL POWER PROGRESSION.
+
+IMPLEMENT DYNAMIC POWER EVOLUTION GRAPHS.
+
+IMPLEMENT MEANINGFUL BREAKTHROUGHS.
+
+IMPLEMENT COMPONENT-BASED SKILL DEFINITIONS.
+
+IMPLEMENT SAFE TYPED EFFECT HANDLERS.
+
+IMPLEMENT CUSTOM SKILL CREATION.
+
+IMPLEMENT VALIDATED SKILL FUSION.
+
+IMPLEMENT CONTEXTUAL POWER SYNERGY.
+
+IMPLEMENT POWER COUNTERS AND LIMITATIONS.
+
+IMPLEMENT PROFESSIONAL POWER APPLICATIONS.
+
+IMPLEMENT AUTONOMOUS NPC POWER DEVELOPMENT.
+
+IMPLEMENT POWER RESEARCH AND KNOWLEDGE TRANSFER.
+
+IMPLEMENT MULTI-GENERATIONAL POWER LEGACY.
+
+CONNECT ADVANCED CAREER SIMULATION.
+
+CONNECT NPC INTELLIGENCE.
+
+CONNECT INFINITE NARRATIVE FRAMEWORK.
+
+MAKE EVERY POWER MEANINGFUL.
+
+MAKE EVERY EVOLUTION TRACEABLE.
+
+MAKE EVERY CUSTOM SKILL FUNCTIONAL.
+
+MAKE EVERY PROFESSIONAL APPLICATION REAL.
+
+PRESERVE ALL VALID PLAYER SAVES.
+
+PRESERVE CULTURAL NPC NAMING.
+
+PRESERVE AGE 12 MILESTONES.
+
+PRESERVE FIRST GATE WORLD RULES.
+
+PRESERVE CHILDHOOD EVENT PACING.
+
+PRESERVE HOTFIX 11.3.1.
+
+ALWAYS PAUSE TIME
+WHILE READING BLOCKING MILESTONE RESULTS.
+
+NEVER INTERRUPT BLESSING RESULT POPUPS.
+
+NEVER INTERRUPT AWAKENING RESULT POPUPS.
+
+NEVER ADVANCE TIME
+BEFORE EXPLICIT ACKNOWLEDGEMENT.
+
+DO NOT CREATE DUPLICATE ENGINES.
+
+DO NOT CREATE DUPLICATE SCHEDULERS.
+
+DO NOT GENERATE UNNECESSARY POPUPS.
+
+DO NOT CREATE INFINITE POWER EXPLOITS.
+
+DO NOT CREATE FAKE SKILL EFFECTS.
+
+DO NOT CREATE PLACEHOLDER SYSTEMS.
+
+DO NOT USE RUNTIME AI APIS.
+
+RUN REAL REGRESSION TESTS.
+
+RUN REAL POWER BALANCE SIMULATIONS.
+
+RUN REAL MILESTONE PAUSE TESTS.
+
+REPORT ACTUAL IMPLEMENTATION RESULTS.
+
+START FULL PHASE 11.5 IMPLEMENTATION NOW.

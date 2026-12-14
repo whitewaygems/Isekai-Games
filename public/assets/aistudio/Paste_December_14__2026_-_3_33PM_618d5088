@@ -1,0 +1,5297 @@
+
+# PHASE 11.9 — HISTORICAL DYNASTY & LEGACY SIMULATION
+# ONE LIFE, TWO WORLDS
+# LIVING WORLD ENGINE 2.0
+# DYNASTY ENGINE 3.0
+# ADVANCED FAMILY GRAPH
+# MULTI-GENERATIONAL CHARACTER SUCCESSION
+# ANCESTRAL KNOWLEDGE
+# FAMILY TRADITIONS
+# DYNASTY ESTATES
+# ADVANCED INHERITANCE
+# HISTORICAL FAMILY CHRONICLES
+# MULTI-GENERATIONAL BUTTERFLY EFFECT
+# LONG-TERM WORLD CONTINUITY
+# NO RUNTIME AI API
+
+==================================================
+ROLE & EXECUTION INSTRUCTION
+==================================================
+
+Act as a professional AAA game development team:
+
+- Executive Game Director
+- Principal Game Architect
+- Lead Life Simulation Engineer
+- Dynasty Systems Architect
+- Genealogy Database Engineer
+- Character Lifecycle Designer
+- Inheritance Systems Designer
+- Historical Simulation Designer
+- NPC Cognitive Systems Engineer
+- Economic Simulation Engineer
+- Procedural Narrative Designer
+- RPG Progression Designer
+- Senior TypeScript Developer
+- Database Architect
+- Mobile UI/UX Engineer
+- Performance Engineer
+- Automated QA Engineer
+
+Continue developing the EXISTING project:
+
+ONE LIFE, TWO WORLDS
+ชีวิตเดียว สองโลก
+
+Continue directly after:
+
+Phase 11.8 — Advanced Relationships
+& Social Intelligence
+
+Use Living World Engine 2.0.
+
+Implement the ENTIRE Phase 11.9
+as one integrated development task.
+
+DO NOT split into user-facing subphases.
+
+DO NOT require another continuation prompt.
+
+DO NOT deliver only a design document.
+
+Inspect the actual existing source code.
+
+Extend the existing Dynasty Framework.
+
+Implement actual multi-generational gameplay.
+
+Integrate all relevant existing systems.
+
+Preserve all valid player saves.
+
+Run actual automated tests.
+
+ห้ามสร้างโปรเจ็กต์ใหม่
+ห้ามสร้าง Dynasty Engine ซ้ำ
+ห้ามสร้าง Family Graph ซ้ำ
+ห้ามสร้าง Inheritance System ซ้ำ
+ห้ามสร้าง Economy Engine ซ้ำ
+ห้ามสร้าง Simulation Kernel ซ้ำ
+ห้ามสร้าง Scheduler ซ้ำ
+ห้ามรีเซ็ต World Timeline
+ห้ามลบ Feature ที่ใช้งานได้
+ห้ามใช้ Runtime AI API
+
+==================================================
+1. HISTORICAL DYNASTY DESIGN VISION
+==================================================
+
+เปลี่ยนระบบการเล่นหลายรุ่นจาก:
+
+CHARACTER DIES
+→ SELECT CHILD
+→ CONTINUE GAME
+
+เป็น:
+
+CONTINUOUS MULTI-GENERATIONAL HISTORY
+
+สายตระกูลต้องสามารถ:
+
+ก่อตั้ง
+
+สร้างครอบครัว
+
+แตกแขนง
+
+ย้ายถิ่นฐาน
+
+สะสมองค์ความรู้
+
+สร้างประเพณี
+
+สร้างกิจการ
+
+ส่งต่อทรัพย์สิน
+
+สร้างสถาบัน
+
+มีบุคคลสำคัญในประวัติศาสตร์
+
+รุ่งเรือง
+
+ถดถอย
+
+เปลี่ยนแปลง
+
+ฟื้นฟู
+
+หรือสิ้นสุดตามธรรมชาติ
+
+ผู้เล่นแต่ละรุ่นต้องมี:
+
+Individual Identity
+
+Personal Goals
+
+Individual Personality
+
+Personal Relationships
+
+Personal Skills
+
+Personal Career
+
+Personal Power
+
+Personal Main Story
+
+Personal Life History
+
+ไม่ใช่ตัวละครเดิม
+ที่เปลี่ยนเพียงชื่อและอายุ
+
+ทุกการกระทำของบรรพบุรุษ
+สามารถส่งผลต่อคนรุ่นหลังได้
+
+แต่ผลกระทบต้องมีที่มา
+และดำเนินผ่านระบบจริง
+
+==================================================
+2. VERIFY EXISTING ENGINE
+==================================================
+
+ตรวจ Implementation จาก:
+
+Phase 9.7 — Dynasty and Character Transfer
+
+Phase 11 — Living World Engine 2.0
+
+Phase 11.1 — Advanced NPC Intelligence
+
+Phase 11.2 — Infinite Narrative Framework
+
+Phase 11.3 — Living Society
+
+Hotfix 11.3.1 — Milestone Popup and Time Pause
+
+Phase 11.4 — Advanced Career Simulation
+
+Phase 11.5 — Ultimate Power System
+
+Phase 11.6 — Dynamic Civilization
+
+Phase 11.7 — Global Economy
+
+Phase 11.8 — Advanced Relationships
+
+ตรวจระบบจริง:
+
+Character Registry
+
+Family Graph
+
+Relationship Graph
+
+Household Registry
+
+NPC Lifecycle
+
+Birth and Death Records
+
+Marriage and Adoption
+
+Dynasty Registry
+
+Estate and Inheritance
+
+Character Transfer
+
+Career History
+
+Power History
+
+Knowledge Registry
+
+Ownership Records
+
+Historical Chronicle
+
+Causal History
+
+Save Manager
+
+Simulation Kernel
+
+Game Director
+
+Modal Manager
+
+Pause Locks
+
+จัดทำ Baseline Report
+
+แยกสถานะ:
+
+IMPLEMENTED_AND_VERIFIED
+
+IMPLEMENTED_UNVERIFIED
+
+PARTIAL
+
+BROKEN
+
+MISSING
+
+DUPLICATED
+
+หาก Dependency ยังไม่สมบูรณ์:
+
+แก้เฉพาะส่วนที่จำเป็น
+
+รักษา Canonical State เดิม
+
+เพิ่ม Regression Tests
+
+ห้ามสร้างระบบใหม่ทับของเดิม
+เพื่อหลีกเลี่ยงการตรวจ Architecture
+
+==================================================
+3. DYNASTY DOMAIN ARCHITECTURE
+==================================================
+
+ขยาย Dynasty Domain เดิม
+
+รองรับ Entity Types:
+
+Dynasty
+
+Dynasty Branch
+
+Dynasty Membership
+
+Dynasty Founder
+
+Character Life Record
+
+Family Tradition
+
+Ancestral Knowledge Record
+
+Dynasty Estate
+
+Personal Estate
+
+Inheritance Claim
+
+Inheritance Distribution
+
+Succession Plan
+
+Ancestral Relic
+
+Family Institution
+
+Dynasty Reputation
+
+Dynasty Milestone
+
+Dynasty Historical Record
+
+Character Succession Record
+
+ทุก Entity ต้องมี Stable ID
+
+แยก:
+
+Immutable Definition
+
+Runtime Instance
+
+Historical Record
+
+Derived Read Model
+
+กำหนด State Ownership:
+
+Character Domain:
+ตัวตนและสถานะชีวิต
+
+Family Domain:
+ความเป็นญาติและผู้ปกครอง
+
+Relationship Domain:
+ความรู้สึกและความสัมพันธ์
+
+Dynasty Domain:
+สมาชิกสายตระกูล ประวัติและมรดกระยะยาว
+
+Economy Domain:
+ทรัพย์สิน เงิน หนี้ และธุรกรรม
+
+Organization Domain:
+กิจการ สถาบัน และอำนาจบริหาร
+
+Knowledge Domain:
+ตำรา วิชา และสิทธิ์เข้าถึง
+
+Power Domain:
+พร พลัง สกิล และความชำนาญ
+
+History Domain:
+เหตุการณ์และหลักฐานในอดีต
+
+ห้าม Dynasty Domain
+สร้าง Authoritative State ชุดใหม่
+สำหรับข้อมูลที่มีเจ้าของอยู่แล้ว
+
+ทุกการเปลี่ยนแปลงผ่าน:
+
+Command Processor
+
+Transaction Engine
+
+Domain Event Bus
+
+Causal History
+
+==================================================
+4. STABLE WORLD AND LIFE IDENTITY
+==================================================
+
+รักษาการแยก Identity:
+
+worldId
+
+dynastyId
+
+characterId
+
+lifeId
+
+sessionId
+
+slotId
+
+slotGeneration
+
+stateRevision
+
+worldId:
+ตัวตนของโลก
+
+dynastyId:
+ตัวตนของสายตระกูล
+
+characterId:
+ตัวตนถาวรของบุคคล
+
+lifeId:
+รอบประวัติการเล่นที่มีตัวละครนั้น
+เป็นตัวละครหลัก
+
+sessionId:
+Session การควบคุมเกมปัจจุบัน
+
+slotGeneration:
+ป้องกันข้อมูล Save รุ่นเก่า
+เขียนทับ Save ใหม่
+
+เมื่อเปลี่ยนผู้สืบทอด:
+
+รักษา worldId
+
+รักษา dynastyId ตามกฎเดิม
+
+ใช้ characterId ของลูกหลานที่มีอยู่จริง
+
+สร้าง Life หรือ Control Record ใหม่
+
+สร้าง sessionId ใหม่
+
+Invalidate Session เดิม
+
+ห้ามสร้าง Character ใหม่
+ที่เลียนแบบลูกหลาน
+
+ห้ามคัดลอกข้อมูล NPC
+แล้วแยกเป็น Player Character ซ้ำ
+
+Player และ NPC ต้องอ้างถึง
+Character Registry เดียวกัน
+
+==================================================
+5. WORLD TIMELINE CONTINUITY
+==================================================
+
+ใช้ Single World Clock
+
+World Month ต้องเดินหน้า
+ตาม Monthly Kernel เท่านั้น
+
+การเปลี่ยนผู้สืบทอด:
+
+ไม่เพิ่มเดือน
+
+ไม่ลดเดือน
+
+ไม่ย้อนเวลา
+
+ไม่เริ่มปีใหม่
+
+ไม่เริ่มโลกใหม่
+
+ไม่รีเซ็ตอายุ NPC
+
+ไม่รีเซ็ตเศรษฐกิจ
+
+ไม่รีเซ็ต Technology
+
+ไม่รีเซ็ตองค์กร
+
+ไม่รีเซ็ต World Main Story
+
+AgeMonths คำนวณจาก:
+
+currentWorldMonth - birthWorldMonth
+
+ตาม Calendar Contract เดิม
+
+อายุปี:
+
+floor(ageMonths / 12)
+
+เดือนแสดงผล:
+
+(ageMonths % 12) + 1
+
+ดังนั้น:
+
+AgeMonths 143 = อายุ 11 ปี เดือน 12
+
+AgeMonths 144 = อายุ 12 ปี เดือน 1
+
+ตรวจ Birth Month และ Death Month
+
+อายุของตัวละครที่เสียชีวิต
+ต้องหยุดที่ Death Record
+
+ห้าม Archive Character
+ยังมีอายุเพิ่มขึ้นในภายหลัง
+
+==================================================
+6. ADVANCED FAMILY GRAPH
+==================================================
+
+ขยาย Family Graph เดิม
+
+Relationship Types:
+
+Biological Parent
+
+Biological Child
+
+Adoptive Parent
+
+Adoptive Child
+
+Legal Guardian
+
+Stepfamily
+
+Sibling
+
+Half-Sibling
+
+Marriage
+
+Former Marriage
+
+Grandparent
+
+Grandchild
+
+Extended Kinship
+
+ใช้ Direct Relationship Records
+เป็น Canonical Data
+
+คำนวณเครือญาติทางอ้อม
+จาก Graph เมื่อจำเป็น
+
+ไม่สร้าง Parent Edge
+ซ้ำทั้งสองทิศทางในฐานะข้อเท็จจริงแยกกัน
+
+ทุก Family Relation ต้องมี:
+
+Relation ID
+
+Character IDs
+
+Relation Type
+
+Origin Record
+
+Effective World Month
+
+Legal Status หากเกี่ยวข้อง
+
+ตรวจ:
+
+Invalid Self-Parent
+
+Ancestor Cycle
+
+Impossible Birth Date
+
+Duplicate Relationship
+
+Invalid Adoption
+
+Invalid Parent Age
+
+ความเป็นญาติไม่เท่ากับ:
+
+การอาศัยร่วมกัน
+
+ความสนิทสนม
+
+สิทธิ์ในทรัพย์สิน
+
+การเป็นสมาชิก Dynasty
+
+แยกแต่ละระบบให้ชัดเจน
+
+==================================================
+7. DYNASTY MEMBERSHIP & LINEAGE
+==================================================
+
+สร้างหรือขยาย Dynasty Registry
+
+DynastyRecord {
+  dynastyId
+  founderCharacterIds
+  foundingWorldMonth
+  originWorldId
+  nameHistory
+  membershipRecordIds
+  branchIds
+  traditionIds
+  legacyReferences
+  institutionReferences
+  reputationReferences
+  historicalRecordIds
+  status
+}
+
+Membership Record ต้องระบุ:
+
+characterId
+
+dynastyId
+
+branchId หากมี
+
+membershipType
+
+originRecordId
+
+startWorldMonth
+
+endWorldMonth หากมี
+
+Membership Types ตาม Lore:
+
+Founder
+
+Biological Descendant
+
+Adoptive Descendant
+
+Marriage-Affiliated Member
+
+Recognized Branch Member
+
+Other Valid Membership
+
+การเป็นสมาชิก Dynasty
+ไม่ได้หมายความว่าเป็นทายาทโดยอัตโนมัติ
+
+การแต่งงานเข้าตระกูล
+ไม่ได้หมายความว่าเล่นต่อได้ทันที
+
+แยก:
+
+Family Membership
+
+Dynasty Membership
+
+Legal Heir
+
+Eligible Playable Successor
+
+ทุกประเภทต้องตรวจเงื่อนไขของตนเอง
+
+ห้ามใช้เพียงนามสกุล
+ตัดสินว่าเป็นสมาชิกตระกูล
+
+==================================================
+8. DYNASTY BRANCHES
+==================================================
+
+รองรับการแตกแขนงของตระกูล
+
+ตัวอย่าง:
+
+สายหลัก
+
+สายวิชาการ
+
+สายพ่อค้า
+
+สายผู้ใช้เวท
+
+สายผู้ประกอบการ
+
+สาขาที่อาศัยต่างเมือง
+
+สาขาที่แยกออกจากกิจการเดิม
+
+แต่ละ Branch สามารถมี:
+
+Branch ID
+
+Founding Members
+
+Parent Branch ID
+
+Current Members
+
+Location History
+
+Associated Institutions
+
+Family Traditions
+
+Historical Records
+
+Branch Status
+
+การสร้าง Branch ต้องเกิดจาก:
+
+การก่อตั้งครัวเรือนใหม่
+
+การแยกถิ่นฐาน
+
+ข้อตกลงครอบครัว
+
+การก่อตั้งกิจการอิสระ
+
+การเปลี่ยนแปลงตามกฎหมายหรือ Lore
+
+ตามที่ระบบเดิมรองรับ
+
+ห้ามบังคับทุกบุตร
+กลายเป็น Branch ใหม่
+
+ห้ามทุก Branch
+ต้องมีความขัดแย้งกัน
+
+Branch สามารถ:
+
+รักษาความสัมพันธ์
+
+ร่วมมือ
+
+แยกตัว
+
+รวมเครือข่ายกันอีกครั้ง
+
+หรือสิ้นสุดเมื่อไม่มีสมาชิก
+
+เก็บ Branch History
+แม้สายสาขานั้นจะสิ้นสุดแล้ว
+
+==================================================
+9. GENERATION NUMBER & ANCESTRAL DEPTH
+==================================================
+
+รองรับการนับรุ่น
+
+Generation ต้องอ้างอิง
+ตำแหน่งในสายสืบเชื้อสายจริง
+
+ไม่คำนวณจากอายุ
+
+ไม่คำนวณจาก World Year
+
+ไม่เพิ่ม Generation
+ทุกครั้งที่เปลี่ยนตัวละคร
+
+ตัวอย่าง:
+
+ผู้ก่อตั้ง = Generation 1
+
+บุตร = Generation 2
+
+หลาน = Generation 3
+
+เหลน = Generation 4
+
+กรณีมีหลาย Founder
+หรือมีหลายเส้นทางเครือญาติ:
+
+กำหนด Lineage Reference
+และกฎการแสดง Generation ชัดเจน
+
+ห้ามนำทุก Family Graph Edge
+มาคำนวณเป็นสายสืบทอดโดยตรง
+
+ใช้เฉพาะ Parent–Child Relations
+ที่มีคุณสมบัติตามกฎ
+
+ญาติที่เกิดต่างช่วงเวลา
+อาจมีอายุมากหรือน้อยกว่ากันได้
+
+สำหรับเผ่าพันธุ์อายุยืน:
+
+บรรพบุรุษหลายรุ่น
+สามารถยังมีชีวิตพร้อมกันได้
+
+ห้ามบังคับให้บรรพบุรุษเสียชีวิต
+เมื่อมีคนรุ่นใหม่เกิดขึ้น
+
+==================================================
+10. DYNAMIC FAMILY NAMING
+==================================================
+
+รักษา Cultural Naming System เดิม
+
+ชื่อและนามสกุลต้องสอดคล้องกับ:
+
+Naming Culture
+
+Birth Region
+
+Family Rules
+
+Marriage Rules
+
+Adoption Rules
+
+Personal Name History
+
+Dynasty Name
+
+ไม่บังคับทุกวัฒนธรรม
+ต้องใช้นามสกุลเดียวกับบิดา
+
+ไม่บังคับคู่สมรส
+เปลี่ยนนามสกุล
+
+การเปลี่ยนชื่อต้องมีเหตุผล
+และ Name Change Record
+
+รักษา Character ID เดิม
+
+รองรับชื่อซ้ำตามธรรมชาติ
+
+แต่ห้ามชื่อซ้ำผิดปกติ
+จาก Random Generator Bug
+
+ห้ามชื่อและนามสกุล
+ผสมหลายวัฒนธรรมโดยไม่มีที่มา
+
+ห้ามชื่อ NPC เปลี่ยนทุกครั้ง
+เมื่อเปิด Family Tree
+
+ชื่อของบรรพบุรุษในประวัติศาสตร์
+ต้องสอดคล้องกับช่วงเวลานั้น
+
+==================================================
+11. BIRTH AND FAMILY CONTINUITY
+==================================================
+
+ใช้ Family Formation
+จาก Phase 11.8
+
+การมีบุตรต้องเกิดจาก:
+
+Actual Family Circumstances
+
+Adult Eligibility
+
+Mutual Consent
+
+Biological หรือ Adoption Rules
+
+Health and Lifecycle Rules
+
+ไม่บังคับผู้เล่นแต่งงาน
+
+ไม่บังคับผู้เล่นมีบุตร
+
+ไม่สร้างทายาท
+เพียงเพื่อป้องกัน Game Over
+
+Birth Record ต้องมี:
+
+childCharacterId
+
+birthWorldMonth
+
+birthLocationId
+
+validParentReferences
+
+speciesId
+
+namingCultureId
+
+householdAssignment
+
+originRecordId
+
+ทุกบุตรต้องเป็น NPC จริง
+ตั้งแต่เกิด
+
+NPC ต้องเติบโตตาม World Clock
+
+มีบุคลิก
+
+มีความสนใจ
+
+มีความสัมพันธ์
+
+มีเป้าหมาย
+
+มีการศึกษา
+
+มีอาชีพเมื่อผ่านเงื่อนไข
+
+แม้ผู้เล่นจะยังไม่เคย
+เลือกควบคุมตัวละครนั้น
+
+ห้ามสร้างประวัติชีวิตย้อนหลัง
+ตอนเลือกผู้สืบทอด
+
+==================================================
+12. ELIGIBLE SUCCESSOR FRAMEWORK
+==================================================
+
+รักษากฎการเล่นต่อจาก Phase 9.7
+
+เมื่อ Player Character เสียชีวิต:
+
+ค้นหาผู้สืบทอดจาก Family Graph จริง
+
+รองรับตามกฎเดิม:
+
+บุตร
+
+บุตรบุญธรรมที่ถูกต้อง
+
+หลาน
+
+เหลน
+
+ลูกหลานรุ่นถัดไป
+หากระบบเดิมอนุญาต
+
+ไม่ขยายเป็นคู่สมรส
+
+เพื่อน
+
+บุคคลภายนอก
+
+หรือญาติสายอื่น
+
+โดยพลการ
+
+ตรวจ Eligibility:
+
+Character Exists
+
+Alive Status
+
+Same World
+
+Valid Descendant Relation
+
+Valid Age
+
+Playable Character State
+
+Compatible Lifecycle
+
+Existing Character Records
+
+ไม่จำเป็นต้องเป็นบุตรคนโต
+
+ไม่จำเป็นต้องเป็นผู้รับมรดกหลัก
+
+ไม่จำเป็นต้องมีพลังสูงที่สุด
+
+แยก Legal Inheritance
+ออกจาก Player Succession
+
+ผู้เล่นสามารถเลือกบุตรคนหนึ่ง
+
+แม้ว่าทรัพย์สินตามกฎหมาย
+จะถูกแบ่งให้ทายาทหลายคน
+
+ห้ามการเลือกตัวละคร
+เปลี่ยนผลการแบ่งมรดก
+
+==================================================
+13. CHARACTER SUCCESSION ATOMIC TRANSACTION
+==================================================
+
+สร้างหรือปรับ Succession Command
+
+ตัวอย่าง:
+
+TransferPlayerControl {
+  commandId
+  worldId
+  dynastyId
+  previousCharacterId
+  successorCharacterId
+  previousLifeId
+  sessionId
+  slotGeneration
+  expectedRevision
+}
+
+ดำเนินการตามลำดับ:
+
+1. ตรวจ Death Record ของตัวละครเดิม
+
+2. Acquire Terminal / Navigation Pause
+
+3. Cancel และ Invalidate Scheduler เดิม
+
+4. ตรวจผู้สืบทอดที่เลือกอีกครั้ง
+
+5. ตรวจ Death Resolution
+
+6. ตรวจ Estate Record
+
+7. รักษาภาระมรดกที่ยังไม่เสร็จ
+
+8. Archive Life Record เดิม
+
+9. เปลี่ยน Player Character Reference
+
+10. รักษา Character State ของผู้สืบทอด
+
+11. สร้าง Life และ Session Record ใหม่
+
+12. Validate Canonical State
+
+13. Commit Succession Transaction
+
+14. Persist Required Save Checkpoint
+
+15. เปิดหน้าสรุปชีวิตของผู้สืบทอด
+
+16. รอผู้เล่นยืนยันก่อนดำเนินชีวิต
+
+ต้องเป็น Idempotent Transaction
+
+หากผู้เล่นกดเลือกหลายครั้ง:
+
+อนุญาต Commit เพียงครั้งเดียว
+
+หาก Save ล้มเหลว:
+
+รักษา Last Valid State
+
+ใช้ Recovery Policy เดิม
+
+ห้ามเกิดสถานะ:
+
+ตัวละครเดิมตายแล้ว
+แต่ Scheduler ยังทำงาน
+
+ตัวละครใหม่ถูกเลือก
+แต่ข้อมูลส่วนหนึ่งยังเป็นของตัวละครเดิม
+
+ทั้งสองตัวละครได้รับเงินเดือน
+ในฐานะ Player พร้อมกันโดยผิดกฎ
+
+ห้ามเพิ่ม World Month
+จากการเปลี่ยนตัวละคร
+
+==================================================
+14. SUCCESSOR STATE PRESERVATION
+==================================================
+
+เมื่อ NPC กลายเป็น Player Character
+
+ต้องรักษาข้อมูลจริงทั้งหมด:
+
+ชื่อ
+
+อายุ
+
+เผ่าพันธุ์
+
+เพศ
+
+บุคลิก
+
+สถานที่
+
+สุขภาพ
+
+Stats
+
+การศึกษา
+
+อาชีพ
+
+รายได้
+
+ทรัพย์สิน
+
+หนี้สิน
+
+คู่สมรส หากมี
+
+บุตร หากมี
+
+ความสัมพันธ์
+
+ความทรงจำ
+
+ประสบการณ์
+
+ทักษะ
+
+Mastery
+
+พรสวรรค์
+
+Awakening
+
+Evolution
+
+Hunter Rank
+
+Qualifications
+
+Research Projects
+
+Commitments
+
+Personal Goals
+
+Story Threads
+
+ตัวอย่าง:
+
+ผู้เล่นรุ่นแรกเสียชีวิตอายุ 80 ปี
+
+บุตรที่เลือกมีอายุ 48 ปี
+
+ประกอบอาชีพนักวิจัย
+
+มีครอบครัวและโครงการวิจัยอยู่แล้ว
+
+เมื่อเลือกเล่นต่อ:
+
+ต้องเริ่มที่อายุ 48 ปีจริง
+
+ไม่เริ่มอายุ 0 ปี
+
+ไม่ย้อนกลับไปรับพรใหม่
+
+ไม่สร้าง Prologue ใหม่
+
+ไม่สุ่มพรหรือ Awakening ใหม่
+
+ไม่เปลี่ยนอาชีพเป็นอาชีพของบรรพบุรุษ
+
+ห้าม NPC สูญเสียชีวิตเดิม
+เพียงเพราะถูกเลือกเป็นผู้เล่น
+
+==================================================
+15. MINOR SUCCESSOR PROTECTION
+==================================================
+
+หากเลือกผู้สืบทอดที่ยังเป็นเด็ก
+
+ให้เล่นตามช่วงวัยจริง
+
+ตรวจ:
+
+Guardian Status
+
+Household Membership
+
+Education
+
+Age Eligibility
+
+Legal Responsibilities
+
+Inherited Asset Restrictions
+
+ตัวอย่าง:
+
+เด็กอายุ 7 ปี
+ได้รับหุ้นจากมรดก
+
+เด็กสามารถเป็นผู้รับประโยชน์
+ตามกฎของโลก
+
+แต่ไม่ควรมีอำนาจบริหารบริษัท
+แบบผู้ใหญ่โดยอัตโนมัติ
+
+ใช้ Guardian, Trustee
+หรือผู้จัดการตามกฎที่รองรับ
+
+หากระบบเดิมไม่รองรับ:
+
+รักษาสิทธิ์ไว้ใน Estate
+หรือ Pending Legal Record
+
+ไม่สร้างผู้ปกครองปลอม
+
+ห้าม Minor Successor:
+
+ทำ Adult Employment ผิดกฎ
+
+รับ Hunter License ก่อนกำหนด
+
+รับพรพิเศษก่อนอายุ 12 ปี
+
+ทำสัญญาการเงินเกินสิทธิ์
+
+เข้าสู่ Adult Romance
+
+แต่งงานก่อนวัยผู้ใหญ่
+
+รักษา Childhood Pacing
+จาก Hotfix 10.5.1
+
+==================================================
+16. NO ELIGIBLE SUCCESSOR
+==================================================
+
+หากตัวละครเสียชีวิต
+และไม่มีผู้สืบทอดที่มีคุณสมบัติ
+
+ให้เข้าสู่ Dynasty Ending
+ตามกฎเกมเดิม
+
+แสดง:
+
+บทสรุปชีวิต
+
+ประวัติสายตระกูล
+
+ผลงานสำคัญ
+
+ทรัพย์สินตามสิทธิ์
+
+สถาบันที่ยังคงอยู่
+
+ความรู้ที่ยังคงถูกใช้
+
+บุคคลที่ได้รับผลกระทบ
+
+สถานะ World History
+
+ไม่สร้าง:
+
+บุตรลับย้อนหลัง
+
+ทายาทที่ไม่เคยมีตัวตน
+
+เด็กบุญธรรมโดยอัตโนมัติ
+
+ตัวละครที่ฟื้นจากความตาย
+
+ผู้สืบทอดที่ยังไม่เกิด
+
+NPC ภายนอกที่ไม่ผ่านกฎ
+
+เพียงเพื่อให้ผู้เล่นเล่นต่อได้
+
+อนุญาตให้สายตระกูลสิ้นสุดจริง
+
+เก็บ Save เป็น Completed Dynasty
+ตาม Save Policy เดิม
+
+ห้ามเดินเวลาอัตโนมัติ
+หลัง Game Over
+
+World-Only Simulation
+ใช้ใน Developer Test Harness เท่านั้น
+เว้นแต่มี Gameplay Mode ที่อนุมัติแล้ว
+
+==================================================
+17. DEATH RESOLUTION & LIFE ARCHIVE
+==================================================
+
+เมื่อ Character เสียชีวิต
+
+Resolve Death ผ่าน Kernel เพียงครั้งเดียว
+
+Death Record:
+
+deathRecordId
+
+characterId
+
+worldMonth
+
+ageMonthsAtDeath
+
+cause ตาม Engine จริง
+
+locationId
+
+originRecordIds
+
+closedCommitments
+
+estateRecordId
+
+historicalReferences
+
+จัดการ:
+
+Active Employment
+
+Personal Projects
+
+Relationship Status
+
+Household Responsibility
+
+Organization Appointment
+
+Ownership Rights
+
+Financial Obligations
+
+Pending Decisions
+
+เมื่อเสียชีวิต:
+
+ห้ามรับเงินเดือน
+สำหรับช่วงเวลาหลังเสียชีวิต
+
+ห้ามเริ่ม Social Action ใหม่
+
+ห้ามฝึกวิชา
+
+ห้ามรับพร
+
+ห้ามได้รับ Mastery ใหม่
+
+ห้ามปฏิบัติภารกิจใหม่
+
+รายได้ที่มีสิทธิ์ได้รับก่อนเสียชีวิต
+สามารถเข้าสู่ Estate ตามกฎ
+
+Life Archive ต้องเก็บ:
+
+Life Start and End
+
+Actual Career History
+
+Relationship History
+
+Achievements
+
+Power Development
+
+Important Decisions
+
+Created Knowledge
+
+Economic Contributions
+
+Historical Impact
+
+ห้ามแต่งผลงานย้อนหลัง
+เพื่อทำให้ Life Summary ดูยิ่งใหญ่
+
+==================================================
+18. ADVANCED INHERITANCE FRAMEWORK
+==================================================
+
+ขยาย Estate และ Inheritance เดิม
+
+Personal Estate:
+
+estateId
+
+deceasedCharacterId
+
+deathRecordId
+
+jurisdictionId
+
+assetReferences
+
+liabilityReferences
+
+willReference หากมี
+
+eligibleClaims
+
+legalHeirs
+
+pendingObligations
+
+distributionRecords
+
+status
+
+Estate Lifecycle:
+
+CREATED
+
+VALIDATING
+
+PENDING_CLAIMS
+
+SETTLING_LIABILITIES
+
+READY_FOR_DISTRIBUTION
+
+PARTIALLY_DISTRIBUTED
+
+DISTRIBUTED
+
+CLOSED
+
+ใช้เฉพาะสถานะที่จำเป็น
+
+ขั้นตอน:
+
+ตรวจทรัพย์สินจริง
+
+ตรวจสิทธิ์ความเป็นเจ้าของ
+
+แยกทรัพย์สินร่วม
+
+ตรวจหนี้สิน
+
+ตรวจพินัยกรรม
+
+ตรวจทายาทตามกฎ
+
+ชำระภาระที่เกี่ยวข้อง
+
+จัดสรรส่วนที่เหลือ
+
+บันทึก Transfer Transactions
+
+ตรวจ Estate Conservation
+
+ห้าม Estate Distribution
+ทำให้ทรัพย์สินเพิ่มขึ้น
+
+ห้ามทรัพย์สินเดียวกัน
+ถูกแจกให้หลายทายาทซ้ำ
+
+ห้ามทายาทได้รับหนี้ส่วนตัวทั้งหมด
+โดยไม่มีกฎรองรับ
+
+หาก Estate ยังจัดการไม่เสร็จ:
+
+รักษา Pending Estate
+
+ผู้สืบทอดสามารถดำเนินชีวิตต่อ
+หากกฎอนุญาต
+
+แต่ยังไม่สามารถใช้สินทรัพย์
+ที่ยังไม่ได้รับการโอนจริง
+
+==================================================
+19. WILL & SUCCESSION PLANNING
+==================================================
+
+รองรับการวางแผนมรดก
+
+ผู้เล่นและ NPC ที่มีคุณสมบัติ
+สามารถกำหนด:
+
+ผู้รับทรัพย์สินตามสิทธิ์
+
+การแบ่งทรัพย์สิน
+
+การส่งต่อตำรา
+
+การส่งต่อกิจการ
+
+ผู้ดูแลทรัพย์สินของผู้เยาว์
+
+ผู้ดูแลสถาบัน
+
+ผู้รับผิดชอบโครงการ
+
+แผนสืบทอดตำแหน่ง
+
+Will Record:
+
+willId
+
+creatorCharacterId
+
+jurisdictionId
+
+createdWorldMonth
+
+assetAssignments
+
+beneficiaryIds
+
+validityConditions
+
+version
+
+supersededWillId
+
+status
+
+ตรวจ:
+
+Legal Capacity
+
+Actual Asset Ownership
+
+Beneficiary Eligibility
+
+Family Rights
+
+Applicable Restrictions
+
+ห้ามพินัยกรรม
+โอนทรัพย์สินก่อนเสียชีวิต
+
+ห้ามผู้ทำพินัยกรรม
+แจกทรัพย์สินที่ไม่ใช่ของตน
+
+หากทรัพย์สินถูกขายไปแล้ว:
+
+ตรวจ Will อีกครั้ง
+
+ห้ามสร้างทรัพย์สินขึ้นใหม่
+เพื่อทำตามพินัยกรรมเดิม
+
+รองรับการแก้ไขแผน
+
+การแก้ไขต้องมี Version History
+
+==================================================
+20. FAMILY ESTATE & COLLECTIVE ASSETS
+==================================================
+
+แยกทรัพย์สิน:
+
+PERSONAL ASSETS
+
+ทรัพย์สินส่วนบุคคล
+
+JOINT ASSETS
+
+ทรัพย์สินร่วม
+
+HOUSEHOLD ASSETS
+
+ทรัพย์สินครัวเรือน
+
+DYNASTY ASSETS
+
+ทรัพย์สินของนิติสัมพันธ์ตระกูล
+หาก Lore รองรับ
+
+BUSINESS ASSETS
+
+ทรัพย์สินของกิจการ
+
+INSTITUTIONAL ASSETS
+
+ทรัพย์สินของสถาบัน
+
+ตัวอย่าง:
+
+บ้านประจำตระกูล
+
+ที่ดิน
+
+ห้องสมุด
+
+อาคารฝึกวิชา
+
+โรงงาน
+
+สำนักเวท
+
+ศูนย์วิจัย
+
+กองทุนครอบครัวตามกฎหมายโลก
+
+การอยู่ในตระกูล
+ไม่ได้ให้สิทธิ์ถอนเงินทั้งหมด
+
+ต้องมี:
+
+Ownership Record
+
+Access Rights
+
+Management Authority
+
+Usage Rules
+
+Transfer Rules
+
+Maintenance Obligations
+
+ห้ามทรัพย์สินประจำตระกูล
+ถูกแบ่งซ้ำจาก Personal Estate
+
+ห้าม Family Wealth
+ถูกนับซ้ำกับ Personal Wealth
+
+==================================================
+21. FAMILY BUSINESS CONTINUITY
+==================================================
+
+เชื่อม Economy จาก Phase 11.7
+
+กิจการต้องสามารถดำเนินต่อ
+เมื่อผู้ก่อตั้งเสียชีวิต
+
+รักษา:
+
+Business ID
+
+Organization ID
+
+Employees
+
+Managers
+
+Financial Accounts
+
+Inventory
+
+Facilities
+
+Contracts
+
+Technology
+
+Ownership Records
+
+Debt
+
+Intellectual Property
+
+Active Projects
+
+Business Strategy
+
+ต้องแยก:
+
+Founder
+
+Owner
+
+Shareholder
+
+Executive
+
+Authorized Manager
+
+Legal Heir
+
+เมื่อเจ้าของเสียชีวิต:
+
+โอน Ownership ตาม Estate
+
+ปรับ Governance
+
+แต่งตั้งหรือรักษาผู้บริหาร
+ตาม Authority จริง
+
+ตรวจสัญญาและภาระที่เกี่ยวข้อง
+
+ผู้สืบทอดอาจเลือก:
+
+เข้าบริหาร
+
+แต่งตั้งผู้จัดการ
+
+ถือหุ้นอย่างเดียว
+
+ขายหุ้นตามสิทธิ์
+
+ประกอบอาชีพอื่น
+
+ห้ามธุรกิจรีเซ็ต
+
+ห้ามธุรกิจหยุดทำงานทันที
+เพียงเพราะผู้เล่นเปลี่ยนตัวละคร
+
+หากเป็นกิจการที่พึ่งเจ้าของคนเดียว:
+
+สามารถชะลอหรือหยุดชั่วคราว
+ตามข้อจำกัดจริง
+
+ห้ามรับประกันกิจการ
+จะดำเนินต่อได้ทุกกรณี
+
+==================================================
+22. ANCESTRAL RELICS & HEIRLOOMS
+==================================================
+
+รองรับสิ่งของสำคัญประจำตระกูล
+
+ตัวอย่าง:
+
+กระบี่ของบรรพบุรุษ
+
+อุปกรณ์เวทที่คิดค้นเอง
+
+อุปกรณ์ Hunter รุ่นแรก
+
+ตำราที่เขียนด้วยตนเอง
+
+เครื่องมือช่าง
+
+สิ่งประดิษฐ์ต้นแบบ
+
+เครื่องประดับครอบครัว
+
+เอกสารทางประวัติศาสตร์
+
+HeirloomRecord {
+  heirloomId
+  itemInstanceId
+  originalCreatorId
+  originalOwnerId
+  currentOwnerId
+  historicalEventIds
+  ownershipHistory
+  associatedDynastyId
+  condition
+  legacyDesignation
+}
+
+Heirloom ต้องอ้างถึง
+Item Instance ที่มีอยู่จริง
+
+ไม่สร้าง Item สำเนาใหม่
+ทุกครั้งที่มีผู้รับมรดก
+
+สามารถ:
+
+ถูกใช้งาน
+
+ถูกเก็บรักษา
+
+ถูกซ่อมแซม
+
+ถูกจัดแสดง
+
+ถูกส่งต่อ
+
+ถูกขาย
+
+สูญหาย
+
+ถูกทำลาย
+
+ตามกลไกจริง
+
+ชื่อเสียงทางประวัติศาสตร์
+ไม่เพิ่ม Damage โดยอัตโนมัติ
+
+ห้ามอุปกรณ์ได้รับพลังเพิ่ม
+เพียงเพราะอายุหลายร้อยปี
+
+หากมีการปรับปรุงพลังของอุปกรณ์:
+
+ต้องผ่าน Research หรือ Crafting
+ตาม Phase 11.5
+
+==================================================
+23. ANCESTRAL KNOWLEDGE LIBRARY
+==================================================
+
+ใช้ Knowledge Framework เดิม
+
+รองรับการสะสมศาสตร์ประจำตระกูล:
+
+ตำราเวท
+
+วิชาการต่อสู้
+
+สูตรโอสถ
+
+แบบแปลนการผลิต
+
+งานวิจัย
+
+หลักสูตร
+
+เทคนิคอาชีพ
+
+ประวัติทางวิชาการ
+
+คู่มือการบริหารกิจการ
+
+Custom Skills
+
+Evolution Research
+
+AncestralKnowledgeRecord:
+
+knowledgeId
+
+creatorIds
+
+originRecordIds
+
+definitionVersion
+
+currentHolderIds
+
+storageLocationIds
+
+accessRules
+
+preservationStatus
+
+relatedDynastyId
+
+historicalUsage
+
+แยก:
+
+Knowledge Ownership
+
+Knowledge Access
+
+Knowledge Understanding
+
+Skill Learned
+
+Skill Usability
+
+Skill Mastery
+
+ตัวอย่าง:
+
+บรรพบุรุษคิดค้นเวทระดับสูง
+
+ลูกหลานสามารถเข้าถึงตำรา
+หากได้รับสิทธิ์จริง
+
+แต่ต้องศึกษา
+
+มีพลังที่เข้ากันได้
+
+มีทรัพยากรฝึก
+
+มี Mastery ตามเงื่อนไข
+
+ห้ามตำรา
+ปลดล็อกสกิลทุกชนิดทันที
+
+ห้ามการอ่านตำรา
+คัดลอก Power Instance ของผู้เขียน
+
+==================================================
+24. FAMILY TRADITIONS & CULTURAL IDENTITY
+==================================================
+
+สร้าง Family Tradition Framework
+
+Tradition Types:
+
+Academic Tradition
+
+Magical Scholarship
+
+Craftsmanship
+
+Merchant Tradition
+
+Public Service
+
+Professional Ethics
+
+Artistic Tradition
+
+Family Education
+
+Knowledge Preservation
+
+Community Support
+
+Shared Family Activities
+
+Tradition ต้องเกิดจาก:
+
+กิจกรรมที่ทำต่อเนื่องจริง
+
+การถ่ายทอดความรู้
+
+ค่านิยมที่สมาชิกเลือก
+
+ผลงานของหลายชั่วอายุคน
+
+ข้อตกลงและการยอมรับในครอบครัว
+
+ห้ามเพียงทำกิจกรรมครั้งเดียว
+แล้วกลายเป็นประเพณีตระกูลทันที
+
+Tradition Effects สามารถเป็น:
+
+โอกาสเข้าถึงอาจารย์
+
+การเข้าถึงทรัพยากรเรียนรู้
+
+การเลือกกิจกรรมที่มีความเกี่ยวข้อง
+
+เครือข่ายความร่วมมือ
+
+ความรู้ที่ยังเก็บรักษาไว้
+
+ห้ามแจก Stat Multiplier
+แบบสะสมไม่มีขอบเขตทุก Generation
+
+สมาชิกสามารถ:
+
+สืบทอด
+
+เปลี่ยนแปลง
+
+ปฏิเสธ
+
+หรือสร้างประเพณีใหม่
+
+ไม่บังคับทุกคนในตระกูล
+เลือกอาชีพเดียวกัน
+
+==================================================
+25. INHERITED POTENTIAL & BLOODLINE RULES
+==================================================
+
+แยกศักยภาพตั้งต้นจากความสามารถจริง
+
+ใช้:
+
+Existing Species Rules
+
+Innate Potential Model
+
+World Lore
+
+Validated Inheritance Rules
+
+ศักยภาพบางประเภท
+อาจได้รับอิทธิพลจากบรรพบุรุษ
+
+หาก Lore รองรับจริง
+
+ตัวอย่าง:
+
+ความถนัดทางร่างกาย
+
+ความถนัดด้านการเรียนรู้
+
+Magical Affinity
+
+Innate Capacity
+
+แต่ต้องมี:
+
+Individual Variation
+
+Bounded Inheritance
+
+Environmental Influence
+
+Training Requirements
+
+Age Eligibility
+
+ไม่ใช้สูตร:
+
+Parent Stats + Grandparent Stats
++ Ancestor Stats ทุก Generation
+
+ห้ามเกิด Infinite Bloodline Scaling
+
+ห้ามบรรพบุรุษ Rank SSS
+รับประกันลูกหลาน Rank SSS
+
+ห้ามบรรพบุรุษพร Divine
+รับประกันลูกหลานพร Divine
+
+ห้ามนำ Mastery
+มาเป็น Inherited Base Stat โดยตรง
+
+หากระบบเดิมไม่มีหลักเกณฑ์
+ว่าพรหรือ Awakening สืบทอดได้:
+
+ไม่เพิ่มการสืบทอดพลังนั้นโดยพลการ
+
+สำหรับพรที่ต้องค้นพบตอนอายุ 12 ปี:
+
+ห้ามเปิดเผย Hidden Potential
+ก่อน Milestone
+
+รักษาความหลากหลายรายบุคคล
+
+ไม่ใช้เพศ เชื้อชาติ สัญชาติ
+หรือวัฒนธรรม
+กำหนดความสามารถหรือคุณค่าของบุคคล
+
+==================================================
+26. DYNASTY REPUTATION
+==================================================
+
+แยก Reputation:
+
+Personal Reputation
+
+Family Reputation
+
+Dynasty Reputation
+
+Branch Reputation
+
+Professional Reputation
+
+Institutional Reputation
+
+Regional Reputation
+
+Historical Recognition
+
+ตัวอย่าง:
+
+ตระกูลมีประวัติด้านการวิจัย
+
+สถาบันแห่งหนึ่ง
+อาจรู้จักผลงานของตระกูล
+
+ลูกหลานจึงอาจได้รับโอกาส
+ในการแนะนำตัวหรือสมัครโครงการ
+
+แต่ยังต้องมีคุณสมบัติจริง
+
+Dynasty Reputation ต้องมี:
+
+Scope
+
+Known Historical Records
+
+Relevant Contributions
+
+Recognition Channels
+
+Current Context
+
+Time Effects
+
+ห้ามชื่อเสียงตระกูล
+ถูกคัดลอกเป็น Personal Fame เต็มจำนวน
+
+ห้ามทุกภูมิภาค
+รู้จักตระกูลโดยอัตโนมัติ
+
+ห้ามชื่อเสียงสูง
+รับประกันความรัก
+
+การได้รับงาน
+
+การได้รับพรหายาก
+
+หรืออำนาจทางการเมือง
+
+ลูกหลานสามารถสร้างชื่อเสียง
+ที่แตกต่างจากบรรพบุรุษได้
+
+==================================================
+27. DYNASTY HEAD & FAMILY GOVERNANCE
+==================================================
+
+หาก Lore รองรับ
+ให้มีการบริหารตระกูล
+
+รองรับ:
+
+Family Representative
+
+Family Council
+
+Estate Manager
+
+Dynasty Head
+
+Branch Representative
+
+Institution Director
+
+ตำแหน่งต้องมี:
+
+Actual Authority
+
+Appointment or Succession Rules
+
+Eligible Participants
+
+Responsibilities
+
+Term หากมี
+
+Removal Rules
+
+การเป็นสมาชิกตระกูล
+ไม่จำเป็นต้องอยู่ภายใต้อำนาจ
+ทุกด้านของหัวหน้าตระกูล
+
+ห้าม Dynasty Head
+สั่ง NPC ทุกคนได้โดยอัตโนมัติ
+
+ห้ามบังคับ:
+
+แต่งงาน
+
+เลือกอาชีพ
+
+โอนทรัพย์สินส่วนตัว
+
+ยอมรับผู้สืบทอด
+
+ให้ NPC มีสิทธิ์และเป้าหมายของตนเอง
+
+การสืบทอดตำแหน่งหัวหน้าตระกูล
+ต้องแยกจาก Player Character Transfer
+
+==================================================
+28. DYNASTY RISE, DECLINE & RECOVERY
+==================================================
+
+ตระกูลไม่จำเป็นต้องร่ำรวยขึ้น
+ทุก Generation
+
+รองรับ:
+
+FOUNDING
+
+ESTABLISHMENT
+
+GROWTH
+
+STABILITY
+
+DIVERSIFICATION
+
+DECLINE
+
+RESTRUCTURING
+
+RECOVERY
+
+BRANCH EXTINCTION
+
+DYNASTY ENDING
+
+ใช้ Derived Historical Classification
+
+ไม่ใช่ Progression Level บังคับ
+
+ความรุ่งเรืองอาจเกิดจาก:
+
+ผลงาน
+
+ธุรกิจ
+
+การศึกษา
+
+การสร้างสถาบัน
+
+การพัฒนาองค์ความรู้
+
+ความร่วมมือระหว่างสมาชิก
+
+ความถดถอยอาจเกิดจาก:
+
+ทรัพยากรลดลง
+
+กิจการขาดทุน
+
+ความรู้สูญหาย
+
+สถาบันปิดตัว
+
+ภาระทางการเงิน
+
+สมาชิกเลือกเส้นทางอื่น
+
+ห้ามสร้างวิกฤตตระกูล
+เพียงเพราะตระกูลมี Wealth สูง
+
+ห้ามใช้ Family Reputation ต่ำ
+บังคับลูกหลานล้มเหลว
+
+การฟื้นฟูต้องเกิดจาก:
+
+Actual Decisions
+
+Available Resources
+
+Professional Capability
+
+New Opportunities
+
+Economic and Social Conditions
+
+ไม่แจกทรัพย์สิน
+เพื่อให้ตระกูลกลับมารุ่งเรือง
+
+==================================================
+29. HISTORICAL FAMILY CHRONICLE
+==================================================
+
+สร้าง Dynasty Chronicle
+จาก Causal History เดิม
+
+HistoricalRecord:
+
+recordId
+
+worldId
+
+dynastyId
+
+branchIds
+
+worldMonth
+
+eventType
+
+participantCharacterIds
+
+relatedOrganizationIds
+
+sourceRecordIds
+
+verifiedOutcome
+
+visibilityScope
+
+ประเภทเหตุการณ์:
+
+การก่อตั้งตระกูล
+
+การเกิด
+
+การรับบุตรบุญธรรม
+
+การแต่งงาน
+
+การก่อตั้งกิจการ
+
+การคิดค้นวิชา
+
+การค้นพบทางวิจัย
+
+การสร้างสถาบัน
+
+การย้ายถิ่นฐาน
+
+การเปลี่ยนอาชีพสำคัญ
+
+การแบ่งสาขาตระกูล
+
+การส่งต่อมรดก
+
+การเสียชีวิต
+
+การเปลี่ยนผู้สืบทอด
+
+การสิ้นสุดสายสาขา
+
+เก็บประวัติจากเหตุการณ์จริง
+
+ไม่ต้องเก็บทุก Routine Activity
+เป็นเหตุการณ์สำคัญระดับตระกูล
+
+แยก:
+
+Personal History
+
+Family History
+
+Dynasty History
+
+World History
+
+ใช้ Source Record References
+
+ห้ามคัดลอก History ทั้งหมด
+เข้าไปในทุก Character
+
+==================================================
+30. ANCESTOR LEGACY PROFILES
+==================================================
+
+สร้างหรือขยายหน้า Ancestor Profile
+
+ข้อมูล:
+
+ชื่อ
+
+ช่วงเวลาที่มีชีวิต
+
+อายุเมื่อเสียชีวิต
+
+Generation
+
+อาชีพที่เคยทำ
+
+ความเชี่ยวชาญ
+
+ครอบครัว
+
+ผลงานสำคัญ
+
+วิชาที่คิดค้น
+
+กิจการที่ก่อตั้ง
+
+สถาบันที่เกี่ยวข้อง
+
+ทรัพย์สินที่ส่งต่อ
+
+Historical Contributions
+
+ผลกระทบต่อคนรุ่นหลัง
+
+แสดงข้อมูลตาม Visibility Policy
+
+สามารถมีหมวด Player Life Archive
+สำหรับชีวิตที่ผู้เล่นเคยควบคุม
+
+แต่แยกออกจาก
+In-World Character Knowledge
+
+ผู้เล่นที่ควบคุมลูกหลาน
+สามารถอ่าน Archive ของตนเองได้
+
+ไม่ได้หมายความว่าตัวละครลูกหลาน
+ทราบข้อมูลส่วนตัวของบรรพบุรุษทั้งหมด
+
+NPC Decision Engine
+ห้ามใช้ Player Archive
+เป็นความรู้ของ NPC
+
+==================================================
+31. HISTORICAL BUTTERFLY EFFECT
+==================================================
+
+เชื่อม Phase 11.2 และ Phase 11.6
+
+สร้าง Causal Link ระยะยาว
+
+ตัวอย่าง:
+
+Generation 1:
+
+ผู้เล่นช่วยสนับสนุน
+การก่อตั้งสถานศึกษา
+
+Generation 2:
+
+สถานศึกษามีผู้เรียนจริง
+
+Generation 3:
+
+นักเรียนบางคนกลายเป็นนักวิจัย
+
+Generation 4:
+
+นักวิจัยพัฒนาเทคโนโลยีใหม่
+
+Generation 5:
+
+เทคโนโลยีถูกผลิตและนำไปใช้
+
+Generation 6:
+
+เกิดอาชีพและโอกาสใหม่ในภูมิภาค
+
+ทุกขั้นต้องมี:
+
+Actual Action
+
+Actual Actor
+
+Actual Resource
+
+Actual Outcome
+
+Origin Record
+
+Dependency Record
+
+ห้ามกำหนดล่วงหน้า
+ว่าการตัดสินใจหนึ่ง
+ต้องสร้างผลลัพธ์ที่ยิ่งใหญ่เสมอ
+
+ผลกระทบสามารถ:
+
+ขยายตัว
+
+ลดลง
+
+เปลี่ยนทิศทาง
+
+ถูกแทนที่ด้วยเหตุการณ์อื่น
+
+หยุดลง
+
+ห้ามทุกเหตุการณ์ในอนาคต
+ถูกอ้างว่าเกิดจากผู้เล่น
+
+เครดิตต้องสัมพันธ์กับ
+Actual Contribution
+
+==================================================
+32. GENERATIONAL NPC RELATIONSHIPS
+==================================================
+
+ใช้ Relationship Graph
+จาก Phase 11.8
+
+เพื่อนของบรรพบุรุษ
+อาจยังมีชีวิตในรุ่นถัดไป
+
+ตรวจ:
+
+Actual Character ID
+
+Alive Status
+
+Current Age
+
+Current Location
+
+Shared Historical Records
+
+Knowledge Access
+
+หากผู้สืบทอดเคยรู้จัก NPC:
+
+รักษาความสัมพันธ์เดิมจริง
+
+หากไม่เคยรู้จัก:
+
+เริ่มจากสถานะที่เหมาะสม
+
+NPC อาจรู้จักนามสกุล
+
+รู้จักผลงานของครอบครัว
+
+หรือเคยร่วมงานกับบรรพบุรุษ
+
+หากมีความรู้ดังกล่าวจริง
+
+แต่ไม่สืบทอด:
+
+Affection
+
+Romantic Interest
+
+Private Memories
+
+Trust
+
+Personal Commitments
+
+โดยอัตโนมัติ
+
+ห้าม NPC ที่เสียชีวิต
+ปรากฏเป็นคนมีชีวิตใน Reunion Event
+
+ห้าม Family Friendship
+กลายเป็นความรักข้ามรุ่นโดยอัตโนมัติ
+
+Adult Romance ต้องตรวจ
+อายุ ความสมัครใจ และเงื่อนไขเดิม
+
+==================================================
+33. DYNASTY STORY ENGINE
+==================================================
+
+ใช้ Infinite Narrative Framework
+
+สร้าง Dynasty-Level Story Threads
+
+แยก Story Scope:
+
+PERSONAL
+
+FAMILY
+
+BRANCH
+
+DYNASTY
+
+ORGANIZATION
+
+WORLD
+
+ตัวอย่าง:
+
+การรักษาตำราของบรรพบุรุษ
+
+การสืบทอดกิจการ
+
+การค้นคว้าผลงานที่ยังไม่สำเร็จ
+
+การพัฒนาวิชาประจำตระกูล
+
+การกลับไปยังบ้านเกิด
+
+การร่วมมือระหว่างสาขาตระกูล
+
+การพัฒนาสถาบันเดิม
+
+การสร้างชีวิตที่แตกต่างจากบรรพบุรุษ
+
+การฟื้นฟูกิจการที่เคยรุ่งเรือง
+
+การส่งต่อความรู้สู่สังคม
+
+Story Thread ต้องมี:
+
+Scope ID
+
+Origin Record
+
+Current Participants
+
+Active Goals
+
+Relevant Resources
+
+Pending Commitments
+
+Valid Continuation Rules
+
+Termination Rules
+
+เมื่อผู้เล่นเสียชีวิต:
+
+Personal Story อาจสิ้นสุด
+
+Family และ Dynasty Story
+อาจดำเนินต่อ
+
+Organization Story
+อาจเปลี่ยนผู้รับผิดชอบ
+
+World Main Story
+ดำเนินต่อโดยไม่รีเซ็ต
+
+ห้ามคัดลอกทุก Personal Story
+ไปให้ผู้สืบทอด
+
+==================================================
+34. GENERATIONAL WORLD EVOLUTION
+==================================================
+
+รักษาระบบทั้งหมดจาก Phase 11.6
+
+เมื่อเปลี่ยนรุ่น:
+
+Technology ที่ถูกค้นพบยังคงอยู่
+ตามสถานะจริง
+
+Infrastructure ยังคงอยู่
+ตามสภาพจริง
+
+องค์กรยังคงดำเนินงาน
+หากยังมีความสามารถ
+
+เศรษฐกิจเปลี่ยนแปลงต่อเนื่อง
+
+การเมืองเปลี่ยนแปลงต่อเนื่อง
+
+ประชากรและ NPC เติบโต
+
+ความรู้สามารถแพร่กระจาย
+
+เทคโนโลยีเก่าสามารถล้าสมัย
+
+ตัวอย่าง:
+
+บรรพบุรุษผลิตอุปกรณ์เวทต้นแบบ
+
+ลูกหลานรุ่นหลังอาจพบว่า:
+
+อุปกรณ์ยังใช้งานอยู่
+
+ถูกปรับปรุงเป็นรุ่นใหม่
+
+ถูกเก็บไว้ในพิพิธภัณฑ์
+
+ถูกแทนที่ด้วยเทคโนโลยีอื่น
+
+หรือสูญหายตามเหตุการณ์จริง
+
+ห้ามทุก Generation
+ถูกบังคับให้เข้าสู่ Era ใหม่
+
+ห้ามเปลี่ยน World Pack
+เมื่อเปลี่ยนผู้สืบทอด
+
+Phase นี้ต้องยังคง:
+
+หนึ่งสายตระกูลอยู่ในโลกเดียวกัน
+
+เตรียม Extension Contracts
+สำหรับ Phase 12
+
+แต่ไม่เปิด Cross-World Gameplay
+ก่อน Phase 12
+
+==================================================
+35. AGE 12 MILESTONE & FIRST GATE PROTECTION
+==================================================
+
+CRITICAL GAME RULE
+
+AgeMonths 144 = อายุ 12 ปี
+
+ISEKAI:
+
+Mandatory Blessing Ceremony
+ตาม Character Age และ Lore
+
+หากผู้สืบทอดอายุไม่ถึง 12 ปี:
+
+ยังไม่ได้รับพรพิเศษก่อนเวลา
+
+เมื่ออายุครบและมีคุณสมบัติ:
+
+เข้าสู่ Milestone ตามระบบเดิม
+
+หากผู้สืบทอดเคยได้รับพรแล้ว:
+
+รักษาผลเดิม
+
+ไม่สุ่มพรใหม่
+
+ไม่เปิดพิธีรับพรครั้งใหม่
+
+HUNTER:
+
+First Gate เป็น World Milestone
+
+เกิดเพียงครั้งเดียวต่อโลก
+
+World Month 144
+ใน Scenario เริ่มต้นเดิม
+
+ห้าม Reset First Gate
+เมื่อเปลี่ยน Generation
+
+Awakening เป็น Character Milestone
+
+ตรวจอายุและ World Era
+
+หากผู้สืบทอดเคยตื่นพลัง:
+
+รักษาพลังเดิม
+
+หากเคยผ่านการประเมินแล้ว
+และไม่ตื่นพลัง:
+
+รักษาผลเดิม
+
+ไม่สุ่มใหม่โดยอัตโนมัติ
+
+Late Awakening หรือ Second Awakening
+ใช้เงื่อนไข Lore เดิมเท่านั้น
+
+ห้าม Dynasty Reputation
+ข้ามเงื่อนไข Milestone
+
+==================================================
+36. AUTONOMOUS FAMILY MEMBER INTELLIGENCE
+==================================================
+
+ใช้ NPC Cognition เดิม
+
+สมาชิกตระกูลทุกคน
+สามารถดำเนินชีวิตด้วยตนเอง
+
+NPC สามารถ:
+
+เรียนรู้
+
+เลือกอาชีพ
+
+ย้ายถิ่นฐาน
+
+สร้างความสัมพันธ์
+
+แต่งงานตามความสมัครใจ
+
+มีหรือไม่มีบุตร
+
+เริ่มกิจการ
+
+สร้างผลงาน
+
+คิดค้นศาสตร์
+
+เลือกเป้าหมายชีวิต
+
+เกษียณ
+
+ส่งต่อทรัพย์สิน
+
+NPC ไม่จำเป็นต้องเลือกสิ่งที่
+เป็นประโยชน์ต่อ Dynasty สูงสุดเสมอ
+
+ให้พิจารณา:
+
+Personal Values
+
+Goals
+
+Personality
+
+Individual Interests
+
+Family Responsibilities
+
+Economic Conditions
+
+Health
+
+Known Opportunities
+
+Existing Commitments
+
+ห้าม NPC ทุกคน
+เป็นผู้สืบทอดที่สมบูรณ์แบบ
+
+ห้ามสมาชิกตระกูล
+ได้รับทรัพยากรฟรีตามจำนวนรุ่น
+
+ห้ามบังคับ NPC
+สร้างบุตรเพื่อรักษาสายตระกูล
+
+==================================================
+37. DYNASTY FOCUS & LONG-TERM PLANNING
+==================================================
+
+ขยาย Focus System เดิม
+
+ตัวอย่าง Focus:
+
+สร้างความมั่นคงให้ครอบครัว
+
+สนับสนุนการศึกษาลูกหลาน
+
+เก็บรักษาองค์ความรู้
+
+พัฒนากิจการครอบครัว
+
+ถ่ายทอดวิชาสู่คนรุ่นใหม่
+
+เตรียมแผนสืบทอดกิจการ
+
+ดูแลทรัพย์สิน
+
+สนับสนุนสถาบัน
+
+ใช้เวลาร่วมกับครอบครัว
+
+รักษาประวัติครอบครัว
+
+Focus ต้องเปลี่ยนกิจกรรมจริง
+
+ไม่ใช่ Weight สำหรับสุ่ม Event เท่านั้น
+
+ให้ผู้เล่นกำหนดแนวทางระยะยาว
+
+ไม่ต้องควบคุมสมาชิกทุกคน
+
+ไม่ต้องจัดสรรมรดกทุกเดือน
+
+ไม่ต้องตอบคำถามเกี่ยวกับครอบครัว
+ซ้ำตลอดเวลา
+
+Routine Activities
+ดำเนินผ่าน Simulation
+
+การตัดสินใจสำคัญ
+ต้องผ่าน Player Agency
+
+ห้าม Focus อนุญาตให้ระบบ
+แต่งงานหรือมีบุตรแทนผู้เล่น
+
+==================================================
+38. DYNASTY CONTENT PACK TARGETS
+==================================================
+
+ตรวจ Content Registry เดิม
+
+เสนอเป้าหมายคลังเนื้อหารวม:
+
+40 Family Tradition Definitions
+
+30 Dynasty Milestone Archetypes
+
+40 Inheritance and Estate Patterns
+
+30 Family Governance Patterns
+
+40 Ancestral Knowledge Patterns
+
+40 Heirloom Archetypes
+
+60 Multi-Generational Project Templates
+
+240 Dynasty Storylet Archetypes
+
+36 Long-Term Dynasty Story Arcs
+
+Storylet Distribution:
+
+COMMON:
+80 Archetypes
+
+ISEKAI:
+80 Archetypes
+
+HUNTER:
+80 Archetypes
+
+จำนวนเป็น Content Targets
+
+รวมของเดิมที่ทำงานจริงได้
+
+ห้ามนับ Text Variants
+เป็นกลไกใหม่
+
+ทุก Content ต้องมี:
+
+Valid Requirements
+
+Actual Actors
+
+Relevant Source Records
+
+Functional Action Handlers
+
+Meaningful Outcomes
+
+Semantic Signature
+
+ห้ามเพิ่มจำนวน Popup
+ตามจำนวน Content ที่เพิ่ม
+
+หากไม่สามารถพัฒนาครบ:
+
+ให้ Priority กับ Core Mechanics
+และ Functional Vertical Slices
+
+รายงาน Deferred Content ตามจริง
+
+==================================================
+39. LONG-TERM DYNASTY STORY ARCS
+==================================================
+
+COMMON — 12 ARCS
+
+01. จุดเริ่มต้นของครอบครัว
+
+02. การสร้างความมั่นคงข้ามรุ่น
+
+03. ความฝันที่แตกต่างของลูกหลาน
+
+04. การสร้างบ้านประจำตระกูล
+
+05. การแตกแขนงของครอบครัว
+
+06. การสืบทอดกิจการ
+
+07. การรักษาองค์ความรู้
+
+08. การกลับคืนสู่บ้านเกิด
+
+09. การฟื้นฟูทรัพย์สินครอบครัว
+
+10. การสร้างประเพณีใหม่
+
+11. ผลงานที่ยังไม่เสร็จของบรรพบุรุษ
+
+12. บทสรุปของสายตระกูล
+
+ISEKAI — 12 ARCS
+
+01. ตระกูลนักเวทผู้เริ่มต้นจากสามัญชน
+
+02. มรดกแห่งศาสตร์เวท
+
+03. การสร้างสำนักประจำตระกูล
+
+04. ตระกูลช่างฝีมือข้ามรุ่น
+
+05. การพัฒนาเครือข่ายพ่อค้า
+
+06. การค้นพบตำราของบรรพบุรุษ
+
+07. การสืบทอดศาสตราเวท
+
+08. ลูกหลานผู้เลือกเส้นทางต่างจากตระกูล
+
+09. ความร่วมมือระหว่างสายสาขา
+
+10. การรักษาศาสตร์ที่กำลังสูญหาย
+
+11. มรดกแห่งสถาบันเวทมนตร์
+
+12. ตระกูลผ่านการเปลี่ยนแปลงของอาณาจักร
+
+HUNTER — 12 ARCS
+
+01. ครอบครัวก่อนและหลัง First Gate
+
+02. บรรพบุรุษผู้ไม่ตื่นพลัง
+
+03. ตระกูลนักวิจัยพลังต่างมิติ
+
+04. การส่งต่อบริษัทอุปกรณ์ Hunter
+
+05. ลูกหลานของ Hunter รุ่นบุกเบิก
+
+06. การสร้างสถาบันฝึกอบรม
+
+07. มรดกทางเทคโนโลยี
+
+08. ตระกูลผู้ประกอบการข้ามยุค
+
+09. การเปลี่ยนผ่านจากพลังสู่ความรู้
+
+10. การฟื้นฟูกิจการหลังวิกฤต
+
+11. ผลงานวิจัยที่พัฒนาต่อหลายรุ่น
+
+12. มรดกของครอบครัวในอารยธรรมอนาคต
+
+ทุก Arc ต้องมี:
+
+Actual Entry Conditions
+
+Persistent Entity IDs
+
+Meaningful Development
+
+Alternative Paths
+
+Historical References
+
+Actual Consequences
+
+Termination Conditions
+
+ไม่บังคับทุก Arc สำเร็จ
+
+ไม่บังคับทุกตระกูลเป็นตระกูลใหญ่
+
+==================================================
+40. DYNASTY DASHBOARD & FAMILY TREE UI
+==================================================
+
+รักษาหน้าหลักเดิม:
+
+Full-Screen Life Log
+
+Single-Row Focus Bar
+
+Auto x1 x2 x4 x6 x8 x10
+
+Read-Only Stats Popup
+
+Exclusive Blocking Popup
+
+เพิ่มหรือขยายเมนูรอง:
+
+"สายตระกูลและมรดก"
+
+หมวด:
+
+DYNASTY OVERVIEW
+ภาพรวมตระกูล
+
+FAMILY TREE
+แผนผังเครือญาติ
+
+DYNASTY BRANCHES
+สายสาขาตระกูล
+
+ANCESTORS
+บรรพบุรุษ
+
+SUCCESSION
+แผนผู้สืบทอด
+
+FAMILY ESTATE
+ทรัพย์สินที่มีสิทธิ์เข้าถึง
+
+FAMILY BUSINESS
+กิจการครอบครัว
+
+ANCESTRAL KNOWLEDGE
+ศาสตร์และองค์ความรู้
+
+FAMILY TRADITIONS
+ประเพณีและแนวทางของตระกูล
+
+HEIRLOOMS
+สิ่งของสำคัญ
+
+DYNASTY CHRONICLE
+ประวัติศาสตร์สายตระกูล
+
+Family Tree ต้องรองรับ:
+
+Expand and Collapse
+
+Generation Filtering
+
+Branch Filtering
+
+Character Search
+
+Alive / Deceased Filtering
+
+Historical Timeline
+
+Lazy Loading
+
+Virtualization เมื่อข้อมูลมีขนาดใหญ่
+
+ห้าม Render Family Tree ทั้งหมด
+หลายพัน Character พร้อมกัน
+
+รองรับ Mobile Portrait 320-430px
+
+ไม่เปลี่ยนหน้าหลัก
+เป็น Dynasty Management Dashboard
+
+==================================================
+41. CHARACTER SUCCESSION UI
+==================================================
+
+เมื่อผู้เล่นเสียชีวิต:
+
+แสดง Life Summary
+
+หยุดเวลาในสถานะ Terminal
+
+แสดงตัวเลือกตามกฎเดิม:
+
+เลือกผู้สืบทอด
+
+ดูประวัติชีวิต
+
+ดูประวัติตระกูล
+
+กลับ Main Menu
+
+หรือจบสายตระกูล
+
+Successor Preview แสดงข้อมูลจริง:
+
+ชื่อ
+
+ความสัมพันธ์กับตัวละครเดิม
+
+Generation
+
+อายุปัจจุบัน
+
+อาชีพที่ทราบ
+
+สถานที่ที่ทราบ
+
+สถานะพลังที่ทราบ
+
+ครอบครัว
+
+เป้าหมายชีวิตที่เปิดเผยได้
+
+สิทธิ์ในทรัพย์สินที่ยืนยันแล้ว
+
+ภาระผูกพันสำคัญที่เกี่ยวข้อง
+
+ห้ามแสดงผลลัพธ์ในอนาคต
+
+ห้ามเปิดเผย Hidden Potential
+
+เมื่อเลือกตัวละคร:
+
+แสดงข้อความ:
+
+"คุณกำลังเริ่มควบคุมชีวิตของ [ชื่อ]"
+
+"โลกและประวัติศาสตร์ทั้งหมดจะดำเนินต่อ"
+
+"ตัวละครนี้มีอายุและประสบการณ์ของตนเอง"
+
+ให้ผู้เล่นยืนยัน
+
+หลัง Commit:
+
+แสดง Succession Summary
+
+เกมยังคงหยุดเวลา
+
+ไม่เริ่ม Auto Play
+จนกว่าผู้เล่นสั่งเล่นต่อ
+
+==================================================
+42. HISTORICAL LEGACY VIEW
+==================================================
+
+สร้าง Dynasty Historical Timeline
+
+แสดงได้หลายระดับ:
+
+PERSONAL LIFE
+
+GENERATION
+
+FAMILY BRANCH
+
+DYNASTY
+
+WORLD ERA
+
+ตัวอย่างหมวด:
+
+ผู้ก่อตั้ง
+
+นักวิจัยคนสำคัญ
+
+ผู้คิดค้นวิชา
+
+ผู้ก่อตั้งกิจการ
+
+ผู้ก่อตั้งสถาบัน
+
+ผลงานที่ยังมีผลต่อโลก
+
+เทคโนโลยีที่พัฒนาต่อ
+
+มรดกที่ถูกส่งต่อ
+
+ทุกหมวดต้องมีหลักฐานจาก History
+
+ห้ามสร้าง Dynasty Achievement
+ที่ไม่มี Origin Record
+
+ไม่จำเป็นต้องให้คะแนนตระกูล
+
+หากมี Milestone หรือ Achievement:
+
+เป็นการบันทึกความสำเร็จจริง
+
+ไม่แจกพลังฟรี
+
+ไม่แจกเงิน
+
+ไม่แจกโบนัสสะสมข้ามรุ่น
+
+รองรับสายตระกูลธรรมดา
+ที่มีประวัติชีวิตสงบสุข
+
+==================================================
+43. MILESTONE POPUP & TIME LOCK PROTECTION
+==================================================
+
+CRITICAL REQUIREMENT
+
+รักษา Hotfix 11.3.1
+
+Blessing Result
+
+Awakening Result
+
+Non-Awakening Result
+
+First Gate
+
+Second Awakening
+
+Major Power Evolution
+
+Major Breakthrough
+
+Important Result Screen
+
+ต้องใช้ Blocking Presentation
+ตาม Policy เดิม
+
+Death Summary และ Successor Selection
+ต้องรักษา Terminal / Navigation Pause
+
+ก่อนเปิด Blocking Popup:
+
+Acquire Simulation Pause Lock
+
+Prevent New Monthly Ticks
+
+Invalidate Stale Timer Callbacks
+
+Commit และ Persist Pending Presentation
+
+ระหว่างอ่าน:
+
+World Month ไม่เปลี่ยน
+
+Character AgeMonths ไม่เปลี่ยน
+
+NPC Age ไม่เปลี่ยน
+
+Family Progress ไม่เดินหน้า
+
+Estate Monthly Progress ไม่เดินหน้า
+
+Salary ไม่เพิ่ม
+
+Research ไม่เดินหน้า
+
+Relationship Decay ไม่ประมวลผลเดือนใหม่
+
+ห้าม:
+
+Dynasty Popup แทรก Blessing Popup
+
+Inheritance Popup แทรก Awakening Popup
+
+Family Event แทรก Important Result
+
+Successor Popup ซ้อนกัน
+
+Auto Dismiss
+
+Tick Catch-Up
+
+Active Blocking Popup <= 1
+
+หากมี Required Presentation รออยู่:
+
+รักษา Pending Record
+
+แสดงทีละรายการ
+
+ส่งต่อ Pause Lock อย่างต่อเนื่อง
+
+หลังรับทราบ Milestone:
+
+Resume Playback เดิม
+เฉพาะเมื่อไม่มี Pause Reason อื่น
+
+ห้าม Resume Auto Play
+โดยอัตโนมัติหลังเสียชีวิต
+
+ห้ามใช้ Playback State
+ของตัวละครที่เสียชีวิต
+เริ่ม Scheduler ของผู้สืบทอดทันที
+
+==================================================
+44. CHILDHOOD PACING & NARRATIVE PROTECTION
+==================================================
+
+รักษา Hotfix 10.5.1
+
+AGE 0-2:
+
+Automatic Development
+
+AGE 3-5:
+
+Optional Decision
+ประมาณทุก 6-12 เดือน
+
+AGE 6-8:
+
+Optional Decision
+ประมาณทุก 4-8 เดือน
+
+AGE 9-11:
+
+Optional Decision
+ประมาณทุก 3-6 เดือน
+
+เป็น Soft Targets
+
+เป้าหมายเดิม:
+
+ประมาณ 15-25 Optional Personal Decisions
+ตลอดวัยเด็กปกติก่อนอายุ 12 ปี
+
+ไม่บังคับให้ครบจำนวน
+
+ทุก Domain ใช้ Game Director เดียวกัน
+
+Optional Personal Decision:
+
+สูงสุด 1 รายการต่อเดือน
+
+รวมทุกระบบ
+
+ไม่ใช่ 1 Event ต่อสมาชิกตระกูล
+
+ไม่ใช่ 1 Event ต่อ Branch
+
+ห้าม Dynasty Event
+สร้าง Popup โดยตรง
+
+ห้ามสะสม Optional Queue
+
+ห้ามถามเรื่องครอบครัวเดิมทุกเดือน
+
+ห้ามเสนอการสืบทอดกิจการ
+ซ้ำโดยไม่มี Context ใหม่
+
+ห้ามสร้าง Generic Special Choices
+
+Required Event ต้องมี
+เหตุผลและ Origin Record จริง
+
+Mandatory Blessing
+ห้ามถูก Cooldown ปิดกั้น
+
+==================================================
+45. HISTORICAL SAVE & ARCHIVE ARCHITECTURE
+==================================================
+
+เตรียมรองรับประวัติศาสตร์ระยะยาว
+
+แบ่ง Data Layers:
+
+HOT STATE
+
+ตัวละครปัจจุบัน
+
+NPC ที่เกี่ยวข้อง
+
+Active Projects
+
+Active Commitments
+
+Pending Events
+
+Active Estate Records
+
+WARM STATE
+
+NPC ที่ยังมีชีวิตแต่เกี่ยวข้องน้อย
+
+องค์กรสำคัญ
+
+ข้อมูลตระกูลที่ใช้งานเป็นครั้งคราว
+
+COLD ARCHIVE
+
+ชีวิตที่สิ้นสุดแล้ว
+
+ประวัติบรรพบุรุษ
+
+ธุรกรรมที่ปิดแล้ว
+
+โครงการที่เสร็จแล้ว
+
+ประวัติความสัมพันธ์
+
+Historical Records
+
+ใช้ Reference-Based Storage
+
+ป้องกันข้อมูลถูกคัดลอกซ้ำ
+
+Archive ต้องไม่ทำลาย:
+
+Character Identity
+
+Birth and Death Records
+
+Family Graph
+
+Knowledge Origin
+
+Historical Contribution
+
+Ownership History
+
+Legal Obligations
+
+Causal References
+
+ห้ามสร้างประวัติใหม่
+แทนข้อมูลที่ถูก Archive
+
+หากใช้ Summary หรือ Compaction:
+
+รักษาข้อเท็จจริงที่จำเป็น
+
+รักษา Source References
+
+รักษาความสามารถในการตรวจสอบ
+
+ไม่ลบข้อมูลสำคัญ
+เพื่อทำให้ Save มีขนาดเล็กลง
+
+==================================================
+46. MULTI-GENERATIONAL PERFORMANCE
+==================================================
+
+ใช้ Single Simulation Kernel
+
+ใช้ Sparse Graph
+
+Indexed Family Relations
+
+Ancestor Query Cache
+
+Descendant Query Index
+
+Active Dynasty Membership Index
+
+Branch Index
+
+Estate Due-Date Index
+
+Historical Event Index
+
+Knowledge Access Index
+
+Lazy Historical Read Models
+
+ไม่สแกนบรรพบุรุษทั้งหมด
+ทุก Monthly Tick
+
+ไม่คำนวณ Family Tree เต็มชุด
+ทุกครั้งที่ UI Render
+
+ไม่ให้ NPC ทุกคน
+ประเมินความสัมพันธ์กับญาติทุกคน
+
+Archive NPC ที่เสียชีวิต
+ออกจาก Active Simulation
+
+แต่รักษา Identity
+และ Historical References
+
+ใช้ Simulation LOD เดิม
+
+ห้าม NPC ที่อยู่ใน Active Estate
+หรือมี Legal Obligation สำคัญ
+สูญเสียข้อมูลจากการลด Detail
+
+หาก Auto x10 ประมวลผลไม่ทัน:
+
+ใช้ Backpressure
+
+ห้ามข้ามเดือน
+
+ห้ามข้าม Mandatory Events
+
+วัด Performance จริงก่อนและหลัง
+
+==================================================
+47. SAVE MIGRATION & SESSION SAFETY
+==================================================
+
+รักษา Save Slots จำนวน 3 ช่อง
+
+สำรอง Last Valid Save ก่อน Migration
+
+รักษา:
+
+World ID
+
+Dynasty ID
+
+Character IDs
+
+Life IDs
+
+NPC Names
+
+Birth Months
+
+Death Records
+
+World Month
+
+Family Graph
+
+Marriage Records
+
+Relationship History
+
+Households
+
+Estate Records
+
+Inheritance Rights
+
+Assets and Liabilities
+
+Business Ownership
+
+Knowledge Records
+
+Custom Skills
+
+Power History
+
+Technology History
+
+Active Projects
+
+Story Threads
+
+Pending Choices
+
+Pending Milestone Presentations
+
+Acknowledgement Status
+
+RNG State
+
+Migration ต้อง:
+
+Versioned
+
+Validated
+
+Idempotent
+
+Rollbackable
+
+หาก Save เดิมไม่มี Dynasty Branch:
+
+Initialize จากข้อมูลที่ยืนยันได้
+
+ห้ามแต่งบรรพบุรุษย้อนหลัง
+
+ห้ามสร้างลูกหลานเพิ่ม
+
+ห้ามสร้าง Marriage Record
+จากค่าความสนิท
+
+ห้ามเปลี่ยนชื่อหรืออายุ NPC
+
+ห้ามแจกมรดกย้อนหลัง
+
+ห้ามสุ่มพรใหม่
+
+รักษา Slot Generation
+
+ป้องกัน Stale Save Writer
+
+ตรวจ Session ID
+ก่อน Commit ทุกครั้ง
+
+ห้าม Session ของตัวละครเดิม
+เขียนทับผู้สืบทอด
+
+ห้าม Save ที่ถูกลบกลับมา
+
+หาก Migration ล้มเหลว:
+
+รักษาต้นฉบับ
+
+แสดง Recovery Options
+
+ไม่ Reset Save โดยพลการ
+
+==================================================
+48. DYNASTY INVARIANTS & DATA VALIDATION
+==================================================
+
+ตรวจ:
+
+Stable Character Identity
+
+Stable World Identity
+
+Valid Dynasty Membership
+
+Valid Family Graph
+
+Valid Branch Graph
+
+Valid Birth and Death Timeline
+
+Valid Generation Calculation
+
+Valid Successor Eligibility
+
+Valid Estate Accounting
+
+Valid Asset Ownership
+
+Valid Knowledge References
+
+Valid Historical References
+
+Valid Relationship Continuity
+
+Valid Save Revision
+
+ห้าม:
+
+Duplicate Character
+
+Duplicate Heir
+
+Duplicate Estate Distribution
+
+Duplicate Ownership
+
+Duplicate Item Instance
+
+Duplicate Salary
+
+Duplicate Blessing
+
+Duplicate Awakening
+
+Duplicate First Gate
+
+Invalid Parent–Child Cycle
+
+Invalid Successor
+
+Resurrection By Migration
+
+Premature Power Unlock
+
+Free Inherited Mastery
+
+Infinite Dynasty Stat Scaling
+
+World Month Reset
+
+Hidden Information Leak
+
+Popup Overlap
+
+Double Tick
+
+หาก Validation ไม่ผ่าน:
+
+Reject Transaction
+
+Rollback ตาม Engine Contract
+
+รักษา Last Valid State
+
+บันทึก Diagnostic
+
+ห้ามแก้ข้อมูลโดยการสุ่มใหม่
+หรือลบข้อมูลสำคัญ
+
+==================================================
+49. DYNASTY DEVELOPER TOOLS
+==================================================
+
+ขยาย Developer Tools เดิม
+
+รองรับ:
+
+Family Graph Inspector
+
+Ancestor and Descendant Query Inspector
+
+Dynasty Membership Inspector
+
+Branch History Viewer
+
+Generation Validator
+
+Death Resolution Trace
+
+Successor Eligibility Inspector
+
+Player Transfer Trace
+
+Estate Accounting Inspector
+
+Inheritance Distribution Inspector
+
+Heirloom Ownership History
+
+Knowledge Legacy Inspector
+
+Dynasty Reputation Trace
+
+Historical Causal Graph
+
+Session and Save Guard Inspector
+
+Long-World Archive Inspector
+
+ตัวอย่าง Succession Trace:
+
+Character Death
+
+→ Death Record Created
+
+→ Simulation Paused
+
+→ Estate Created
+
+→ Successor Candidates Validated
+
+→ Player Selects Existing Descendant
+
+→ Old Session Invalidated
+
+→ Existing Character State Preserved
+
+→ New Control Record Created
+
+→ State Validated
+
+→ Save Checkpoint Committed
+
+→ Successor Summary Displayed
+
+ทุกขั้นต้องมี Record ID จริง
+
+ห้ามสร้าง Trace ปลอม
+
+ใช้ Development Mode
+
+ใช้ Test Snapshot
+
+ไม่แก้ Save จริงโดยไม่ตั้งใจ
+
+ไม่เปิดเผย Hidden State
+ใน Production UI ปกติ
+
+==================================================
+50. REQUIRED DYNASTY REGRESSION TESTS
+==================================================
+
+IDENTITY AND TIME:
+
+01. World ID ไม่เปลี่ยนเมื่อเปลี่ยนรุ่น
+
+02. World Month ไม่เพิ่มจาก Character Transfer
+
+03. Character ID ของผู้สืบทอดคงเดิม
+
+04. Session เดิมไม่สามารถ Commit ต่อได้
+
+05. ผู้สืบทอดใช้อายุจริง
+
+06. ผู้เสียชีวิตหยุดอายุที่ Death Month
+
+07. Generation คำนวณจาก Lineage จริง
+
+08. NPC ชื่อเหมือนกันไม่รวม Identity
+
+09. Cultural Naming คงเดิมหลัง Migration
+
+10. Family Graph ไม่มี Ancestor Cycle
+
+FAMILY AND SUCCESSION:
+
+11. บุตรมี Birth หรือ Adoption Record จริง
+
+12. Dynasty Membership ไม่เท่ากับ Legal Heir
+
+13. Legal Heir ไม่เท่ากับ Playable Successor
+
+14. เลือกบุตรที่ยังมีชีวิตได้
+
+15. เลือกหลานตามกฎเดิมได้
+
+16. เลือกผู้เสียชีวิตไม่ได้
+
+17. เลือก NPC ภายนอกที่ไม่ผ่านกฎไม่ได้
+
+18. ไม่สร้างทายาทปลอมเมื่อไม่มีผู้สืบทอด
+
+19. Minor Successor ใช้ Age Eligibility จริง
+
+20. ผู้สืบทอดรักษาอาชีพเดิม
+
+21. ผู้สืบทอดรักษาคู่สมรสและครอบครัวเดิม
+
+22. ผู้สืบทอดรักษาความสัมพันธ์เดิม
+
+23. ผู้สืบทอดรักษาโครงการและภาระเดิม
+
+24. กดเปลี่ยนผู้สืบทอดซ้ำ Commit เพียงครั้งเดียว
+
+25. Succession ที่ล้มเหลวรักษา Last Valid Save
+
+ESTATE AND ECONOMY:
+
+26. Death Resolution เกิดครั้งเดียว
+
+27. Estate Created ครั้งเดียว
+
+28. Estate Distribution ไม่สร้างทรัพย์สินเพิ่ม
+
+29. ทายาทหลายคนได้รับส่วนแบ่งตามสิทธิ์
+
+30. การเลือก Player Successor ไม่เปลี่ยนสิทธิ์มรดก
+
+31. หนี้สินได้รับการจัดการตามกฎ
+
+32. Joint Assets ไม่ถูกนับซ้ำ
+
+33. Company Treasury ไม่กลายเป็น Personal Cash
+
+34. หุ้นของผู้เสียชีวิตถูกโอนตามสิทธิ์
+
+35. ผู้ถือหุ้นไม่เป็นผู้บริหารอัตโนมัติ
+
+36. Pending Estate ไม่ทำให้สินทรัพย์ใช้ได้ก่อนโอน
+
+37. กิจการดำเนินต่อได้ตามเงื่อนไขจริง
+
+38. Heirloom Item ไม่ถูก Duplicate
+
+39. พินัยกรรมไม่โอนทรัพย์สินที่ขายไปแล้ว
+
+POWER AND KNOWLEDGE:
+
+40. ผู้สืบทอดไม่รับ Mastery ฟรี
+
+41. ผู้สืบทอดไม่รับ Rank ฟรี
+
+42. ผู้สืบทอดไม่รับพลังของบรรพบุรุษฟรี
+
+43. พรเดิมของผู้สืบทอดไม่ถูกสุ่มใหม่
+
+44. Awakening เดิมไม่ถูกสุ่มใหม่
+
+45. Age 12 Blessing เกิดตามเงื่อนไขจริง
+
+46. First Gate ไม่เกิดซ้ำเมื่อเปลี่ยน Generation
+
+47. Inherited Potential ไม่มี Infinite Scaling
+
+48. ตำราต้องผ่าน Knowledge Access
+
+49. การเรียนวิชาต้องใช้กิจกรรมจริง
+
+50. Tradition ไม่สร้างโบนัสสะสมไร้ขอบเขต
+
+HISTORY AND RELATIONSHIPS:
+
+51. Life Archive มี Source Records จริง
+
+52. Ancestor Profile ไม่สร้างผลงานปลอม
+
+53. ผู้สืบทอดไม่รับ Private Memories ฟรี
+
+54. ผู้สืบทอดไม่รับ Romantic Interest ฟรี
+
+55. Dynasty Reputation ไม่เท่ากับ Personal Fame
+
+56. Historical Story ใช้ NPC ID จริง
+
+57. ผู้เสียชีวิตไม่เริ่มกิจกรรมใหม่
+
+58. Personal Story ไม่ถูกคัดลอกไปทุกรุ่น
+
+59. Dynasty Story ดำเนินต่อได้ตามเงื่อนไข
+
+60. World Main Story ไม่รีเซ็ต
+
+61. Technology และ Infrastructure ไม่รีเซ็ต
+
+62. NPC Family Members ดำเนินชีวิตเองได้
+
+63. Dynasty Branch สามารถสิ้นสุดได้
+
+64. ตระกูลสามารถสิ้นสุดโดยไม่มีทายาท
+
+POPUP AND SCHEDULER:
+
+65. Blessing Popup หยุดเวลาเมื่อ Auto x10
+
+66. Inheritance Event ไม่แทรก Blessing Popup
+
+67. Dynasty Event ไม่แทรก Awakening Popup
+
+68. Death Summary หยุด Scheduler
+
+69. Successor Selection หยุด Scheduler
+
+70. Succession Summary ไม่ Auto Resume
+
+71. Active Blocking Popup ไม่เกินหนึ่ง
+
+72. Required Presentation ไม่สูญหาย
+
+73. ค้าง Milestone 60 วินาทีไม่มี Tick ใหม่
+
+74. รับทราบ Milestone ไม่แจก Reward ซ้ำ
+
+75. User Pause ไม่ถูกยกเลิกผิดกฎ
+
+SAVE AND ENGINE:
+
+76. Save / Load รักษา Family Graph
+
+77. Save / Load รักษา Pending Estate
+
+78. Save / Load รักษา Dynasty History
+
+79. Save / Load รักษา Pending Milestone
+
+80. Stale Session ไม่เขียนทับ Successor State
+
+81. Delete Save ไม่ทำให้ข้อมูลเดิมกลับมา
+
+82. Migration ไม่สร้างประวัติบรรพบุรุษปลอม
+
+83. Archive รักษา Historical References
+
+84. Manual และ Auto x10 ให้ผลเทียบเท่ากัน
+    เมื่อ Seed, Version และ Commands เหมือนกัน
+
+85. Production Build และ Integration ผ่าน
+
+ทุก Core Integration Test
+ต้องใช้ Engine จริง
+
+ห้ามใช้ Mock เป็นหลักฐาน
+แทนการทำงานของ Core Gameplay
+
+==================================================
+51. FUNCTIONAL DYNASTY VERTICAL SLICES
+==================================================
+
+SLICE 01 — THREE GENERATION FAMILY
+
+ผู้เล่นเริ่มต้นชีวิต
+
+สร้างครอบครัวตามความสมัครใจ
+
+บุตรเกิดและเติบโตจริง
+
+ผู้เล่นเสียชีวิต
+
+เลือกบุตรที่มีอยู่จริง
+
+ดำเนินชีวิตต่อ
+
+เข้าสู่ Generation 3 ตามเงื่อนไข
+
+ตรวจ Identity และ World Timeline
+
+SLICE 02 — MAGICAL KNOWLEDGE DYNASTY
+
+บรรพบุรุษศึกษาเวท
+
+คิดค้น Custom Skill
+
+บันทึกตำรา
+
+ส่งต่อสิทธิ์การเข้าถึง
+
+ลูกหลานศึกษาวิชา
+
+ตรวจ Compatibility
+
+พัฒนาศาสตร์ต่อเมื่อสำเร็จจริง
+
+SLICE 03 — BUSINESS DYNASTY
+
+ผู้เล่นก่อตั้งกิจการ
+
+มีพนักงานและผู้จัดการ
+
+จัดทำแผนมรดก
+
+ผู้เล่นเสียชีวิต
+
+โอน Ownership ตามสิทธิ์
+
+ลูกหลานเลือกถือหุ้นหรือบริหาร
+
+กิจการดำเนินต่อโดยไม่ Reset
+
+SLICE 04 — NON-AWAKENED FAMILY LEGACY
+
+บรรพบุรุษไม่ตื่นพลัง
+
+ประกอบอาชีพนักวิจัย
+
+สร้างผลงานและสถาบัน
+
+ลูกหลานได้รับโอกาสการศึกษา
+
+แต่ไม่รับพลังหรือ Mastery ฟรี
+
+SLICE 05 — MINOR SUCCESSOR
+
+ผู้เล่นเสียชีวิต
+
+มีบุตรอายุ 7 ปีจริง
+
+เลือกเล่นต่อ
+
+รักษาผู้ปกครองและครัวเรือน
+
+ดำเนินชีวิตตามวัย
+
+ได้รับพรหรือ Awakening
+เมื่อถึงเงื่อนไขจริง
+
+SLICE 06 — ADULT SUCCESSOR
+
+ผู้เล่นเสียชีวิตเมื่ออายุมาก
+
+เลือกบุตรวัยทำงาน
+
+รักษาคู่สมรส
+
+บุตร
+
+อาชีพ
+
+พลัง
+
+โครงการ
+
+ทรัพย์สิน
+
+และประวัติของผู้สืบทอด
+
+SLICE 07 — BRANCHING DYNASTY
+
+มีบุตรหลายคน
+
+แยกครัวเรือน
+
+ย้ายถิ่นฐาน
+
+สร้างกิจการหรือสถาบัน
+
+ตรวจ Branch Graph
+
+ตรวจว่าสมาชิกแต่ละสาขา
+มีชีวิตของตนเอง
+
+SLICE 08 — CONTESTED ESTATE
+
+ทายาทมีสิทธิ์แตกต่างกัน
+
+มีทรัพย์สินร่วม
+
+มีหนี้สิน
+
+มีพินัยกรรมตามกฎ
+
+จัดการ Estate โดยไม่ Duplicate
+
+เลือกผู้สืบทอดโดยไม่เปลี่ยนสิทธิ์
+
+SLICE 09 — DYNASTY DECLINE AND RECOVERY
+
+กิจการครอบครัวเผชิญปัญหาจริง
+
+บางทรัพย์สินถูกขาย
+
+บางสถาบันปิดตัว
+
+ลูกหลานเลือกเส้นทางใหม่
+
+สามารถฟื้นฟูได้หากเงื่อนไขพร้อม
+
+ไม่แจกทรัพยากรฟรี
+
+SLICE 10 — NO HEIR ENDING
+
+ตัวละครเลือกชีวิตที่ไม่มีบุตร
+
+เสียชีวิตตาม Lifecycle
+
+ไม่มี Eligible Successor
+
+สร้าง Dynasty Ending ที่ถูกต้อง
+
+ไม่สร้างทายาทปลอม
+
+SLICE 11 — LONG-LIVED SPECIES
+
+บรรพบุรุษหลาย Generation
+ยังมีชีวิตพร้อมกัน
+
+ตรวจอายุจริง
+
+ตรวจ Family Graph
+
+ตรวจมรดกที่ยังไม่ได้โอน
+
+ห้ามแจกมรดก
+ก่อนเจ้าของเสียชีวิตตามกฎ
+
+SLICE 12 — HISTORICAL BUTTERFLY EFFECT
+
+บรรพบุรุษสร้างผลงาน
+
+NPC อื่นนำผลงานไปพัฒนา
+
+โลกมี Technology Adoption จริง
+
+ผ่านไปหลาย Generation
+
+ตรวจผลกระทบที่ลูกหลานพบ
+
+ตรวจ Causal Links ทุกขั้น
+
+ทุก Slice ต้องมี:
+
+Success Path
+
+Failure Path เมื่อเกี่ยวข้อง
+
+Save / Load
+
+Invariant Validation
+
+Actual State Diff
+
+ใช้ Fixture ที่ผ่าน Validation
+
+ไม่ Hardcode ให้ทุกชีวิตสำเร็จ
+
+==================================================
+52. COUNTERFACTUAL DYNASTY TESTS
+==================================================
+
+ใช้ Initial State และ Seed
+ที่เทียบเคียงได้
+
+CASE A:
+
+บรรพบุรุษเก็บรักษาตำรา
+
+เทียบกับ
+
+ไม่ได้เก็บรักษาตำรา
+
+ตรวจ Knowledge Access ของลูกหลาน
+
+CASE B:
+
+บรรพบุรุษมีแผนสืบทอดกิจการ
+
+เทียบกับ
+
+ไม่มีแผน
+
+ตรวจ Governance และ Business Continuity
+
+CASE C:
+
+ผู้สืบทอดได้รับทรัพย์สินตามกฎ
+
+เทียบกับ
+
+ผู้สืบทอดไม่ได้รับทรัพย์สินนั้น
+
+ตรวจโอกาสและข้อจำกัดจริง
+
+ไม่ปรับ Mastery ฟรี
+
+CASE D:
+
+ลูกหลานเลือกอาชีพประจำตระกูล
+
+เทียบกับ
+
+เลือกอาชีพใหม่
+
+ตรวจเสรีภาพในการดำเนินชีวิต
+
+CASE E:
+
+ตระกูลสนับสนุนสถาบันการศึกษา
+
+เทียบกับ
+
+ไม่สนับสนุน
+
+ตรวจ Education Access
+และผลกระทบต่อสังคมจริง
+
+CASE F:
+
+บรรพบุรุษรักษาความสัมพันธ์กับ NPC
+
+เทียบกับ
+
+ไม่ได้รักษาความสัมพันธ์
+
+ตรวจ Known Family Connections
+โดยไม่แจก Trust ฟรี
+
+CASE G:
+
+ผู้สืบทอดมีอายุ 8 ปี
+
+เทียบกับ
+
+ผู้สืบทอดมีอายุ 35 ปี
+
+ตรวจ Age Eligibility
+และ Career State ที่แตกต่างกัน
+
+ติดตามผลหลัง:
+
+1 ปี
+
+10 ปี
+
+25 ปี
+
+50 ปี
+
+100 ปี
+
+ตามบริบทของแต่ละ Scenario
+
+ไม่จำเป็นต้องแตกต่างทุกค่า
+
+แต่ต้องตรวจสอบได้จาก Causal Records
+
+==================================================
+53. MASS DYNASTY SIMULATION
+==================================================
+
+ใช้ Headless Test Harness เดิม
+
+เป้าหมาย:
+
+10,000 Family Graph Validation Cases
+
+10,000 Estate Accounting Cases
+
+5,000 Successor Eligibility Cases
+
+5,000 Character Transfer Cases
+
+5,000 Knowledge Transfer Cases
+
+1,000 Dynasty Runs ในโลก Isekai
+
+1,000 Dynasty Runs ในโลก Hunter
+
+ใช้หลาย Seeds
+
+ทดสอบ:
+
+หลายรูปแบบครอบครัว
+
+หลายจำนวนบุตร
+
+หลายสาขาตระกูล
+
+ผู้มีพลังและผู้ไม่มีพลัง
+
+อาชีพหลากหลาย
+
+ครอบครัวหลายฐานะ
+
+ผู้สืบทอดหลายช่วงวัย
+
+การสิ้นสุดสายตระกูล
+
+วัด:
+
+Valid Successor Rate
+
+Natural Dynasty Endings
+
+Average Generation Count
+
+Family Graph Integrity
+
+Estate Conservation
+
+Duplicate Asset Count
+
+NPC Identity Stability
+
+Historical Reference Integrity
+
+Knowledge Preservation
+
+Career Diversity
+
+Inherited Potential Distribution
+
+Dynasty Wealth Distribution
+
+Popup Count
+
+ห้ามปรับอัตราการมีบุตร
+เพียงเพื่อให้ Dynasty Runs ยาวขึ้น
+
+ห้ามสร้างผู้สืบทอดปลอม
+
+ห้ามบังคับทุกตระกูล
+ต้องดำรงอยู่ครบจำนวนรุ่น
+
+รายงานจำนวน Generation
+ที่เกิดขึ้นจริง
+
+==================================================
+54. LONG-WORLD HISTORICAL STRESS TEST
+==================================================
+
+ทดสอบ Engine จริงทั้งสองโลก
+
+ช่วงเวลา:
+
+10 ปี
+
+50 ปี
+
+100 ปี
+
+300 ปี
+
+500 ปี
+
+1,000 ปี
+
+Extended Stress Targets:
+
+5,000 ปี
+
+10,000 ปี
+
+Extended Targets ใช้เฉพาะเมื่อ
+Environment รองรับจริง
+
+กำหนด Benchmark Profiles:
+
+Standard:
+100 Seeds ต่อโลก
+
+Long World:
+อย่างน้อย 10 Seeds ต่อโลก
+
+Extended Stress:
+Seed ที่ระบุและทำซ้ำได้
+
+แยก:
+
+Actual Dynasty Gameplay Runs
+
+World-Only Simulation Runs
+
+Synthetic Stress Fixtures
+
+หากสายตระกูลสิ้นสุด:
+
+จบ Dynasty Gameplay Run
+
+ไม่สร้างทายาทเพิ่ม
+
+หากต้องทดสอบโลกต่อ:
+
+ใช้ World-Only Fixture ที่ระบุชัดเจน
+
+วัด:
+
+World Timeline Integrity
+
+Population Accounting
+
+Family Graph Growth
+
+Generation Depth
+
+Archive Growth
+
+Historical Record Count
+
+Active NPC Count
+
+Deceased Character Count
+
+Save File Size
+
+Migration Duration
+
+Monthly Tick Duration
+
+Memory Usage
+
+Family Tree Query Duration
+
+Estate Transaction Integrity
+
+ตรวจว่าโลกยังดำเนินต่อได้
+โดยไม่ต้องพึ่ง Player Character
+
+รายงานจำนวนปีจริง
+
+รายงานจำนวน Seed จริง
+
+ห้ามอ้างว่าทดสอบ 10,000 ปีแล้ว
+หากยังไม่ได้รันจริง
+
+==================================================
+55. CHILDHOOD & MILESTONE RELEASE GATE
+==================================================
+
+ทดสอบ 200 Childhood Runs ต่อโลก
+
+รวมเป้าหมาย 400 Runs
+
+ทดสอบทั้ง:
+
+ตัวละครรุ่นแรก
+
+ผู้สืบทอดที่เป็นเด็ก
+
+ผู้สืบทอดที่เคยรับพรแล้ว
+
+ผู้สืบทอดที่เคยตื่นพลังแล้ว
+
+ผู้สืบทอดที่ไม่ตื่นพลัง
+
+ผู้สืบทอดเกิดก่อน First Gate
+
+ผู้สืบทอดเกิดหลัง First Gate
+
+ตรวจ:
+
+Total Popup Count
+
+Optional Popup Count
+
+Required Popup Count
+
+Continuation Popup Count
+
+Acknowledgement Popup Count
+
+Semantic Repetition Rate
+
+Invalid Age Events
+
+Premature Power Unlocks
+
+Duplicate Blessing
+
+Duplicate Awakening
+
+Duplicate First Gate
+
+ทดสอบ Critical Scenario:
+
+เปิด Auto x10
+
+ดำเนินชีวิตจนถึงพิธีรับพร
+
+ค้าง Blessing Result Popup 60 วินาที
+
+ส่ง Stale Timer Callback
+
+ส่ง Family และ Dynasty Event Candidates
+ผ่าน Arbitration จริง
+
+EXPECTED:
+
+World Month Delta = 0
+
+Character AgeMonths Delta = 0
+
+Monthly Tick Count = 0
+
+New Family Progress Count = 0
+
+New Monthly Estate Progress Count = 0
+
+Popup Interruption Count = 0
+
+Duplicate Reward Count = 0
+
+ผลพรและ Presentation ID ไม่เปลี่ยน
+
+หลังรับทราบ:
+
+Resume ตาม Playback Policy
+
+หากผู้เล่นเสียชีวิต:
+
+Scheduler ต้องไม่ Resume
+
+ทดสอบเปลี่ยนผู้สืบทอด:
+
+World Month Delta = 0
+
+Duplicate Character Count = 0
+
+Duplicate Asset Count = 0
+
+Stale Session Commit Count = 0
+
+หาก Critical Test ไม่ผ่าน:
+
+ห้ามประกาศ Phase 11.9 COMPLETED
+
+==================================================
+56. ENGINE 2.0 INTEGRATION GATE
+==================================================
+
+Phase 11.9 เป็นเฟสสุดท้าย
+ของ Roadmap Engine 2.0
+
+ต้องตรวจ Integration จาก:
+
+Phase 11
+Living World Engine
+
+Phase 11.1
+NPC Intelligence
+
+Phase 11.2
+Infinite Narrative Framework
+
+Phase 11.3
+Living Society
+
+Hotfix 11.3.1
+Milestone Time Pause
+
+Phase 11.4
+Advanced Career Simulation
+
+Phase 11.5
+Ultimate Power System
+
+Phase 11.6
+Dynamic Civilization
+
+Phase 11.7
+Global Economy
+
+Phase 11.8
+Advanced Relationships
+
+Phase 11.9
+Historical Dynasty
+
+สร้าง Feature Integration Matrix
+
+สถานะ:
+
+VERIFIED
+
+IMPLEMENTED_UNVERIFIED
+
+PARTIAL
+
+BROKEN
+
+MISSING
+
+DEFERRED
+
+BLOCKED
+
+ตรวจ Cross-Domain Vertical Slice:
+
+Childhood
+
+→ Education
+
+→ Blessing / Awakening
+
+→ Career
+
+→ Relationships
+
+→ Professional Project
+
+→ Technology หรือ Economic Contribution
+
+→ Family Legacy
+
+→ Death
+
+→ Estate
+
+→ Character Succession
+
+→ Existing World Continuation
+
+→ Save / Load
+
+ต้องใช้ระบบจริง
+
+ห้ามมีระบบหลายชุด
+ที่อ้างว่าเป็น Canonical State
+
+ห้ามเปิด Phase 12 Gameplay
+เพื่อหลีกเลี่ยงปัญหาใน Phase 11
+
+หาก Engine 2.0 ยังมี Critical Blocker:
+
+รายงานและแก้ตามหลักฐาน
+
+ไม่ประกาศพร้อมเข้าสู่ Multiverse
+จนกว่า Core Gate จะผ่าน
+
+==================================================
+57. FULL PHASE EXECUTION WORKFLOW
+==================================================
+
+ดำเนินงานทั้งหมดภายใน Phase 11.9 เดียว
+
+1. Audit existing Dynasty Domain.
+
+2. Verify previous Engine phases.
+
+3. Verify Hotfix 11.3.1.
+
+4. Protect all valid saves.
+
+5. Establish Dynasty baseline.
+
+6. Consolidate identity contracts.
+
+7. Protect World Timeline.
+
+8. Upgrade Family Graph.
+
+9. Implement Dynasty Membership.
+
+10. Implement Dynasty Branches.
+
+11. Validate generation calculation.
+
+12. Protect cultural naming.
+
+13. Integrate birth and family continuity.
+
+14. Implement successor eligibility.
+
+15. Implement atomic character transfer.
+
+16. Preserve existing successor state.
+
+17. Protect minor successors.
+
+18. Support natural dynasty endings.
+
+19. Improve death resolution.
+
+20. Implement life archives.
+
+21. Upgrade estate accounting.
+
+22. Integrate wills and succession planning.
+
+23. Separate family and personal assets.
+
+24. Integrate business continuity.
+
+25. Implement ancestral heirlooms.
+
+26. Integrate ancestral knowledge.
+
+27. Implement family traditions.
+
+28. Validate inherited potential.
+
+29. Integrate dynasty reputation.
+
+30. Integrate family governance.
+
+31. Support dynasty rise and decline.
+
+32. Implement historical chronicles.
+
+33. Improve ancestor profiles.
+
+34. Integrate long-term causal effects.
+
+35. Protect generational relationships.
+
+36. Integrate dynasty story threads.
+
+37. Connect civilization evolution.
+
+38. Protect age 12 milestones.
+
+39. Integrate autonomous family members.
+
+40. Integrate dynasty focus automation.
+
+41. Expand validated content gaps.
+
+42. Improve family tree UI.
+
+43. Improve character succession UI.
+
+44. Improve historical legacy views.
+
+45. Protect milestone pause locks.
+
+46. Protect childhood pacing.
+
+47. Optimize historical archiving.
+
+48. Optimize measured bottlenecks.
+
+49. Migrate valid saves safely.
+
+50. Validate dynasty invariants.
+
+51. Add developer diagnostics.
+
+52. Run dynasty regression tests.
+
+53. Run functional vertical slices.
+
+54. Run counterfactual tests.
+
+55. Run mass dynasty simulations.
+
+56. Run long-world stress tests.
+
+57. Run milestone regression tests.
+
+58. Run full Engine 2.0 integration gate.
+
+59. Validate production build.
+
+60. Fix discovered regressions.
+
+61. Prepare extension contracts for Phase 12.
+
+62. Deliver final implementation report.
+
+ทั้งหมดเป็น Internal Workflow
+
+ไม่ใช่ Subphases
+
+ไม่ต้องรอคำสั่งใหม่จากผู้ใช้
+
+รักษา Working Implementation
+ตลอดการพัฒนา
+
+หาก Environment มีข้อจำกัด:
+
+รักษา Last Verified Checkpoint
+
+รายงานสิ่งที่ทำสำเร็จจริง
+
+รายงานสิ่งที่ยังขาด
+
+ระบุ Technical Blockers
+
+ห้ามสร้าง Placeholder
+เพื่อประกาศว่า Phase เสร็จแล้ว
+
+==================================================
+58. DEFINITION OF DONE
+==================================================
+
+DYNASTY DEPTH:
+
+- สายตระกูลแตกแขนงได้จริง
+- NPC สมาชิกตระกูลมีชีวิตของตนเอง
+- ประวัติครอบครัวมีที่มา
+- ตระกูลสามารถรุ่งเรืองและถดถอย
+- ตระกูลสามารถสิ้นสุดตามธรรมชาติ
+
+SUCCESSION:
+
+- เลือกผู้สืบทอดที่มีอยู่จริง
+- รักษา Character Identity
+- รักษาอายุและประวัติเดิม
+- ไม่รีเซ็ต World Timeline
+- ไม่สุ่มพรใหม่
+- ไม่คัดลอกพลังของบรรพบุรุษ
+
+INHERITANCE:
+
+- Estate มี Accounting จริง
+- แบ่งทรัพย์สินตามสิทธิ์
+- หนี้สินได้รับการจัดการ
+- ไม่มี Duplicate Assets
+- กิจการสามารถดำเนินต่อได้ตามเงื่อนไข
+
+HISTORICAL LEGACY:
+
+- ความรู้ถ่ายทอดได้ตามสิทธิ์
+- ผลงานมีผู้สร้างจริง
+- Heirloom มีประวัติจริง
+- เทคโนโลยีพัฒนาต่อได้
+- ลูกหลานพบโลกที่เปลี่ยนแปลงจริง
+
+PLAYER EXPERIENCE:
+
+- ไม่บังคับแต่งงาน
+- ไม่บังคับมีบุตร
+- ไม่บังคับสืบทอดอาชีพ
+- ไม่บังคับบริหารตระกูล
+- ไม่มี Event Spam
+- ไม่มี Popup ซ้อน
+- Blessing Popup หยุดเวลาจริง
+
+TECHNICAL:
+
+- ใช้ Single Simulation Kernel
+- ใช้ Single World Clock
+- ใช้ Canonical Family Graph
+- ใช้ Economy Ledger เดิม
+- ใช้ Relationship Graph เดิม
+- ใช้ Save Manager เดิม
+- ไม่มี Stale Session Commit
+- ไม่มี P0/P1 Blocker
+- Critical Regression Tests ผ่านจริง
+- Production Build ผ่านจริง
+
+ห้ามประกาศ COMPLETED
+หาก Core Requirement ยังไม่ทำงาน
+
+==================================================
+59. FINAL DEVELOPMENT REPORT
+==================================================
+
+สร้างรายงานภายในโปรเจ็กต์:
+
+PHASE_11_9_DYNASTY_REPORT.md
+
+DYNASTY_DOMAIN_ARCHITECTURE.md
+
+CHARACTER_SUCCESSION_CONTRACT.md
+
+FAMILY_GRAPH_AND_INHERITANCE_REPORT.md
+
+HISTORICAL_ARCHIVE_GUIDE.md
+
+LONG_WORLD_DYNASTY_TEST_REPORT.md
+
+ENGINE_2_0_INTEGRATION_REPORT.md
+
+รายงาน:
+
+1. Previous Phase Verification
+
+2. Hotfix 11.3.1 Verification
+
+3. Original Dynasty Architecture
+
+4. Identified Problems
+
+5. Actual Architecture Changes
+
+6. Family Graph Implementation
+
+7. Dynasty Membership
+
+8. Dynasty Branches
+
+9. Generation Validation
+
+10. Character Succession Implementation
+
+11. Successor Eligibility
+
+12. Existing Character State Preservation
+
+13. Minor Successor Protection
+
+14. Natural Dynasty Endings
+
+15. Death Resolution
+
+16. Life Archive
+
+17. Estate Accounting
+
+18. Inheritance Distribution
+
+19. Family Asset Ownership
+
+20. Business Continuity
+
+21. Ancestral Heirlooms
+
+22. Ancestral Knowledge
+
+23. Family Traditions
+
+24. Inherited Potential Rules
+
+25. Dynasty Reputation
+
+26. Dynasty Governance
+
+27. Historical Chronicle
+
+28. Historical Butterfly Effect
+
+29. Generational Relationships
+
+30. NPC Family Autonomy
+
+31. World Timeline Continuity
+
+32. Actual Content Counts
+
+33. Functional Vertical Slice Results
+
+34. Counterfactual Test Results
+
+35. Actual Dynasty Runs
+
+36. Actual Generation Counts
+
+37. Natural Dynasty Ending Results
+
+38. Longest World Duration Tested
+
+39. Actual Simulated World Seeds
+
+40. Family Graph Integrity Results
+
+41. Estate Conservation Results
+
+42. Duplicate Asset Count
+
+43. Historical Reference Integrity
+
+44. Childhood Regression Results
+
+45. Blessing Popup Pause Results
+
+46. Character Transfer Time Delta
+
+47. Stale Session Commit Count
+
+48. Save Migration Results
+
+49. Archive Performance
+
+50. Monthly Tick Performance
+
+51. Files Modified
+
+52. Tests Executed
+
+53. Tests Passed
+
+54. Tests Failed
+
+55. Tests Not Executed
+
+56. Production Build Result
+
+57. Engine 2.0 Integration Matrix
+
+58. Remaining P0 and P1 Issues
+
+59. Known Limitations
+
+60. Deferred Content
+
+61. Remaining Technical Debt
+
+62. Phase 11.9 Status
+
+63. Engine 2.0 Technical Readiness
+
+64. Phase 12 Compatibility Readiness
+
+สถานะ Phase:
+
+COMPLETED
+
+INCOMPLETE
+
+BLOCKED
+
+สถานะ Engine 2.0:
+
+READY
+
+NOT_READY
+
+สถานะ Phase 12:
+
+READY_FOR_DEVELOPMENT
+
+BLOCKED_BY_DEPENDENCIES
+
+รายงานตามหลักฐานจริงเท่านั้น
+
+ห้ามนำ Content Targets
+มาแทนจำนวนที่ Implement สำเร็จ
+
+ห้ามสร้างผลการทดสอบปลอม
+
+ห้ามใช้คำว่า Verified
+หากยังไม่ได้ตรวจสอบจริง
+
+หากไม่ได้รัน Test:
+
+รายงาน NOT_EXECUTED
+
+==================================================
+60. PRESERVE ORIGINAL GAME VISION
+==================================================
+
+รักษาข้อกำหนดทั้งหมด:
+
+ONE LIFE, TWO WORLDS
+
+Living World Engine 2.0
+
+Text-Based Life Simulation RPG
+
+Mobile Portrait
+
+Isekai and Hunter
+
+Single Simulation Kernel
+
+Single World Clock
+
+One Month Per Tick
+
+Month Display 1-12
+
+Auto x1 x2 x4 x6 x8 x10
+
+Full-Screen Life Log
+
+Single-Row Focus Bar
+
+Read-Only Stats Popup
+
+Single Active Blocking Popup
+
+Centralized Pause Locks
+
+HP-Based Health
+
+No Fatigue Meter
+
+Six Risk Levels
+
+Cultural NPC Naming
+
+Stable NPC Identity
+
+Age 12 Blessing
+
+Age 12 Talent Discovery
+
+First Gate Once Per World
+
+Hunter Awakening
+
+Unique Power Evolution
+
+Custom Skills
+
+Autonomous NPC Intelligence
+
+Infinite Narrative Framework
+
+Living Society
+
+Advanced Career Simulation
+
+Dynamic Civilization
+
+Global Economy
+
+Advanced Relationships
+
+Personal Main Story
+
+World Main Story
+
+Butterfly Effect
+
+Generational Gameplay
+
+Inheritance
+
+Death and Legacy
+
+Three Save Slots
+
+Thai Localization
+
+No Runtime AI API
+
+ห้ามเปลี่ยนเกมเป็น:
+
+Family Management Simulator
+
+Dynasty Strategy Game
+
+Nation Management Simulator
+
+Inheritance Optimization Game
+
+ให้ผู้เล่นดำเนินชีวิตของตนเอง
+
+สมาชิกตระกูลดำเนินชีวิตของตนเอง
+
+และโลกดำเนินประวัติศาสตร์ต่อไป
+
+==================================================
+FINAL DYNASTY DESIGN PHILOSOPHY
+==================================================
+
+A life can end.
+
+Its history can continue.
+
+ชีวิตหนึ่งอาจสิ้นสุดลง
+
+แต่สิ่งที่บุคคลนั้นสร้างไว้
+
+อาจดำรงอยู่ต่อไป
+
+ตำราหนึ่งเล่ม
+
+อาจกลายเป็นรากฐานของศาสตร์ใหม่
+
+กิจการขนาดเล็ก
+
+อาจกลายเป็นสถาบันสำคัญ
+
+มิตรภาพหนึ่ง
+
+อาจนำไปสู่ความร่วมมือ
+
+ที่สร้างประโยชน์ให้คนรุ่นหลัง
+
+บ้านของครอบครัว
+
+อาจเป็นสถานที่ที่ลูกหลาน
+กลับมารำลึกถึงอดีต
+
+บุคคลหนึ่งไม่จำเป็นต้องยิ่งใหญ่
+
+เพื่อทิ้งสิ่งที่มีความหมายไว้ในโลก
+
+ลูกหลานไม่จำเป็นต้องเดินตาม
+เส้นทางของบรรพบุรุษ
+
+ไม่จำเป็นต้องแข็งแกร่งกว่า
+
+ไม่จำเป็นต้องร่ำรวยกว่า
+
+ไม่จำเป็นต้องประสบความสำเร็จ
+ตามมาตรฐานเดียวกัน
+
+ทุกชั่วอายุคนควรมีชีวิตของตนเอง
+
+ทุกความสำเร็จควรมีที่มา
+
+ทุกมรดกควรมีทั้งโอกาส
+และความรับผิดชอบ
+
+ให้ประวัติศาสตร์คงอยู่
+
+ให้โลกพัฒนาต่อเนื่อง
+
+ให้ความรู้เดินทางข้ามรุ่น
+
+ให้ครอบครัวมีเรื่องราวของตนเอง
+
+และให้ผู้เล่นสามารถเลือกได้ว่า
+
+ชีวิตของตนเอง
+
+จะทิ้งอะไรไว้ให้คนรุ่นถัดไป
+
+==================================================
+FINAL EXECUTION COMMAND
+==================================================
+
+IMPLEMENT THE ENTIRE PHASE 11.9 NOW.
+
+EXTEND LIVING WORLD ENGINE 2.0.
+
+UPGRADE THE EXISTING DYNASTY FRAMEWORK.
+
+IMPLEMENT ADVANCED FAMILY GRAPHS.
+
+IMPLEMENT DYNASTY MEMBERSHIP.
+
+IMPLEMENT DYNAMIC DYNASTY BRANCHES.
+
+IMPLEMENT HISTORICAL GENERATION TRACKING.
+
+IMPLEMENT ATOMIC CHARACTER SUCCESSION.
+
+PRESERVE EXISTING SUCCESSOR IDENTITIES.
+
+IMPLEMENT ADVANCED ESTATE ACCOUNTING.
+
+IMPLEMENT VALID INHERITANCE DISTRIBUTION.
+
+IMPLEMENT FAMILY BUSINESS CONTINUITY.
+
+IMPLEMENT ANCESTRAL HEIRLOOMS.
+
+IMPLEMENT ANCESTRAL KNOWLEDGE LIBRARIES.
+
+IMPLEMENT FAMILY TRADITIONS.
+
+IMPLEMENT BOUNDED INHERITED POTENTIAL.
+
+IMPLEMENT DYNASTY REPUTATION.
+
+IMPLEMENT FAMILY GOVERNANCE.
+
+IMPLEMENT DYNASTY RISE AND DECLINE.
+
+IMPLEMENT HISTORICAL FAMILY CHRONICLES.
+
+IMPLEMENT LONG-TERM BUTTERFLY EFFECTS.
+
+IMPLEMENT AUTONOMOUS FAMILY MEMBERS.
+
+IMPLEMENT MULTI-GENERATIONAL STORY THREADS.
+
+IMPLEMENT HISTORICAL ARCHIVING.
+
+CONNECT NPC INTELLIGENCE.
+
+CONNECT INFINITE NARRATIVE FRAMEWORK.
+
+CONNECT LIVING SOCIETY.
+
+CONNECT ADVANCED CAREERS.
+
+CONNECT THE ULTIMATE POWER SYSTEM.
+
+CONNECT DYNAMIC CIVILIZATION.
+
+CONNECT GLOBAL ECONOMY.
+
+CONNECT ADVANCED RELATIONSHIPS.
+
+MAKE EVERY GENERATION AN INDEPENDENT LIFE.
+
+MAKE EVERY INHERITANCE TRACEABLE.
+
+MAKE EVERY ANCESTRAL LEGACY MEANINGFUL.
+
+MAKE EVERY FAMILY HISTORY CONSISTENT.
+
+KEEP THE WORLD CONTINUOUS.
+
+PRESERVE ALL VALID PLAYER SAVES.
+
+PRESERVE ALL CHARACTER IDENTITIES.
+
+PRESERVE CULTURAL NPC NAMING.
+
+PRESERVE AGE 12 MILESTONES.
+
+PRESERVE FIRST GATE WORLD RULES.
+
+PRESERVE CHILDHOOD EVENT PACING.
+
+PRESERVE HOTFIX 11.3.1.
+
+NEVER INTERRUPT BLESSING RESULT POPUPS.
+
+NEVER ADVANCE TIME WHILE READING
+BLOCKING MILESTONE RESULTS.
+
+NEVER RESET THE WORLD ON SUCCESSION.
+
+NEVER CREATE FAKE DESCENDANTS.
+
+NEVER DUPLICATE INHERITED ASSETS.
+
+NEVER COPY ANCESTRAL MASTERY FOR FREE.
+
+NEVER REROLL EXISTING BLESSINGS.
+
+NEVER REROLL EXISTING AWAKENINGS.
+
+NEVER CREATE INFINITE BLOODLINE SCALING.
+
+DO NOT FORCE MARRIAGE.
+
+DO NOT FORCE PARENTHOOD.
+
+DO NOT FORCE DYNASTY SUCCESS.
+
+DO NOT CREATE DUPLICATE ENGINES.
+
+DO NOT CREATE DUPLICATE SCHEDULERS.
+
+DO NOT CREATE FAKE HISTORIES.
+
+DO NOT CREATE PLACEHOLDER SYSTEMS.
+
+DO NOT USE RUNTIME AI APIS.
+
+RUN REAL DYNASTY REGRESSION TESTS.
+
+RUN REAL SUCCESSION TRANSACTION TESTS.
+
+RUN REAL ESTATE ACCOUNTING TESTS.
+
+RUN REAL LONG-WORLD SIMULATIONS.
+
+RUN REAL MILESTONE PAUSE TESTS.
+
+RUN FULL ENGINE 2.0 INTEGRATION TESTS.
+
+PREPARE COMPATIBILITY FOR PHASE 12.
+
+REPORT ACTUAL IMPLEMENTATION RESULTS.
+
+START FULL PHASE 11.9 IMPLEMENTATION NOW.

@@ -1,0 +1,1961 @@
+
+# PHASE 8 — COMPLETE GAME POLISH & FINAL QA
+# ONE LIFE, TWO WORLDS
+# FULL GAME INTEGRATION / REALISM / BALANCE
+# PERFORMANCE / BUG FIX / PLAYABILITY
+# NO RUNTIME AI API
+
+ROLE:
+
+คุณคือทีมพัฒนาและตรวจสอบคุณภาพเกมระดับ Senior ประกอบด้วย:
+
+- Lead Game Director
+- Principal Game Engine Architect
+- Senior Life Simulation Designer
+- Narrative Systems Architect
+- RPG Balance Designer
+- Living World Simulation Engineer
+- Frontend Performance Engineer
+- Senior React/TypeScript Developer
+- UX/UI Quality Engineer
+- Automated QA Engineer
+
+ภารกิจ:
+
+ตรวจสอบ ปรับปรุง และแก้ไขเกม
+ONE LIFE, TWO WORLDS
+ในโปรเจ็กต์ปัจจุบันให้มีความสมบูรณ์
+และสามารถเล่นได้จริงอย่างต่อเนื่อง
+
+นี่คือ PHASE 8 — STABILIZATION & POLISH
+
+ห้ามสร้างโปรเจ็กต์ใหม่
+ห้ามรีเซ็ตระบบเกมเดิม
+ห้ามเพิ่มฟีเจอร์ขนาดใหญ่ที่ไม่จำเป็น
+ห้ามเพิ่ม AI API ภายในเกม
+
+เป้าหมายสำคัญที่สุด:
+
+"เกมต้องสนุก สมจริง ลื่นไหล
+และมีเหตุผลตั้งแต่เริ่มชีวิตจนเสียชีวิต"
+
+====================================
+1. COMPLETE PROJECT AUDIT
+====================================
+
+ก่อนแก้ไขโค้ดใด ๆ
+ให้ตรวจสอบโครงสร้างโปรเจ็กต์จริงทั้งหมด
+
+ตรวจสอบระบบจาก Phase 1-7.5
+
+PHASE 1:
+Core Life Simulation
+
+PHASE 2:
+Dynamic Narrative & Branching Story
+
+PHASE 2.5:
+Fantasy Gate UI & Seamless Auto Play
+
+PHASE 3:
+Advanced RPG / Hunter / Isekai
+
+PHASE 4:
+Living World & NPC Simulation
+
+PHASE 5:
+Dynamic Main Story & Butterfly Effect
+
+PHASE 6:
+Advanced Life / Career / Society
+
+PHASE 6.5:
+Contextual Event Realism
+
+PHASE 7:
+Content Expansion & Replayability
+
+PHASE 7.5:
+Previous Life / Death / Reincarnation
+
+สร้างรายงาน Audit ที่ระบุ:
+
+- ระบบที่ Implement จริง
+- ระบบที่ทำงานบางส่วน
+- ระบบที่มีแต่ UI
+- ระบบที่มี Logic ซ้ำ
+- ระบบที่ไม่เชื่อม Game State
+- ระบบที่มี Bug
+- ระบบที่เสี่ยงสร้างข้อมูลผิด
+- ระบบที่ยังไม่มี Tests
+
+ห้ามสมมติว่าทุก Phase ก่อนหน้าสำเร็จแล้ว
+
+ใช้ Source Code จริงเป็นหลักฐาน
+
+====================================
+2. BUG PRIORITY & DEVELOPMENT STRATEGY
+====================================
+
+แบ่งปัญหาเป็น:
+
+P0 — CRITICAL
+- เกมค้าง
+- Save เสีย
+- Tick ซ้ำ
+- Choice หาย
+- State ไม่สอดคล้อง
+- ตัวละครตายแล้วเกมยังเดินต่อ
+- Runtime Crash
+
+P1 — HIGH
+- Event ไม่สมจริง
+- NPC ตายแล้วยังปรากฏตัว
+- รายได้ซ้ำ
+- Rank ผิดเงื่อนไข
+- Story Chain ขาด
+- ระบบสำคัญไม่ทำงาน
+- Auto Play หยุดเอง
+
+P2 — MEDIUM
+- เนื้อเรื่องซ้ำ
+- สมดุลไม่ดี
+- UI ไม่สะดวก
+- ตัวเลือกไม่หลากหลาย
+- การเติบโตเร็วหรือช้าเกินไป
+
+P3 — LOW
+- สี
+- Animation
+- Spacing
+- Typography
+- Minor Visual Issues
+
+แก้ไข P0 ก่อนเสมอ
+ตามด้วย P1, P2 และ P3
+
+ห้ามขัดเกลา UI ก่อน
+หาก Core Engine ยังมีปัญหาร้ายแรง
+
+====================================
+3. SINGLE AUTHORITATIVE GAME ENGINE
+====================================
+
+ตรวจสอบว่าเกมมี Core Game Engine
+เพียงชุดเดียวที่ควบคุมชีวิต
+
+ต้องมี Single Source of Truth
+
+ข้อมูลหลัก:
+- Player
+- NPC Registry
+- World State
+- Faction State
+- Story State
+- Career
+- Finance
+- Relationships
+- Event Queue
+- Random State
+- Save State
+
+ห้ามมี State สองชุดที่เก็บข้อมูลเดียวกัน
+แต่มีค่าไม่ตรงกัน
+
+ทุกการเปลี่ยนแปลงสำคัญ
+ต้องผ่าน Game Engine
+
+UI ห้ามแก้ Stats, Money, Rank
+หรือ World State โดยตรง
+
+ตรวจสอบว่า:
+
+Player Rank ใน Header
+Player Rank ใน Stats Popup
+Player Rank ใน Save
+Player Rank ใน Event Eligibility
+
+ทั้งหมดอ่านค่าจากแหล่งข้อมูลเดียวกัน
+
+ใช้ Transaction-Based State Updates
+กับผลลัพธ์สำคัญที่ต้องเปลี่ยนหลายระบบ
+
+ห้ามเกิดผลลัพธ์สำเร็จเพียงบางส่วน
+จนทำให้ State ขัดแย้งกัน
+
+====================================
+4. MONTHLY TIME ENGINE VALIDATION
+====================================
+
+ตรวจสอบระบบเวลาอย่างละเอียด
+
+กฎหลัก:
+
+1 Tick = 1 เดือน
+12 Ticks = 1 ปี
+
+ตัวแปรหลัก:
+ageMonths
+
+เริ่มต้น:
+ageMonths = 0
+
+สูตรแสดงผล:
+
+years = Math.floor(ageMonths / 12)
+
+displayMonth = (ageMonths % 12) + 1
+
+ต้องแสดงเดือน 1-12 เท่านั้น
+
+ตัวอย่าง:
+
+ageMonths 0:
+อายุ 0 ปี เดือนที่ 1
+
+ageMonths 11:
+อายุ 0 ปี เดือนที่ 12
+
+ageMonths 12:
+อายุ 1 ปี เดือนที่ 1
+
+ageMonths 143:
+อายุ 11 ปี เดือนที่ 12
+
+ageMonths 144:
+อายุ 12 ปี เดือนที่ 1
+
+ตรวจสอบว่าทุกระบบ
+ใช้ ageMonths เดียวกัน
+
+ห้ามมี:
+- Age Counter ซ้ำ
+- NPC Age Timer แยก
+- World Timer แยก
+- Career Timer แยก
+- Gate Timer แยก
+
+ทุกระบบต้องรับเวลา
+จาก Monthly Simulation เดิม
+
+ตรวจสอบ Milestones:
+
+อายุ 12 ปี:
+Isekai Blessing / Hunter First Gate
+
+อายุ 15 ปี:
+Career Path Milestone
+
+อายุ 18 ปี:
+Adult Life ตามกฎเกม
+
+ห้าม Milestone ทำงานซ้ำ
+ห้ามเกิด Off-by-One Error
+
+====================================
+5. SEAMLESS AUTO PLAY REFINEMENT
+====================================
+
+ปรับ Auto Play ให้เสถียรที่สุด
+
+ความเร็ว:
+
+x1 = 1500 ms
+x2 = 750 ms
+x4 = 375 ms
+x6 = 250 ms
+x8 = 187.5 ms
+x10 = 150 ms
+
+ใช้สูตร:
+tickDelay = 1500 / speedMultiplier
+
+ต้องรักษาความเร็วที่เลือกไว้
+
+เมื่อเปิด AUTO:
+เกมเดินต่อเนื่องโดยไม่หยุดเอง
+
+ห้ามหยุดจาก:
+- Log ใหม่
+- Stat เพิ่ม
+- Skill Progress
+- เงินเดือน
+- NPC Update
+- World News
+- Event ธรรมดา
+- Story Progress
+- Rank Progress ที่ไม่ต้องเลือก
+- World Crisis ที่ไม่เกี่ยวข้องโดยตรง
+
+หยุดเฉพาะ:
+1. ผู้เล่นกด Pause
+2. มี Required Choice
+3. ออกจากหน้าเล่นไปเมนูอื่น
+4. Player Death
+
+ใช้ Playback State Machine เดิม
+
+ตรวจสอบ:
+- Timer มีเพียงหนึ่งชุด
+- ไม่มี Double Tick
+- ไม่มี Race Condition
+- ไม่มี Memory Leak
+- ไม่มี Tick ซ้อน
+- ไม่มี Event ที่ถูกข้าม
+- ไม่มีการ Resume ผิดสถานะ
+
+หาก Tick หนึ่งใช้เวลาคำนวณนาน:
+ห้ามเริ่ม Tick ใหม่จนกว่า Tick ปัจจุบันเสร็จ
+
+ห้ามสะสม Tick ที่ค้างแล้วประมวลผลซ้อนกัน
+
+ถ้า x10 รันไม่ทันบนอุปกรณ์จริง
+ให้ Optimize Processing และ Rendering
+
+ห้ามข้ามเดือนหรือข้าม Logic สำคัญ
+เพื่อทำให้ตัวเลขความเร็วดูกลับมาถูกต้อง
+
+====================================
+6. AUTO PLAY & POPUP STATE
+====================================
+
+ตรวจสอบความสัมพันธ์ระหว่าง
+Auto Play และ Popup ทุกชนิด
+
+CHARACTER STATS POPUP:
+
+- เปิดระหว่าง Auto ได้
+- ไม่หยุด Auto
+- ค่าสถานะอัปเดตตาม Game State
+- ปิด Popup ได้ตามปกติ
+
+REQUIRED CHOICE POPUP:
+
+- หยุด Auto ทันที
+- บล็อก Tick ถัดไป
+- แสดงตัวเลือกที่ถูกต้อง
+- เลือกได้เพียงครั้งเดียว
+- ต้องไม่ปิดโดยคลิกด้านนอก
+
+CHOICE RESULT:
+
+- แสดงผลลัพธ์จริง
+- แสดง Stat Changes
+- บันทึก Consequences
+- กดดำเนินชีวิตต่อ
+
+เมื่อดำเนินชีวิตต่อ:
+Resume เฉพาะกรณีที่ Auto ทำงาน
+ก่อนเกิด Choice
+
+หากผู้เล่น Pause เอง:
+ห้าม Resume อัตโนมัติ
+
+NAVIGATION:
+
+เมื่อออกไปหน้า:
+World
+NPC
+Family
+Career
+Business
+Inventory
+Settings
+Legacy
+
+ให้หยุด Auto ตามกฎเดิม
+
+เมื่อกลับหน้า Life Log:
+Resume ตาม Playback State ก่อนออก
+
+ห้าม Reset Speed
+
+====================================
+7. EVENT REALISM AUDIT
+====================================
+
+ตรวจสอบ Event ทั้งหมดใน Registry
+
+เป้าหมาย:
+Event ทุกชนิดต้องสัมพันธ์กับชีวิตจริง
+ภายใต้กฎของโลกแฟนตาซีและ Hunter
+
+ตรวจสอบ:
+
+- Age
+- Origin
+- Race
+- Career
+- Rank
+- Skills
+- Health
+- Injuries
+- Money
+- Family
+- Relationships
+- NPC State
+- Location
+- World State
+- Story Flags
+- Past Decisions
+- Known Facts
+
+ห้าม Event เกิดโดยไม่ผ่านเงื่อนไข
+
+ตัวอย่าง:
+
+ผู้เล่นไม่มีคู่ครอง:
+ห้ามเกิด Event คู่ครองขอหย่า
+
+ผู้เล่นไม่มีลูก:
+ห้ามเกิด Event ลูกเรียนจบ
+
+ผู้เล่นไม่เคยเข้ากิลด์:
+ห้ามเกิด Event ได้เลื่อนตำแหน่งในกิลด์
+
+ผู้เล่นไม่มีพลัง:
+ห้ามใช้ Skill Hunter
+
+NPC ตายแล้ว:
+ห้ามกลับมาพูดคุยในปัจจุบัน
+
+ผู้เล่นอยู่คนละภูมิภาค:
+ห้ามพบ NPC โดยไม่มีการเดินทาง
+หรือช่องทางติดต่อที่สมเหตุสมผล
+
+เมืองถูกทำลาย:
+ห้ามมี Event ที่บรรยายว่าเมืองปกติ
+โดยไม่มีเงื่อนไขการฟื้นฟู
+
+ถ้าพบ Event ที่ขัดแย้ง:
+แก้ Conditions และ Logic ที่ต้นเหตุ
+
+ห้ามแก้เพียงข้อความให้ดูสมจริงขึ้น
+
+====================================
+8. EVENT CHOICE & CONSEQUENCE QA
+====================================
+
+ตรวจสอบ Choice Event ทุกประเภท
+
+ทุกตัวเลือกต้อง:
+- เหมาะกับสถานการณ์
+- เหมาะกับความสามารถ
+- มีเงื่อนไขถูกต้อง
+- มีความเสี่ยงสมจริง
+- มีผลลัพธ์ที่แตกต่าง
+- มีต้นทุนหรือข้อแลกเปลี่ยน
+- ส่งผลต่อ State จริง
+
+ตัวเลือกที่ทำไม่ได้:
+ต้อง Disable หรือไม่แสดง
+ตามกฎ Contextual Choice
+
+ห้ามให้ตัวเลือก 3-4 ข้อ
+แต่ทั้งหมดมีผลเหมือนกัน
+
+ตรวจสอบ Risk Engine เดิม
+
+Risk Labels:
+- แน่นอน
+- น่าจะสำเร็จ
+- เสี่ยง
+- เสี่ยงสูง
+- แทบเป็นไปไม่ได้
+- เป็นไปไม่ได้เลย
+
+ห้ามเปลี่ยนสูตรความเสี่ยง
+โดยไม่ตรวจผลกระทบต่อ RPG และ Events
+
+การกระทำที่เป็นไปไม่ได้จริง:
+Success Chance ต้องเป็น 0%
+
+การกระทำที่มีโอกาส:
+ต้อง Resolve จากกฎและ RNG
+
+ห้ามให้ผู้เล่นเลือกแล้วสำเร็จเสมอ
+
+ทุก Choice ต้อง Resolve ครั้งเดียว
+
+====================================
+9. STORY MEMORY & CONTINUITY
+====================================
+
+ตรวจสอบระบบความทรงจำ
+
+ต้องแยก:
+
+Historical Facts
+Current Facts
+Known Facts
+Story Flags
+Open Story Threads
+Scheduled Consequences
+Resolved Events
+
+ตัวอย่าง:
+
+อายุ 12:
+ช่วย NPC
+
+อายุ 20:
+NPC กลับมาหา
+
+อายุ 35:
+NPC มีตำแหน่งสำคัญ
+
+หาก NPC เสียชีวิตตอนอายุ 25:
+เหตุการณ์ตอนอายุ 35
+ต้องเปลี่ยนหรือถูกยกเลิก
+
+ตรวจสอบว่า:
+- Story Thread ไม่ถูกลืม
+- Consequence ไม่เกิดซ้ำ
+- NPC ไม่ลืมประวัติสำคัญ
+- Event Chain ไม่เดินต่อผิดเส้นทาง
+- Irreversible Consequence คงอยู่
+- Historical Fact ไม่ถูกเขียนทับ
+
+ใช้ Causal References
+เชื่อมเหตุการณ์ต้นทางกับผลในอนาคต
+
+ห้ามสร้างเรื่องใหม่เพื่อบังคับให้
+Story Chain เดินตามบทเดิม
+
+====================================
+10. MAIN STORY & WORLD HISTORY
+====================================
+
+ตรวจสอบ Main Story ทั้งสองโลก
+
+WORLD ISEKAI:
+สงครามแห่งมงกุฎผลึก
+
+WORLD HUNTER:
+ยุคแห่งรอยแยก
+
+ต้องมี:
+- Story Graph
+- Multiple Routes
+- Alternative Outcomes
+- NPC Actor Replacement
+- World Crisis
+- Autonomous Progression
+- Multiple Endings
+
+โลกต้องดำเนินต่อเอง
+แม้ผู้เล่นไม่เข้าร่วม
+
+ห้าม Main Story หยุด
+เพราะผู้เล่นไม่ได้เลือกเป็นตัวเอก
+
+ตรวจสอบ:
+- Story Actor ยังมีชีวิตหรือไม่
+- Faction ยังดำรงอยู่หรือไม่
+- Crisis ยังไม่จบใช่หรือไม่
+- World Resources เพียงพอหรือไม่
+- Event เคยเกิดไปแล้วหรือไม่
+
+หากเงื่อนไขเปลี่ยน:
+Main Story ต้องเปลี่ยนเส้นทาง
+
+ห้าม World History ถูกเปลี่ยนย้อนหลัง
+โดยไม่มีระบบรองรับ
+
+====================================
+11. NPC LIFE SIMULATION VALIDATION
+====================================
+
+ตรวจสอบ NPC Autonomous Simulation
+
+NPC ต้อง:
+- อายุเพิ่มตามเดือน
+- มีอาชีพจริง
+- มีเป้าหมาย
+- มีความสัมพันธ์
+- มีทรัพยากร
+- เติบโตตามพรสวรรค์
+- เลื่อน Rank ตามเงื่อนไข
+- เปลี่ยนอาชีพได้
+- มีครอบครัวได้
+- บาดเจ็บได้
+- เสียชีวิตได้
+
+ตรวจสอบ NPC Simulation Tiers
+
+Tier 1:
+Important NPC
+
+Tier 2:
+Background NPC
+
+Tier 3:
+Abstract Population
+
+ห้าม NPC ทุกคน
+ถูกคำนวณรายละเอียดหนักเท่ากัน
+
+ตรวจสอบว่า NPC ไม่ได้:
+- เลื่อน Rank ทุกเดือน
+- เปลี่ยนอาชีพถี่ผิดปกติ
+- มีเงินเพิ่มไร้เหตุผล
+- แต่งงานซ้ำผิดเงื่อนไข
+- มีลูกซ้ำจากเหตุการณ์เดียว
+- กลับมามีชีวิตหลังเสียชีวิต
+- เข้าร่วมกิจกรรมผิดสถานที่
+
+NPC สำคัญต้องมี Life History
+ที่สอดคล้องกับสถานะจริง
+
+====================================
+12. RPG POWER BALANCE
+====================================
+
+ตรวจสอบ Power Progression
+ทั้งโลก Isekai และ Hunter
+
+สถานะ:
+STR
+AGI
+VIT
+INT
+SENSE
+MANA
+
+ตรวจสอบ:
+- Training Progress
+- Potential Cap
+- Diminishing Returns
+- Skills
+- Blessing
+- Awakening
+- Equipment
+- Career Specialization
+
+ห้าม:
+- ฝึกไม่กี่เดือนแล้วเก่งสูงสุด
+- ทุกตัวละครเป็น Legendary
+- ทุก Hunter ไปถึง Rank S
+- NPC ได้พลังโดยไม่มีเงื่อนไข
+- Skill ขั้นสูงปลดล็อกก่อนขั้นพื้นฐาน
+
+ต้องมีความแตกต่างระหว่าง:
+Talent
+Training
+Skill Mastery
+Combat Power
+Certified Rank
+
+Hunter Rank:
+F E D C B A S SS SSS
+
+Adventurer Rank:
+F E D C B A S
+
+ต้องใช้เกณฑ์ตามระบบเดิม
+
+การผ่าน Power Threshold
+ไม่เท่ากับได้รับ Certified Rank ทันที
+
+ตรวจสอบ Rank Trial
+และเงื่อนไขการรับรอง
+
+ทำ Balance Simulation
+เพื่อดูการกระจาย Rank จริง
+
+====================================
+13. GATE & DUNGEON BALANCE
+====================================
+
+ตรวจสอบ Gate / Dungeon Engine
+
+Gate Rank:
+E D C B A S
+
+ผลภารกิจขึ้นอยู่กับ:
+- Character Power
+- Skill
+- Equipment
+- Team
+- Compatibility
+- Difficulty
+- Environment
+- Luck
+
+ต้องมีผลลัพธ์:
+- Success
+- Success with Injury
+- Partial Success
+- Escaped Failure
+- Severe Injury
+- Death
+
+ตรวจสอบว่าความเสี่ยงถูกต้อง
+
+Hunter Rank E
+ไม่ควรเคลียร์ Gate Rank S
+ได้เป็นประจำ
+
+Hunter Rank S
+ก็ไม่ควรล้มเหลวกับ Gate ต่ำ
+บ่อยอย่างไร้เหตุผล
+
+ตรวจสอบ:
+- Mission Eligibility
+- Team Members
+- Injury Status
+- Loot
+- Rewards
+- Mission History
+
+ห้าม:
+- รับ Loot ซ้ำ
+- ได้เงินรางวัลซ้ำ
+- NPC ตายแล้วร่วม Raid
+- Gate ถูกปิดแล้วยังเข้าได้
+- Mission จบแล้วเกิดผลซ้ำ
+
+====================================
+14. CAREER & EDUCATION BALANCE
+====================================
+
+ตรวจสอบ Education System
+
+ผู้เล่นต้องไม่:
+- เรียนจบผิดอายุ
+- ได้วุฒิที่ไม่เคยเรียน
+- ได้ Skill โดยไม่มีที่มา
+- เข้าสายอาชีพที่ไม่ผ่านเงื่อนไข
+
+ตรวจสอบ Career Progression
+
+การเลื่อนตำแหน่งต้องสัมพันธ์กับ:
+- Experience
+- Performance
+- Skills
+- Qualifications
+- Reputation
+- Available Position
+
+ห้าม:
+- เลื่อนตำแหน่งทุกเดือน
+- เปลี่ยนอาชีพฟรีโดยไร้เหตุผล
+- ได้เงินเดือนหลังตกงาน
+- มีงานเต็มเวลาหลายงานโดยไม่มีข้อจำกัด
+- ได้สิทธิ์บริหารองค์กรโดยไม่มีตำแหน่ง
+
+ชีวิตสายพลเรือนต้องสมดุล
+และมีเส้นทางก้าวหน้าจริง
+
+====================================
+15. PERSONAL ECONOMY VALIDATION
+====================================
+
+ตรวจสอบระบบการเงินทั้งหมด
+
+- Cash
+- Income
+- Expenses
+- Savings
+- Assets
+- Debts
+- Business Holdings
+- Net Worth
+
+ห้ามมีการสร้างเงินซ้ำ
+
+ตรวจสอบ Monthly Payroll
+ต้องเกิดครั้งเดียวต่อเดือน
+
+Business Revenue ต้องไม่ถูกเพิ่ม
+เป็นรายได้ส่วนตัวเต็มจำนวน
+โดยไม่ผ่านการคำนวณกำไรและการถอนเงิน
+
+ตรวจสอบ:
+- Salary
+- Cost of Living
+- Household Expenses
+- Business Costs
+- Investments
+- Debt Interest
+- Loan Payments
+- Inheritance
+
+ใช้ Transaction Ledger เดิม
+
+ทุกธุรกรรมต้องมี Unique ID
+
+ตรวจสอบ:
+Total Assets
+Total Liabilities
+Net Worth
+
+ห้าม Cash ติดลบ
+ให้ใช้ Debt หรือ Arrears
+ตามกลไกที่ระบบเดิมกำหนด
+
+ห้าม Infinite Money Exploit
+
+ตรวจสอบ Ownership
+รวมแล้วต้องไม่เกิน 100%
+
+====================================
+16. FAMILY & SOCIAL REALISM
+====================================
+
+ตรวจสอบระบบ:
+- Friends
+- Romance
+- Marriage
+- Children
+- Household
+- Parents
+- Family History
+- Social Connections
+- Social Status
+
+ความสัมพันธ์ต้องเติบโตตามเหตุการณ์จริง
+
+NPC ต้องสามารถปฏิเสธผู้เล่น
+
+ห้าม:
+- แต่งงานกับ NPC ที่ไม่ผ่านเงื่อนไข
+- มีลูกซ้ำจากการ Resolve เดิม
+- ลูกมีอายุผิด Timeline
+- คู่ครองเสียชีวิตแต่ยังรับเงินเดือน
+- NPC ที่ไม่รู้จักกันมีประวัติร่วมกัน
+- ความสัมพันธ์เพิ่มตลอดโดยไม่มี Interaction
+
+ตรวจสอบ Household Expenses
+ไม่ให้คิดซ้ำจากหลายระบบ
+
+การสร้างครอบครัวต้องมี:
+- ต้นทุน
+- ความสัมพันธ์
+- เวลาที่เหมาะสม
+- โอกาส
+- ผลระยะยาว
+
+====================================
+17. LIFE STAGE & CONTENT COVERAGE
+====================================
+
+ตรวจสอบความสนุกทุกช่วงวัย
+
+0-5 ปี:
+ชีวิตครอบครัวและการเติบโต
+
+6-11 ปี:
+โรงเรียน เพื่อน และการเรียนรู้
+
+12-14 ปี:
+Blessing / First Gate / Awakening
+
+15-20 ปี:
+การฝึกฝนและเส้นทางชีวิตแรก
+
+21-30 ปี:
+การสร้างตัวและความสัมพันธ์
+
+31-50 ปี:
+ความก้าวหน้าและความรับผิดชอบ
+
+51-70 ปี:
+ครอบครัว อิทธิพล และการเปลี่ยนบทบาท
+
+71+:
+บั้นปลาย การถ่ายทอดความรู้ และมรดก
+
+ห้าม:
+- ช่วงวัยเด็กไม่มีเนื้อหา
+- อายุ 30 แล้ว Event หมด
+- อายุ 50 แล้วมีแต่ Log ซ้ำ
+- อายุ 70 แล้วไม่มีเหตุการณ์ใหม่
+- ผู้เล่นไม่มีพลังแต่ไม่มีทางเล่น
+- ตัวละครเกษียณแล้วไม่มีอะไรทำ
+
+ใช้ Content Coverage Analyzer เดิม
+
+ตรวจสอบทุกช่วงวัย
+และแก้จุดที่ไม่มีเนื้อหาเพียงพอ
+
+====================================
+18. NARRATIVE PACING & PLAYER FUN
+====================================
+
+ตรวจสอบความสนุกตลอดหนึ่งชีวิต
+
+ชีวิตต้องมี:
+- ความก้าวหน้า
+- โอกาส
+- ปัญหา
+- ความสัมพันธ์
+- ความล้มเหลว
+- ความสำเร็จ
+- ผลจากอดีต
+- เป้าหมายในอนาคต
+
+ห้าม:
+- ทุกเดือนเป็น Event ใหญ่
+- ทุกเดือนต้องเปิด Popup
+- ไม่มีอะไรเกิดขึ้นนานเกินไป
+โดยไม่มีความคืบหน้าที่น่าสนใจ
+- ทุก Choice ให้รางวัล
+- ทุกเหตุการณ์เป็นโชคร้าย
+- Event ซ้ำจนรู้สึกเป็น Loop
+
+ใช้ Narrative Pacing Director เดิม
+
+ปรับ:
+- Event Frequency
+- Choice Frequency
+- Story Momentum
+- Active Threads
+- Progress Feedback
+- Repetition Reduction
+
+ห้ามสร้าง Event ปลอม
+เพื่อเติมจำนวนให้ครบโควตา
+
+ให้ตรวจสอบว่าผู้เล่นมีเป้าหมาย
+และเห็นความคืบหน้าตลอดชีวิต
+
+แม้ไม่มีเหตุการณ์ใหญ่
+Life Log ควรบรรยายสิ่งที่เปลี่ยนจริง
+
+====================================
+19. CONTENT REGISTRY & EVENT QUALITY
+====================================
+
+ตรวจสอบ Event Library Phase 7
+
+ตรวจจำนวน Events ที่สร้างจริง
+
+ตรวจ:
+- Duplicate IDs
+- Unreachable Events
+- Missing Requirements
+- Invalid References
+- Broken Choices
+- Missing Outcomes
+- Missing Templates
+- Duplicate Rewards
+- Broken Event Chains
+
+ห้ามนับ Placeholder
+เป็น Content ที่สมบูรณ์
+
+Event ทุกประเภทต้องผ่าน
+Contextual Validator
+
+ตรวจความหลากหลาย:
+- Common Life
+- Isekai
+- Hunter
+- Career
+- Relationship
+- Family
+- World Crisis
+- Main Story
+- NPC Stories
+
+แก้ข้อความที่ซ้ำหรือไม่เป็นธรรมชาติ
+
+ห้ามขยายคลังเหตุการณ์ใหม่จำนวนมาก
+หากเนื้อหาเดิมยังมี Bug
+
+====================================
+20. ISEKAI PREVIOUS LIFE PROLOGUE
+====================================
+
+ตรวจสอบ Phase 7.5
+
+เมื่อเลือก Isekai:
+ต้องมี Previous Life Prologue
+
+แสดง:
+- อายุที่เสียชีวิต
+- อาชีพเดิม
+- สถานะชีวิตเดิม
+- สาเหตุการเสียชีวิต
+- เหตุการณ์ก่อนเสียชีวิต
+- ความทรงจำสุดท้าย
+- การเปลี่ยนผ่านสู่โลกใหม่
+
+ตรวจสอบ Death Scenarios
+อย่างน้อย 30 แบบตาม Content ที่พัฒนาจริง
+
+ห้าม:
+- อายุไม่ตรงกับอาชีพ
+- ประวัติขัดแย้งกับสาเหตุการเสียชีวิต
+- บรรยายครอบครัวที่ไม่มีอยู่
+- อายุเก่าไปบวกกับอายุใหม่
+- Previous Life ถูกสุ่มใหม่หลัง Save/Load
+- Prologue ทำงานในโลก Hunter โดยผิดพลาด
+
+เมื่อเกิดใหม่:
+ageMonths = 0
+
+แสดง:
+อายุ 0 ปี เดือนที่ 1
+
+หากเป็น Save เก่าที่เริ่มชีวิตไปแล้ว
+ห้ามบังคับกลับไปดู Prologue
+
+หากเส้นทางเป็น Summoning
+โดยไม่ได้เสียชีวิต:
+ห้ามสร้างประวัติว่าเคยเสียชีวิต
+
+====================================
+21. DEATH & LEGACY SYSTEM
+====================================
+
+ตรวจสอบระบบเสียชีวิต
+
+สาเหตุ:
+- Age Limit
+- Illness
+- Accident
+- Combat
+- Dungeon
+- War
+- Major Life Event
+
+HP <= 0:
+ต้องเข้าสู่ Death State
+
+เมื่อเสียชีวิต:
+- หยุด Auto
+- หยุด Tick
+- ยกเลิกกิจกรรมที่ยังไม่จบตามกฎ
+- เก็บข้อมูลชีวิต
+- สรุป Legacy
+- เปิด Death Summary
+
+ห้ามเสียชีวิตแล้วเกมยังเดินเวลา
+
+Legacy ต้องใช้ข้อเท็จจริงจริง
+
+สรุป:
+- Origin
+- Previous Life ถ้ามี
+- Career
+- Highest Rank
+- Family
+- Wealth
+- Major Relationships
+- Life Goals
+- Important Choices
+- Main Story Impact
+- World Situation
+- Cause of Death
+
+ห้ามกล่าวถึงความสำเร็จ
+ที่ไม่เคยเกิดขึ้น
+
+ห้ามเล่าอนาคตของโลก
+ที่ยังไม่เกิดขึ้นใน Simulation
+
+ตรวจสอบว่าเริ่ม New Life ได้
+โดยไม่เหลือ State จากชีวิตก่อน
+ยกเว้น Meta Progression ที่ออกแบบไว้จริง
+
+====================================
+22. MOBILE PORTRAIT UI POLISH
+====================================
+
+รักษา UI เดิม:
+
+ISEKAI:
+Colorful Fantasy
+Purple / Gold / Crystal Blue
+
+HUNTER:
+Neon Gate
+Electric Blue / Cyan / Violet
+
+Mobile-first Portrait
+
+ทดสอบ:
+320px
+360px
+375px
+390px
+430px
+
+ตรวจสอบ:
+- Header
+- Life Log
+- Focus Selector
+- Speed Controls
+- Auto / Pause
+- Bottom Navigation
+- Choice Popup
+- Stats Popup
+- Menus
+
+Life Log ต้องเป็นพื้นที่หลัก
+ของหน้าจอ
+
+ใช้ Layout:
+Header = Compact
+Life Log = Flexible Main Area
+Controls = Compact Bottom
+
+ห้าม:
+- Horizontal Overflow
+- ปุ่มถูกบัง
+- Popup ล้นจอ
+- ข้อความเล็กเกินไป
+- Bottom Bar ทับ Life Log
+- Scroll หลายชั้นโดยไม่จำเป็น
+- Theme Effect ทำให้อ่านยาก
+
+รองรับ 100dvh และ Safe Area
+
+Desktop ต้องยังใช้งานได้ดี
+
+====================================
+23. LIFE LOG RENDERING PERFORMANCE
+====================================
+
+Life Log ต้องรองรับ
+ประวัติหลายร้อยถึงหลายพันเดือน
+
+ใช้ Efficient Rendering
+
+หากจำเป็น:
+- Virtualized List
+- Memoization
+- Render Batching
+- Stable Keys
+- Compact History Objects
+
+เมื่อ Auto Play:
+เพิ่ม Log ใหม่อย่างลื่นไหล
+
+หากผู้เล่นอ่าน Log ล่าสุดอยู่:
+เลื่อนตามรายการใหม่ได้
+
+หากผู้เล่นเลื่อนอ่านอดีต:
+ห้ามดึงกลับลงล่างอัตโนมัติ
+
+แสดงปุ่ม:
+"กลับสู่ปัจจุบัน"
+
+เมื่อ x8 หรือ x10:
+ลด Animation ที่ไม่จำเป็น
+
+ห้ามคำนวณ Game Engine
+ภายใน React Rendering
+
+ห้าม Re-render ทุก Log
+ทุกครั้งที่เดือนเพิ่ม
+
+====================================
+24. GAME ENGINE PERFORMANCE
+====================================
+
+ทำ Performance Profiling จริง
+
+ตรวจหา:
+- Expensive State Cloning
+- Excessive Array Scanning
+- Inefficient Event Eligibility
+- Repeated World Calculations
+- Heavy NPC Updates
+- Unnecessary Save Serialization
+- Repeated React Rendering
+
+Optimize โดยรักษาผลลัพธ์เดิม
+
+ใช้:
+- Incremental Processing
+- Indexed Lookups
+- Event Scheduling
+- NPC Simulation Tiers
+- Memoization
+- Efficient State Updates
+
+ห้าม Optimize ด้วยวิธี:
+- ข้ามเดือน
+- ข้าม NPC สำคัญ
+- ข้าม Scheduled Consequence
+- ข้าม Story Validation
+- ข้าม Choice Event
+
+ทดสอบ x10 บนอุปกรณ์หรือ
+สภาพแวดล้อมที่เข้าถึงได้จริง
+
+เก็บ:
+- Tick Duration
+- Render Duration
+- Memory Usage
+- Long Tasks
+- Save Duration
+
+หากความเร็วเป้าหมายไม่สามารถรักษาได้
+ต้องรายงานข้อจำกัดจริง
+
+====================================
+25. SAVE / LOAD & DATA INTEGRITY
+====================================
+
+ตรวจสอบ Save System ทั้งหมด
+
+รองรับ:
+- Auto Save
+- Manual Save
+- Load
+- Export JSON
+- Import JSON
+- Save Version Migration
+
+ตรวจสอบ Save เดิมทุก Phase
+ที่มี Fixture หรือ Sample ให้ทดสอบ
+
+ห้าม:
+- ล้างตัวละคร
+- รีเซ็ต NPC
+- ลบ Story Flags
+- ลบ Business
+- ลบ Family
+- เปลี่ยน Rank
+- เปลี่ยน Previous Life
+- สุ่ม Pending Choice ใหม่
+
+ตรวจสอบ:
+- Schema Validation
+- Safe Defaults
+- Migration
+- Backup Recovery
+- Corrupted Save Handling
+
+ข้อมูล Import ต้องผ่าน Validation
+ห้ามรันข้อมูลจาก JSON เป็นโค้ด
+
+ห้ามให้ Load Game
+ประมวลผลเดือนซ้ำ
+
+ห้ามให้ Reward เกิดซ้ำหลัง Refresh
+
+รักษา Random Seed และ RNG State
+
+====================================
+26. DETERMINISTIC SIMULATION
+====================================
+
+Core Simulation ใช้ Seeded RNG
+
+ห้ามใช้ Math.random()
+โดยตรงใน Simulation Logic
+
+สถานการณ์เดียวกัน:
+Initial State เดียวกัน
+Seed เดียวกัน
+Decision Sequence เดียวกัน
+
+ต้องได้ผลลัพธ์เดียวกัน
+
+สร้าง Deterministic Replay Test
+
+ทดสอบ:
+
+New Game
+→ จำลอง 120 เดือน
+→ Save
+→ จำลองต่อ 120 เดือน
+→ บันทึก State Hash
+
+จากนั้น:
+
+New Game ด้วย Seed เดิม
+→ จำลอง 120 เดือน
+→ Save / Load
+→ จำลองต่อ 120 เดือน
+→ เปรียบเทียบ State Hash
+
+ผลต้องตรงกัน
+เมื่อการตัดสินใจเหมือนกัน
+
+ห้ามให้ React Rendering
+หรือการเปิด Popup
+เปลี่ยน RNG State โดยไม่ตั้งใจ
+
+====================================
+27. ERROR HANDLING & RECOVERY
+====================================
+
+เพิ่มระบบป้องกัน Error
+
+หาก Event Data ไม่ถูกต้อง:
+Reject Event
+และใช้ Safe Fallback
+
+หาก Narrative Template ขาดข้อมูล:
+ใช้ข้อความสำรองที่ไม่สร้างข้อเท็จจริงใหม่
+
+หาก Save เสีย:
+แจ้งผู้เล่นและเสนอวิธีกู้คืน
+โดยไม่เขียนทับข้อมูลเดิมทันที
+
+หากเกิด Simulation Error:
+หยุด Tick อย่างปลอดภัย
+และรักษา Last Valid State
+
+ห้าม Catch Error แล้วปล่อย
+Game State ผิดพลาดให้เดินต่อ
+
+สร้าง Developer Error Report:
+- Error Type
+- World
+- AgeMonths
+- Event ID
+- Seed
+- Relevant State
+- Stack Trace ถ้ามี
+
+Developer Diagnostics
+ต้องแยกจาก UI ผู้เล่นทั่วไป
+
+====================================
+28. AUTOMATED UNIT TESTS
+====================================
+
+เพิ่มและปรับ Tests สำหรับ:
+
+CORE:
+- Time Engine
+- Month Display
+- Character Aging
+- Death
+- Auto Play
+- Playback State
+
+EVENT:
+- Eligibility
+- Choice Requirements
+- Risk Calculation
+- Outcome Resolution
+- Scheduled Consequences
+- Event Queue
+- Duplicate Prevention
+
+STORY:
+- Story Flags
+- Event Chains
+- Context Resolver
+- Known Facts
+- Main Story Branching
+- Causal History
+
+NPC:
+- NPC Aging
+- Career
+- Rank
+- Relationship
+- Death
+- Family
+- Faction Membership
+
+RPG:
+- Training
+- Skills
+- Potential
+- Rank Trial
+- Gate Eligibility
+- Dungeon Resolution
+- Loot
+
+LIFE:
+- Education
+- Salary
+- Finance
+- Business
+- Assets
+- Debt
+- Marriage
+- Children
+- Retirement
+- Inheritance
+
+SAVE:
+- Migration
+- Import / Export
+- Pending Choice
+- RNG State
+- Previous Life
+
+ทุก Test ต้องตรวจผลจริง
+
+ห้ามสร้าง Tests ที่มีแต่ชื่อ
+หรือ Assert ค่าคงที่โดยไม่ทดสอบระบบ
+
+====================================
+29. INTEGRATION TEST SCENARIOS
+====================================
+
+สร้าง End-to-End Scenarios
+
+SCENARIO A:
+ISEKAI — Ordinary Merchant
+
+เริ่มจากครอบครัวยากจน
+เรียนรู้การค้า
+เริ่มทำงาน
+ก่อตั้งธุรกิจ
+มีครอบครัว
+เกษียณ
+เสียชีวิต
+
+ตรวจ Income / Career / Events / Legacy
+
+SCENARIO B:
+ISEKAI — Magic Adventurer
+
+รับ Blessing
+ฝึกเวท
+เข้าสมาคม
+ทำภารกิจ
+บาดเจ็บ
+เลื่อน Rank
+เข้าร่วม World Story
+
+ตรวจ RPG / Risk / Story
+
+SCENARIO C:
+HUNTER — Unawakened Civilian
+
+ไม่ตื่นพลัง
+เรียนหนังสือ
+ประกอบอาชีพ
+สร้างครอบครัว
+ใช้ชีวิตจนเสียชีวิต
+
+ต้องไม่ถูกบังคับเป็น Hunter
+
+SCENARIO D:
+HUNTER — Low Rank
+
+ตื่นพลังระดับต่ำ
+ทำภารกิจ
+ฝึกฝน
+สอบเลื่อน Rank
+เผชิญความล้มเหลว
+เปลี่ยนเส้นทางชีวิตได้
+
+SCENARIO E:
+HUNTER — Elite Hunter
+
+มีพรสวรรค์สูง
+ก้าวหน้าในอาชีพ
+เข้าร่วมกิลด์สำคัญ
+มีส่วนต่อ World Crisis
+
+ตรวจว่า Rank สูงยังมีความเสี่ยง
+
+SCENARIO F:
+Permanent Injury
+
+ผู้เล่นบาดเจ็บถาวร
+ต้องมีผลต่อ Ability และ Career
+
+SCENARIO G:
+Important NPC Dies
+
+NPC เสียชีวิตระหว่าง Story Chain
+เนื้อเรื่องต้องเปลี่ยนอย่างถูกต้อง
+
+SCENARIO H:
+Guild Collapse
+
+กิลด์ล่มสลาย
+สมาชิกและผู้นำต้องเปลี่ยนสถานะ
+
+SCENARIO I:
+World Crisis Without Player
+
+ผู้เล่นไม่เข้าร่วมวิกฤต
+โลกต้องดำเนินต่อได้
+
+SCENARIO J:
+Business Bankruptcy
+
+ธุรกิจล้มละลาย
+เงิน หนี้ และอาชีพต้องเปลี่ยนจริง
+
+SCENARIO K:
+Marriage & Children
+
+มีคู่ครองและลูก
+NPC ลูกเติบโตตามเวลา
+
+SCENARIO L:
+Death During Pending World Crisis
+
+ผู้เล่นเสียชีวิตขณะวิกฤตยังไม่จบ
+Legacy ต้องสะท้อนโลก ณ เวลานั้น
+
+====================================
+30. LONG-RUN SIMULATION TEST
+====================================
+
+สร้าง Automated Simulation Harness
+
+ทดสอบหลาย Seed
+และหลาย Life Profiles
+
+อย่างน้อย:
+200 ชีวิตต่อโลก
+
+ต้องมีทั้ง:
+- High Talent
+- Low Talent
+- Rich Origin
+- Poor Origin
+- Combat Career
+- Noncombat Career
+- Single Life
+- Family Life
+- Passive Player
+- Ambitious Player
+
+ทดสอบการเล่นยาว:
+1,000 เดือนต่อรอบสำหรับตัวละคร
+ที่ยังมีชีวิตในช่วงทดสอบนั้น
+
+หากตัวละครเสียชีวิตก่อน:
+ต้องจบชีวิตอย่างถูกต้อง
+และไม่บังคับจำลองหลังความตาย
+
+ตรวจ:
+- Crashes
+- State Invariants
+- Impossible Events
+- Duplicate Tick
+- Duplicate Rewards
+- Broken Story Chains
+- Missing Save Data
+- NPC Inconsistencies
+
+เก็บ Seed ของกรณีที่มี Bug
+เพื่อ Reproduce ได้
+
+====================================
+31. GAME BALANCE ANALYTICS
+====================================
+
+สร้างรายงานสมดุลเกม
+
+วัด:
+
+CHARACTER:
+- อายุเฉลี่ยเมื่อเสียชีวิต
+- Stat Progression
+- Training Efficiency
+- Rank Distribution
+- Blessing Rarity
+- Awakening Distribution
+
+CAREER:
+- Career Diversity
+- Promotion Frequency
+- Unemployment
+- Career Changes
+
+FINANCE:
+- Average Income
+- Average Expenses
+- Bankruptcy Rate
+- Net Worth Distribution
+
+NPC:
+- NPC Survival
+- NPC Career Diversity
+- NPC Rank Distribution
+- Faction Turnover
+
+NARRATIVE:
+- Event Diversity
+- Major Choice Frequency
+- Story Chain Completion
+- Narrative Repetition
+- Main Story Ending Distribution
+
+LIFE:
+- Family Formation
+- Life Goal Completion
+- Retirement
+- Death Causes
+
+ห้ามตั้งสมมติฐานว่า
+ตัวเลขใดคือสมดุลที่ดี
+โดยไม่ดู Simulation Results
+
+หากพบปัญหา:
+แก้ Parameter ที่เป็นต้นเหตุ
+
+ห้ามแก้ด้วยการสุ่มรางวัลเพิ่ม
+หรือทำให้ผู้เล่นสำเร็จง่ายขึ้นทุกอย่าง
+
+====================================
+32. PLAYABILITY & FUN EVALUATION
+====================================
+
+นอกจาก Automated Tests
+ให้ประเมินประสบการณ์เล่นจริง
+
+ตรวจช่วงสำคัญ:
+
+อายุ 0-5:
+มีความรู้สึกว่าเริ่มชีวิตใหม่หรือไม่
+
+อายุ 6-12:
+วัยเด็กมีความก้าวหน้าหรือไม่
+
+อายุ 12-20:
+ผู้เล่นเริ่มมีเป้าหมายหรือไม่
+
+อายุ 20-40:
+การตัดสินใจมีผลต่ออาชีพ
+และความสัมพันธ์จริงหรือไม่
+
+อายุ 40-60:
+โลกและ NPC มีความเปลี่ยนแปลงหรือไม่
+
+อายุ 60+:
+ยังมีเหตุการณ์ที่มีความหมายหรือไม่
+
+DEATH:
+ตอนจบสะท้อนชีวิตที่ผ่านมาได้หรือไม่
+
+REPLAY:
+การเริ่มชีวิตใหม่มีความแตกต่างหรือไม่
+
+ให้ประเมิน:
+- Clarity
+- Agency
+- Progression
+- Narrative Coherence
+- Challenge
+- Variety
+- Replay Motivation
+
+หากไม่มีเครื่องมือวัดประสบการณ์ผู้เล่นจริง
+ให้ระบุว่าเป็นการประเมินเชิงออกแบบ
+ไม่ใช่ผลทดสอบจากผู้เล่นจริง
+
+====================================
+33. USER EXPERIENCE REFINEMENT
+====================================
+
+ปรับ UI ให้เล่นง่ายที่สุด
+
+หน้าเล่นหลักต้องไม่ซับซ้อน
+
+ผู้เล่นควรทำสิ่งหลักได้ทันที:
+- ดูอายุ
+- อ่าน Life Log
+- เปลี่ยน Focus
+- ปรับความเร็ว
+- Pause
+- เปิด Stats
+- ตัดสินใจเมื่อมี Event
+
+ข้อมูลเชิงลึก:
+เก็บใน Popup หรือ Secondary Pages
+
+ตรวจสอบว่า:
+- ปุ่มทุกปุ่มใช้งานได้
+- Navigation ชัดเจน
+- Popup อ่านง่าย
+- สีสื่อความหมาย
+- ตัวเลือกมี Feedback
+- Auto Status ชัดเจน
+- ไม่มี Modal ซ้อนผิดเงื่อนไข
+
+รองรับ Keyboard
+และ Touch Input
+
+รองรับ prefers-reduced-motion
+
+ลด Motion เมื่อใช้ความเร็วสูง
+
+====================================
+34. REGRESSION TESTING
+====================================
+
+ทุกครั้งที่แก้ระบบสำคัญ
+ต้องทดสอบระบบที่เกี่ยวข้อง
+
+ตัวอย่าง:
+
+แก้ Time Engine:
+ต้องทดสอบ NPC Age
+Story Milestone
+Career Progress
+World Timeline
+Death
+
+แก้ Event Engine:
+ต้องทดสอบ Choice
+Story Chains
+Save
+NPC Memory
+Auto Play
+
+แก้ Finance:
+ต้องทดสอบ Salary
+Business
+Household
+Debt
+Inheritance
+
+แก้ Popup:
+ต้องทดสอบ Auto Pause
+Resume
+Navigation
+Pending Choice
+
+ห้ามแก้ Bug หนึ่งจุด
+แล้วทำให้ระบบอื่นพัง
+
+====================================
+35. FINAL TEST REPORT
+====================================
+
+เมื่อพัฒนาเสร็จ
+สร้างรายงานคุณภาพเกม
+
+รายงานต้องมี:
+
+1. Project Audit Summary
+
+2. Critical Bugs Found
+
+3. Bugs Fixed
+
+4. Systems Refactored
+
+5. Tests Executed
+
+6. Tests Passed / Failed
+
+7. Game Balance Results
+
+8. Performance Results
+
+9. Save Compatibility Results
+
+10. Remaining Issues
+
+11. Known Limitations
+
+12. Overall Readiness Assessment
+
+ห้ามอ้างว่าทดสอบผ่าน
+หากไม่ได้รันจริง
+
+หาก Browser Testing
+หรือ Device Testing ไม่พร้อมใช้งาน
+ต้องระบุข้อจำกัด
+
+ห้ามสร้างผลการทดสอบปลอม
+
+====================================
+36. DEVELOPMENT EXECUTION ORDER
+====================================
+
+ดำเนินงานตามลำดับ:
+
+STEP 1:
+Full Codebase Audit
+
+STEP 2:
+Fix P0 Critical Bugs
+
+STEP 3:
+Fix Core Engine & Tick Problems
+
+STEP 4:
+Fix Event Realism & Context
+
+STEP 5:
+Fix Story & NPC Continuity
+
+STEP 6:
+Balance RPG & Rank Progression
+
+STEP 7:
+Balance Career & Personal Economy
+
+STEP 8:
+Balance Narrative Pacing
+
+STEP 9:
+Fix Isekai Previous Life & Rebirth
+
+STEP 10:
+Fix Death & Legacy
+
+STEP 11:
+Optimize Auto Play x10
+
+STEP 12:
+Mobile Portrait UI Polish
+
+STEP 13:
+Save / Load Stress Tests
+
+STEP 14:
+Automated Simulation Tests
+
+STEP 15:
+Integration & Regression Tests
+
+STEP 16:
+Final Quality Report
+
+หลังจบแต่ละ STEP:
+เกมต้องยังรันได้
+
+หากงานใหญ่เกินรอบปัจจุบัน
+ให้ทำลำดับสำคัญให้เสร็จจริง
+ก่อนเริ่มส่วนต่อไป
+
+ห้ามข้ามการตรวจสอบ
+เพื่อรายงานว่า Phase เสร็จเร็วขึ้น
+
+====================================
+37. FINAL DEFINITION OF DONE
+====================================
+
+Phase 8 สำเร็จเมื่อ:
+
+CORE:
+- Game Engine ทำงานจริง
+- ไม่มีระบบเวลาซ้ำ
+- Month Display 1-12
+- ไม่มี Double Tick
+- Auto x1-x10 ทำงานต่อเนื่อง
+
+NARRATIVE:
+- Event สอดคล้องกับ Game State
+- Choice สมเหตุสมผล
+- Story Memory ไม่สูญหาย
+- Consequences ทำงาน
+- Main Story ไม่ขัดแย้ง
+- Event Chains ทำงานจริง
+
+RPG:
+- Power Progression สมดุล
+- Rank มีความหมาย
+- Skills ทำงานจริง
+- Gate / Dungeon มีความเสี่ยง
+- Blessing / Awakening ทำงาน
+
+LIVING WORLD:
+- NPC เติบโตเอง
+- NPC เสียชีวิตได้
+- Faction เปลี่ยนแปลง
+- World Events เกิดได้เอง
+- ผู้เล่นมีอิทธิพลตามความสามารถจริง
+
+LIFE:
+- Career มีความก้าวหน้า
+- Finance ไม่สร้างเงินซ้ำ
+- Business มีต้นทุน
+- Family สัมพันธ์กับชีวิต
+- Retirement ทำงาน
+- Inheritance ไม่สร้างทรัพย์สินซ้ำ
+
+ISEKAI:
+- มี Previous Life Prologue
+- อายุเสียชีวิตเดิมถูกต้อง
+- Death Narrative สมเหตุสมผล
+- Rebirth เริ่มอายุ 0
+- Previous Life ถูกบันทึก
+
+UI:
+- Colorful Fantasy / Neon Gate
+- Mobile Portrait
+- Full-Screen Life Log
+- Choice Popup
+- Stats Popup
+- Compact Controls
+- ไม่มี UI Overflow
+
+SAVE:
+- Save/Load ทำงาน
+- Pending Choice ไม่หาย
+- RNG State ถูกต้อง
+- Save เก่าไม่เสีย
+- ไม่มี Duplicate Rewards
+
+QUALITY:
+- ไม่มี Critical Bugs ที่ยังเปิดอยู่
+- ไม่มี Runtime Errors ที่ตรวจพบ
+- ผ่าน Regression Tests ที่รันจริง
+- มี Performance Report
+- มี Game Balance Report
+- มี Known Issues Report
+
+ห้ามประกาศ Phase 8 Complete
+หากยังมี Critical Bugs
+หรือระบบหลักไม่สามารถใช้งานได้
+
+====================================
+38. FINAL GAME DESIGN PHILOSOPHY
+====================================
+
+"ชีวิตที่สนุกไม่ได้เกิดจากระบบจำนวนมาก
+แต่เกิดจากระบบที่ตอบสนองต่อชีวิตจริง"
+
+ผู้เล่นเกิดมาในโลกหนึ่ง
+พร้อมชาติกำเนิดและข้อจำกัดของตัวเอง
+
+โลกมีชีวิต
+NPC มีเป้าหมาย
+อาชีพมีความหมาย
+พลังมีข้อจำกัด
+ความสัมพันธ์มีผลกระทบ
+
+ทุกเดือนที่ผ่านไป
+ควรทำให้ชีวิตเดินหน้า
+
+ทุกทางเลือกสำคัญ
+ควรสร้างความแตกต่าง
+
+ทุกความล้มเหลว
+ควรมีผลต่ออนาคต
+
+ทุกความสำเร็จ
+ควรเกิดจากสิ่งที่ตัวละครทำจริง
+
+และเมื่อชีวิตสิ้นสุดลง
+ผู้เล่นควรสามารถย้อนอ่านเรื่องราว
+และรู้สึกได้ว่านี่คือชีวิตที่ตนเองสร้างขึ้น
+
+เกมไม่จำเป็นต้องทำให้ทุกชีวิตยิ่งใหญ่
+
+แต่ต้องทำให้ทุกชีวิตมีเรื่องราว
+
+FINAL INSTRUCTION:
+
+AUDIT THE ACTUAL PROJECT FIRST.
+
+FIX THE REAL SYSTEMS.
+
+PRESERVE EXISTING FEATURES.
+
+RUN REAL TESTS.
+
+DO NOT INVENT TEST RESULTS.
+
+DO NOT USE RUNTIME AI API.
+
+MAKE ONE LIFE, TWO WORLDS
+A STABLE, COHERENT AND ENJOYABLE
+PLAYABLE LIFE SIMULATION GAME.
+
+BEGIN PHASE 8 NOW.

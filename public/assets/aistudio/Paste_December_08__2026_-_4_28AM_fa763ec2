@@ -1,0 +1,4055 @@
+
+# PHASE 10.3 — PERFORMANCE & MOBILE OPTIMIZATION
+# ONE LIFE, TWO WORLDS
+# HIGH-PERFORMANCE SIMULATION ENGINE
+# SMART NPC PROCESSING
+# MEMORY MANAGEMENT
+# SAVE OPTIMIZATION
+# LONG-TERM WORLD STABILITY
+# MOBILE-FIRST GAMEPLAY
+# ANDROID OPTIMIZATION
+# OFFLINE READINESS
+# NO RUNTIME AI API
+
+========================================
+ROLE & EXECUTION INSTRUCTION
+========================================
+
+Act as a complete professional game development team:
+
+- Principal Game Architect
+- Senior Performance Engineer
+- Simulation Optimization Engineer
+- Senior TypeScript Developer
+- Senior React Developer
+- Memory Management Engineer
+- Database Architect
+- NPC Simulation Engineer
+- Mobile UI/UX Engineer
+- Android Optimization Specialist
+- Web Performance Engineer
+- Automated QA Engineer
+
+Continue developing the EXISTING project:
+
+ONE LIFE, TWO WORLDS
+ชีวิตเดียว สองโลก
+
+Continue directly after Phase 10.2.
+
+Implement the ENTIRE Phase 10.3
+as one integrated development task.
+
+DO NOT split into user-facing subphases.
+
+DO NOT stop after completing
+only the first optimization.
+
+DO NOT deliver only an optimization plan.
+
+DO NOT require another continuation prompt.
+
+Inspect the actual source code.
+
+Measure existing performance.
+
+Identify real bottlenecks.
+
+Optimize existing systems.
+
+Validate simulation correctness.
+
+Run actual benchmarks and regression tests.
+
+Preserve all existing gameplay functionality.
+
+ห้ามสร้างโปรเจ็กต์ใหม่
+ห้ามสร้าง Engine ซ้ำ
+ห้ามรีเซ็ต Save เดิม
+ห้ามลบ Feature ที่ทำงานได้
+ห้ามลดความลึกของ Simulation
+ห้ามใช้ Runtime AI API
+
+หากมีข้อจำกัดทางเทคนิค:
+
+รักษา Implementation ที่ทำงานได้ล่าสุด
+
+รายงานสิ่งที่ยังทำไม่สำเร็จตามจริง
+
+========================================
+1. PHASE 10.3 MAIN OBJECTIVE
+========================================
+
+เป้าหมายคือทำให้เกมสามารถ:
+
+เล่นได้อย่างลื่นไหลบนมือถือ
+
+รองรับ Auto Play x10
+
+รองรับ NPC จำนวนมาก
+
+รองรับ Event Registry ขนาดใหญ่
+
+รองรับประวัติชีวิตจำนวนมาก
+
+รองรับธุรกิจและองค์กรจำนวนมาก
+
+รองรับโลกที่พัฒนาหลายร้อยปี
+
+รองรับการเล่นหลายชั่วอายุคน
+
+บันทึกและโหลดเกมได้รวดเร็ว
+
+ใช้หน่วยความจำอย่างเหมาะสม
+
+ลดการประมวลผลที่ไม่จำเป็น
+
+โดยไม่ลดความสมจริง
+และความซับซ้อนของเกม
+
+ห้ามเพิ่ม Performance
+ด้วยการข้าม Monthly Tick
+
+ห้ามปิด NPC Simulation
+เพื่อให้เกมเร็วขึ้น
+
+ห้ามลบประวัติศาสตร์สำคัญ
+เพื่อให้ Save มีขนาดเล็กลง
+
+ห้ามลดจำนวน Event ที่เหมาะสม
+เพียงเพื่อประหยัดเวลา
+
+OPTIMIZE EXECUTION,
+NOT GAMEPLAY DEPTH.
+
+========================================
+2. VERIFY PREVIOUS PHASES
+========================================
+
+ตรวจผลการพัฒนาจาก:
+
+Phase 10
+Phase 10.1
+Phase 10.1.1
+Phase 10.2
+
+ตรวจข้อกำหนดสำคัญ:
+
+- NPC มี Stable Character ID
+- ชื่อและนามสกุลสอดคล้องกับวัฒนธรรม
+- ไม่มีชื่อผสมสัญชาติโดยไม่มีที่มา
+- ชื่อสมาชิกครอบครัวถูกต้อง
+- พิธีรับพรเกิดเมื่ออายุครบ 12 ปี
+- พรสวรรค์พิเศษไม่ปลดล็อกก่อน 12 ปี
+- Hunter Awakening ถูกต้องตามเงื่อนไข
+- First Gate เกิดครั้งเดียวต่อโลก
+- ไม่มี Event ผิดช่วงวัย
+- ไม่มี Generic Special Choices
+- ไม่มี Semantic Duplicate Choices
+- ไม่มี Placeholder
+- ไม่มีข้อความจีนหลุดโดยไม่ตั้งใจ
+- ไม่มี Double Tick
+- ไม่มี Duplicate Reward
+- Save ที่ถูกลบไม่กลับมาเอง
+- New Game ไม่ใช้ข้อมูลชีวิตเดิม
+- เปลี่ยนรุ่นแล้วโลกไม่รีเซ็ต
+
+หากพบ P0 หรือ P1 Bug:
+
+แก้ไขก่อน Optimization
+
+สร้าง Regression Test รองรับ
+
+ห้ามทำให้ Bug เดิมกลับมา
+จากการเปลี่ยน Architecture
+
+========================================
+3. BASELINE PERFORMANCE PROFILING
+========================================
+
+ก่อนแก้ไขระบบใด ๆ
+
+ให้เก็บ Baseline Performance
+
+ตรวจ:
+
+Monthly Tick Duration
+
+NPC Simulation Duration
+
+Event Selection Duration
+
+Actor Binding Duration
+
+Choice Generation Duration
+
+Outcome Resolution Duration
+
+World Simulation Duration
+
+Economy Processing Duration
+
+Story Processing Duration
+
+Save Serialization Duration
+
+Storage Write Duration
+
+Save Load Duration
+
+World Generation Duration
+
+UI Rendering Duration
+
+Memory Usage
+
+Save Size
+
+Application Bundle Size
+
+วัด:
+
+Average
+
+Median
+
+P95
+
+P99
+
+Maximum
+
+แยกเวลาประมวลผล Engine
+ออกจากเวลา Animation และ Rendering
+
+สร้าง Profiling Report
+จากค่าที่วัดได้จริง
+
+ห้ามสมมติ Bottleneck
+จากจำนวนบรรทัดของ Source Code
+
+ห้ามรายงาน FPS หรือ RAM
+ที่ Environment ไม่สามารถวัดได้จริง
+
+========================================
+4. PERFORMANCE TEST ENVIRONMENTS
+========================================
+
+ทดสอบตาม Environment ที่รองรับจริง
+
+แยก:
+
+DESKTOP BASELINE
+
+MOBILE BROWSER
+
+LOW-END DEVICE
+
+MID-RANGE DEVICE
+
+HIGH-END DEVICE
+
+หากไม่มีอุปกรณ์มือถือจริง:
+
+ใช้ Browser CPU Throttling
+และ Mobile Viewport เพื่อประเมินเบื้องต้น
+
+ระบุชัดเจนว่าเป็น Emulated Test
+
+ห้ามอ้างว่าได้ทดสอบ
+บน Android Device จริง
+หากไม่ได้ใช้อุปกรณ์จริง
+
+บันทึก:
+
+Browser
+
+Runtime Version
+
+Device Information
+
+CPU Throttling
+
+Memory Limits
+
+World Size
+
+NPC Count
+
+Content Version
+
+Balance Version
+
+Test Seed
+
+เพื่อให้ Benchmark สามารถเปรียบเทียบได้
+
+========================================
+5. PERFORMANCE BUDGETS
+========================================
+
+กำหนดเป้าหมายเบื้องต้น
+
+สำหรับโลกขนาดปกติ
+บนอุปกรณ์อ้างอิงที่เหมาะสม:
+
+Monthly Tick P95:
+ต่ำกว่า 100 ms
+
+Choice Resolution:
+ต่ำกว่า 100 ms หากไม่รวม Storage
+
+Common UI Interaction:
+ตอบสนองภายในประมาณ 100 ms
+
+Save Operation:
+ตั้งเป้าต่ำกว่า 500 ms
+
+Save Load:
+ตั้งเป้าต่ำกว่า 1 วินาที
+
+World Generation:
+ตั้งเป้าต่ำกว่า 3 วินาที
+
+Scrolling:
+ใกล้เคียง 60 FPS บนอุปกรณ์ที่รองรับ
+
+ตัวเลขทั้งหมดเป็น Performance Targets
+
+ไม่ใช่ข้ออ้างให้ข้าม Simulation
+
+ปรับเป้าหมายตาม:
+
+Actual Device Capability
+
+World Complexity
+
+NPC Population
+
+Storage Size
+
+Benchmark Results
+
+หากไม่สามารถบรรลุเป้าหมาย:
+
+รายงาน Bottleneck จริง
+
+รักษาความถูกต้องของเกมก่อนความเร็ว
+
+========================================
+6. UNIFIED MONTHLY ENGINE OPTIMIZATION
+========================================
+
+รักษา Monthly Engine เพียงชุดเดียว
+
+1 Tick = 1 เดือน
+
+ตรวจทุก Stage ของ Monthly Pipeline
+
+ค้นหา:
+
+Duplicate Processing
+
+Repeated Calculations
+
+Unnecessary Full-State Scans
+
+Repeated Sorting
+
+Repeated Serialization
+
+Redundant State Cloning
+
+Unnecessary Object Allocation
+
+Repeated Reference Lookups
+
+Optimize เฉพาะส่วนที่มีหลักฐาน
+
+ใช้:
+
+Indexed Lookups
+
+Active Entity Lists
+
+Incremental Updates
+
+Stable Entity References
+
+Efficient Data Structures
+
+Dependency-Aware Processing
+
+ห้ามเปลี่ยนลำดับการประมวลผล
+จนผล Simulation แตกต่างโดยไม่ตั้งใจ
+
+ห้ามเงินเดือนจ่ายซ้ำ
+
+ห้าม Training เพิ่มซ้ำ
+
+ห้าม NPC Aging เพิ่มซ้ำ
+
+ห้าม World Month เพิ่มซ้ำ
+
+ห้าม Mission Reward เพิ่มซ้ำ
+
+ห้าม Scheduled Consequence เกิดซ้ำ
+
+========================================
+7. AUTO PLAY HIGH-PERFORMANCE SCHEDULER
+========================================
+
+รักษาความเร็วเดิม:
+
+x1
+x2
+x4
+x6
+x8
+x10
+
+ใช้ Scheduler เพียงชุดเดียว
+
+ห้ามสร้าง Timer แยกสำหรับ NPC
+Economy
+Narrative
+Power
+หรือ World Simulation
+
+Auto Play ต้อง:
+
+ตรวจ Session ก่อน Tick
+
+ตรวจ Pending Choice
+
+ตรวจ Tick Lock
+
+ประมวลผลเดือนให้เสร็จ
+
+Validate State
+
+Commit State
+
+จึงเริ่ม Tick ถัดไป
+
+หาก x10 เร็วกว่า
+ความสามารถในการประมวลผลของเครื่อง:
+
+ใช้ Backpressure
+
+รอ Tick ปัจจุบันให้เสร็จ
+
+ไม่สะสม Timer Queue แบบไม่จำกัด
+
+ไม่ข้ามเดือน
+
+ไม่รวมหลายเดือนเป็นผลสุ่มเดียว
+
+ห้าม Auto Play
+ทำให้ตัวละครอายุเพิ่มผิดปกติ
+
+ห้ามกดเปลี่ยน Speed
+แล้วเกิด Scheduler ซ้ำ
+
+หากมี Required Choice:
+
+หยุดก่อนเริ่มเดือนถัดไป
+
+========================================
+8. SMART SIMULATION LEVEL OF DETAIL
+========================================
+
+ขยาย Simulation Tiers เดิม
+
+ห้ามสร้าง NPC Engine แยกใหม่
+
+กำหนดรายละเอียดตามความสำคัญจริง
+
+TIER 1 — ACTIVE CHARACTERS
+
+ประกอบด้วย:
+
+ผู้เล่น
+
+สมาชิกครอบครัวสำคัญ
+
+เพื่อนสนิท
+
+คู่ชีวิต
+
+อาจารย์
+
+NPC ที่มี Active Story
+
+NPC ที่ร่วมภารกิจ
+
+NPC ที่มีผลต่อผู้เล่นโดยตรง
+
+ใช้ Detailed Monthly Simulation
+
+รักษา:
+
+Personality
+
+Goals
+
+Relationships
+
+Health
+
+Career
+
+Skills
+
+Power
+
+Commitments
+
+Memory
+
+Active Activities
+
+TIER 2 — IMPORTANT WORLD NPCS
+
+ประกอบด้วย:
+
+ผู้นำประเทศ
+
+ผู้บริหารองค์กร
+
+ผู้มีบทบาททางเศรษฐกิจ
+
+นักวิจัยสำคัญ
+
+ผู้เชี่ยวชาญ
+
+NPC ที่เกี่ยวข้องกับ Main Story
+
+ใช้การประมวลผลแบบลดรายละเอียด
+สำหรับกิจกรรมที่ไม่เกี่ยวข้องโดยตรง
+
+แต่ต้องรักษา:
+
+Lifecycle
+
+Career
+
+Resources
+
+Authority
+
+Relationships ที่สำคัญ
+
+Scheduled Actions
+
+Historical Records
+
+TIER 3 — BACKGROUND POPULATION
+
+ใช้ Aggregate Simulation
+สำหรับประชากรที่ไม่มีตัวตนเฉพาะ
+
+เช่น:
+
+จำนวนประชากร
+
+แรงงาน
+
+กลุ่มอาชีพ
+
+ประชากรที่ตื่นพลัง
+
+ผู้บริโภค
+
+การย้ายถิ่น
+
+การเกิดและเสียชีวิตในระดับประชากร
+
+ห้ามสร้าง NPC รายบุคคลนับล้านคน
+โดยไม่มีความจำเป็น
+
+แต่ Named NPC ที่มีตัวตนแล้ว
+ต้องรักษา Identity และ State ที่จำเป็น
+
+========================================
+9. DYNAMIC NPC TIER TRANSITION
+========================================
+
+NPC สามารถเปลี่ยน Simulation Tier ได้
+ตามสถานการณ์จริง
+
+PROMOTION TO HIGHER DETAIL:
+
+เมื่อ NPC:
+
+กลายเป็นเพื่อนผู้เล่น
+
+เข้าร่วมครอบครัว
+
+มี Active Story
+
+เข้าร่วมภารกิจ
+
+เริ่มทำงานร่วมกัน
+
+ได้รับตำแหน่งสำคัญ
+
+กลายเป็นผู้สืบทอดที่เป็นไปได้
+
+ให้เพิ่มรายละเอียดการประมวลผล
+
+DEMOTION TO LOWER DETAIL:
+
+เมื่อ NPC:
+
+ไม่มี Active Story
+
+ไม่ได้เกี่ยวข้องโดยตรงเป็นเวลานาน
+
+ไม่มีภาระผูกพันสำคัญ
+
+อยู่ห่างจากบริบทปัจจุบัน
+
+สามารถลดรายละเอียดได้
+
+แต่ห้ามลบ:
+
+Character ID
+
+ชื่อ
+
+อายุ
+
+ครอบครัว
+
+อาชีพ
+
+ทรัพย์สินที่เกี่ยวข้อง
+
+พลัง
+
+สกิลสำคัญ
+
+ประวัติความสัมพันธ์
+
+ห้าม Tier Transition
+ทำให้ NPC กลายเป็นคนใหม่
+
+ห้ามสุ่มอดีตใหม่
+เมื่อ NPC ถูก Promote
+
+ห้ามมอบ Stats หรือ Mastery ฟรี
+จากการเปลี่ยน Tier
+
+========================================
+10. NPC ACTIVITY PROCESSING
+========================================
+
+ปรับ NPC Utility Engine
+
+ไม่จำเป็นต้องประเมิน
+ทุก Action ของ NPC ทุกคนทุกเดือน
+
+ใช้ Candidate Actions
+ที่เหมาะสมกับ Context
+
+ตัวอย่าง:
+
+เด็กวัยเรียน:
+
+School Activities
+
+Family Activities
+
+Friendship
+
+Hobbies
+
+ไม่ต้องตรวจตัวเลือก:
+
+บริหารกิลด์
+
+บริหารประเทศ
+
+ลงทุนอุตสาหกรรม
+
+นักวิจัย:
+
+Research
+
+Career
+
+Education
+
+Relevant Projects
+
+Relationships
+
+ไม่ต้องตรวจทุก Mission
+ที่ไม่มีคุณสมบัติเข้าร่วม
+
+ใช้ Action Indexes ตาม:
+
+Life Stage
+
+Career
+
+World Era
+
+Location
+
+Power Status
+
+Organization Role
+
+Health
+
+Commitments
+
+ห้ามข้าม Mandatory Actions
+
+ห้ามข้าม Lifecycle Milestones
+
+ห้ามข้าม Age 12 Ceremony
+
+ห้ามข้าม Death Resolution
+
+ห้าม NPC Tier ต่ำ
+กลายเป็นอมตะจากการไม่ประมวลผลอายุ
+
+========================================
+11. DUE EVENT SCHEDULER INDEX
+========================================
+
+ตรวจ Scheduled Consequences
+และเหตุการณ์ตามกำหนด
+
+ห้ามสแกน Historical Events
+ทั้งหมดในทุก Monthly Tick
+
+ใช้ Data Structure ที่เหมาะสม เช่น:
+
+Priority Queue
+
+Min Heap
+
+Sorted Due-Month Index
+
+Calendar Buckets
+
+เลือกตาม Architecture จริง
+
+ScheduledRecord {
+
+  id
+  earliestWorldMonth
+  expiryWorldMonth
+  priority
+  targetEntityIds
+  requirements
+  handlerId
+  status
+
+}
+
+เมื่อ World Month เปลี่ยน:
+
+ประมวลผลเฉพาะรายการที่ถึงกำหนด
+
+รักษา Stable Ordering
+สำหรับรายการที่มี Priority เท่ากัน
+
+ห้าม Priority Queue
+ทำให้ผล Simulation เปลี่ยนแบบสุ่ม
+
+รายการที่ถูกยกเลิก
+ต้องไม่ถูก Resolve ภายหลัง
+
+รายการที่ Pending
+ต้องไม่สูญหายหลัง Save / Load
+
+ห้าม Scheduled Record
+ถูก Resolve ซ้ำจาก Cache เก่า
+
+========================================
+12. EVENT REGISTRY INDEXING
+========================================
+
+Event Registry อาจมีเนื้อหาจำนวนมาก
+
+ห้ามทุก Monthly Tick
+ตรวจทุก Event แบบไม่จำเป็น
+
+สร้างหรือปรับ Event Indexes ตาม:
+
+World Type
+
+World Era
+
+Life Stage
+
+Age Range
+
+Career Category
+
+Power Status
+
+Focus
+
+Location Type
+
+Narrative Category
+
+Actor Requirements
+
+Story Thread
+
+Mandatory Scope
+
+ขั้นตอน:
+
+1. เลือก Candidate Pool จาก Index
+
+2. ตรวจ Hard Requirements
+
+3. ตรวจ Actor Availability
+
+4. ตรวจ Resources
+
+5. ตรวจ History
+
+6. ตรวจ Cooldown
+
+7. ตรวจ Novelty
+
+8. คำนวณ Event Weight
+
+9. เลือก Event ตาม RNG
+
+ห้าม Index เป็นตัวแทน
+ของ Eligibility Validator ทั้งหมด
+
+Index ใช้ลดจำนวน Candidate
+
+แต่ทุก Candidate ที่จะใช้งาน
+ต้องผ่าน Validator จริง
+
+ห้าม Event อายุ 12 ปี
+ถูก Index เป็น Event อายุ 6 ปี
+
+ห้าม Hunter Events
+เข้าสู่ Candidate Pool ก่อน First Gate
+
+========================================
+13. STATIC VS DYNAMIC EVENT REQUIREMENTS
+========================================
+
+แยก Event Requirements เป็น:
+
+STATIC REQUIREMENTS
+
+World Compatibility
+
+Event Category
+
+Supported Action Types
+
+Content Version
+
+Required Handler References
+
+DYNAMIC REQUIREMENTS
+
+Character Age
+
+Health
+
+Career
+
+Power
+
+Resources
+
+Relationships
+
+Location
+
+Actor Availability
+
+Organization Authority
+
+World Conditions
+
+Cooldown
+
+Known Information
+
+Static Requirements
+สามารถ Precompile หรือ Cache ได้
+
+Dynamic Requirements
+ต้องตรวจตาม State ปัจจุบัน
+
+ห้าม Cache ว่า Event ผ่านเงื่อนไขแล้ว
+ตลอดชีวิต
+
+ตัวอย่าง:
+
+ผู้เล่นเคยมีเงินเพียงพอ
+
+แต่ใช้เงินหมดแล้ว
+
+Cache ต้องไม่อนุญาตให้ลงทุน
+ด้วยยอดเงินเก่า
+
+NPC เคยอยู่ในเมืองเดียวกัน
+
+แต่ย้ายเมืองไปแล้ว
+
+Actor Binding ต้องตรวจสถานะใหม่
+
+========================================
+14. SAFE CACHE ARCHITECTURE
+========================================
+
+ใช้ Cache เฉพาะข้อมูล
+ที่เหมาะสมกับการ Cache
+
+กำหนด Cache Keys จาก:
+
+worldId
+
+characterId
+
+lifeId
+
+slotGeneration
+
+stateRevision
+
+contentVersion
+
+balanceVersion
+
+Relevant Dependency Versions
+
+กำหนด Invalidation Rules
+
+เมื่อเกิด:
+
+เปลี่ยนอายุ
+
+เปลี่ยนอาชีพ
+
+เปลี่ยนพลัง
+
+เปลี่ยน Focus
+
+เปลี่ยนความสัมพันธ์
+
+เปลี่ยนพื้นที่
+
+เปลี่ยนทรัพยากร
+
+เปลี่ยน World Era
+
+เปลี่ยนรุ่น
+
+Load Save
+
+Delete Save
+
+New Game
+
+ต้อง Invalidate Cache
+ที่ได้รับผลกระทบอย่างถูกต้อง
+
+ห้าม Cache ของ Slot 1
+ถูกนำไปใช้กับ Slot 2
+
+ห้าม Cache ชีวิตเดิม
+กลับมาหลังสร้างชีวิตใหม่
+
+ห้ามใช้ Cache ที่หมดอายุ
+เพียงเพื่อให้เกมเร็วขึ้น
+
+กำหนดขนาด Cache สูงสุด
+
+ป้องกัน Unbounded Cache Growth
+
+========================================
+15. ACTOR BINDING OPTIMIZATION
+========================================
+
+ปรับการค้นหา NPC ที่เกี่ยวข้อง
+
+ใช้ Registry Indexes ตาม:
+
+Character ID
+
+Family ID
+
+Household ID
+
+Location ID
+
+Organization ID
+
+Career
+
+Relationship Type
+
+Alive Status
+
+Age Group
+
+Activity Status
+
+ตัวอย่าง:
+
+Event ต้องการเพื่อนวัยเด็ก
+
+ให้ค้นหาจาก Relationship Graph
+และ Shared History
+
+ไม่ต้องสแกน NPC ทั้งโลก
+
+Event ต้องการสมาชิกกิลด์
+
+ให้ค้นหาจาก Organization Membership
+
+Event ต้องการอาจารย์
+
+ให้ค้นหาจากผู้มีทักษะ
+และบทบาทการสอนที่เหมาะสม
+
+ห้าม Actor Index
+คืน NPC ที่เสียชีวิตแล้ว
+
+ห้าม Actor Index
+ใช้ข้อมูลจากชีวิตเดิม
+
+ตรวจ Eligibility อีกครั้งก่อน Resolve
+
+รักษา Bound Actor IDs
+ระหว่าง Pending Event และ Save / Load
+
+========================================
+16. RELATIONSHIP GRAPH OPTIMIZATION
+========================================
+
+ห้ามสร้าง Relationship Matrix
+ระหว่าง NPC ทุกคู่แบบเต็มรูปแบบ
+
+ใช้ Sparse Relationship Graph
+
+จัดเก็บความสัมพันธ์
+ที่มีตัวตนและความหมายจริง
+
+ตัวอย่าง:
+
+Family Edges
+
+Friendship Edges
+
+Mentorship Edges
+
+Career Edges
+
+Organization Edges
+
+Romantic Relationship Edges
+
+Business Relationship Edges
+
+ไม่จำเป็นต้องเก็บคะแนนความสัมพันธ์
+ระหว่างบุคคลที่ไม่เคยพบกัน
+
+ใช้ Indexed Adjacency Lists
+
+ตรวจ Graph Integrity
+
+ห้าม Relationship IDs ซ้ำ
+
+ห้าม Family References สูญหาย
+
+ห้ามลบความสัมพันธ์สำคัญ
+จากการ Optimize
+
+ความสัมพันธ์ที่ไม่ได้ใช้งานนาน
+สามารถเก็บใน Archive ได้
+
+แต่ต้องเรียกคืนได้
+เมื่อ Narrative ต้องการข้อมูล
+
+========================================
+17. ECONOMY ENGINE OPTIMIZATION
+========================================
+
+ตรวจ Economy Engine จาก Phase 9.5
+
+ลดการคำนวณซ้ำของ:
+
+Market Prices
+
+Supply
+
+Demand
+
+Production
+
+Inventory
+
+Trade Routes
+
+Business Revenue
+
+Operating Costs
+
+Tax
+
+Payroll
+
+Debt
+
+Investment
+
+Net Worth
+
+ใช้ Dirty Tracking
+
+หากข้อมูลต้นทางไม่เปลี่ยน
+ไม่จำเป็นต้องคำนวณ Derived Value ซ้ำ
+
+แต่ Monthly Transactions
+ยังต้องเกิดตามกำหนด
+
+ตัวอย่าง:
+
+ราคาสินค้าเปลี่ยน
+เมื่อ Market Inputs เปลี่ยน
+
+ไม่ต้องคำนวณราคาใหม่ทุกครั้ง
+ที่เปิดหน้า Market UI
+
+Net Worth สามารถ Cache
+จาก Asset Revision
+
+แต่ต้อง Invalidate
+เมื่อทรัพย์สิน หนี้ หรือราคาที่เกี่ยวข้องเปลี่ยน
+
+ห้าม Optimization
+ทำให้เงินเดือนถูกจ่ายซ้ำ
+
+ห้ามข้ามต้นทุนการผลิต
+
+ห้ามข้ามค่าใช้จ่ายครัวเรือน
+
+ห้ามธุรกิจได้รับกำไร
+โดยไม่มี Transaction จริง
+
+========================================
+18. ORGANIZATION & WORLD OPTIMIZATION
+========================================
+
+ตรวจ:
+
+Organization Registry
+
+Government Registry
+
+Political Entities
+
+Active Projects
+
+Treaties
+
+Conflicts
+
+World Crises
+
+Technology Research
+
+Guilds
+
+Academies
+
+Businesses
+
+ใช้ Active Entity Index
+
+องค์กรที่ปิดตัวแล้ว
+ไม่ต้องประมวลผลกิจกรรมรายเดือน
+
+แต่ต้องรักษาประวัติศาสตร์
+
+สนธิสัญญาที่หมดอายุแล้ว
+ไม่ต้องตรวจซ้ำทุกเดือน
+
+แต่ต้องรักษา Historical Record
+
+โครงการที่เสร็จแล้ว
+ไม่ต้องเพิ่ม Progress อีก
+
+ห้ามลบผลกระทบของโครงการ
+
+สงครามที่จบแล้ว
+ต้องออกจาก Active Conflict List
+
+แต่ผลกระทบทางเศรษฐกิจ
+และการฟื้นฟูยังดำเนินต่อ
+ตามระบบจริง
+
+ห้าม Optimize
+โดยทำให้โลกหยุดเปลี่ยนแปลง
+
+========================================
+19. MISSION & POWER PROCESSING OPTIMIZATION
+========================================
+
+ตรวจ Mission Engine
+
+ประมวลผลเฉพาะ:
+
+Available Missions ที่เกี่ยวข้อง
+
+Accepted Missions
+
+Active Missions
+
+Pending Decisions
+
+Due Mission Updates
+
+ไม่จำเป็นต้องประมวลผล
+ภารกิจที่จบแล้วทุกเดือน
+
+ตรวจ Power Registry
+
+แยก:
+
+Immutable Power Definitions
+
+Immutable Skill Definitions
+
+Custom Skill Definitions
+
+Character Power Instances
+
+Character Skill Instances
+
+ห้ามคัดลอก Skill Definition ทั้งชุด
+ไปเก็บซ้ำใน NPC ทุกคน
+
+ใช้ Stable Definition References
+
+แต่ Custom Skills
+ต้องรักษา Version ที่ถูกต้อง
+
+Derived Skill Effects
+สามารถ Precompile ได้
+เมื่อ Definition ไม่เปลี่ยน
+
+ห้ามใช้ผล Cache
+หาก Mastery หรือ Resources เปลี่ยน
+
+ห้าม Performance Optimization
+สร้าง Passive Effect ซ้ำ
+
+========================================
+20. NARRATIVE ENGINE OPTIMIZATION
+========================================
+
+ตรวจ Narrative Engine จาก Phase 9.9
+
+ปรับการประมวลผล:
+
+Procedural Events
+
+Story Director
+
+Context Collection
+
+Story Threads
+
+Narrative Memory
+
+Causal Graph
+
+Life Chapters
+
+Follow-up Rules
+
+ห้ามสร้าง Narrative Context
+ด้วยการ Clone โลกทั้งใบ
+
+รวบรวมเฉพาะข้อมูลที่ต้องใช้
+
+ใช้ Stable Entity References
+
+ใช้ Indexed Historical Records
+
+สร้างข้อความ Narrative
+เมื่อจำเป็นต้องแสดงหรือบันทึกจริง
+
+ห้ามสร้างข้อความหลายพันรูปแบบ
+ก่อนเลือก Event
+
+สามารถเลือก Event และ Text Variant
+ก่อน Render รายละเอียดเต็ม
+
+แต่ต้องรักษา Seeded RNG
+และผล Gameplay เดิม
+
+ห้ามข้อความ Narrative
+เปลี่ยนผล Simulation
+
+========================================
+21. STORY THREAD LIFECYCLE OPTIMIZATION
+========================================
+
+แยก Story Threads เป็น:
+
+ACTIVE
+
+WAITING
+
+RESOLVED
+
+FAILED
+
+EXPIRED
+
+CANCELLED
+
+ARCHIVED
+
+ใช้ Status ตามระบบเดิม
+
+Active Threads:
+ประมวลผลตามเงื่อนไข
+
+Waiting Threads:
+ตรวจเมื่อถึงกำหนด
+หรือ Dependency เปลี่ยน
+
+Completed Threads:
+เก็บเป็นประวัติ
+
+ห้ามประมวลผล Story Thread
+ที่จบไปแล้วทุกเดือน
+
+ห้าม Scan เรื่องราวทั้งหมด
+ตั้งแต่เกิดจนถึงปัจจุบัน
+ทุกครั้งที่เลือก Event
+
+ใช้ Story Dependency Index
+
+เมื่อมีการเปลี่ยน Career
+ให้ตรวจ Thread ที่เกี่ยวข้องกับ Career
+
+เมื่อ NPC เสียชีวิต
+ให้ตรวจ Thread ที่อ้างถึง NPC คนนั้น
+
+เมื่อองค์กรล่มสลาย
+ให้ตรวจ Thread ที่เกี่ยวข้อง
+
+ห้าม Dependency Optimization
+ทำให้ Story Thread ไม่ได้รับ Update
+
+========================================
+22. STRUCTURAL SHARING & STATE UPDATES
+========================================
+
+ตรวจ State Management ปัจจุบัน
+
+หากใช้ React State
+หรือ State Management Library อื่น
+
+ให้รักษา Architecture เดิม
+ถ้ายังสามารถปรับปรุงได้
+
+ลดการ Deep Clone Game State ทั้งหมด
+เมื่อแก้ไขข้อมูลเพียงเล็กน้อย
+
+ใช้:
+
+Immutable Updates
+
+Structural Sharing
+
+Normalized State
+
+Entity-Level Revisions
+
+Selective Subscriptions
+
+Batched UI Updates
+
+ห้ามแก้ Shared Object โดยตรง
+จน NPC หลายคนมีข้อมูลเหมือนกัน
+
+ห้าม UI อ่าน State
+ที่ Transaction ยัง Commit ไม่เสร็จ
+
+ห้าม Component ทุกตัว Render ใหม่
+เมื่อมี NPC ที่ไม่เกี่ยวข้องเปลี่ยนข้อมูล
+
+ห้ามเปลี่ยน State Library
+เพียงเพราะต้องการ Architecture ใหม่
+
+ต้องมีผล Profiling
+และเหตุผลรองรับการเปลี่ยนแปลง
+
+========================================
+23. REACT RENDER OPTIMIZATION
+========================================
+
+ตรวจ Component Rendering
+
+ค้นหา:
+
+Unnecessary Re-Renders
+
+Unstable Callback References
+
+Unstable Object References
+
+Large Context Updates
+
+Repeated Derived Calculations
+
+Expensive List Rendering
+
+Memory Leaks
+
+Uncleaned Effects
+
+ใช้ตามความเหมาะสม:
+
+React.memo
+
+useMemo
+
+useCallback
+
+Memoized Selectors
+
+Component Boundaries
+
+Selective State Subscriptions
+
+ห้ามใช้ Memoization ทุกตำแหน่ง
+โดยไม่มีเหตุผล
+
+ตรวจ Dependency Arrays
+
+ห้าม Memoization
+ทำให้ Stats แสดงข้อมูลเก่า
+
+Stats Popup ต้องอัปเดต
+เมื่อข้อมูลที่เกี่ยวข้องเปลี่ยนจริง
+
+Life Log ไม่จำเป็นต้อง Render ใหม่
+เมื่อข้อมูล NPC ที่ไม่เกี่ยวข้องเปลี่ยน
+
+Main Menu ไม่ควร Render
+Gameplay Components ที่ไม่ใช้งาน
+
+========================================
+24. VIRTUALIZED LIFE LOG
+========================================
+
+Life Log เป็นหน้าหลักของเกม
+
+ต้องรองรับประวัติจำนวนมาก
+
+เป้าหมาย Stress Test:
+
+1,000 Entries
+
+10,000 Entries
+
+50,000 Entries
+
+100,000 Entries
+
+หรือมากกว่าตามทรัพยากรที่รองรับ
+
+ใช้ Virtualized List
+เมื่อผล Profiling แสดงว่าจำเป็น
+
+Render เฉพาะรายการ
+ที่อยู่ใน Viewport และ Overscan
+
+รองรับข้อความความสูงไม่เท่ากัน
+
+รองรับ Event Cards
+
+รองรับ Major Life Events
+
+รองรับ Grouped Routine Logs
+
+รองรับการย้อนอ่านประวัติเก่า
+
+ห้ามใช้ Array Index
+เป็น Key หลักของ Log Entries
+
+ใช้ Stable Log Entry ID
+
+ห้ามมี DOM Elements หลายหมื่นรายการ
+พร้อมกันโดยไม่มีความจำเป็น
+
+ห้าม Virtualization
+ทำให้ข้อความกระโดด
+หรือแสดงเหตุการณ์ผิดลำดับ
+
+========================================
+25. SMART LIFE LOG SCROLLING
+========================================
+
+แก้ระบบ Auto Scroll
+
+กำหนดสถานะ:
+
+FOLLOW_LATEST
+
+READING_HISTORY
+
+เมื่อผู้เล่นอยู่ด้านล่าง:
+
+ติดตามเหตุการณ์ล่าสุด
+
+เมื่อผู้เล่นเลื่อนขึ้นอ่านอดีต:
+
+เปลี่ยนเป็น READING_HISTORY
+
+ห้ามบังคับเลื่อนกลับด้านล่าง
+ทุกครั้งที่เกิด Tick ใหม่
+
+แสดงปุ่ม:
+
+"กลับสู่เหตุการณ์ล่าสุด"
+
+สามารถแสดงจำนวนรายการใหม่
+ที่เกิดขึ้นระหว่างอ่านอดีต
+
+ใช้จำนวนจริงจาก State
+
+เมื่อโหลด Log Entries เก่า:
+
+รักษาตำแหน่ง Scroll Anchor
+
+ห้ามหน้าจอกระโดด
+
+เมื่อเปิดหรือปิด Popup:
+
+รักษาตำแหน่งอ่านเดิม
+
+ห้าม Life Log เลื่อนเอง
+จากการเปลี่ยน Focus
+
+========================================
+26. HISTORICAL ARCHIVING SYSTEM
+========================================
+
+จัดการประวัติศาสตร์ระยะยาว
+
+แยก:
+
+HOT DATA
+ข้อมูลที่ใช้งานบ่อย
+
+WARM DATA
+ประวัติช่วงที่ผ่านมา
+
+COLD DATA
+ประวัติที่เก็บระยะยาว
+
+HOT DATA:
+
+Active Character
+
+Active NPCs
+
+Pending Events
+
+Active Stories
+
+Current Economy
+
+Current Organizations
+
+Recent Life Log
+
+WARM DATA:
+
+Career History
+
+Important Memories
+
+Completed Projects
+
+Recent Transactions
+
+Past Missions
+
+Previous Life Chapters
+
+COLD DATA:
+
+Deceased NPC Records
+
+Ancient World History
+
+Completed Dynasties
+
+Archived Organizations
+
+Old Economic Records
+
+Historical Life Logs
+
+ใช้ Storage Architecture ที่เหมาะสม
+
+ห้ามย้ายข้อมูลไป Archive
+แล้วไม่สามารถเรียกคืนได้
+
+ห้าม Archive
+ทำให้ Save / Load สูญเสียข้อมูล
+
+ห้ามลบ Origin Event
+ที่ยังถูกอ้างอิงอยู่
+
+========================================
+27. REFERENCE-SAFE DATA ARCHIVING
+========================================
+
+ก่อน Archive Entity ใด ๆ
+
+ตรวจ References จาก:
+
+Family Tree
+
+Relationships
+
+Story Threads
+
+Knowledge Records
+
+Skill Lineage
+
+Causal Graph
+
+World History
+
+Organization History
+
+Inheritance Records
+
+Ownership Records
+
+Legacy Records
+
+Scheduled Consequences
+
+แยก:
+
+ARCHIVE
+ย้ายข้อมูลไปจัดเก็บระยะยาว
+
+DELETE
+ลบข้อมูลอย่างถาวร
+
+ห้ามถือว่าทั้งสองอย่างเหมือนกัน
+
+NPC ที่เสียชีวิตสามารถออกจาก
+Active Simulation ได้
+
+แต่ต้องยังมี Identity Record
+
+ห้ามนำ Character ID กลับมาใช้ใหม่
+
+ห้าม NPC ใน Archive
+ถูกประมวลผลเป็นบุคคลที่มีชีวิต
+
+หาก Story ต้องอ้างถึง NPC ที่เสียชีวิต
+
+ให้เรียกข้อมูลประวัติจาก Archive
+
+ห้ามสร้าง NPC ใหม่มาแทน
+
+========================================
+28. STRUCTURED HISTORICAL SUMMARIES
+========================================
+
+ลดข้อมูลซ้ำในประวัติระยะยาว
+
+ตัวอย่าง:
+
+การฝึกพื้นฐาน 12 เดือน
+
+สามารถสร้าง Summary ที่อ้างถึง:
+
+ช่วงเวลา
+
+จำนวนครั้ง
+
+Skill ที่ฝึก
+
+Mastery ก่อนฝึก
+
+Mastery หลังฝึก
+
+ทรัพยากรที่ใช้
+
+Origin Record IDs
+
+แต่ห้ามสรุปข้อมูล
+ที่ไม่เคยเกิดขึ้นจริง
+
+แยกเหตุการณ์สำคัญ
+ออกจาก Routine Records
+
+เหตุการณ์สำคัญต้องรักษา:
+
+Character Birth
+
+Age 12 Milestone
+
+Power Awakening
+
+Blessing
+
+Major Career Changes
+
+Marriage หรือ Partnership
+
+Family Events
+
+Major Achievements
+
+Custom Skill Creation
+
+World Turning Points
+
+Character Death
+
+Inheritance
+
+Generational Transfer
+
+ห้ามใช้ Runtime AI API
+เพื่อสรุปประวัติ
+
+ใช้ Deterministic Structured Summaries
+
+ห้ามลบหลักฐานธุรกรรม
+ที่ยังจำเป็นต่อการตรวจสอบบัญชี
+
+========================================
+29. MEMORY LEAK DETECTION
+========================================
+
+ตรวจ Memory Leaks จาก:
+
+Timers
+
+Event Listeners
+
+Subscriptions
+
+React Components
+
+Pending Promises
+
+Web Workers หากมี
+
+Cached States
+
+Save Snapshots
+
+Large Arrays
+
+Archived References
+
+ทดสอบ:
+
+เปิดและปิด Stats Popup ซ้ำ
+
+เปิดและปิด Story Journal ซ้ำ
+
+เปลี่ยน Save Slots ซ้ำ
+
+สร้างและลบโลกทดสอบซ้ำ
+
+กลับ Main Menu หลายครั้ง
+
+เล่น Auto x10 ต่อเนื่อง
+
+เปลี่ยน Character Generation
+
+ตรวจว่า Memory ที่ไม่ใช้งาน
+สามารถถูกคืนได้ตาม Runtime
+
+ห้าม Old World State
+ยังถูกอ้างอิงโดย Closure เก่า
+
+ห้าม Scheduler ของชีวิตเดิม
+ทำงานต่อหลัง Load โลกใหม่
+
+หาก Environment รองรับ:
+
+ใช้ Heap Snapshots
+
+Allocation Profiling
+
+Memory Trend Analysis
+
+ห้ามรายงาน Memory Leak ว่าหายแล้ว
+โดยไม่ได้วัดซ้ำ
+
+========================================
+30. SAVE SIZE OPTIMIZATION
+========================================
+
+ตรวจข้อมูลที่บันทึกทั้งหมด
+
+ค้นหา:
+
+Duplicate NPC Definitions
+
+Duplicate Skill Definitions
+
+Repeated Static Content
+
+Repeated World Templates
+
+Repeated UI State
+
+Derived Values ที่คำนวณใหม่ได้
+
+Unused Temporary Data
+
+Obsolete Cache
+
+ห้าม Save เก็บ Static Definitions
+ซ้ำสำหรับทุก Character
+
+ใช้ Stable IDs และ References
+เมื่อสามารถรักษา Compatibility ได้
+
+แต่ต้องรักษา:
+
+Content Version
+
+Custom Skill Definitions
+
+Historical Changes
+
+World-Specific Definitions
+
+Pending Event Snapshots
+
+RNG State
+
+Balance Version
+
+หาก Definition เดิมเปลี่ยนในอนาคต
+
+ต้องสามารถโหลด Save เก่า
+ผ่าน Versioned Registry
+หรือ Safe Migration
+
+ห้ามลด Save Size
+ด้วยการลบข้อมูลที่จำเป็น
+
+========================================
+31. ASYNCHRONOUS SAVE OPTIMIZATION
+========================================
+
+ตรวจ Save Manager เดิม
+
+หาก Serialization ใช้เวลานาน:
+
+พิจารณาแบ่งงาน
+หรือทำงานนอก Main Thread
+
+เมื่อ Architecture รองรับ
+
+แต่ Save Snapshot
+ต้องมาจาก State Revision เดียวกัน
+
+ห้าม Serialize
+ข้อมูลที่กำลังถูกแก้ไขพร้อมกัน
+
+ทุก Save Request ต้องมี:
+
+slotId
+
+worldId
+
+lifeId
+
+sessionId
+
+slotGeneration
+
+saveRevision
+
+schemaVersion
+
+ตรวจอีกครั้งก่อน Commit จริง
+
+ห้าม Save Request เก่า
+เขียนทับ Save Revision ใหม่กว่า
+
+ห้าม Async Save
+ทำให้ Save ที่ถูกลบกลับมาเอง
+
+สามารถ Coalesce คำขอ Auto Save
+ที่ซ้ำซ้อนกันได้
+
+แต่ห้ามทิ้ง Critical Checkpoint
+
+เช่น:
+
+Pending Required Choice
+
+Choice Resolution
+
+Character Death
+
+Age 12 Milestone
+
+Awakening
+
+Character Transfer
+
+Inheritance
+
+========================================
+32. SAVE STORAGE ARCHITECTURE
+========================================
+
+ตรวจ Storage ที่ใช้อยู่จริง
+
+หากใช้ LocalStorage:
+
+ตรวจขนาดข้อมูล
+
+ตรวจ Blocking Serialization
+
+ตรวจ Quota Limitations
+
+ตรวจ Storage Write Failures
+
+หากมีปัญหาที่จำเป็นต้องแก้:
+
+พิจารณา IndexedDB
+ผ่าน Safe Versioned Migration
+
+IndexedDB สามารถรองรับ:
+
+Structured Data
+
+Multiple Object Stores
+
+Transactions
+
+Indexed Lookups
+
+Large Historical Records
+
+Asynchronous Operations
+
+แต่ห้ามเปลี่ยน Storage
+เพียงเพราะเป็นเทคโนโลยีใหม่กว่า
+
+หากระบบเดิมทำงานได้ดี:
+
+Optimize ระบบเดิมได้
+
+ห้ามสร้าง Save Engine สองชุด
+ที่เขียนข้อมูลพร้อมกัน
+
+ห้ามลบ Save ต้นฉบับ
+ก่อน Migration สำเร็จ
+
+ต้องตรวจ:
+
+Migrated Data Integrity
+
+Save Slot Isolation
+
+Pending Choices
+
+NPC Identity
+
+World Timeline
+
+RNG State
+
+Historical References
+
+========================================
+33. SAVE COMPRESSION
+========================================
+
+พิจารณา Compression
+เมื่อผลทดสอบแสดงความจำเป็น
+
+วัด:
+
+Uncompressed Size
+
+Compressed Size
+
+Compression Duration
+
+Decompression Duration
+
+CPU Cost
+
+Memory Cost
+
+ใช้วิธีที่ Environment รองรับ
+
+ห้าม Compression
+ทำให้เกมค้างทุกครั้งที่ Auto Save
+
+ห้ามใช้ Lossy Compression
+กับ Game State
+
+ข้อมูลหลัง Decompression
+ต้องเทียบเท่าต้นฉบับ
+
+ใช้ Format Version และ Checksum
+ตามความเหมาะสม
+
+ห้ามโหลดข้อมูลที่ตรวจพบว่าเสียหาย
+เข้าสู่ Active Gameplay โดยตรง
+
+หาก Compression ไม่คุ้มค่า
+กับเวลาประมวลผล:
+
+ไม่จำเป็นต้องใช้
+
+========================================
+34. SAVE DELETION PROTECTION
+========================================
+
+รักษาการแก้ Bug จาก Phase 9.3.1
+
+เมื่อ Delete Save:
+
+Stop Scheduler
+
+Invalidate Session
+
+Invalidate Slot Generation
+
+Cancel หรือ Drain Pending Writes
+
+Commit Deletion Protection
+
+Remove Selected Save
+
+Remove Associated Recovery Data
+ตามขอบเขตที่ผู้เล่นยืนยัน
+
+Refresh Save Metadata
+
+Verify Storage State
+
+ห้าม Old Compression Task
+
+Old Worker Message
+
+Old Serialization Result
+
+Old Auto Save
+
+Old Backup Recovery
+
+นำข้อมูลชีวิตเดิมกลับมา
+
+ทุกระบบ Async ที่เพิ่มใหม่
+ต้องเคารพ Session และ Generation Guards
+
+ทดสอบ:
+
+เปิด Auto x10
+
+เริ่มบันทึกเกม
+
+ลบ Save
+
+สร้างชีวิตใหม่
+
+ปล่อย Async Result เก่ากลับมา
+
+Save ใหม่ต้องไม่ถูกเขียนทับ
+
+========================================
+35. LAZY LOADING & CODE SPLITTING
+========================================
+
+ตรวจ Application Bundle
+
+แยก Feature ที่ไม่จำเป็น
+ต่อ Initial Gameplay
+
+ตัวอย่าง:
+
+Family Tree
+
+World History
+
+Organization Management
+
+Economy Details
+
+Skill Research Workshop
+
+Legacy Archive
+
+Developer Diagnostics
+
+สามารถ Lazy Load
+เมื่อผู้เล่นเปิดหน้าดังกล่าว
+
+หาก Architecture รองรับ
+
+ห้าม Lazy Loading
+ทำให้ Main Menu ใช้งานไม่ได้
+
+ห้ามโหลด Component
+จาก Server ภายนอกโดยไม่จำเป็น
+
+ห้าม Feature ที่เปิดแล้ว
+สร้าง Scheduler เพิ่ม
+
+ห้ามเปิดหน้าเมนู
+แล้ว Simulation State ถูกรีเซ็ต
+
+ใช้ Loading States ที่ชัดเจน
+
+หาก Module โหลดไม่สำเร็จ:
+
+รักษา Gameplay และ Save
+
+แสดง Error ที่เหมาะสม
+
+========================================
+36. CONTENT REGISTRY LOADING
+========================================
+
+ตรวจ Content Packs ของเกม
+
+แยกข้อมูลตาม:
+
+Common
+
+Isekai
+
+Hunter
+
+World Era
+
+Feature Category
+
+พิจารณาโหลด Content
+ที่เกี่ยวข้องกับโลกปัจจุบัน
+
+ตัวอย่าง:
+
+เมื่อเล่น Isekai
+
+ไม่จำเป็นต้องโหลด Narrative Templates
+ของ Hunter ทั้งหมดเข้า Active Memory
+
+แต่ต้องมีระบบโหลดข้อมูล
+เมื่อผู้เล่นเปลี่ยนโลก
+
+ห้ามเปลี่ยน Content Registry
+จน Event ID เดิมใช้ไม่ได้
+
+ห้ามลบ Definition
+ที่ Save เดิมยังต้องใช้
+
+ห้าม Content Loading
+ทำให้ RNG Sequence เปลี่ยน
+โดยไม่ได้ตั้งใจ
+
+Offline Mode ต้องสามารถเข้าถึง
+Content ที่จำเป็นได้
+เมื่อมีการติดตั้งหรือ Cache ครบแล้ว
+
+========================================
+37. WEB WORKER EVALUATION
+========================================
+
+ตรวจความเหมาะสมของ Web Worker
+
+สำหรับงานที่ใช้ CPU สูง เช่น:
+
+Long Simulation Tests
+
+Large World Generation
+
+Save Compression
+
+Historical Index Construction
+
+บางส่วนของ Simulation
+ที่สามารถแยกได้อย่างปลอดภัย
+
+ห้ามย้าย Engine ทั้งหมดไป Worker
+โดยไม่มี Profiling รองรับ
+
+หากใช้ Worker:
+
+กำหนด Message Protocol
+
+Request ID
+
+World ID
+
+Session ID
+
+Slot Generation
+
+State Revision
+
+Cancellation Token
+
+ห้าม Worker Result เก่า
+เปลี่ยน Active World
+
+ห้าม Worker หลายตัว
+ประมวลผล Monthly Tick เดียวกัน
+
+ห้ามสร้าง Scheduler ซ้ำ
+
+หาก Worker ไม่รองรับ:
+
+ใช้ Main Thread Execution
+พร้อมการจัดการโหลดที่เหมาะสม
+
+ต้องรักษา Deterministic Results
+
+========================================
+38. MAIN THREAD RESPONSIVENESS
+========================================
+
+ลด Long Tasks บน Main Thread
+
+หากงานมีขนาดใหญ่:
+
+พิจารณาแบ่งการประมวลผล
+เป็นงานย่อยที่สามารถ Yield ได้
+
+แต่ต้องไม่เปิดเผย
+Half-Committed Game State
+
+UI ต้องสามารถตอบสนองต่อ:
+
+Pause Request
+
+Navigation Request
+
+Loading Status
+
+Error State
+
+เมื่อปลอดภัยตาม Transaction Boundary
+
+ห้ามผู้เล่นกด Choice ใหม่
+ขณะที่ Engine ยังประมวลผล Choice เดิม
+
+ห้าม Yield แล้ว Tick ถัดไป
+เริ่มก่อน Tick เดิมเสร็จ
+
+ห้ามใช้ setTimeout
+จำนวนมากโดยไม่มีการควบคุม
+
+========================================
+39. MOBILE-FIRST SCREEN ARCHITECTURE
+========================================
+
+รักษารูปแบบเกมที่ผู้เล่นต้องการ:
+
+Text-Based
+
+Mobile Portrait
+
+Full-Screen Life Log
+
+Focus แถวเดียว
+
+Auto Play Controls
+
+Stats Popup
+
+Choice Popup
+
+ออกแบบหน้าหลักให้ประกอบด้วย:
+
+COMPACT CHARACTER HEADER
+
+ชื่อ
+อายุ
+เดือน
+อาชีพ
+โลก
+สถานะพลังที่เกี่ยวข้อง
+
+MAIN LIFE LOG
+
+พื้นที่อ่านข้อความหลัก
+
+FOCUS BAR
+
+แถวเดียวเลื่อนซ้ายขวา
+
+AUTO PLAY CONTROLS
+
+Pause / Play
+
+x1 x2 x4 x6 x8 x10
+
+SECONDARY MENUS
+
+Stats
+
+Story
+
+Family
+
+Settings
+
+เมนูอื่นตามสถานะเกม
+
+ห้ามเพิ่ม Dashboard ขนาดใหญ่
+จน Life Log มีพื้นที่น้อย
+
+ห้ามแสดงข้อมูลทุกระบบ
+บนหน้าจอหลักพร้อมกัน
+
+========================================
+40. RESPONSIVE MOBILE LAYOUT
+========================================
+
+ทดสอบความกว้าง:
+
+320px
+
+360px
+
+375px
+
+390px
+
+412px
+
+430px
+
+480px
+
+ตรวจ CSS Layout:
+
+Flexbox
+
+Grid
+
+min-height: 0
+
+overflow
+
+Dynamic Viewport Height
+
+Safe Area Insets
+
+ใช้ 100dvh
+เมื่อ Browser รองรับ
+
+มี Fallback ที่เหมาะสม
+สำหรับ Browser ที่ไม่รองรับ
+
+รองรับ:
+
+Status Bar
+
+Navigation Bar
+
+Browser Address Bar
+
+Android Keyboard
+
+Notch
+
+Screen Cutout
+
+ห้ามส่วนควบคุมสำคัญ
+ถูกบังด้วย Navigation Bar
+
+ห้ามหน้าหลักมี Horizontal Overflow
+
+ยกเว้นพื้นที่ที่ตั้งใจให้เลื่อน เช่น:
+
+Focus Bar
+
+Family Tree
+
+Wide Data Tables
+
+========================================
+41. TOUCH & INTERACTION OPTIMIZATION
+========================================
+
+ปรับการควบคุมสำหรับมือถือ
+
+ปุ่มหลักควรมี Touch Target
+ประมาณ 44 x 44 CSS px หรือมากกว่า
+
+ปรับระยะห่างระหว่างปุ่ม
+
+ป้องกันการกดผิด
+
+ตรวจ:
+
+Double Tap
+
+Rapid Tap
+
+Long Press
+
+Swipe
+
+Touch Scroll
+
+Keyboard Input
+
+ห้ามการกดปุ่ม Play / Pause
+รวดเร็วทำให้เกิด Timer ซ้ำ
+
+ห้ามกด Choice สองครั้ง
+แล้วได้รับ Reward สองครั้ง
+
+ใช้ Action Lock
+เฉพาะช่วงที่จำเป็น
+
+แสดงสถานะกำลังประมวลผล
+
+ห้ามปุ่มค้าง Disabled
+หลังเกิด Error ที่สามารถกู้คืนได้
+
+========================================
+42. FOCUS BAR OPTIMIZATION
+========================================
+
+รักษา Focus Bar แบบแถวเดียว
+
+Horizontal Scroll
+
+ไม่เพิ่มความสูงหลายแถว
+
+แสดง Focus ที่เลือกชัดเจน
+
+สามารถเลื่อนไปยัง Focus อื่นได้
+
+ห้าม Focus Button
+ยาวเกินหน้าจอโดยไม่มีการจัดการ
+
+รองรับข้อความภาษาไทย
+
+แสดงเฉพาะ Focus
+ที่เหมาะสมกับตัวละคร
+
+หาก Focus ยังไม่สามารถเลือกได้:
+
+แสดงเหตุผลเมื่อจำเป็น
+
+ห้ามเลือก Focus ใหม่
+แล้วเพิ่ม Monthly Activity ซ้ำ
+
+Focus Change ต้องมีผล
+ตามกฎของเดือนถัดไปหรือระบบเดิม
+
+========================================
+43. STATS POPUP OPTIMIZATION
+========================================
+
+Stats Popup ต้องอ่านข้อมูลล่าสุด
+
+ขณะ Auto Play ทำงาน
+
+ใช้ Selectors เฉพาะข้อมูลที่จำเป็น
+
+แยกข้อมูลเป็นหมวด:
+
+ภาพรวม
+
+Attributes
+
+พลังและพรสวรรค์
+
+สกิล
+
+อาชีพ
+
+ทรัพย์สิน
+
+ความสัมพันธ์
+
+สุขภาพ
+
+ไม่จำเป็นต้อง Render
+ทุกหมวดพร้อมกัน
+
+ใช้ Lazy Rendering
+สำหรับ Tab ที่ยังไม่ได้เปิด
+
+Read-Only Stats Popup
+ไม่ควรหยุด Auto Play
+
+ห้ามการเปิด Stats Popup
+เพิ่ม World Month
+
+ห้าม Stats แสดงข้อมูล Power
+ก่อน Milestone อายุ 12 ปี
+
+ห้ามข้อมูลชื่อหรืออายุค้าง
+จาก Active Character คนก่อน
+
+========================================
+44. EVENT & CHOICE POPUP OPTIMIZATION
+========================================
+
+Choice Popup ต้องใช้งานได้
+บนหน้าจอขนาดเล็ก
+
+รองรับ:
+
+ข้อความ Event ยาว
+
+ตัวเลือกหลายบรรทัด
+
+Risk Levels
+
+Resource Costs
+
+NPC Details ที่เกี่ยวข้อง
+
+ใช้ Scroll Container ภายใน Popup
+
+รักษาปุ่มสำคัญให้เข้าถึงได้
+
+ห้าม Popup สูงเกิน Viewport
+จนไม่สามารถกดคำตอบได้
+
+ห้ามเปิด Popup ซ้อนกัน
+
+ใช้ Pending Event Queue เดิม
+
+Choice Popup ต้อง:
+
+หยุด Auto Play ตามกฎ
+
+รักษา Event Instance
+
+รักษา Actor IDs
+
+รักษา Available Choices
+
+Validate Action ก่อน Resolve
+
+แสดงผลจริงหลัง Resolve
+
+ห้าม Performance Optimization
+ทำให้ Choice Handler ถูกเรียกซ้ำ
+
+========================================
+45. FAMILY TREE & LARGE DATA VIEWS
+========================================
+
+ปรับหน้าที่มีข้อมูลจำนวนมาก
+
+Family Tree
+
+World History
+
+NPC Directory
+
+Organization Members
+
+Skill Registry
+
+Market Overview
+
+Business Portfolio
+
+Legacy Archive
+
+ใช้:
+
+Pagination
+
+Virtualized Lists
+
+Lazy Expansion
+
+Search
+
+Indexed Filtering
+
+Collapsed Branches
+
+ตามความเหมาะสม
+
+Family Tree ควรเริ่มจาก
+ตัวละครปัจจุบันและญาติใกล้ชิด
+
+สามารถขยายไปยังบรรพบุรุษ
+หรือสายตระกูลอื่นได้
+
+ห้าม Render ทุก Generation พร้อมกัน
+เมื่อมีสมาชิกหลายพันคน
+
+ห้ามซ่อนความสัมพันธ์
+ด้วยการลบ Family Record
+
+ข้อมูลทั้งหมดที่รักษาไว้
+ต้องเรียกดูได้ตามสิทธิ์และบริบท
+
+========================================
+46. MOBILE TEXT & TYPOGRAPHY
+========================================
+
+ปรับข้อความภาษาไทย
+ให้อ่านง่ายบนมือถือ
+
+ตรวจ:
+
+Font Size
+
+Line Height
+
+Font Weight
+
+Paragraph Spacing
+
+Contrast
+
+Thai Line Breaking
+
+Long Names
+
+Long Skill Names
+
+Large Numbers
+
+รองรับการตั้งค่าขนาดตัวอักษร
+
+ตัวอย่าง:
+
+เล็ก
+
+มาตรฐาน
+
+ใหญ่
+
+ใหญ่มาก
+
+ใช้ Settings เดิมหากมี
+
+ห้ามเพิ่ม Setting
+ที่ไม่มีผลต่อ UI จริง
+
+ห้ามข้อความภาษาไทยถูกตัด
+จนอ่านความหมายไม่ได้
+
+ห้ามชื่อ NPC ถูกแสดงแบบผิดลำดับ
+หลังปรับ Typography
+
+========================================
+47. ANIMATION & VISUAL PERFORMANCE
+========================================
+
+เกมเป็น Text-Based Life Simulation
+
+ไม่จำเป็นต้องใช้ Animation หนัก
+
+ตรวจ:
+
+Expensive Shadows
+
+Backdrop Blur
+
+Large Background Images
+
+Repeated Animations
+
+Animated Gradients
+
+Continuous Effects
+
+Complex Transitions
+
+ปรับเฉพาะส่วนที่กระทบ Performance
+
+รักษา Theme เดิม:
+
+Isekai:
+Fantasy / Magic / Purple / Gold / Blue
+
+Hunter:
+Manhwa / Blue / Purple / Cyber
+
+รองรับ Reduced Motion
+
+หากผู้เล่นเลือก Reduced Motion:
+
+ลด Animation ที่ไม่จำเป็น
+
+ห้าม Animation
+ขัดขวางการกดปุ่ม
+
+ห้ามรอ Animation จบ
+ก่อน Game State ที่ Commit แล้ว
+สามารถแสดงผลได้
+
+========================================
+48. ASSET & FONT OPTIMIZATION
+========================================
+
+ตรวจ Assets ภายในโปรเจ็กต์
+
+ค้นหา:
+
+Unused Images
+
+Duplicate Images
+
+Large Backgrounds
+
+Unused Fonts
+
+Duplicate Icon Libraries
+
+Oversized SVG
+
+Unused Audio หากมี
+
+ลดขนาดตามความเหมาะสม
+
+ใช้ Image Dimensions ที่ถูกต้อง
+
+ใช้ Lazy Loading
+สำหรับภาพที่ไม่อยู่ใน Viewport
+
+ห้ามดาวน์โหลด Asset ใหม่
+ทุกครั้งที่เปลี่ยน Event
+
+หากเกมใช้ Font ภาษาไทย:
+
+ตรวจความครอบคลุมของอักขระ
+
+ห้าม Subset Font
+จนสระหรือวรรณยุกต์หาย
+
+ห้ามบังคับใช้ External Font
+ที่ทำให้ Offline Gameplay ใช้ไม่ได้
+
+หากมีการลบ Asset:
+
+ตรวจว่าไม่มี Reference ที่ยังใช้งานอยู่
+
+========================================
+49. BATTERY & BACKGROUND BEHAVIOR
+========================================
+
+ลดการใช้พลังงานโดยไม่จำเป็น
+
+หยุด Animation ที่ไม่แสดงผล
+
+หยุด Render Loop ที่ไม่จำเป็น
+
+หยุด Background Polling
+ที่ไม่มีหน้าที่จริง
+
+เมื่อ Browser Tab ถูกซ่อน:
+
+สามารถ Pause Scheduler
+ตามกฎ Navigation เดิม
+
+เมื่อผู้เล่นกลับมา:
+
+แสดงสถานะที่ชัดเจน
+
+ห้าม Fast-Forward
+ตามเวลาที่ผู้เล่นออกจากเกม
+
+ห้ามเพิ่มอายุหลายปี
+จากเวลาจริงระหว่างพักแอป
+
+ห้ามบันทึกเกมทุก Frame
+
+ห้ามพึ่ง Background Task
+ที่ Browser ไม่รับประกันว่าจะทำงาน
+
+ห้ามรายงาน Battery Consumption
+เป็นตัวเลขจริง
+หากไม่มีอุปกรณ์หรือเครื่องมือวัด
+
+========================================
+50. OFFLINE GAMEPLAY READINESS
+========================================
+
+รักษาข้อกำหนด:
+
+NO RUNTIME AI API
+
+ตรวจว่า Core Gameplay
+ไม่จำเป็นต้องเชื่อมต่ออินเทอร์เน็ต
+
+ระบบต่อไปนี้ควรทำงานได้
+เมื่อ Application และ Content
+ถูกโหลดไว้ครบแล้ว:
+
+World Generation
+
+NPC Simulation
+
+Monthly Simulation
+
+Event Generation
+
+Power
+
+Skills
+
+Careers
+
+Relationships
+
+Economy
+
+Story
+
+Dynasty
+
+Local Save / Load
+
+หากต้องเพิ่ม Offline Support:
+
+ตรวจ Service Worker
+และ Cache Architecture ที่มีอยู่
+
+พิจารณา PWA
+ตามความเหมาะสมของโปรเจ็กต์
+
+ห้ามสร้าง Service Worker ซ้ำ
+
+ห้าม Cache Code Version เก่า
+ร่วมกับ Content Version ใหม่
+จน Save เสียหาย
+
+ห้ามแสดงข้อความว่า Offline Ready
+หากยังไม่ได้ทดสอบตัดอินเทอร์เน็ตจริง
+
+การเข้าเกมครั้งแรก
+อาจยังต้องเชื่อมต่ออินเทอร์เน็ต
+
+รายงานข้อจำกัดอย่างชัดเจน
+
+========================================
+51. PWA & ANDROID READINESS
+========================================
+
+หาก Architecture รองรับ PWA:
+
+ตรวจ:
+
+Web App Manifest
+
+Application Name
+
+Theme Color
+
+Background Color
+
+Portrait Orientation
+
+App Icons
+
+Start URL
+
+Display Mode
+
+Service Worker
+
+Offline Fallback
+
+Version Update Handling
+
+ห้ามบังคับสร้าง PWA
+หากกระทบเสถียรภาพของเกม
+
+เป้าหมายคือทำให้เกม
+สามารถใช้งานบน Android Browser ได้ดี
+
+และมีโอกาสรองรับ
+การเพิ่มลงหน้าจอหลัก
+
+ห้ามอ้างว่าสร้าง Native APK แล้ว
+หากยังไม่มี Native Build จริง
+
+ห้ามอ้างว่าเผยแพร่บน Google Play แล้ว
+
+ห้าม Deploy หรือ Publish
+โดยไม่ได้รับอนุญาต
+
+========================================
+52. APPLICATION UPDATE SAFETY
+========================================
+
+เมื่อเกมมี Version ใหม่
+
+ตรวจ:
+
+Game Version
+
+Schema Version
+
+Content Version
+
+Balance Version
+
+Asset Cache Version
+
+ห้ามอัปเดตระหว่าง
+Critical Transaction โดยพลการ
+
+หากมีการโหลด Code ใหม่:
+
+รักษา Pending Event
+
+รักษา Save ล่าสุด
+
+รักษา RNG State
+
+รักษา World Timeline
+
+ใช้ Versioned Migration
+เมื่อโครงสร้างข้อมูลเปลี่ยน
+
+ห้าม Service Worker
+โหลด Module คนละ Version
+
+ห้าม Update Game
+แล้วสุ่มพรสวรรค์ใหม่
+
+ห้าม Update Game
+แล้วเปลี่ยนชื่อ NPC
+
+ห้าม Update Game
+แล้ว First Gate เกิดซ้ำ
+
+========================================
+53. PERFORMANCE DIAGNOSTICS
+========================================
+
+สร้างหรือปรับ Developer Diagnostics
+
+ใช้เฉพาะ Development Mode
+
+แสดงข้อมูลจริง:
+
+Monthly Tick Duration
+
+NPC Processing Duration
+
+Event Candidate Count
+
+Event Rejection Count
+
+Active NPC Count
+
+Archived NPC Count
+
+Simulation Tier Counts
+
+Active Organizations
+
+Active Missions
+
+Active Story Threads
+
+Scheduled Consequence Count
+
+Save Size
+
+Save Duration
+
+Load Duration
+
+Cache Hit Rate หากวัดได้
+
+UI Render Count
+
+Memory Usage หากวัดได้
+
+สามารถ Export Benchmark Report ได้
+
+ห้าม Developer Diagnostics
+ทำงานหนักใน Production Mode
+
+ห้ามเปิดเผย Hidden Potential
+หรือข้อมูลลับบน Gameplay UI ปกติ
+
+========================================
+54. BENCHMARK WORLD PROFILES
+========================================
+
+สร้าง Test Fixtures
+สำหรับขนาดโลกที่แตกต่างกัน
+
+PROFILE 1 — SMALL WORLD
+
+ประมาณ 100 Registered NPCs
+
+ประวัติชีวิตระยะเริ่มต้น
+
+องค์กรและ Story Threads จำนวนน้อย
+
+PROFILE 2 — NORMAL WORLD
+
+ประมาณ 500 Registered NPCs
+
+หลายอาชีพ
+
+หลายองค์กร
+
+ประวัติชีวิตหลายสิบปี
+
+PROFILE 3 — LARGE WORLD
+
+ประมาณ 2,000 Registered NPCs
+
+หลายภูมิภาค
+
+หลายองค์กร
+
+ธุรกิจจำนวนมาก
+
+ประวัติศาสตร์หลายรุ่น
+
+PROFILE 4 — STRESS WORLD
+
+ประมาณ 10,000 Registered NPCs
+
+ข้อมูล Active และ Archived
+ตาม Simulation Tiers
+
+Story History จำนวนมาก
+
+Family Tree หลายรุ่น
+
+จำนวน NPC เป็น Benchmark Targets
+
+ไม่ใช่การบังคับเพิ่มประชากร
+ของเกมปกติให้ครบจำนวน
+
+ห้ามสร้าง NPC ปลอม
+ใน Save ของผู้เล่นเพื่อทดสอบ
+
+========================================
+55. LONG-RUN PERFORMANCE TEST
+========================================
+
+จำลอง World Duration:
+
+10 ปี
+
+50 ปี
+
+100 ปี
+
+300 ปี
+
+500 ปี
+
+1,000 ปี
+
+หากสายตระกูลสิ้นสุด:
+
+บันทึกตามจริง
+
+สามารถใช้ World-Only Fixture
+สำหรับ Stress Test ระยะยาว
+
+วัดทุก Checkpoint:
+
+World Month
+
+Living NPC Count
+
+Archived NPC Count
+
+Family Graph Size
+
+Active Story Count
+
+Historical Record Count
+
+Market Data Size
+
+Organization Count
+
+Save Size
+
+Monthly Tick Average
+
+Monthly Tick P95
+
+Memory Usage หากวัดได้
+
+ตรวจแนวโน้ม:
+
+Performance Degradation
+
+Unbounded Memory Growth
+
+Unbounded Cache Growth
+
+Save Size Growth
+
+Historical Reference Errors
+
+ห้ามแก้ Performance
+ด้วยการหยุดการเติบโตของโลกแบบไร้เหตุผล
+
+========================================
+56. LIFE LOG STRESS TEST
+========================================
+
+สร้าง Log Fixtures:
+
+1,000 Entries
+
+10,000 Entries
+
+50,000 Entries
+
+100,000 Entries
+
+ทดสอบ:
+
+Initial Render
+
+Scroll to Bottom
+
+Scroll to Top
+
+Rapid Scroll
+
+Load Older Entries
+
+Append New Entries
+
+Auto Play ขณะอ่านข้อความเก่า
+
+Open Stats Popup
+
+Open Choice Popup
+
+Close Popup
+
+เปลี่ยน Font Size
+
+เปลี่ยน Theme
+
+ตรวจ:
+
+DOM Node Count
+
+Render Duration
+
+Scroll Responsiveness
+
+Long Tasks
+
+Memory Usage
+
+Scroll Anchor Stability
+
+ห้ามใช้ Fixture นี้
+แทนผลการเล่นจริง
+
+ระบุชัดเจนว่าเป็น Stress Test
+
+========================================
+57. SAVE PERFORMANCE STRESS TEST
+========================================
+
+ทดสอบ Save หลายขนาด
+
+ทดสอบ:
+
+Manual Save
+
+Auto Save
+
+Large World Save
+
+Long Dynasty Save
+
+Pending Event Save
+
+Mission Save
+
+Research Save
+
+Death Summary Save
+
+Character Transfer Save
+
+วัด:
+
+Serialization Duration
+
+Compression Duration หากใช้
+
+Storage Write Duration
+
+Load Duration
+
+Migration Duration
+
+Archive Retrieval Duration
+
+Total Save Size
+
+ทดสอบ Storage Failure
+
+Quota Exceeded
+
+Interrupted Write
+
+Stale Async Result
+
+ตรวจ Last Valid Save
+
+ห้าม Optimize
+โดยลดจำนวนข้อมูลที่จำเป็น
+ต่อการ Load เกมกลับมาอย่างถูกต้อง
+
+========================================
+58. BEFORE / AFTER BENCHMARK
+========================================
+
+ใช้ Initial State เดียวกัน
+
+World Seed เดียวกัน
+
+Content Version เดียวกัน
+
+Balance Version เดียวกัน
+
+Decision Sequence เดียวกัน
+
+Device หรือ Environment เดียวกัน
+
+เปรียบเทียบ:
+
+ก่อน Optimization
+
+หลัง Optimization
+
+วัด:
+
+Monthly Tick Median
+
+Monthly Tick P95
+
+Event Selection
+
+Actor Binding
+
+UI Rendering
+
+Save Duration
+
+Load Duration
+
+Save Size
+
+Memory Usage
+
+Application Startup
+
+Application Bundle Size
+
+คำนวณ Improvement
+จากข้อมูลที่วัดได้จริง
+
+ห้าม Hardcode:
+
+เร็วขึ้น 50%
+
+ใช้ RAM ลดลง 70%
+
+Save เล็กลง 90%
+
+หากไม่มีผล Benchmark รองรับ
+
+หากบางส่วนช้าลง:
+
+รายงานตามจริง
+
+ตรวจผลกระทบและเหตุผล
+
+========================================
+59. DETERMINISTIC OPTIMIZATION VALIDATION
+========================================
+
+ทุก Optimization ต้องรักษา
+Simulation Correctness
+
+ใช้:
+
+Same Initial State
+
+Same World Seed
+
+Same Content Version
+
+Same Balance Version
+
+Same Decision Sequence
+
+เปรียบเทียบ Engine ก่อนและหลัง
+
+Canonical Gameplay State
+ต้องเทียบเท่ากัน
+สำหรับการเปลี่ยนแปลงที่ตั้งใจให้
+เป็น Performance-Only Optimization
+
+ตรวจ:
+
+Character Age
+
+NPC Identity
+
+Career
+
+Skills
+
+Power
+
+Money
+
+Relationships
+
+Inventory
+
+World History
+
+Story Threads
+
+Scheduled Consequences
+
+RNG State
+
+หาก Optimization ทำให้ผลต่าง:
+
+ตรวจ Root Cause
+
+ห้ามยอมรับความแตกต่างโดยอัตโนมัติ
+
+หากเป็น Bug Fix ที่ตั้งใจเปลี่ยนผล:
+
+บันทึก Expected Difference
+
+เพิ่ม Regression Test
+
+========================================
+60. REQUIRED AUTOMATED TESTS
+========================================
+
+TEST 01:
+Manual Tick และ Auto x10
+ให้ผล Simulation เทียบเท่ากัน
+
+TEST 02:
+ไม่มี Double Tick
+
+TEST 03:
+ไม่มี Skipped Month
+
+TEST 04:
+Required Choice หยุด Auto Play
+
+TEST 05:
+เปลี่ยน Speed ไม่สร้าง Timer ซ้ำ
+
+TEST 06:
+Background Tab ไม่เพิ่มอายุผิดปกติ
+
+TEST 07:
+NPC Tier Transition รักษา Identity
+
+TEST 08:
+NPC ที่เสียชีวิตไม่ถูกประมวลผล
+
+TEST 09:
+NPC Archive ยังเรียกข้อมูลได้
+
+TEST 10:
+Family Tree ไม่สูญเสีย References
+
+TEST 11:
+Event Index ไม่อนุญาต Event ผิดวัย
+
+TEST 12:
+Cache ไม่อนุญาต Choice ที่ทำไม่ได้
+
+TEST 13:
+Actor Binding ใช้ NPC ที่ถูกต้อง
+
+TEST 14:
+พิธีรับพรเกิดเมื่ออายุครบ 12 ปี
+
+TEST 15:
+พรสวรรค์พิเศษไม่ปลดล็อกก่อนเวลา
+
+TEST 16:
+First Gate เกิดเพียงครั้งเดียว
+
+TEST 17:
+ชื่อ NPC ยังสอดคล้องกับวัฒนธรรม
+
+TEST 18:
+ไม่มี Duplicate Salary
+
+TEST 19:
+ไม่มี Duplicate Mission Reward
+
+TEST 20:
+ไม่มี Duplicate Inheritance
+
+TEST 21:
+ไม่มี Infinite Custom Skill Effects
+
+TEST 22:
+Virtualized Life Log รักษาลำดับ
+
+TEST 23:
+Life Log ไม่กระโดดขณะอ่านอดีต
+
+TEST 24:
+Stats Popup อัปเดตขณะ Auto Play
+
+TEST 25:
+Choice Popup ใช้งานได้ที่ 320px
+
+TEST 26:
+Focus Bar ไม่ขึ้นหลายแถว
+
+TEST 27:
+ไม่มี Horizontal Overflow
+บนหน้าหลัก
+
+TEST 28:
+Save Serialization ถูกต้อง
+
+TEST 29:
+Save Compression ไม่มี Data Loss
+หากมีระบบดังกล่าว
+
+TEST 30:
+Save / Load รักษา Pending Choices
+
+TEST 31:
+Old Worker Result ถูกปฏิเสธ
+หากมี Worker
+
+TEST 32:
+Old Auto Save เขียนทับไม่ได้
+
+TEST 33:
+Delete Save ไม่ทำให้ข้อมูลกลับมา
+
+TEST 34:
+New Game ไม่มีข้อมูลโลกเดิม
+
+TEST 35:
+Save Slots ทั้ง 3 ช่องแยกกัน
+
+TEST 36:
+เปลี่ยนรุ่นแล้ว World Month คงเดิม
+
+TEST 37:
+World History ยังเข้าถึงได้
+หลัง Archive
+
+TEST 38:
+Application Update รักษา Save
+
+TEST 39:
+Offline Gameplay ทำงานได้
+ตามขอบเขตที่รองรับจริง
+
+TEST 40:
+Long-Run Simulation ไม่พบ
+Critical Performance Failure
+ภายในขอบเขตการทดสอบ
+
+========================================
+61. PERFORMANCE REGRESSION TEST SUITE
+========================================
+
+สร้าง Benchmark Scripts
+ที่สามารถรันซ้ำได้
+
+ใช้ Test Harness เดิม
+
+บันทึก:
+
+Test Name
+
+World Profile
+
+Seed
+
+Simulation Duration
+
+Iterations
+
+Measured Metrics
+
+Expected Budget
+
+Actual Result
+
+Pass / Fail
+
+Environment
+
+Date
+
+Content Version
+
+Balance Version
+
+หลีกเลี่ยง Performance Tests
+ที่ Fail จากความผันผวนเล็กน้อยของเครื่อง
+
+ใช้หลายรอบทดสอบ
+
+แยก Warm-up Runs
+จาก Measured Runs
+
+ใช้ Threshold ที่สัมพันธ์กับ Environment
+
+ห้ามแก้ Threshold
+เพียงเพื่อให้ Test ผ่าน
+
+หาก Environment เปลี่ยน:
+
+บันทึก Baseline ใหม่อย่างชัดเจน
+
+========================================
+62. POST-OPTIMIZATION GAMEPLAY TEST
+========================================
+
+ตรวจการเล่นจริงทั้งสองโลก
+
+ทดสอบ:
+
+สร้างชีวิตใหม่
+
+อ่าน Prologue
+
+เล่นช่วงวัยเด็ก
+
+พิธีรับพรอายุ 12 ปี
+
+First Gate
+
+Awakening
+
+การศึกษา
+
+ฝึกพลัง
+
+เลือกอาชีพ
+
+สร้างความสัมพันธ์
+
+ทำภารกิจ
+
+คิดค้นสกิล
+
+เปิดกิจการ
+
+บริหารองค์กร
+
+เปลี่ยน Focus
+
+เปิด Auto x10
+
+อ่าน Life Log ย้อนหลัง
+
+เปิด Stats Popup
+
+Save / Load
+
+เปลี่ยนรุ่น
+
+ลบ Save
+
+สร้างชีวิตใหม่อีกครั้ง
+
+ห้ามสรุปว่า Performance ดีขึ้น
+หาก Gameplay สำคัญเสียหาย
+
+ห้ามสรุปว่า Mobile Optimization สำเร็จ
+หากไม่ได้ทดสอบ Layout จริง
+
+========================================
+63. PRESERVE GAME DESIGN REQUIREMENTS
+========================================
+
+รักษาข้อกำหนดทั้งหมด:
+
+- Text-Based Life Simulation
+- Android-Friendly Portrait
+- โลก Isekai และ Hunter
+- Previous Life Prologue
+- Monthly Engine เดียว
+- 1 Tick = 1 เดือน
+- เดือนแสดงผล 1-12
+- Auto x1 x2 x4 x6 x8 x10
+- Focus แถวเดียว
+- Full-Screen Life Log
+- Read-Only Stats Popup
+- Choice Popup
+- HP-Based Physical Condition
+- ไม่เพิ่ม Fatigue Meter
+- Risk Levels 6 ระดับ
+- Cultural NPC Naming
+- Stable NPC Identity
+- Age 12 Blessing Ceremony
+- Age 12 Talent Discovery
+- First Gate Milestone
+- Awakening
+- Power Evolution
+- Custom Skills
+- Careers
+- Relationships
+- Family
+- Economy
+- Organizations
+- World Main Story
+- Personal Main Story
+- Butterfly Effect
+- Generational Gameplay
+- Inheritance
+- Death & Legacy
+- Save Slots 3 ช่อง
+- Thai Localization
+- No Runtime AI API
+
+ห้ามตัด Feature เดิม
+เพื่อให้ Benchmark ผ่าน
+
+========================================
+64. FULL PHASE EXECUTION ORDER
+========================================
+
+ดำเนินการทั้งหมดภายใน Phase 10.3
+
+1. Verify previous phases.
+
+2. Protect valid saves.
+
+3. Run baseline benchmarks.
+
+4. Identify actual bottlenecks.
+
+5. Optimize Monthly Engine.
+
+6. Optimize Auto Play Scheduler.
+
+7. Optimize NPC Simulation Tiers.
+
+8. Optimize NPC Activity Selection.
+
+9. Optimize Due Event Scheduling.
+
+10. Index Event Registry.
+
+11. Optimize Actor Binding.
+
+12. Optimize Relationship Graph.
+
+13. Optimize Economy Processing.
+
+14. Optimize World and Organizations.
+
+15. Optimize Missions and Skills.
+
+16. Optimize Narrative Engine.
+
+17. Optimize Story Threads.
+
+18. Optimize Game State Updates.
+
+19. Reduce React Re-Renders.
+
+20. Implement Life Log Virtualization
+    if required by profiling.
+
+21. Improve Scroll Behavior.
+
+22. Optimize Historical Archiving.
+
+23. Fix Memory Leaks.
+
+24. Optimize Save Size.
+
+25. Optimize Save Operations.
+
+26. Evaluate Storage Improvements.
+
+27. Evaluate Compression.
+
+28. Protect Async Save Operations.
+
+29. Optimize Bundle and Assets.
+
+30. Evaluate Web Workers.
+
+31. Optimize Main Thread Responsiveness.
+
+32. Improve Mobile Layout.
+
+33. Improve Touch Controls.
+
+34. Optimize Stats and Choice Popups.
+
+35. Optimize Family Tree and Large Lists.
+
+36. Improve Thai Typography.
+
+37. Optimize Background Behavior.
+
+38. Validate Offline Readiness.
+
+39. Evaluate PWA Readiness.
+
+40. Validate Application Updates.
+
+41. Run stress tests.
+
+42. Run deterministic replay tests.
+
+43. Compare before and after benchmarks.
+
+44. Fix discovered regressions.
+
+45. Run actual gameplay tests.
+
+46. Deliver final development report.
+
+รายการทั้งหมดเป็น Internal Workflow
+
+ไม่ใช่ Subphases
+
+ดำเนินการต่อเนื่อง
+ภายใน Phase 10.3 เดียว
+
+ห้ามหยุดหลัง Optimize เพียงระบบเดียว
+
+ห้ามส่งเพียงคำแนะนำ
+โดยไม่แก้ Source Code จริง
+
+========================================
+65. DEFINITION OF DONE
+========================================
+
+SIMULATION PERFORMANCE:
+
+- Monthly Engine ทำงานมีประสิทธิภาพขึ้น
+  ตามผล Benchmark จริง
+- Auto x10 ไม่มี Double Tick
+- ไม่มี Skipped Months
+- NPC Simulation รองรับโลกขนาดใหญ่
+- Event Selection ไม่ Scan ข้อมูลเกินจำเป็น
+
+MEMORY:
+
+- ไม่มี Unbounded Cache ที่ตรวจพบ
+- ไม่มี Memory Leak รุนแรงที่ตรวจพบ
+- Historical Archive เรียกคืนได้
+- NPC Identity ไม่สูญหาย
+
+SAVE:
+
+- Save Size เหมาะสมขึ้น
+- Save / Load มีเสถียรภาพ
+- ไม่มี Stale Save Writer
+- Save ที่ถูกลบไม่กลับมา
+- Migration รักษาข้อมูลเดิม
+
+MOBILE:
+
+- รองรับหน้าจอแนวตั้ง
+- Life Log มีพื้นที่อ่านมากที่สุด
+- Focus แถวเดียว
+- Touch Controls ใช้งานได้
+- Choice Popup ไม่ล้นจอ
+- Stats Popup อัปเดตได้จริง
+- การเลื่อนอ่านข้อความไม่กระโดด
+
+GAMEPLAY:
+
+- ทุก Feature สำคัญยังทำงาน
+- ไม่มี Event ผิดช่วงอายุ
+- พิธีรับพรอายุ 12 ปีถูกต้อง
+- ชื่อ NPC ถูกต้องตามวัฒนธรรม
+- Balance จาก Phase 10.2 ได้รับการรักษา
+- ไม่มีการลดความลึกของ Simulation
+  เพื่อเพิ่มความเร็วโดยไม่เหมาะสม
+
+QUALITY:
+
+- Build ผ่าน
+- Type Check ผ่าน
+- Critical Regression Tests ผ่าน
+- มี Benchmark ก่อนและหลัง
+- มีผลทดสอบตาม Environment จริง
+- ไม่มีผลการทดสอบปลอม
+- ไม่มี P0 และ P1 ที่ทราบค้างอยู่
+
+========================================
+66. FINAL DEVELOPMENT REPORT
+========================================
+
+สร้างรายงานภายในโปรเจ็กต์
+
+ตัวอย่าง:
+
+PHASE_10_3_PERFORMANCE_REPORT.md
+
+รายงาน:
+
+1. Existing Performance Baseline
+
+2. Identified Bottlenecks
+
+3. Root Causes
+
+4. Files Modified
+
+5. Monthly Engine Improvements
+
+6. Auto Play Improvements
+
+7. NPC Simulation Improvements
+
+8. Event Index Improvements
+
+9. Actor Binding Improvements
+
+10. Economy Optimization
+
+11. Narrative Optimization
+
+12. Cache Architecture
+
+13. React Render Improvements
+
+14. Life Log Virtualization Results
+
+15. Historical Archive Results
+
+16. Memory Leak Findings
+
+17. Save Size Before / After
+
+18. Save Duration Before / After
+
+19. Load Duration Before / After
+
+20. Monthly Tick Median Before / After
+
+21. Monthly Tick P95 Before / After
+
+22. Memory Usage Before / After
+    หากวัดได้จริง
+
+23. Application Bundle Size
+
+24. Mobile Layout Results
+
+25. Tested Viewport Sizes
+
+26. Actual Device Tests
+
+27. Emulated Device Tests
+
+28. Offline Test Results
+
+29. PWA Readiness Status
+
+30. Maximum NPC Count Tested
+
+31. Maximum Life Log Count Tested
+
+32. Longest World Duration Tested
+
+33. Actual Simulated Months
+
+34. Automated Tests Executed
+
+35. Tests Passed
+
+36. Tests Failed
+
+37. Tests Not Executed
+
+38. Deterministic Replay Results
+
+39. Save Integrity Results
+
+40. Remaining Performance Bottlenecks
+
+41. Known Limitations
+
+42. Overall Phase 10.3 Status
+
+สถานะ:
+
+COMPLETED
+
+INCOMPLETE
+
+BLOCKED
+
+ตามหลักฐานจริง
+
+ห้ามประกาศว่าเกมรองรับ NPC
+10,000 คนแล้ว
+หากยังไม่ได้ทดสอบจริง
+
+ห้ามประกาศว่าเกมรองรับ 60 FPS
+หากยังไม่ได้วัดจริง
+
+ห้ามประกาศว่าเกม Offline Ready
+หากยังไม่ได้ทดสอบจริง
+
+ห้ามประกาศ Version 1.0
+ใน Phase นี้
+
+========================================
+FINAL PERFORMANCE PHILOSOPHY
+========================================
+
+"โลกที่มีชีวิต
+ไม่ควรทำให้เกมที่เล่นอยู่
+หนักขึ้นอย่างไร้ขีดจำกัด"
+
+NPC ทุกคนยังต้องมีตัวตน
+
+ทุกเดือนยังต้องมีความหมาย
+
+ทุกเหตุการณ์ยังต้องเกิดตามเหตุผล
+
+ทุกความสัมพันธ์ยังต้องมีประวัติ
+
+ทุกการตัดสินใจยังต้องมีผล
+
+ทุกชั่วอายุคนยังต้องมีเรื่องราว
+
+แต่ Engine ต้องฉลาดขึ้น
+ในการเลือกสิ่งที่จำเป็นต้องประมวลผล
+
+ข้อมูลที่สำคัญต้องเข้าถึงได้
+
+ข้อมูลที่ไม่ได้ใช้งาน
+ต้องไม่สร้างภาระโดยไม่จำเป็น
+
+ประวัติศาสตร์ต้องไม่สูญหาย
+
+โลกต้องยังพัฒนาต่อไป
+
+ผู้เล่นต้องสามารถอ่าน
+และใช้ชีวิตในเกมได้อย่างลื่นไหล
+
+แม้เวลาผ่านไปหลายร้อยปี
+
+========================================
+FINAL EXECUTION COMMAND
+========================================
+
+IMPLEMENT THE ENTIRE PHASE 10.3 NOW.
+
+DO NOT SPLIT INTO USER-FACING SUBPHASES.
+
+DO NOT DELIVER ONLY AN OPTIMIZATION PLAN.
+
+PROFILE THE ACTUAL GAME ENGINE.
+
+MEASURE REAL PERFORMANCE.
+
+OPTIMIZE REAL BOTTLENECKS.
+
+PRESERVE SIMULATION CORRECTNESS.
+
+PRESERVE ALL GAMEPLAY DEPTH.
+
+OPTIMIZE NPC PROCESSING.
+
+OPTIMIZE EVENT SELECTION.
+
+OPTIMIZE NARRATIVE PROCESSING.
+
+OPTIMIZE MEMORY MANAGEMENT.
+
+OPTIMIZE SAVE AND LOAD.
+
+OPTIMIZE MOBILE GAMEPLAY.
+
+SUPPORT LARGE HISTORICAL WORLDS.
+
+KEEP LIFE LOG FAST AND READABLE.
+
+KEEP AUTO PLAY STABLE.
+
+PRESERVE CULTURAL NPC NAMING.
+
+PRESERVE AGE 12 MILESTONES.
+
+PRESERVE ALL VALID SAVES.
+
+RUN REAL PERFORMANCE BENCHMARKS.
+
+RUN REAL REGRESSION TESTS.
+
+NO SKIPPED MONTHS.
+
+NO DOUBLE TICKS.
+
+NO LOST HISTORY.
+
+NO PLACEHOLDER SYSTEMS.
+
+NO FAKE BENCHMARK RESULTS.
+
+NO RUNTIME AI API.
+
+START FULL PHASE 10.3 IMPLEMENTATION NOW.

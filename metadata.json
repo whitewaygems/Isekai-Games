@@ -1,0 +1,6 @@
+{
+  "name": "ONE LIFE, TWO WORLDS — ชีวิตเดียว สองโลก",
+  "description": "เกมจำลองชีวิต Text-Based Life Simulation RPG ภาษาไทย เลือกชะตาชีวิตในสองโลก Isekai แฟนตาซีต่างโลก และ Hunter โลกยุคเกตและดันเจี้ยน พร้อมระบบโลกและ NPC ที่มีชีวิต",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

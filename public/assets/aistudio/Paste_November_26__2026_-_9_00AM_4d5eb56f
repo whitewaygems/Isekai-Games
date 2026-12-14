@@ -1,0 +1,1635 @@
+
+# PHASE 7 — CONTENT EXPANSION & INFINITE REPLAYABILITY
+# ONE LIFE, TWO WORLDS
+# DYNAMIC LIFE CONTENT / REACTIVE NARRATIVE
+# PROCEDURAL STORY VARIETY / CONTEXTUAL EVENT CHAINS
+# NO RUNTIME AI API
+
+ROLE:
+
+คุณคือทีมพัฒนาเกมประกอบด้วย:
+
+- Lead Life Simulation Designer
+- Senior Narrative Systems Architect
+- Procedural Content Designer
+- RPG Content Designer
+- Living World Simulation Engineer
+- Game Balance Designer
+- React/TypeScript Developer
+- Automated QA Engineer
+
+จงพัฒนาเกม ONE LIFE, TWO WORLDS
+ในโปรเจ็กต์ปัจจุบันเข้าสู่ Phase 7
+
+นี่คือการขยายความหลากหลาย
+ของเนื้อหาและประสบการณ์การเล่น
+
+ไม่ใช่การสร้างเกมใหม่
+ไม่ใช่การแก้ UI ใหม่ทั้งหมด
+ไม่ใช่การเพิ่ม Event แบบสุ่มไร้เหตุผล
+
+====================================
+1. CORE OBJECTIVE
+====================================
+
+เป้าหมายสำคัญที่สุด:
+
+"ทำให้การเกิดใหม่ทุกชีวิตแตกต่างกัน
+และทำให้เหตุการณ์ต่าง ๆ เชื่อมโยง
+กับอดีต ปัจจุบัน และอนาคต"
+
+ผู้เล่นต้องสามารถเล่นชีวิตใหม่
+หลายสิบครั้งโดยยังพบเส้นทาง
+เหตุการณ์และผลลัพธ์ที่แตกต่างกัน
+
+ความแตกต่างต้องมาจาก:
+- ชาติกำเนิด
+- ฐานะครอบครัว
+- เผ่าพันธุ์
+- พรสวรรค์
+- Trait
+- Blessing / Awakening
+- อาชีพ
+- Rank
+- Focus
+- การตัดสินใจในอดีต
+- NPC Relationships
+- Family History
+- World State
+- Main Story Progress
+- Faction Influence
+- Hidden Opportunities
+- Consequences
+
+เนื้อเรื่องต้องมีทั้ง:
+
+Ordinary Life
+Personal Growth
+Social Conflict
+Career Development
+Relationship Drama
+Adventure
+Discovery
+World Crisis
+Personal Failure
+Major Success
+Long-Term Consequences
+
+ไม่ใช่ทุกชีวิตต้องเป็นผู้กอบกู้โลก
+
+ชีวิตพ่อค้า คนทำงาน นักวิจัย
+ชาวนา หรือคนธรรมดา
+ต้องมีเนื้อเรื่องที่สนุกเช่นเดียวกัน
+
+เกมไม่ใช้ Gemini API หรือ AI API
+ระหว่างการเล่นโดยเด็ดขาด
+
+====================================
+2. PRESERVE EXISTING GAME SYSTEMS
+====================================
+
+ก่อนพัฒนา ตรวจสอบโค้ดปัจจุบันจริง
+
+รักษาระบบเดิมทั้งหมด:
+
+- Core Life Simulation
+- Monthly Time Engine
+- Month Display 1-12
+- Auto Play x1 x2 x4 x6 x8 x10
+- Character Progression
+- Monthly Focus
+- Two World System
+- RPG / Rank / Skills
+- Blessing / Awakening
+- Career & Education
+- Business & Finance
+- Family & Relationships
+- NPC Autonomous Simulation
+- Faction / Kingdom / Guild
+- Living World
+- Dynamic Main Story
+- Story Graph
+- Butterfly Effect
+- Story Memory
+- Contextual Event Engine Phase 6.5
+- Choice & Consequence
+- Event Consistency Validator
+- Life Log
+- Death & Legacy
+- Save / Load
+
+ห้ามสร้างระบบซ้ำ
+
+ห้ามสร้าง Event Engine ใหม่ทับของเดิม
+
+ให้ขยาย Content Registry
+และ Narrative Data Pipeline ที่มีอยู่
+
+ถ้ามีระบบที่ยังไม่สมบูรณ์
+ต้องแจ้งสถานะและแก้เฉพาะส่วนจำเป็น
+
+====================================
+3. EXPANDED EVENT LIBRARY
+====================================
+
+เพิ่มเหตุการณ์ใหม่เป้าหมาย 320 รายการ
+
+แบ่งเป็น:
+
+COMMON LIFE — 100 Events
+ISEKAI WORLD — 110 Events
+HUNTER WORLD — 110 Events
+
+เหตุการณ์ทั้งหมดต้องเป็น Content
+ที่มีโครงสร้างและเงื่อนไขใช้งานจริง
+
+ห้ามนับ:
+- การเปลี่ยนชื่อ NPC อย่างเดียว
+- การเปลี่ยนคำบรรยายเล็กน้อย
+- Text Variant ของเหตุการณ์เดียวกัน
+- Placeholder Event
+- เหตุการณ์ที่ไม่สามารถเกิดได้จริง
+เป็นเหตุการณ์ใหม่
+
+Event Chain Nodes ที่สร้างใน Phase นี้
+สามารถนับรวมใน 320 Events ได้
+แต่ห้ามนับซ้ำ
+
+ทุก Event ต้องมี:
+- Unique ID
+- Category
+- World
+- Age Conditions
+- Career Conditions
+- Context Requirements
+- Story Prerequisites
+- Relevant NPC
+- Location Requirements
+- Event Weight
+- Cooldown
+- Repeatability
+- Narrative Templates
+- Consequences
+- Follow-up References
+
+เหตุการณ์สำคัญต้องมี
+ตัวเลือกที่สมเหตุสมผล 2-4 ข้อ
+
+เหตุการณ์ธรรมดา
+ไม่จำเป็นต้องบังคับให้เลือก
+
+====================================
+4. EVENT CONTENT DISTRIBUTION
+====================================
+
+COMMON LIFE:
+
+สร้างเหตุการณ์ครอบคลุม:
+- วัยทารก
+- วัยเด็ก
+- วัยเรียน
+- วัยรุ่น
+- การเริ่มทำงาน
+- ปัญหาชีวิต
+- มิตรภาพ
+- ความรักในวัยที่เหมาะสม
+- ครอบครัว
+- การเงิน
+- อาชีพ
+- สุขภาพ
+- วิกฤตส่วนตัว
+- วัยกลางคน
+- การเกษียณ
+- บั้นปลายชีวิต
+
+ISEKAI:
+
+สร้างเหตุการณ์เกี่ยวกับ:
+- เผ่าพันธุ์
+- หมู่บ้าน
+- ครอบครัว
+- สถาบันเวท
+- การเรียนรู้เวทมนตร์
+- สมาคมนักผจญภัย
+- การฝึกฝนอาชีพ
+- การเดินทาง
+- การค้า
+- ดันเจี้ยน
+- ขุนนาง
+- การเมือง
+- สงคราม
+- ความขัดแย้งระหว่างเผ่า
+- สัตว์อสูร
+- อาณาจักร
+- Blessing
+- Rare Discovery
+- การสร้างตำนาน
+
+HUNTER:
+
+สร้างเหตุการณ์เกี่ยวกับ:
+- ชีวิตก่อน Gate
+- First Gate
+- Awakening
+- โรงเรียน
+- การสอบ Hunter
+- Rank Evaluation
+- กิลด์
+- Porter
+- การวิจัย Gate
+- Dungeon
+- Raid
+- อาการบาดเจ็บ
+- Rival Hunter
+- Guild Politics
+- ความเหลื่อมล้ำทางพลัง
+- ธุรกิจ Hunter
+- Second Awakening
+- Dungeon Break
+- การเกษียณ Hunter
+
+ทุกหมวดต้องมีทั้งความสำเร็จ
+ความล้มเหลว และสถานการณ์ปกติ
+
+====================================
+5. CONTEXT-FIRST CONTENT DESIGN
+====================================
+
+ทุก Event ใหม่ต้องผ่าน
+Contextual Event Engine Phase 6.5
+
+ก่อนเกิด Event ให้ตรวจสอบ:
+
+PLAYER:
+Age, Career, Rank, Stats, Skills,
+Health, Injuries, Traits, Money,
+Relationships, Goals, Location
+
+HISTORY:
+Past Decisions, Story Flags,
+Career History, NPC Memories,
+Completed Events, Failures,
+Unresolved Story Threads
+
+WORLD:
+World Era, Region, Economy,
+Gate Activity, War, Crisis,
+Faction State, Main Story Progress
+
+NPC:
+Alive, Location, Career, Rank,
+Relationship, Goals, Resources,
+Knowledge, History
+
+ห้ามเกิด Event ที่ขัดแย้งกับข้อมูลจริง
+
+ตัวอย่าง:
+
+ผู้เล่นเป็นพ่อค้า:
+ควรมีโอกาสเจอปัญหาการค้า
+ลูกค้า หุ้นส่วน และตลาด
+
+ผู้เล่นเป็น Hunter:
+ควรมีเหตุการณ์เกี่ยวกับ
+กิลด์ การฝึก Rank และ Gate
+
+ผู้เล่นเป็นเด็ก:
+ควรมีเหตุการณ์เรียนรู้ ครอบครัว
+เพื่อน และการเติบโต
+
+ผู้เล่นเกษียณ:
+ควรมีเหตุการณ์ชีวิตหลังทำงาน
+การส่งต่อความรู้และครอบครัว
+
+ห้ามทุกอาชีพเจอ Event แบบเดียวกัน
+เพียงเพราะมีอายุเท่ากัน
+
+====================================
+6. PROCEDURAL NARRATIVE VARIATION
+====================================
+
+สร้าง Narrative Variation System
+ที่ใช้ข้อมูลจริงของเกม
+
+ไม่ใช้ AI API
+
+Event เดียวกันสามารถมี
+ข้อความหลายรูปแบบตามบริบท
+
+ตัวอย่าง:
+
+EVENT:
+เพื่อนประสบความสำเร็จ
+
+กรณี A:
+ผู้เล่นกับ NPC เป็นเพื่อนสนิท
+
+ข้อความ:
+"คุณได้รับข่าวดีจากเพื่อนสนิท
+ที่เพิ่งได้รับการเลื่อนตำแหน่ง"
+
+กรณี B:
+NPC เป็นคู่แข่ง
+
+ข้อความ:
+"ข่าวความสำเร็จของคู่แข่ง
+ทำให้คุณทบทวนเส้นทางของตนเอง"
+
+กรณี C:
+ผู้เล่นไม่ได้ติดต่อกับ NPC นานแล้ว
+
+ข้อความ:
+"คุณได้ยินข่าวผ่านคนรู้จัก
+ว่าอดีตเพื่อนร่วมชั้นประสบความสำเร็จ"
+
+ข้อความต้องเลือกจาก Relationship
+และ Historical State จริง
+
+ห้ามสุ่มข้อความที่ขัดแย้งกัน
+
+เพิ่ม Text Variants
+ตาม Trait, Mood, Career, World
+และ Outcome
+
+แต่ Text Variants ไม่นับเป็น Event ใหม่
+
+====================================
+7. EVENT CHAIN EXPANSION
+====================================
+
+เพิ่ม Event Chains ใหม่ 24 สาย
+
+ISEKAI — 12 CHAINS
+HUNTER — 12 CHAINS
+
+แต่ละ Chain มีอย่างน้อย:
+- 4 Story Nodes
+- 2 Branching Routes
+- 2 Endings
+- Permanent / Long-Term Consequences
+- NPC Integration
+- Story Flags
+
+เนื้อเรื่องต้องมีจุดเริ่มต้น
+พัฒนาการ ปัญหา และผลลัพธ์
+
+ห้ามสร้าง Chain ที่เป็นเพียง
+เหตุการณ์สุ่ม 4 เหตุการณ์ต่อกัน
+
+แต่ละ Chain ต้องมี Causal Connection
+
+====================================
+8. ISEKAI STORY CHAINS
+====================================
+
+สร้าง 12 สายเนื้อเรื่อง:
+
+1. THE FORGOTTEN HEIR
+ทายาทตระกูลที่สูญเสียฐานะ
+
+2. THE MERCHANT'S RISE
+การเติบโตจากลูกมือพ่อค้า
+สู่เจ้าของกิจการใหญ่
+
+3. THE MAGIC APPRENTICE
+ชีวิตลูกศิษย์สำนักเวท
+
+4. THE CURSED BLESSING
+พรจากเทพที่มีข้อแลกเปลี่ยน
+
+5. THE FALLEN KNIGHT
+อัศวินที่สูญเสียเกียรติยศ
+
+6. THE BORDER WAR
+ชีวิตท่ามกลางสงครามชายแดน
+
+7. THE GUILD RIVALRY
+การแข่งขันระหว่างนักผจญภัย
+
+8. THE LOST MASTER
+การตามหาอาจารย์ที่หายตัวไป
+
+9. THE ROYAL SUCCESSION
+ความขัดแย้งเรื่องผู้สืบทอดบัลลังก์
+
+10. THE ANCIENT RUINS
+การค้นพบซากอารยธรรม
+
+11. THE FAMILY LEGACY
+การสร้างและสืบทอดตระกูล
+
+12. THE DEMON TREATY
+การตัดสินใจระหว่างสงคราม
+และการเจรจากับฝ่ายอสูร
+
+ทุกสายต้องมีบทบาทที่เข้าถึงได้จริง
+ตาม Career, Status และ World State
+
+ตัวอย่าง:
+ผู้เล่นเป็นพ่อค้าใน Border War
+อาจมีบทบาทด้านเสบียงและเศรษฐกิจ
+
+ไม่จำเป็นต้องจับดาบเข้าสงคราม
+
+ผู้เล่นอาจปฏิเสธหรือไม่เข้าร่วม
+และโลกยังต้องดำเนินต่อไป
+
+====================================
+9. HUNTER STORY CHAINS
+====================================
+
+สร้าง 12 สายเนื้อเรื่อง:
+
+1. THE FIRST AWAKENING
+ชีวิตหลังการตื่นพลัง
+
+2. THE UNAWAKENED
+ชีวิตคนธรรมดาที่ยังไม่ตื่นพลัง
+
+3. THE LOW-RANK HUNTER
+Hunter Rank ต่ำที่ต้องดิ้นรน
+
+4. THE GUILD RECRUIT
+ชีวิตสมาชิกใหม่ในกิลด์
+
+5. THE BROKEN RAID
+ภารกิจที่ล้มเหลวและผลกระทบ
+
+6. THE RIVAL HUNTER
+การแข่งขันกับ Hunter ร่วมรุ่น
+
+7. THE GATE RESEARCHER
+นักวิจัยที่ค้นพบความผิดปกติ
+
+8. THE HUNTER FAMILY
+ชีวิตครอบครัวท่ามกลางวิกฤต
+
+9. THE GUILD BETRAYAL
+ความขัดแย้งภายในกิลด์
+
+10. THE SECOND AWAKENING
+โอกาสค้นพบขีดจำกัดใหม่ของพลัง
+
+11. THE FALLEN S-RANK
+ผลกระทบจากการสูญเสีย Hunter สำคัญ
+
+12. THE LAST GATE
+การตัดสินใจในวิกฤตใหญ่ของโลก
+
+แต่ละสายต้องตรวจ:
+Awakening Status
+Certified Rank
+Career
+Skills
+Relationships
+Guild Membership
+Past Decisions
+World Story Progress
+
+ห้าม NPC หรือผู้เล่นได้รับพลังใหม่
+โดยไม่มีเงื่อนไขรองรับ
+
+====================================
+10. REACTIVE STORY SYSTEM
+====================================
+
+ขยาย Open Story Threads จาก Phase 6.5
+
+เป้าหมาย:
+ทำให้เหตุการณ์ในอดีตย้อนกลับมา
+ส่งผลต่อชีวิตในเวลาที่เหมาะสม
+
+ตัวอย่าง:
+
+อายุ 14:
+ผู้เล่นช่วย NPC คนหนึ่ง
+
+อายุ 21:
+NPC กลับมาพร้อมโอกาสทำงาน
+
+อายุ 32:
+NPC อาจมีอิทธิพลในกิลด์
+
+อายุ 48:
+ความสัมพันธ์ในอดีตอาจส่งผล
+ต่อวิกฤตปัจจุบัน
+
+แต่ห้ามกำหนดว่า
+NPC ต้องประสบความสำเร็จตามบท
+
+ถ้า NPC:
+- เสียชีวิต
+- ย้ายเมือง
+- เปลี่ยนอาชีพ
+- ถูกจับกุม
+- สูญเสียทรัพย์สิน
+- กลายเป็นศัตรู
+
+Event Chain ต้องเปลี่ยนตามบริบท
+
+ใช้:
+- Thread Status
+- Scheduled Consequences
+- NPC State
+- World State
+- Historical Causes
+
+ห้ามลืม Thread สำคัญ
+เพราะมี Event ใหม่จำนวนมาก
+
+====================================
+11. LIFE PATH DIVERSITY
+====================================
+
+สร้างระบบกระจายเส้นทางชีวิต
+
+การเกิดใหม่ต้องไม่ทำให้ผู้เล่น
+เจอเส้นทางเดิมทุกครั้ง
+
+แต่ความแตกต่างต้องไม่เกิดจาก
+การบังคับเปลี่ยนข้อเท็จจริง
+
+สร้าง Life Context Profile:
+
+- Origin Type
+- Talent Profile
+- Career Interests
+- Social Background
+- Personal Goals
+- World Circumstances
+- Life Traits
+
+ใช้ Profile เพื่อปรับน้ำหนัก
+ของ Event ที่มีสิทธิ์เกิด
+
+ตัวอย่าง:
+
+ตัวละครมี Trait ทะเยอทะยาน:
+เพิ่มโอกาสเกี่ยวกับอาชีพ
+การแข่งขัน และความก้าวหน้า
+
+ตัวละครรักครอบครัว:
+เพิ่มโอกาสเหตุการณ์ครอบครัว
+เมื่อมีความสัมพันธ์ที่เกี่ยวข้องจริง
+
+ตัวละครชอบความรู้:
+เพิ่มโอกาสด้านการศึกษา
+งานวิจัย และการค้นพบ
+
+Trait ต้องปรับแนวโน้ม
+ไม่ใช่บังคับทุกการตัดสินใจ
+
+ห้าม Trait เปลี่ยนผลลัพธ์
+โดยละเมิด Game Rules
+
+====================================
+12. NARRATIVE PACING DIRECTOR
+====================================
+
+ปรับ Narrative Pacing Engine เดิม
+
+เป้าหมาย:
+ชีวิตต้องมีจังหวะขึ้นลงตามธรรมชาติ
+
+สร้าง Event Intensity:
+
+LEVEL 0:
+Ordinary Life
+
+LEVEL 1:
+Minor Personal Progress
+
+LEVEL 2:
+Personal Opportunity / Problem
+
+LEVEL 3:
+Meaningful Life Event
+
+LEVEL 4:
+Major Life Turning Point
+
+LEVEL 5:
+World-Changing Crisis
+
+ไม่ใช่ทุกเดือนต้องเป็น Level สูง
+
+ให้ Event Director พิจารณา:
+- Recent Event Intensity
+- Active Story Threads
+- Player Goals
+- World Crisis
+- Career Progress
+- Relationship Changes
+- Recent Decisions
+- Time Since Major Choice
+
+ลดโอกาส Major Events
+ที่ไม่จำเป็นเมื่อเพิ่งเกิดเรื่องใหญ่
+
+แต่ห้ามลด Priority
+ของวิกฤตที่กำลังเกิดขึ้นจริง
+หรือ Consequence ที่ครบกำหนด
+
+ห้ามแก้ Pacing ด้วยการฝืน
+ให้เหตุการณ์ไม่สมจริงเกิดขึ้น
+
+====================================
+13. MEANINGFUL GAMEPLAY MOMENTS
+====================================
+
+ปรับให้ผู้เล่นรู้สึกถึงความก้าวหน้า
+
+ทุกช่วงชีวิตต้องมีสิ่งที่ติดตามได้ เช่น:
+- การเรียน
+- การฝึกฝน
+- การสร้างความสัมพันธ์
+- การทำงาน
+- การเติบโตของ Skill
+- การสร้างธุรกิจ
+- การดูแลครอบครัว
+- การสร้างชื่อเสียง
+- การไต่ Rank
+- การเปลี่ยนสถานะทางสังคม
+
+แม้เดือนไม่มี Major Event
+Life Log ควรสะท้อนสิ่งที่เกิดขึ้นจริง
+
+ตัวอย่าง:
+
+ไม่ควรแสดงข้อความเดิมว่า:
+"คุณฝึกฝนร่างกายอย่างหนัก"
+ติดต่อกัน 12 เดือน
+
+ให้ใช้ Training State จริง
+สร้างข้อความที่แตกต่าง เช่น:
+
+"คุณเริ่มคุ้นเคยกับการฝึกแบบใหม่"
+
+"ร่างกายของคุณปรับตัวได้ดีขึ้น
+แต่ความก้าวหน้ายังไม่มากนัก"
+
+"คุณมีความคืบหน้าในการฝึก
+และเข้าใกล้เป้าหมายที่วางไว้"
+
+"อาการบาดเจ็บทำให้การฝึก
+เดือนนี้ไม่เป็นไปตามแผน"
+
+ข้อความต้องสัมพันธ์กับ Training Progress
+
+ห้ามสร้างข้อความว่าพลังเพิ่ม
+หากค่า Progress ไม่ได้เพิ่มจริง
+
+====================================
+14. SMART ORDINARY LIFE LOG
+====================================
+
+ขยาย Life Log Template Engine
+
+เดือนธรรมดาต้องมีความหลากหลาย
+โดยไม่จำเป็นต้องสร้าง Major Event
+
+ใช้ข้อมูลจาก:
+- Focus
+- Career
+- Mood
+- Health
+- Family
+- Skill Progress
+- Economy
+- Recent Events
+- World Situation
+
+สร้าง Log Variations
+อย่างน้อย 8-12 แบบต่อ Focus
+โดยมีเงื่อนไขการใช้งานจริง
+
+ห้าม Random Text ล้วน
+
+ลดการแสดงข้อความเดิมซ้ำถี่
+
+สร้าง Text Repetition Tracker
+
+เก็บ Template ID ที่ใช้ล่าสุด
+
+เมื่อมี Template หลายแบบที่เหมาะสม
+ให้ลดโอกาสของแบบที่เพิ่งใช้
+
+หากมีแบบเดียวที่ถูกต้อง
+สามารถใช้ซ้ำได้โดยไม่บิดเบือนข้อเท็จจริง
+
+อนุญาตให้สรุปหลายเดือน
+ของชีวิตปกติใน UI
+แต่ Engine ต้องประมวลผลทุกเดือนจริง
+
+====================================
+15. EVENT SELECTION QUALITY
+====================================
+
+ใช้ Event Eligibility จาก Phase 6.5 ก่อนเสมอ
+
+หลังผ่าน Hard Requirements แล้ว
+จึงคำนวณ Relevance Score
+
+ตัวอย่าง:
+
+score =
+ baseWeight
+ * contextualRelevance
+ * storyMomentum
+ * noveltyFactor
+ * pacingFactor
+ * goalRelevance
+
+กำหนดตัวคูณที่มีขอบเขตชัดเจน
+
+ห้ามคะแนนสูงทำให้ Event
+ที่ไม่ผ่าน Hard Requirements เกิดได้
+
+Hard Requirements ต้องเป็น Boolean Gate
+
+Story Momentum:
+เพิ่มน้ำหนัก Event ที่ต่อเนื่อง
+จากเรื่องที่ยังเปิดอยู่
+
+Novelty:
+ลดการซ้ำของ Event ที่มีลักษณะใกล้กัน
+
+Goal Relevance:
+เพิ่มน้ำหนัก Event ที่เกี่ยวกับ
+เป้าหมายชีวิตและอาชีพ
+
+Pacing:
+ควบคุมความเข้มข้นให้เหมาะสม
+
+ใช้ Seeded RNG เดิม
+
+ห้ามใช้ Math.random()
+ใน Core Event Selection
+
+====================================
+16. CHOICE QUALITY EXPANSION
+====================================
+
+ทุก Major Choice ต้องมีความแตกต่างจริง
+
+ตรวจ:
+- Feasibility
+- Requirements
+- Risk
+- Resource Cost
+- Personal Motivation
+- NPC Reaction
+- Short-Term Consequence
+- Long-Term Consequence
+
+ตัวอย่าง:
+
+ผู้เล่นได้รับข้อเสนอ
+เป็นหัวหน้าทีม Hunter
+
+ทางเลือก:
+A. ตอบรับตำแหน่ง
+B. ขอฝึกฝนเพิ่มก่อนรับ
+C. ปฏิเสธเพราะต้องการดูแลครอบครัว
+D. แนะนำ Hunter คนอื่นแทน
+
+แต่ละทางเลือกต้องมีผลจริง
+
+A:
+Career Responsibility เพิ่ม
+และมีความเสี่ยงใหม่
+
+B:
+อาจเลื่อนโอกาสออกไป
+และตำแหน่งอาจถูกคนอื่นรับ
+
+C:
+รักษาเวลาครอบครัว
+แต่เสียโอกาสอาชีพ
+
+D:
+อาจสร้างความสัมพันธ์
+กับ Hunter ที่ได้รับคำแนะนำ
+
+ห้าม Choice ต่างกันเพียงข้อความ
+แต่ให้ Stat Changes เหมือนกันทั้งหมด
+
+====================================
+17. FAILURE & RECOVERY STORYLINES
+====================================
+
+เพิ่มเนื้อเรื่องเกี่ยวกับความล้มเหลว
+
+ผู้เล่นต้องสามารถ:
+- สอบตก
+- ตกงาน
+- ถูกปฏิเสธ
+- เลื่อน Rank ไม่สำเร็จ
+- ธุรกิจขาดทุน
+- เสียเพื่อน
+- สูญเสียชื่อเสียง
+- บาดเจ็บ
+- พลาดโอกาสสำคัญ
+
+ความล้มเหลวต้องมีผลจริง
+
+แต่ไม่ควรทำให้เกมหมดทางเล่นทันที
+
+สร้าง Recovery Routes
+ตามสถานการณ์
+
+ตัวอย่าง:
+
+Hunter บาดเจ็บถาวร:
+อาจเปลี่ยนไปเป็นครูฝึก
+นักวิเคราะห์ หรือผู้บริหารกิลด์
+
+พ่อค้าล้มละลาย:
+อาจกลับไปทำงานประจำ
+เจรจาหนี้ หรือเริ่มกิจการเล็กใหม่
+
+นักเวทสอบไม่ผ่าน:
+อาจฝึกใหม่ หาครูคนอื่น
+หรือเปลี่ยนไปทำงานด้านความรู้
+
+ห้ามให้ Recovery สำเร็จทุกครั้ง
+
+การฟื้นตัวต้องใช้เวลา
+ทรัพยากร และการตัดสินใจจริง
+
+====================================
+18. RARE LIFE EVENTS
+====================================
+
+เพิ่มเหตุการณ์หายาก
+
+เช่น:
+- พบอาจารย์ระดับตำนาน
+- พบ Rare Skill
+- ค้นพบความลับครอบครัว
+- ได้รับคำเชิญจากองค์กรสำคัญ
+- พบความสามารถพิเศษ
+- ได้รับโอกาสทางธุรกิจครั้งใหญ่
+- พบ NPC ที่มีบทบาทระดับโลก
+
+Rare Event ต้องมี:
+- Low Base Weight
+- Strict Requirements
+- Unique / Limited Repeatability
+- Meaningful Consequences
+- Historical Record
+
+ห้ามให้ Rare Event กลายเป็น
+เหตุการณ์ที่ผู้เล่นพบทุกชีวิต
+
+แต่ตัวละครธรรมดายังต้องมี
+เส้นทางที่น่าสนใจโดยไม่พึ่ง Rare Events
+
+====================================
+19. PLAYER GOAL REACTIVITY
+====================================
+
+เชื่อม Life Goal เดิมกับ Event Engine
+
+หากผู้เล่นตั้งเป้าหมายเป็น:
+Hunter Rank S
+
+ให้เพิ่มน้ำหนักเหตุการณ์
+ที่เกี่ยวข้องกับการฝึก การสอบ
+ภารกิจ และโอกาสเติบโต
+
+หากผู้เล่นตั้งเป้า:
+สร้างครอบครัว
+
+ให้เพิ่มเหตุการณ์เกี่ยวกับ:
+ความสัมพันธ์ งาน การเงิน
+ครอบครัว และการดูแลคนสำคัญ
+
+หากตั้งเป้า:
+เป็นมหาเศรษฐี
+
+ให้เพิ่มโอกาสด้าน:
+ธุรกิจ การลงทุน ความเสี่ยง
+หุ้นส่วน และการแข่งขัน
+
+แต่ทุก Event ต้องผ่าน
+Context Requirements ก่อน
+
+Goal ไม่ใช่การรับประกันความสำเร็จ
+
+====================================
+20. NPC-DRIVEN CONTENT
+====================================
+
+เพิ่มเหตุการณ์ที่ NPC เป็นผู้ริเริ่ม
+
+NPC สามารถ:
+- ขอความช่วยเหลือ
+- ชวนทำงาน
+- ชวนเข้ากิลด์
+- เสนอเป็นหุ้นส่วน
+- ขอคืนดี
+- ประกาศการแข่งขัน
+- ขอความร่วมมือ
+- ปฏิเสธผู้เล่น
+- ย้ายเมือง
+- ออกจากองค์กร
+- เปลี่ยนเส้นทางชีวิต
+
+NPC Action ต้องมาจาก Goals
+และ Utility-Based Decision Engine
+
+ห้าม NPC สุ่มเข้ามาหาผู้เล่น
+โดยไม่ตรวจสอบ:
+- Location
+- Relationship
+- Knowledge
+- Career
+- Resources
+- Current Commitments
+
+NPC สามารถมีเหตุการณ์สำคัญ
+โดยไม่ต้องเกี่ยวข้องกับผู้เล่น
+
+เหตุการณ์ที่ไม่เกี่ยวกับผู้เล่นโดยตรง
+ให้เป็น World News หรือ NPC News
+และไม่หยุด Auto Play
+
+====================================
+21. WORLD-REACTIVE CONTENT
+====================================
+
+เพิ่ม Content ที่ตอบสนองสถานการณ์โลก
+
+ISEKAI:
+
+หากเกิดสงคราม:
+- ราคาสินค้าอาจสูงขึ้น
+- การเดินทางเสี่ยงขึ้น
+- ครอบครัวอาจต้องอพยพ
+- พ่อค้าอาจได้รับคำสั่งซื้อ
+- นักผจญภัยอาจได้รับภารกิจ
+- ขุนนางอาจถูกเรียกระดมกำลัง
+
+HUNTER:
+
+หากเกิด Gate Crisis:
+- Hunter ได้รับภารกิจเพิ่ม
+- นักวิจัยได้รับงานเร่งด่วน
+- พลเรือนอาจต้องอพยพ
+- ธุรกิจได้รับผลกระทบ
+- สมาคมออกมาตรการใหม่
+- กิลด์แข่งขันกันรับงาน
+
+เหตุการณ์ต้องสอดคล้องกับ Region
+และ World State จริง
+
+ห้ามให้สงครามส่งผลเหมือนกัน
+กับทุกภูมิภาคโดยไม่มีเหตุผล
+
+====================================
+22. LIFE STAGE CONTENT BALANCE
+====================================
+
+กระจายเหตุการณ์ตามช่วงวัย
+
+0-5:
+ครอบครัว การเติบโต บุคลิก
+
+6-11:
+การเรียน เพื่อน ความสนใจ
+
+12-14:
+พรจากเทพ / First Gate
+การค้นพบเส้นทางชีวิต
+
+15-20:
+การศึกษา อาชีพแรก
+ความสัมพันธ์และโอกาส
+
+21-30:
+สร้างตัว อาชีพ การผจญภัย
+ธุรกิจและความสัมพันธ์
+
+31-50:
+ครอบครัว อำนาจ อาชีพ
+การเมืองและความรับผิดชอบ
+
+51-70:
+ความสำเร็จ การเกษียณ
+การส่งต่อความรู้และมรดก
+
+71+:
+บั้นปลาย ความสัมพันธ์
+การทบทวนชีวิตและการสืบทอด
+
+ช่วงวัยเป็นแนวโน้ม
+ไม่ใช่ข้อบังคับว่าทุกชีวิตต้องเหมือนกัน
+
+ห้ามเกมแทบไม่มี Event
+หลังผู้เล่นอายุ 40 หรือ 50 ปี
+
+====================================
+23. REPLAYABILITY MEMORY
+====================================
+
+เพิ่มระบบสรุปเส้นทางชีวิตที่ผ่านมา
+ภายใน Legacy Archive
+
+เก็บข้อมูลเช่น:
+- Origin
+- Main Career
+- Highest Rank
+- Major Choices
+- Important Relationships
+- World Ending
+- Life Goal
+- Major Achievements
+- Death Cause
+
+ใช้ข้อมูลนี้เพื่อ:
+- เปรียบเทียบชีวิตย้อนหลัง
+- แสดงเส้นทางที่เคยเล่น
+- แสดงความสำเร็จที่เคยได้รับ
+- สร้างแรงจูงใจให้เกิดใหม่
+
+หากเพิ่ม Replay Variety Modifier
+ให้ใช้ลดโอกาสเนื้อหาที่เคยเห็น
+ในกรณีที่มี Event อื่นที่เหมาะสมเท่านั้น
+
+ห้ามปิด Event สำคัญถาวร
+เพียงเพราะเคยเจอในชีวิตก่อน
+
+ห้ามนำข้อมูลชีวิตเก่า
+มาเปลี่ยน Game State ของชีวิตใหม่
+ยกเว้นระบบปลดล็อกที่ออกแบบไว้ชัดเจน
+
+====================================
+24. EVENT CONTENT ARCHITECTURE
+====================================
+
+จัด Content เป็น Data Files
+
+ตัวอย่าง:
+
+/data/events/common/
+/data/events/isekai/
+/data/events/hunter/
+
+/data/storyChains/isekai/
+/data/storyChains/hunter/
+
+/data/narrativeTemplates/
+/data/eventVariants/
+/data/contentRegistry/
+
+ปรับตามโครงสร้างโปรเจ็กต์จริง
+
+ห้ามสร้างโฟลเดอร์ซ้ำ
+หากโปรเจ็กต์มีโครงสร้างเทียบเท่าอยู่แล้ว
+
+ทุก Content Pack ต้องมี:
+- Pack ID
+- Version
+- Event Definitions
+- Story Chain References
+- Validation Metadata
+
+ใช้ TypeScript Types หรือ JSON Schema
+ตามระบบเดิม
+
+ต้องมี Content Validator
+สำหรับตรวจ:
+
+- Duplicate IDs
+- Missing References
+- Invalid Prerequisites
+- Missing Outcomes
+- Impossible Age Conditions
+- Invalid NPC References
+- Broken Story Chains
+- Missing Template Variables
+- Unreachable Content
+
+ห้ามให้ Content ที่ไม่ผ่าน Validation
+เข้าสู่ Event Registry
+
+====================================
+25. CONTENT IMPLEMENTATION STRATEGY
+====================================
+
+สำคัญมาก:
+
+ห้ามพยายามสร้าง Event ทั้งหมด
+ภายในไฟล์เดียวหรือก้อนข้อมูลเดียว
+
+ให้พัฒนาเป็น Content Batches
+
+เป้าหมาย 320 Events
+แบ่งเป็น 8 Batches
+Batch ละ 40 Events
+
+ก่อนเพิ่ม Batch ใหม่:
+
+1. ตรวจสอบ Event Registry เดิม
+2. เลือกหมวดที่ยังมีเนื้อหาน้อย
+3. สร้าง Event Definitions
+4. ตรวจสอบ Context Requirements
+5. ตรวจสอบ Story References
+6. ทดสอบ Event Eligibility
+7. ทดสอบ Choice Resolution
+8. ตรวจสอบความซ้ำซ้อน
+9. เชื่อมเข้าระบบจริง
+10. สรุปจำนวน Content ที่ผ่าน QA
+
+ให้เริ่มจาก Content Architecture
+และ Batch 1 ก่อน
+
+จากนั้นพัฒนาตามลำดับ
+ตราบเท่าที่บริบทและเครื่องมือรองรับ
+
+หากไม่สามารถทำครบทุก Batch ในรอบเดียว
+ให้หยุดที่ Batch ที่สมบูรณ์ล่าสุด
+โดยไม่สร้าง Placeholder สำหรับส่วนที่เหลือ
+
+รายงานจำนวนที่ทำเสร็จจริง
+
+ห้ามอ้างว่าครบ 320 Events
+หากยังสร้างไม่ครบและไม่ผ่าน Validation
+
+====================================
+26. EVENT COVERAGE ANALYTICS
+====================================
+
+สร้าง Content Coverage Analyzer
+
+ตรวจสอบว่า Event Library
+มีเนื้อหาครอบคลุมชีวิตจริงเพียงใด
+
+วิเคราะห์ตาม:
+- World
+- Age Range
+- Career
+- Rank
+- Origin
+- Trait
+- Relationship Status
+- Wealth
+- Location
+- Story Progress
+
+ตรวจสอบเส้นทางที่มี Content น้อย
+
+ตัวอย่าง:
+
+Hunter ที่ไม่ได้ Awakening
+มี Event มากพอหรือไม่
+
+พ่อค้าอายุ 40-60 ปี
+มีเรื่องราวต่อเนื่องหรือไม่
+
+ผู้เล่นที่ไม่มีครอบครัว
+ยังมี Event ด้านชีวิตส่วนตัวหรือไม่
+
+ตัวละครบาดเจ็บถาวร
+มีทางเลือกเปลี่ยนอาชีพหรือไม่
+
+ให้จัดลำดับการเพิ่ม Content
+โดยเน้นส่วนที่ขาดความหลากหลายก่อน
+
+====================================
+27. NARRATIVE QUALITY VALIDATOR
+====================================
+
+ขยาย Consistency Validator Phase 6.5
+
+เพิ่มการตรวจคุณภาพเนื้อหา
+
+ตรวจ:
+
+1. Event มีเหตุผลที่จะเกิดหรือไม่
+2. Actor อยู่ในสถานะที่ถูกต้องหรือไม่
+3. Choice ทำได้จริงหรือไม่
+4. Outcome สอดคล้องกับ Choice หรือไม่
+5. มีต้นทุนและผลกระทบจริงหรือไม่
+6. Story Thread มีความต่อเนื่องหรือไม่
+7. Event ขัดกับ World State หรือไม่
+8. Event ซ้ำกับรายการอื่นเกินไปหรือไม่
+9. มี Unreachable Branch หรือไม่
+10. Narrative Template ใช้ข้อมูลจริงหรือไม่
+
+หาก Event ไม่ผ่าน:
+ให้ Reject หรือส่งกลับแก้ไข
+
+อย่าแก้ด้วยการปิด Validator
+
+====================================
+28. SMART EVENT FREQUENCY
+====================================
+
+ปรับความถี่ Event ให้สนุกต่อเนื่อง
+
+ห้ามทุกเดือนเป็นเหตุการณ์ใหญ่
+
+ห้ามทุกเดือนมี Choice Popup
+
+ตั้งเป้าหมายเบื้องต้น:
+
+- เดือนธรรมดา: มี Log ความคืบหน้าตามชีวิต
+- Personal Events: เกิดตามบริบทและโอกาส
+- Story Follow-up: เกิดตามเงื่อนไข
+- Major Choices: มีเป็นระยะ ไม่ถี่เกินไป
+- World Crisis: เกิดตามระบบโลกจริง
+
+ในวัยผู้ใหญ่ที่มีเส้นทางชีวิตดำเนินอยู่
+สามารถใช้เป้าหมายเฉลี่ย
+Major Choice ทุก 8-18 เดือน
+สำหรับการทดสอบสมดุลเบื้องต้น
+
+ไม่ใช่การบังคับจำนวน Event
+หรือการสร้างทางเลือกปลอมให้ครบโควตา
+
+Milestone และ Urgent Crisis
+สามารถเกิดเร็วกว่านั้นได้
+
+หากไม่มีเหตุการณ์สำคัญที่เหมาะสม
+ให้ชีวิตดำเนินตามปกติ
+
+====================================
+29. LIFE LOG VISUAL QUALITY
+====================================
+
+รักษา UI Phase 2.5
+
+Mobile Portrait
+Full-Screen Life Log
+Colorful Fantasy / Neon Gate
+
+เพิ่มการแยกประเภท Log ด้วยสีและ Icon
+
+ตัวอย่าง:
+Ordinary Life
+Personal Milestone
+Career Progress
+Relationship
+RPG Progress
+Main Story
+World News
+Major Consequence
+
+ห้ามเพิ่ม Card ขนาดใหญ่
+ทุกครั้งที่มี Log ธรรมดา
+
+เน้นข้อความอ่านง่าย
+และการเลื่อนดูต่อเนื่อง
+
+ผู้เล่นสามารถย้อนดู:
+- ชีวิตทั้งหมด
+- เหตุการณ์สำคัญ
+- ผลการตัดสินใจ
+- NPC สำคัญ
+- Main Story
+- World News
+
+ห้ามให้ Auto Scroll ดึงหน้าจอ
+ขณะผู้เล่นกำลังย้อนอ่านอดีต
+
+====================================
+30. AUTO PLAY INTEGRATION
+====================================
+
+รักษา Auto Play:
+
+x1 x2 x4 x6 x8 x10
+
+ห้ามหยุดเพราะ:
+- Event ธรรมดา
+- World News
+- NPC Update
+- Story Thread Update
+- ได้รับเงิน
+- Skill Progress
+- Narrative Variation
+
+หยุดเฉพาะ:
+- Player Pause
+- Required Choice
+- Navigation
+- Player Death
+
+Choice ใช้ Popup เดิม
+
+ห้ามสร้าง Popup Engine ใหม่
+
+หลังตัดสินใจ
+Resume ตาม Playback State ก่อนหน้า
+
+ห้ามสร้าง Timer ซ้อน
+
+ระบบ Event ใหม่ต้องประมวลผล
+ภายใน Monthly Tick เดิมเท่านั้น
+
+====================================
+31. SAVE & CONTENT VERSIONING
+====================================
+
+รักษา Save Data เดิม
+
+รองรับ Content Pack Versioning
+
+หากโหลด Save เก่า:
+Event History ต้องยังถูกต้อง
+
+ห้ามให้ Event ที่เคย Resolve แล้ว
+กลับมาให้ Reward ซ้ำ
+เพียงเพราะเพิ่ม Content Pack ใหม่
+
+เพิ่ม:
+- Content Pack Version
+- Event Seen History
+- Story Chain Progress
+- Template Usage History
+- Replay Summary
+
+ข้อมูลใหม่นี้ต้องไม่ทำลาย:
+- Player State
+- NPC Registry
+- World History
+- Story Flags
+- Finance
+- Family
+- Career
+- Main Story
+
+รักษา Seeded Random State
+
+====================================
+32. AUTOMATED TESTING
+====================================
+
+สร้าง Tests สำหรับ:
+
+1. Event Registry
+2. Content Pack Loading
+3. Duplicate Event IDs
+4. Event Eligibility
+5. Context Awareness
+6. Story Chain Progression
+7. Branching Outcomes
+8. NPC Alive Validation
+9. Location Requirements
+10. Career Requirements
+11. Rank Requirements
+12. Historical Flags
+13. Event Repeatability
+14. Event Cooldown
+15. Template Selection
+16. Narrative Repetition
+17. Choice Consequences
+18. Long-Term Follow-up
+19. Story Thread Persistence
+20. World State Reactivity
+21. Life Goal Relevance
+22. Save / Load
+23. Auto Play x10
+24. Month Display 1-12
+25. Death & Legacy
+
+สร้าง Test Fixtures
+สำหรับสถานการณ์ต่าง ๆ
+
+ไม่ใช่เพียงตรวจว่า Event มีข้อมูลครบ
+แต่ต้องทดสอบว่า Event ใช้งานได้จริง
+
+====================================
+33. SIMULATION QUALITY TEST
+====================================
+
+จำลองอย่างน้อย 200 ชีวิตต่อโลก
+ด้วย Seed ที่แตกต่างกัน
+
+ตรวจสอบ:
+
+- Event Diversity
+- Repeated Event Frequency
+- Major Choice Frequency
+- Story Chain Completion
+- Story Chain Failure
+- Unreachable Events
+- Invalid Choices
+- Story Contradictions
+- NPC Continuity
+- World Continuity
+- Life Stage Coverage
+- Career Coverage
+- Civilian Content Coverage
+- Late-Life Content Coverage
+
+เป้าหมาย:
+ไม่มี Event ที่ขัดแย้งกับ Game State
+ไม่มี Duplicate Rewards
+ไม่มี Broken Critical Story Chains
+ไม่มีการใช้ NPC ที่เสียชีวิตผิดสถานะ
+ไม่มี Timer ซ้อน
+ไม่มีข้อมูล Save เสียหาย
+
+วัดจำนวน Event ที่เข้าถึงได้จริง
+ในแต่ละกลุ่มผู้เล่น
+
+ห้ามใช้เพียงจำนวน 320 Events
+เป็นตัววัดความสำเร็จ
+
+ต้องวัด Content Coverage ด้วย
+
+====================================
+34. REAL PLAY SCENARIOS
+====================================
+
+SCENARIO A:
+Hunter ไม่ตื่นพลัง
+
+ต้องเล่นได้สนุกตั้งแต่เด็กจนแก่
+โดยไม่จำเป็นต้องเป็น Hunter
+
+SCENARIO B:
+Hunter Rank E ที่พลังเติบโตช้า
+
+ต้องมีเส้นทางอาชีพ ความสัมพันธ์
+และเนื้อเรื่องที่เหมาะสม
+
+SCENARIO C:
+Hunter Rank S
+
+ต้องมีเหตุการณ์ที่สอดคล้อง
+กับชื่อเสียง อำนาจ และความรับผิดชอบ
+
+SCENARIO D:
+พ่อค้ายากจนใน Isekai
+
+ต้องมีเนื้อเรื่องการสร้างฐานะ
+และความเสี่ยงทางธุรกิจ
+
+SCENARIO E:
+ขุนนางที่เสียอำนาจ
+
+ต้องเกิดผลจากสถานะทางสังคม
+และความสัมพันธ์ทางการเมือง
+
+SCENARIO F:
+ตัวละครบาดเจ็บถาวร
+
+ต้องมีเหตุการณ์ที่แสดงการปรับตัว
+และเส้นทางชีวิตใหม่
+
+SCENARIO G:
+ผู้เล่นสูญเสีย NPC สำคัญ
+
+เนื้อเรื่องต่อเนื่องต้องเปลี่ยน
+ตามความสูญเสียจริง
+
+SCENARIO H:
+ผู้เล่นใช้ชีวิตถึงอายุ 80 ปี
+
+ต้องยังมีเนื้อหาช่วงวัยปลาย
+และ Legacy ที่สอดคล้องกับชีวิต
+
+SCENARIO I:
+ผู้เล่นไม่เข้าร่วม Main Story
+
+โลกต้องดำเนินต่อ
+และชีวิตส่วนตัวต้องยังสนุก
+
+SCENARIO J:
+ผู้เล่นเริ่มชีวิตใหม่ 20 ครั้ง
+
+ต้องมีความหลากหลาย
+ใน Event Routes, Career, Relationships
+และ Life Outcomes
+
+====================================
+35. DEVELOPMENT PRIORITY
+====================================
+
+STEP 1:
+Audit Existing Content Registry
+
+STEP 2:
+Content Coverage Analysis
+
+STEP 3:
+Improve Narrative Variation Templates
+
+STEP 4:
+Build Content Pack Validation
+
+STEP 5:
+Expand Common Life Events
+
+STEP 6:
+Expand Isekai Events
+
+STEP 7:
+Expand Hunter Events
+
+STEP 8:
+Implement 24 Story Chains
+
+STEP 9:
+Improve Reactive Story Follow-ups
+
+STEP 10:
+Improve Narrative Pacing
+
+STEP 11:
+Improve NPC-Driven Content
+
+STEP 12:
+Improve World-Reactive Content
+
+STEP 13:
+Replayability Analytics
+
+STEP 14:
+Narrative Quality Tests
+
+STEP 15:
+Performance & Balance Tests
+
+ดำเนินการแบบ Incremental
+
+หลังจบแต่ละ Step:
+เกมต้องยังเล่นได้
+
+ห้ามเขียนทับระบบที่ดีอยู่แล้ว
+เพื่อเพิ่มจำนวน Content
+
+====================================
+36. DEFINITION OF DONE
+====================================
+
+Phase 7 สำเร็จเมื่อ:
+
+- เพิ่ม Event ใหม่ครบเป้าหมาย 320 รายการ
+- Content ทุกชิ้นผ่าน Validation
+- มี Event Chains ใหม่ 24 สาย
+- Event ต่างกันตามชาติกำเนิด
+- Event ต่างกันตามอาชีพ
+- Event ต่างกันตาม Rank
+- Event ต่างกันตาม World State
+- Event อ้างอิงอดีตได้
+- NPC มีบทบาทต่อเนื่อง
+- ตัวเลือกสมเหตุสมผล
+- ผลลัพธ์ตรงกับ Game Logic
+- มีเส้นทางสำเร็จและล้มเหลว
+- มีเส้นทางฟื้นตัวจากความผิดพลาด
+- ชีวิตพลเรือนมีเนื้อหาเพียงพอ
+- ช่วงวัยสูงอายุไม่ว่างเปล่า
+- Life Log ลดความซ้ำซาก
+- มี Content Coverage Analyzer
+- มี Narrative Quality Validator
+- มี Replayability Tracking
+- Main Story ยังทำงาน
+- World Simulation ยังทำงาน
+- Auto Play x1-x10 ไม่เสีย
+- Choice Popup ยังทำงาน
+- Mobile Portrait ยังใช้งานได้
+- Save/Load ใช้งานได้
+- Month Display เป็น 1-12
+- ไม่ใช้ Runtime AI API
+
+ห้ามรายงานว่า Phase 7 เสร็จสมบูรณ์
+หากยังมี Content Batches ที่ไม่ได้สร้าง
+หรือยังไม่ผ่านการทดสอบ
+
+เมื่อจบงานให้รายงาน:
+1. จำนวน Event ใหม่ที่สร้างจริง
+2. จำนวน Event รวมในเกม
+3. จำนวน Story Chains ที่ใช้งานได้
+4. Content Coverage แยกตามโลก
+5. จำนวน Tests ที่ผ่าน
+6. ปัญหาที่ตรวจพบ
+7. สิ่งที่ยังต้องพัฒนาต่อ
+
+FINAL PHILOSOPHY:
+
+"ชีวิตที่น่าสนใจไม่ได้เกิดจาก
+เหตุการณ์ยิ่งใหญ่ทุกเดือน
+
+แต่เกิดจากอดีตที่สร้างปัจจุบัน
+ปัจจุบันที่เปลี่ยนอนาคต
+และผู้คนที่เข้ามาเกี่ยวข้องกับชีวิต"
+
+ผู้เล่นต้องรู้สึกว่าตนเอง
+กำลังใช้ชีวิตอยู่ในโลกจริงของเกม
+
+แต่ละชีวิตมีเรื่องราวของตัวเอง
+
+บางชีวิตยิ่งใหญ่
+บางชีวิตธรรมดา
+บางชีวิตล้มเหลว
+บางชีวิตเปลี่ยนประวัติศาสตร์
+
+ทุกชีวิตต้องมีเอกลักษณ์
+
+IMPLEMENT PHASE 7 INTO THE EXISTING PROJECT.
+START WITH CONTENT AUDIT AND FIRST VALIDATED BATCH.

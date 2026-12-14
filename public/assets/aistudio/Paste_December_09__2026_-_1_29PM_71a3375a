@@ -1,0 +1,3937 @@
+
+# PHASE 11.1 — ADVANCED NPC INTELLIGENCE & AUTONOMOUS LIFE
+# ONE LIFE, TWO WORLDS
+# LIVING WORLD ENGINE 2.0
+# ADVANCED COGNITIVE AI
+# PERSONALITY SIMULATION
+# AUTONOMOUS LIFE PLANNING
+# EMOTIONAL INTELLIGENCE
+# KNOWLEDGE & MEMORY
+# SOCIAL INTELLIGENCE
+# ADAPTIVE BEHAVIOR
+# EMERGENT NPC STORIES
+# NO RUNTIME AI API
+
+==================================================
+ROLE & EXECUTION INSTRUCTION
+==================================================
+
+Act as a professional AAA game development team:
+
+- Principal Game Architect
+- Lead Gameplay AI Programmer
+- NPC Cognitive Systems Engineer
+- Behavioral Simulation Designer
+- Life Simulation Designer
+- Social Simulation Engineer
+- Procedural Narrative Designer
+- Senior RPG Systems Designer
+- Senior TypeScript Developer
+- Performance Engineer
+- Database Architect
+- Automated QA Engineer
+
+Continue developing the EXISTING project:
+
+ONE LIFE, TWO WORLDS
+ชีวิตเดียว สองโลก
+
+Continue directly after Phase 11:
+
+LIVING WORLD ENGINE 2.0
+
+Implement the ENTIRE Phase 11.1
+as one integrated development task.
+
+Do not split into user-facing subphases.
+Do not require another continuation prompt.
+Do not deliver only an AI architecture plan.
+
+Inspect the actual existing implementation.
+Extend the existing NPC Cognition architecture.
+Implement real gameplay behavior.
+Integrate all existing systems.
+Run actual tests.
+
+Do not create duplicate NPC engines.
+Do not create a second simulation kernel.
+Do not reset existing worlds or saves.
+Do not remove working gameplay features.
+Do not use runtime AI APIs.
+
+==================================================
+1. MAIN OBJECTIVE
+==================================================
+
+ยกระดับ NPC จาก:
+
+STATIC GAME CHARACTERS
+
+เป็น:
+
+AUTONOMOUS LIVING INDIVIDUALS
+
+NPC ทุกคนที่มีตัวตนในโลก
+ต้องมีชีวิตที่ดำเนินไปตามบริบทของตนเอง
+
+NPC สามารถ:
+
+มีความฝัน
+
+มีเป้าหมาย
+
+มีความสนใจ
+
+มีบุคลิก
+
+มีค่านิยม
+
+มีความสัมพันธ์
+
+มีความรู้และความทรงจำ
+
+มีความสามารถและข้อจำกัด
+
+วางแผนอนาคต
+
+ตัดสินใจด้วยตนเอง
+
+เรียนรู้จากประสบการณ์
+
+เปลี่ยนเส้นทางชีวิต
+
+ประสบความสำเร็จ
+
+พบความล้มเหลว
+
+สร้างครอบครัว
+
+สร้างผลงาน
+
+มีบทบาทต่อโลก
+
+เสียชีวิตและทิ้งประวัติศาสตร์ไว้
+
+NPC ไม่ควรรอให้ผู้เล่น
+เข้ามาเริ่มต้นเรื่องราวของพวกเขา
+
+NPC ต้องสามารถดำเนินชีวิตได้
+แม้ไม่มีปฏิสัมพันธ์กับผู้เล่น
+
+==================================================
+2. VERIFY LIVING WORLD ENGINE 2.0
+==================================================
+
+ตรวจ Source Code และผลทดสอบ Phase 11
+
+ตรวจว่ามีระบบต่อไปนี้ทำงานจริง:
+
+Simulation Kernel
+
+Canonical World State
+
+Entity Registry
+
+Command Processor
+
+Transaction System
+
+Domain Event Bus
+
+NPC Cognition
+
+Universal Action Framework
+
+Knowledge & Memory
+
+Causal History
+
+Game Director
+
+Event Arbitration
+
+Simulation LOD
+
+World Packs
+
+Content Packs
+
+Save Migration
+
+หากระบบพื้นฐานยังไม่สมบูรณ์:
+
+แก้เฉพาะ Dependency ที่จำเป็น
+ต่อ Phase 11.1 ก่อนดำเนินงาน
+
+ห้ามสร้างระบบใหม่ทับระบบเดิม
+เพื่อหลีกเลี่ยงการตรวจ Architecture
+
+รักษา Hotfix 10.5.1
+
+โดยเฉพาะ:
+
+ไม่มี Event Popup ซ้อนกัน
+
+ไม่มี Event เดิมเกิดทุกเดือน
+
+ไม่มี Optional Event Queue สะสม
+
+วัยเด็กไม่ถูกขัดจังหวะมากเกินไป
+
+การเพิ่ม NPC Intelligence
+ต้องไม่ทำให้ปัญหาเดิมกลับมา
+
+==================================================
+3. ADVANCED NPC DATA ARCHITECTURE
+==================================================
+
+ขยาย NPC Schema เดิม
+โดยใช้ Entity Registry ของ Engine 2.0
+
+NPC Identity:
+
+characterId
+worldId
+givenName
+familyName
+cultureId
+namingCultureId
+birthWorldMonth
+birthRegionId
+currentLocationId
+speciesId
+familyId
+householdId
+
+NPC Personality:
+
+personalityTraits
+personalValues
+temperament
+interests
+preferences
+behaviorTendencies
+
+NPC Cognition:
+
+needs
+motivations
+goals
+beliefs
+knowledge
+memories
+currentPlans
+decisionHistory
+
+NPC Life State:
+
+education
+career
+health
+attributes
+power
+skills
+resources
+relationships
+commitments
+activities
+achievements
+
+NPC Simulation Metadata:
+
+simulationTier
+lastDecisionWorldMonth
+nextRelevantEvaluationMonth
+stateRevision
+
+ใช้ Schema ที่เหมาะสม
+กับ Source Code จริง
+
+ไม่ต้องเก็บข้อมูลทุกช่องแบบเต็ม
+สำหรับ Background Population
+
+Derived Values ต้องคำนวณจาก State จริง
+
+ห้ามเก็บค่าเดียวกันหลายตำแหน่ง
+จนเกิดข้อมูลขัดแย้งกัน
+
+==================================================
+4. CULTURAL IDENTITY & NAME INTEGRITY
+==================================================
+
+รักษาระบบชื่อจาก Phase 10.1.1
+
+ชื่อ NPC ต้องสัมพันธ์กับ:
+
+โลก
+
+ภูมิภาค
+
+วัฒนธรรม
+
+ครอบครัว
+
+ธรรมเนียมการตั้งชื่อ
+
+ห้ามชื่อและนามสกุล
+สุ่มผสมหลายวัฒนธรรมโดยไม่มีที่มา
+
+ชื่อผสมวัฒนธรรมสามารถเกิดได้
+หากมีภูมิหลังครอบครัวรองรับ
+
+ชื่อและวัฒนธรรมไม่ใช่ตัวกำหนด:
+
+ความฉลาด
+
+ความสามารถ
+
+ความดีหรือความชั่ว
+
+ความกล้าหาญ
+
+พรสวรรค์
+
+ความซื่อสัตย์
+
+ให้ Personality และ Life Experience
+เป็นตัวกำหนดพฤติกรรมรายบุคคล
+
+ห้ามเปลี่ยนชื่อหรือ Character ID
+เมื่อ NPC เปลี่ยนเป้าหมายหรือ Simulation Tier
+
+==================================================
+5. PERSONALITY ENGINE 2.0
+==================================================
+
+ตรวจ Personality Traits เดิม
+
+ให้ใช้ระบบเดิมเป็น Canonical Source
+
+เสนอให้รองรับมิติบุคลิกต่อไปนี้
+โดย Map เข้ากับ Trait ที่มีอยู่จริง:
+
+01. Ambition
+ความทะเยอทะยาน
+
+02. Compassion
+ความเห็นอกเห็นใจ
+
+03. Discipline
+ความมีวินัย
+
+04. Courage
+ความกล้าหาญ
+
+05. Sociability
+ความชอบเข้าสังคม
+
+06. Loyalty
+ความภักดี
+
+07. Caution
+ความระมัดระวัง
+
+08. Patience
+ความอดทน
+
+09. Curiosity
+ความใฝ่รู้
+
+10. Emotional Resilience
+ความสามารถในการรับมือความกดดัน
+
+11. Openness
+การเปิดรับสิ่งใหม่
+
+12. Competitiveness
+ความชอบแข่งขัน
+
+13. Independence
+ความเป็นอิสระ
+
+14. Adaptability
+ความสามารถในการปรับตัว
+
+ไม่จำเป็นต้องเพิ่ม Trait ใหม่
+หากมี Trait เดิมที่ความหมายเทียบเท่า
+
+ใช้ช่วงคะแนนเดิมของเกม
+
+หากยังไม่มีมาตราส่วน:
+
+สามารถใช้ 0-100
+
+บุคลิกต้องมีผลต่อ:
+
+การเลือกกิจกรรม
+
+การตอบรับข้อเสนอ
+
+การวางแผนชีวิต
+
+การเลือกอาชีพ
+
+การประเมินความเสี่ยง
+
+การสร้างความสัมพันธ์
+
+การตอบสนองต่อความล้มเหลว
+
+การจัดลำดับความสำคัญ
+
+ห้าม Trait เดียว
+กำหนดพฤติกรรมทั้งหมดของ NPC
+
+ตัวอย่าง:
+
+NPC มีความกล้าหาญสูง
+แต่รักครอบครัวมาก
+
+อาจปฏิเสธภารกิจอันตราย
+เมื่อมีคนในครอบครัวต้องดูแล
+
+==================================================
+6. PERSONALITY ARCHETYPES
+==================================================
+
+เพิ่ม Personality Archetypes
+เป็นแนวทางสร้าง Initial Traits
+
+ตัวอย่าง 24 Archetypes:
+
+01. The Ambitious
+ผู้ทะเยอทะยาน
+
+02. The Scholar
+ผู้รักการเรียนรู้
+
+03. The Adventurer
+นักผจญภัย
+
+04. The Guardian
+ผู้ปกป้อง
+
+05. The Strategist
+นักวางแผน
+
+06. The Creator
+นักสร้างสรรค์
+
+07. The Entrepreneur
+ผู้ประกอบการ
+
+08. The Idealist
+ผู้มีอุดมการณ์
+
+09. The Pragmatist
+ผู้เน้นความเป็นจริง
+
+10. The Loyal Companion
+ผู้ให้ความสำคัญกับมิตรภาพ
+
+11. The Independent
+ผู้รักความเป็นอิสระ
+
+12. The Caregiver
+ผู้ชอบดูแลผู้อื่น
+
+13. The Perfectionist
+ผู้รักความสมบูรณ์แบบ
+
+14. The Explorer
+ผู้ชอบค้นพบสิ่งใหม่
+
+15. The Diplomat
+ผู้ชอบประสานความสัมพันธ์
+
+16. The Competitor
+นักแข่งขัน
+
+17. The Traditionalist
+ผู้ให้ความสำคัญกับธรรมเนียม
+
+18. The Reformer
+ผู้ต้องการสร้างความเปลี่ยนแปลง
+
+19. The Dreamer
+ผู้มีความฝัน
+
+20. The Realist
+ผู้ประเมินสิ่งต่าง ๆ ตามข้อเท็จจริง
+
+21. The Mentor
+ผู้ชอบถ่ายทอดความรู้
+
+22. The Survivor
+ผู้ให้ความสำคัญกับความมั่นคง
+
+23. The Socializer
+ผู้ชอบสร้างเครือข่าย
+
+24. The Peace Seeker
+ผู้แสวงหาชีวิตสงบ
+
+Archetype เป็น Initial Profile
+
+ไม่ใช่ Class หรือบทบาทตายตัว
+
+NPC สามารถมีหลายลักษณะร่วมกัน
+
+ห้าม NPC ที่มี Archetype เดียวกัน
+ตัดสินใจเหมือนกันทุกครั้ง
+
+ห้าม Archetype
+มอบความสามารถที่ยังไม่ได้เรียนรู้
+
+==================================================
+7. PERSONALITY DEVELOPMENT
+==================================================
+
+บุคลิกสามารถเปลี่ยนแปลงได้ตามชีวิต
+
+แยก:
+
+BASE PERSONALITY
+ลักษณะพื้นฐานระยะยาว
+
+DEVELOPED TRAITS
+ลักษณะที่เปลี่ยนจากประสบการณ์
+
+TEMPORARY EMOTIONAL STATE
+อารมณ์ชั่วคราว
+
+ตัวอย่าง:
+
+NPC ที่ประสบความสำเร็จจากการฝึกฝน
+
+อาจมีความมั่นใจมากขึ้น
+
+NPC ที่ล้มเหลวในโครงการ
+
+อาจปรับวิธีวางแผน
+
+NPC ที่ได้รับการช่วยเหลือ
+
+อาจมีความไว้ใจต่อบุคคลนั้นเพิ่มขึ้น
+
+ผลลัพธ์ต้องพิจารณาบุคลิกเดิม
+บริบท และประสบการณ์ร่วมด้วย
+
+ห้ามทุกความล้มเหลว
+ทำให้ NPC มีบุคลิกด้านลบ
+
+ห้ามบุคลิกเปลี่ยนจาก 0 เป็น 100
+จาก Event เดียวโดยไม่มีเหตุผล
+
+ใช้ Gradual Development
+
+มี Change Bounds
+
+บันทึก Origin Record
+สำหรับการเปลี่ยนแปลงสำคัญ
+
+ห้ามเปลี่ยนบุคลิกทุกเดือน
+เพียงเพื่อสร้างความหลากหลาย
+
+==================================================
+8. PERSONAL VALUES SYSTEM
+==================================================
+
+แยกค่านิยมออกจากบุคลิก
+
+รองรับ Personal Values เช่น:
+
+Family
+
+Freedom
+
+Knowledge
+
+Achievement
+
+Security
+
+Wealth
+
+Honor
+
+Justice
+
+Compassion
+
+Duty
+
+Adventure
+
+Creativity
+
+Community
+
+Recognition
+
+Tradition
+
+Innovation
+
+NPC แต่ละคนสามารถให้ความสำคัญ
+กับค่านิยมหลายด้านไม่เท่ากัน
+
+ตัวอย่าง:
+
+NPC A:
+
+Family สูง
+Security สูง
+Wealth ปานกลาง
+
+NPC B:
+
+Knowledge สูง
+Innovation สูง
+Recognition ต่ำ
+
+NPC C:
+
+Achievement สูง
+Adventure สูง
+Security ต่ำกว่า NPC A
+
+ค่านิยมต้องส่งผลต่อ Utility
+และการตัดสินใจจริง
+
+ไม่ใช้ค่านิยมเป็นตัวตัดสิน
+คุณค่าของบุคคล
+
+ไม่บังคับทุก NPC
+ต้องอยากมีเงินหรือพลังมากที่สุด
+
+==================================================
+9. MOTIVATION & NEEDS ENGINE
+==================================================
+
+สร้างหรือขยาย Motivation Model
+
+ความต้องการตัวอย่าง:
+
+Physical Wellbeing
+
+Safety
+
+Financial Stability
+
+Belonging
+
+Social Connection
+
+Knowledge
+
+Competence
+
+Recognition
+
+Independence
+
+Purpose
+
+Family Responsibility
+
+Self-Fulfillment
+
+ความต้องการอาจเพิ่มหรือลด
+ตามสถานการณ์จริง
+
+ตัวอย่าง:
+
+NPC ตกงาน
+
+ให้ความสำคัญกับรายได้
+และความมั่นคงเพิ่มขึ้น
+
+NPC มีลูกเล็ก
+
+อาจให้ความสำคัญกับเวลา
+และภาระครอบครัวเพิ่มขึ้น
+
+NPC มีทรัพยากรเพียงพอ
+
+อาจมีโอกาสทำงานวิจัย
+หรือกิจกรรมที่สนใจมากขึ้น
+
+ห้าม Motivation ทำงานแบบสุ่มทุกเดือน
+
+ห้ามทุก Need
+ต้องกลายเป็น Event ให้ผู้เล่นตอบ
+
+ระบบ Needs ใช้ภายใน NPC Cognition
+
+ไม่เพิ่ม Fatigue Meter ให้ผู้เล่น
+
+==================================================
+10. EMOTIONAL INTELLIGENCE
+==================================================
+
+สร้าง Emotional State Model
+ที่เชื่อมกับ Mood และ Stress เดิม
+
+อารมณ์ตัวอย่าง:
+
+Joy
+ความสุข
+
+Sadness
+ความเศร้า
+
+Anger
+ความโกรธ
+
+Fear
+ความกลัว
+
+Hope
+ความหวัง
+
+Confidence
+ความมั่นใจ
+
+Disappointment
+ความผิดหวัง
+
+Concern
+ความกังวล
+
+Gratitude
+ความรู้สึกขอบคุณ
+
+Pride
+ความภาคภูมิใจ
+
+Emotional State ต้องเกิดจาก:
+
+Actual Events
+
+Personal Appraisal
+
+Personality
+
+Relationships
+
+Current Goals
+
+Health
+
+Known Circumstances
+
+ใช้ Emotion Intensity
+และ Decay Rules ตามความเหมาะสม
+
+อารมณ์ชั่วคราวสามารถลดลงตามเวลา
+
+ประสบการณ์สำคัญอาจส่งผล
+ผ่าน Memory และ Personality Development
+
+ห้ามใช้ Emotional State
+วินิจฉัยภาวะสุขภาพจิตจากคะแนนอย่างเดียว
+
+ห้าม NPC ทุกคน
+ตอบสนองเหตุการณ์เดียวกันเหมือนกัน
+
+ห้าม NPC Emotion
+เปลี่ยน World Truth
+
+ห้ามระบบบังคับผู้เล่น
+ต้องรู้สึกเหมือน NPC
+
+==================================================
+11. INDIVIDUAL INTERESTS & PREFERENCES
+==================================================
+
+NPC ต้องมีความสนใจเฉพาะตัว
+
+ตัวอย่าง:
+
+การอ่าน
+
+ดนตรี
+
+ศิลปะ
+
+กีฬา
+
+การทำอาหาร
+
+การเดินทาง
+
+ธรรมชาติ
+
+การค้า
+
+เทคโนโลยี
+
+การวิจัย
+
+เวทมนตร์
+
+ประวัติศาสตร์
+
+การฝึกฝน
+
+การดูแลครอบครัว
+
+ความสนใจสามารถเปลี่ยนตามวัย
+
+ใช้ข้อมูล:
+
+Interest ID
+
+Intensity
+
+First Discovered Month
+
+Related Experiences
+
+Relevant Skills
+
+Current Status
+
+Interest ไม่เท่ากับ Talent
+
+NPC ที่สนใจเวทมนตร์
+ไม่จำเป็นต้องมีพรเวทมนตร์
+
+NPC ที่สนใจวิทยาศาสตร์
+ไม่จำเป็นต้องเป็นนักวิจัย
+
+แต่ความสนใจสามารถสร้าง:
+
+กิจกรรม
+
+เป้าหมาย
+
+โอกาส
+
+ความสัมพันธ์
+
+การตัดสินใจด้านอาชีพ
+
+เมื่อเงื่อนไขรองรับ
+
+==================================================
+12. HIERARCHICAL GOAL SYSTEM
+==================================================
+
+ยกระดับ Goal Engine
+
+แบ่งเป้าหมายเป็นหลายระดับ
+
+IMMEDIATE GOALS:
+
+สิ่งที่จำเป็นในสถานการณ์ปัจจุบัน
+
+SHORT-TERM GOALS:
+
+แผนประมาณ 1-6 เดือน
+
+MEDIUM-TERM GOALS:
+
+แผนประมาณ 6-24 เดือน
+
+LONG-TERM GOALS:
+
+แผนหลายปี
+
+LIFETIME ASPIRATIONS:
+
+ความฝันระยะยาวของชีวิต
+
+ระยะเวลาเป็นแนวทาง
+ไม่ใช่ข้อบังคับทุกเป้าหมาย
+
+Goal Record:
+
+goalId
+ownerId
+goalType
+motivationSource
+priority
+requirements
+dependencies
+progress
+currentPlanId
+createdWorldMonth
+targetWorldMonth หากมี
+status
+resolutionReason
+
+สถานะ:
+
+PROPOSED
+
+ACTIVE
+
+BLOCKED
+
+WAITING
+
+COMPLETED
+
+FAILED
+
+ABANDONED
+
+REPLACED
+
+NPC สามารถมีหลาย Goal พร้อมกัน
+
+แต่ต้องอยู่ในขอบเขต
+Activity Allocation และ Resources จริง
+
+ห้ามทุก Goal
+ได้รับ Progress เต็มที่พร้อมกัน
+
+==================================================
+13. LIFE ASPIRATION LIBRARY
+==================================================
+
+สร้างหรือขยาย Aspiration Definitions
+
+เป้าหมายประมาณ 72 รูปแบบ
+ตามระบบที่มีอยู่จริง
+
+COMMON — 24
+
+ตัวอย่าง:
+
+เรียนจบ
+
+มีอาชีพมั่นคง
+
+ดูแลครอบครัว
+
+สร้างกิจการ
+
+มีบ้านของตนเอง
+
+เดินทางไปสถานที่ใหม่
+
+เป็นผู้เชี่ยวชาญ
+
+ถ่ายทอดความรู้
+
+พัฒนาชุมชน
+
+มีชีวิตที่สงบสุข
+
+ISEKAI — 24
+
+ตัวอย่าง:
+
+เป็นนักเวท
+
+สร้างสำนักเวท
+
+คิดค้นศาสตร์ใหม่
+
+เป็นช่างฝีมือชั้นยอด
+
+เป็นนักผจญภัยที่มีชื่อเสียง
+
+ค้นคว้าความรู้โบราณ
+
+สร้างเครือข่ายการค้า
+
+เป็นผู้รักษาที่เชี่ยวชาญ
+
+มีบทบาทในอาณาจักร
+
+ถ่ายทอดวิชาให้คนรุ่นใหม่
+
+HUNTER — 24
+
+ตัวอย่าง:
+
+เป็น Hunter ที่ได้รับการรับรอง
+
+พัฒนาพลังเฉพาะตัว
+
+คิดค้นเทคโนโลยี Gate
+
+ก่อตั้งกิลด์
+
+เป็นนักวิจัย
+
+สร้างอุปกรณ์สำหรับ Hunter
+
+เป็นผู้เชี่ยวชาญด้านภารกิจ
+
+พัฒนาอุตสาหกรรม
+
+มีชีวิตพลเรือนที่มั่นคง
+
+เกษียณจากการทำภารกิจ
+
+ทุก Aspiration ต้องมี:
+
+Eligibility
+
+Progress Criteria
+
+Possible Action Paths
+
+Required Resources
+
+Success Criteria
+
+Failure or Revision Conditions
+
+ห้าม Aspiration เป็นเพียงข้อความ
+
+หากความฝันต้องใช้ระบบที่ยังไม่มี:
+
+ระบุเป็น Deferred Content
+
+ไม่เปิดให้ใช้งานจนมี Logic รองรับ
+
+==================================================
+14. GOAL-ORIENTED ACTION PLANNING
+==================================================
+
+ใช้ Bounded Goal-Oriented Planning
+ร่วมกับ Utility AI เดิม
+
+NPC ต้องสามารถสร้างแผน
+จาก Action Definitions ที่มีอยู่จริง
+
+ตัวอย่าง:
+
+GOAL:
+เป็นนักวิจัย
+
+POSSIBLE PLAN:
+
+ศึกษาพื้นฐาน
+
+สมัครสถานศึกษา
+
+พัฒนาทักษะที่เกี่ยวข้อง
+
+สำเร็จการศึกษา
+
+สมัครงาน
+
+เข้าร่วมโครงการ
+
+สะสมผลงาน
+
+แผนไม่จำเป็นต้องสำเร็จทุกขั้น
+
+หากไม่มีเงินเรียน:
+
+ค้นหาโอกาสทุน
+
+ทำงานตามคุณสมบัติ
+
+เลือกสถานศึกษาทางเลือก
+
+เลื่อนเป้าหมายออกไป
+
+หรือปรับเป้าหมายใหม่
+
+Plan Record:
+
+planId
+ownerId
+goalId
+actionSteps
+currentStep
+preconditions
+requiredResources
+expectedDuration
+progress
+status
+replanReason
+
+ใช้ Bounded Search
+
+กำหนด:
+
+Maximum Planning Depth
+
+Maximum Candidate Actions
+
+Maximum Active Plans
+
+Replanning Budget
+
+ตาม Simulation Tier
+
+ห้ามค้นหาแผนแบบไม่จำกัด
+
+ห้าม NPC วางแผนโดยใช้
+Action ที่ยังไม่มี Handler
+
+==================================================
+15. UTILITY DECISION ENGINE
+==================================================
+
+ปรับ Utility Scoring ให้พิจารณา
+หลายปัจจัยร่วมกัน
+
+แนวคิดสูตร:
+
+Utility(action) =
+
+Goal Relevance
+
++ Personal Value Alignment
+
++ Expected Benefit
+
++ Current Need
+
++ Relationship Influence
+
++ Opportunity Quality
+
+- Resource Cost
+
+- Perceived Risk
+
+- Time Cost
+
+- Commitment Conflict
+
+- Switching Cost
+
+สูตรนี้เป็นแนวทาง
+
+ให้ปรับเข้ากับ Utility Model เดิม
+
+ทุก Candidate ต้องผ่าน:
+
+Age Eligibility
+
+World Eligibility
+
+Knowledge Requirements
+
+Career Requirements
+
+Power Requirements
+
+Location Requirements
+
+Authority Requirements
+
+Resource Requirements
+
+ก่อนคำนวณ Utility
+
+ห้าม Utility สูง
+ทำให้ Action ที่เป็นไปไม่ได้
+กลายเป็น Action ที่ทำได้
+
+ใช้ Normalized Scores
+
+ห้าม Factor ที่มีหน่วยต่างกัน
+ครอบงำ Utility โดยไม่ได้ตั้งใจ
+
+หากมีหลาย Action ที่เหมาะสมใกล้เคียงกัน:
+
+สามารถใช้ Seeded Randomness
+เพื่อสร้างความแตกต่างรายบุคคล
+
+ห้ามสุ่ม Action ที่ขัดกับ Goal
+เพียงเพื่อสร้างความดราม่า
+
+==================================================
+16. DECISION STABILITY & REPLANNING
+==================================================
+
+ป้องกัน NPC เปลี่ยนเป้าหมาย
+หรือเปลี่ยนแผนทุกเดือนโดยไม่มีเหตุผล
+
+ใช้:
+
+Commitment Strength
+
+Plan Persistence
+
+Switching Cost
+
+Reevaluation Interval
+
+Material Change Detection
+
+เหตุผลในการ Replan:
+
+ทรัพยากรไม่พอ
+
+สุขภาพเปลี่ยนแปลง
+
+เป้าหมายสำเร็จ
+
+โอกาสหมดอายุ
+
+องค์กรเปลี่ยนแปลง
+
+ได้รับข้อมูลใหม่
+
+เกิดความขัดแย้งกับภาระอื่น
+
+NPC เปลี่ยนค่านิยมจากประสบการณ์จริง
+
+หากไม่มีสถานการณ์สำคัญเปลี่ยน:
+
+ให้ดำเนินแผนเดิมต่อไป
+
+ห้ามสมัครงานใหม่ทุกเดือน
+ทั้งที่มีงานมั่นคงและไม่มีแรงจูงใจ
+
+ห้ามเริ่มโครงการใหม่ทุกเดือน
+โดยทิ้งโครงการเดิมทั้งหมด
+
+ห้าม NPC เปลี่ยน Focus
+แล้วได้รับ Activity Budget เพิ่มฟรี
+
+==================================================
+17. BELIEF & KNOWLEDGE INTELLIGENCE
+==================================================
+
+รักษาการแยก:
+
+WORLD TRUTH
+
+CHARACTER KNOWLEDGE
+
+CHARACTER BELIEF
+
+NPC รับรู้ข้อมูลจาก:
+
+ประสบการณ์ตรง
+
+การสังเกต
+
+ครอบครัว
+
+เพื่อน
+
+การศึกษา
+
+ข่าว
+
+เอกสาร
+
+การวิจัย
+
+องค์กรที่ตนมีสิทธิ์เข้าถึง
+
+ข้อมูลจากผู้อื่น
+
+Knowledge Record:
+
+knowledgeId
+ownerId
+subjectId
+factType
+knownValue
+sourceId
+acquiredMonth
+lastVerifiedMonth
+confidence
+verificationStatus
+visibilityScope
+
+NPC สามารถเข้าใจผิดได้
+
+แต่ World Truth ต้องไม่เปลี่ยน
+
+ตัวอย่าง:
+
+NPC ได้ยินว่ากิจการหนึ่งกำลังขาดทุน
+
+หากเป็นข้อมูลที่ยังไม่ยืนยัน
+
+NPC อาจตัดสินใจตรวจสอบเพิ่มเติม
+
+ไม่ถือว่ากิจการขาดทุนจริงทันที
+
+ห้าม NPC รู้ Hidden Potential
+
+ห้าม NPC รู้แผนลับของผู้เล่น
+จากการอ่าน Global State โดยตรง
+
+ห้าม NPC รู้อนาคตของ Main Story
+
+==================================================
+18. INFORMATION PROPAGATION
+==================================================
+
+ให้ข้อมูลสามารถแพร่กระจาย
+ผ่านโลกและเครือข่ายสังคม
+
+ตัวอย่าง:
+
+นักวิจัยค้นพบเทคโนโลยี
+
+ข้อมูลถูกเผยแพร่ในสถาบัน
+
+บุคลากรที่เข้าถึงข้อมูล
+เรียนรู้เกี่ยวกับเทคโนโลยีนั้น
+
+องค์กรอื่นอาจรับรู้ภายหลัง
+ผ่านการเผยแพร่หรือความร่วมมือ
+
+Information Transfer ต้องตรวจ:
+
+Source
+
+Receiver
+
+Communication Channel
+
+Location
+
+Access Rights
+
+Confidentiality
+
+Time Delay
+
+Source Reliability
+
+ห้ามข่าวสารทุกประเภท
+กระจายไปยัง NPC ทุกคนทันที
+
+ข้อมูลสาธารณะสามารถใช้
+Region-Level หรือ Organization-Level
+Knowledge Access Rules
+
+ไม่จำเป็นต้องคัดลอกข่าวเดียวกัน
+ไปเก็บใน NPC ทุกคน
+
+ป้องกัน Information Propagation Loops
+
+ห้ามข่าวลือหนึ่งรายการ
+ถูกบันทึกซ้ำทุกเดือน
+
+==================================================
+19. MEMORY ENGINE 2.0
+==================================================
+
+จัด Structured Memory ตามประเภท
+
+EPISODIC MEMORY:
+
+ประสบการณ์ที่เคยเกิดขึ้น
+
+SOCIAL MEMORY:
+
+ประสบการณ์ระหว่างบุคคล
+
+KNOWLEDGE MEMORY:
+
+ความรู้ที่ได้รับ
+
+COMMITMENT MEMORY:
+
+คำสัญญาและหน้าที่
+
+ACHIEVEMENT MEMORY:
+
+ความสำเร็จและความล้มเหลว
+
+IDENTITY MEMORY:
+
+เหตุการณ์สำคัญในชีวิต
+
+Memory Record:
+
+memoryId
+ownerId
+originRecordIds
+involvedCharacterIds
+worldMonth
+memoryType
+importance
+emotionalAssociation
+relevanceTags
+knownOutcome
+lastRecalledMonth
+
+Memory ต้องอ้างอิงเหตุการณ์จริง
+
+ห้ามสร้าง Shared Memory
+หากตัวละครไม่เคยพบกัน
+
+ห้าม NPC ที่รู้จักผู้เล่นครั้งแรก
+เรียกผู้เล่นว่าเพื่อนวัยเด็ก
+
+ห้าม Memory เปลี่ยนชื่อ Actor
+เพราะมี NPC คนใหม่อยู่ใกล้กว่า
+
+==================================================
+20. MEMORY RETRIEVAL & SALIENCE
+==================================================
+
+ไม่จำเป็นต้องค้นหาความทรงจำทั้งหมด
+ทุกครั้งที่ NPC ตัดสินใจ
+
+เลือก Memory ที่เกี่ยวข้องจาก:
+
+Current Action
+
+Related Actors
+
+Current Goal
+
+Situation Category
+
+Relevant Location
+
+Importance
+
+Recency
+
+Unresolved Commitments
+
+ใช้ Indexed Memory Retrieval
+
+ความทรงจำสำคัญ
+อาจยังมีผลแม้ผ่านไปหลายปี
+
+ความทรงจำทั่วไป
+สามารถลดความสำคัญตามเวลา
+
+แต่ห้ามลบข้อเท็จจริงจาก World History
+
+ห้ามลบคำสัญญาที่ยังไม่สิ้นสุด
+
+ห้ามลบข้อมูลครอบครัวที่จำเป็น
+
+ห้ามลบ Origin Record
+ที่ Story Thread ยังอ้างอิงอยู่
+
+Memory ของบรรพบุรุษ
+ไม่ถูกคัดลอกให้ลูกหลานโดยอัตโนมัติ
+
+ลูกหลานต้องเรียนรู้ประวัติ
+ผ่านช่องทางที่มีอยู่จริง
+
+==================================================
+21. EXPERIENCE-BASED LEARNING
+==================================================
+
+NPC สามารถเรียนรู้จากผลลัพธ์
+
+แยก:
+
+Skill Learning
+
+Behavior Adaptation
+
+Risk Calibration
+
+Knowledge Acquisition
+
+Relationship Learning
+
+ตัวอย่าง:
+
+NPC ล้มเหลวในภารกิจ
+เพราะเตรียมอุปกรณ์ไม่เพียงพอ
+
+ในอนาคต NPC อาจ:
+
+ให้ความสำคัญกับการเตรียมตัว
+
+เลือกทีมที่เหมาะสม
+
+ประเมินต้นทุนแตกต่างจากเดิม
+
+แต่ต้องเป็นบทเรียน
+จากสาเหตุที่ NPC รับรู้ได้
+
+ห้าม NPC รู้ Root Cause ที่แท้จริง
+โดยไม่มีข้อมูลรองรับ
+
+ห้ามความล้มเหลวครั้งเดียว
+ทำให้ NPC หลีกเลี่ยงกิจกรรมนั้นตลอดชีวิต
+
+ใช้ Bounded Learning
+
+ป้องกัน Utility Weights
+เพิ่มหรือลดแบบไร้ขีดจำกัด
+
+ห้าม Learning Engine
+เปลี่ยนกฎพื้นฐานของเกมเอง
+
+==================================================
+22. AUTONOMOUS DAILY LIFE
+==================================================
+
+NPC ต้องมีรูปแบบชีวิตประจำตัว
+
+ใช้ Monthly Activity Allocation เดิม
+
+ไม่เพิ่ม Daily Timer
+
+กิจกรรมหลัก:
+
+การเรียน
+
+การทำงาน
+
+การฝึกฝน
+
+การดูแลสุขภาพ
+
+การใช้เวลากับครอบครัว
+
+การทำงานอดิเรก
+
+การเข้าสังคม
+
+การเดินทาง
+
+การบริหารทรัพย์สิน
+
+การพัฒนาโครงการ
+
+การพักผ่อน
+
+Lifestyle สามารถแตกต่างกัน
+
+NPC นักวิจัย:
+
+เน้นการศึกษาและโครงการ
+
+NPC นักผจญภัย:
+
+เน้นการฝึกและภารกิจ
+
+NPC พ่อค้า:
+
+เน้นการค้าและเครือข่าย
+
+NPC ผู้เกษียณ:
+
+อาจเน้นครอบครัว
+หรือกิจกรรมที่สนใจ
+
+ห้ามทุก NPC
+มี Lifestyle เดียวกันตลอดชีวิต
+
+กิจวัตรที่เกิดเป็นประจำ
+ให้ประมวลผลอัตโนมัติ
+
+ไม่สร้าง Player Event ทุกครั้ง
+
+==================================================
+23. NPC LIFE STAGE DEVELOPMENT
+==================================================
+
+ใช้ AgeMonths และ Species Lifecycle
+
+สำหรับมนุษย์:
+
+AGE 0-2:
+
+ผู้ปกครองมีบทบาทหลัก
+
+เน้นพัฒนาการและการดูแล
+
+AGE 3-5:
+
+เริ่มมีความสนใจและความชอบ
+
+AGE 6-11:
+
+เรียนรู้
+
+สร้างมิตรภาพ
+
+พัฒนาทักษะทั่วไป
+
+ค้นพบงานอดิเรก
+
+AGE 12-17:
+
+สำรวจความสนใจและเส้นทางอนาคต
+
+พัฒนาพรสวรรค์เมื่อปลดล็อกแล้ว
+
+AGE 18-29:
+
+เลือกอาชีพ
+
+สร้างความสัมพันธ์แบบผู้ใหญ่
+
+สร้างความเป็นอิสระ
+
+AGE 30-59:
+
+พัฒนาความเชี่ยวชาญ
+
+ปรับเปลี่ยนเป้าหมาย
+
+ดูแลครอบครัวหรือใช้ชีวิตตามต้องการ
+
+AGE 60+:
+
+ปรับกิจกรรมตามสุขภาพ
+
+สามารถทำงานต่อ
+
+ถ่ายทอดความรู้
+
+หรือเกษียณตามบริบท
+
+ไม่บังคับใช้ช่วงวัยมนุษย์
+กับทุกเผ่าพันธุ์
+
+ไม่บังคับทุก NPC
+ต้องแต่งงานหรือมีลูก
+
+รักษาอิสระของแต่ละบุคคล
+
+==================================================
+24. AGE 12 BLESSING & AWAKENING
+==================================================
+
+รักษากฎสำคัญ:
+
+12 YEARS = 144 MONTHS
+
+ก่อนอายุ 12 ปี:
+
+NPC สามารถเรียนรู้ทักษะทั่วไป
+
+มีความสนใจ
+
+มีความถนัดพื้นฐาน
+
+แต่ยังไม่ได้รับพรพิเศษ
+ที่กำหนดให้ปลดล็อกเมื่ออายุ 12 ปี
+
+ISEKAI:
+
+เมื่อ NPC อายุครบ 12 ปี
+
+เข้าสู่ Mandatory Blessing Milestone
+
+ประมวลผลพิธีตามเงื่อนไข Lore
+
+ห้ามสุ่มทิ้ง Milestone
+
+ห้ามได้รับพรซ้ำ
+
+HUNTER:
+
+First Gate เป็น World Milestone
+
+เกิดเมื่อ World Month 144
+ใน Scenario เริ่มต้นเดิม
+
+เกิดเพียงครั้งเดียวต่อโลก
+
+NPC ที่มีอายุถึงเกณฑ์แล้ว
+สามารถเข้าสู่ Awakening Evaluation
+เมื่อกฎโลกอนุญาต
+
+ไม่รับประกันว่าทุกคนตื่นพลัง
+
+NPC ที่ไม่ได้ตื่นพลัง
+สามารถมีชีวิตและเป้าหมายอื่นได้
+
+NPC ไม่ต้องเปิด Popup
+ให้ผู้เล่นตัดสินใจแทนทุกคน
+
+NPC ที่ได้พรหรือพลังใหม่
+สามารถปรับ Life Plan
+
+แต่ไม่บังคับให้เปลี่ยนอาชีพตามพลัง
+
+==================================================
+25. AUTONOMOUS EDUCATION & CAREER
+==================================================
+
+NPC ต้องเลือกการศึกษาและอาชีพ
+ตามบริบทจริง
+
+พิจารณา:
+
+Interests
+
+Personality
+
+Life Goals
+
+Family Circumstances
+
+Qualifications
+
+Skills
+
+Resources
+
+Available Institutions
+
+Job Market
+
+Location
+
+Health
+
+Power Status
+
+NPC สามารถ:
+
+สมัครเรียน
+
+สำเร็จการศึกษา
+
+สมัครงาน
+
+เปลี่ยนงาน
+
+เลื่อนตำแหน่ง
+
+เริ่มกิจการ
+
+ตกงาน
+
+ฝึกทักษะใหม่
+
+เกษียณ
+
+กลับมาทำงาน
+
+ห้ามได้รับตำแหน่ง
+โดยไม่มี Vacancy หรือ Authority
+
+ห้ามสร้างเงินเดือน
+หากไม่มี Employment Record จริง
+
+ห้ามเปลี่ยนอาชีพทุกเดือน
+โดยไม่มีเหตุผล
+
+ตัวละครที่มีพรสวรรค์เหมือนกัน
+สามารถเลือกอาชีพแตกต่างกันได้
+
+==================================================
+26. AUTONOMOUS POWER DEVELOPMENT
+==================================================
+
+NPC ที่มีพลังสามารถ:
+
+ฝึกฝน
+
+เรียนรู้สกิล
+
+หาผู้สอน
+
+ศึกษาตำรา
+
+เข้าร่วมสถาบัน
+
+ทำภารกิจ
+
+พัฒนาความชำนาญ
+
+ค้นคว้าการวิวัฒนาการ
+
+คิดค้นสกิลเฉพาะตัว
+
+ถ่ายทอดความรู้
+
+ใช้ Power & Ability Framework เดิม
+
+NPC ต้องใช้:
+
+เวลา
+
+ทรัพยากร
+
+คุณสมบัติ
+
+ความรู้
+
+การฝึกจริง
+
+ไม่เพิ่ม Mastery จากข้อความเพียงอย่างเดียว
+
+ห้าม NPC ได้รับพลังฟรี
+เพราะผู้เล่นแข็งแกร่งขึ้น
+
+ห้ามสร้างคู่แข่ง Rank SSS
+เพื่อให้เทียบเท่าผู้เล่นโดยอัตโนมัติ
+
+หาก NPC คิดค้นสกิลสำเร็จ:
+
+สร้าง Custom Skill Definition จริง
+
+บันทึกผู้คิดค้น
+
+บันทึกต้นทุน
+
+บันทึกผลการวิจัย
+
+บันทึกข้อจำกัด
+
+บันทึกสิทธิ์การเข้าถึง
+
+ผู้เล่นสามารถเรียนรู้ได้
+เมื่อมีช่องทางและคุณสมบัติจริง
+
+==================================================
+27. SOCIAL INTELLIGENCE
+==================================================
+
+ใช้ Relationship Graph เดิม
+
+NPC สามารถสร้างความสัมพันธ์
+ระหว่าง NPC ด้วยกันเอง
+
+ประเภท:
+
+Friendship
+
+Mentorship
+
+Classmate
+
+Colleague
+
+Teammate
+
+Rivalry
+
+Business Partnership
+
+Family
+
+Adult Romantic Relationship
+
+Organization Relationship
+
+ความสัมพันธ์ต้องพิจารณา:
+
+Compatibility
+
+Shared Experiences
+
+Trust
+
+Respect
+
+Familiarity
+
+Affection
+
+Conflict
+
+Location
+
+Available Time
+
+Personal Values
+
+ห้ามสร้าง Relationship Edge
+ระหว่าง NPC ทุกคู่
+
+ใช้ Sparse Social Graph
+
+NPC อาจมีเพื่อนสนิท
+ที่ไม่รู้จักผู้เล่น
+
+NPC อาจมีคู่แข่ง
+ในอาชีพเดียวกัน
+
+NPC อาจมีอาจารย์
+หรือบุคคลที่เคารพ
+
+ห้ามผู้เล่นเป็นศูนย์กลาง
+ของทุกเครือข่ายสังคม
+
+==================================================
+28. NPC SOCIAL INITIATIVE
+==================================================
+
+NPC สามารถเป็นฝ่ายเริ่มต้น
+ปฏิสัมพันธ์กับผู้เล่นได้
+
+ตัวอย่าง:
+
+ชวนทำกิจกรรมที่สนใจร่วมกัน
+
+ขอคำแนะนำ
+
+ชวนเข้าร่วมโครงการ
+
+เสนอความร่วมมือ
+
+ขอความช่วยเหลือ
+
+แนะนำบุคคลใหม่
+
+ชวนสมัครงาน
+
+เสนอการฝึกฝนร่วมกัน
+
+ติดต่อเพื่อรักษามิตรภาพ
+
+เชิญร่วมกิจกรรมครอบครัว
+
+แต่ทุก Initiative ต้องมี:
+
+Actual Motivation
+
+Relevant Relationship
+
+Specific Objective
+
+Valid Actor
+
+Feasible Action
+
+Available Resources
+
+Known Context
+
+Communication Channel
+
+Expiry หากมี
+
+ห้าม NPC สุ่มชวนผู้เล่น
+เพียงเพราะ Relationship สูง
+
+ห้ามข้อเสนอเดียวกัน
+เกิดซ้ำทุกเดือน
+
+หากผู้เล่นปฏิเสธ:
+
+NPC สามารถ:
+
+ยอมรับการปฏิเสธ
+
+ดำเนินแผนอื่น
+
+หาผู้ร่วมงานคนอื่น
+
+เปลี่ยนแผน
+
+เลื่อนโครงการ
+
+ยกเลิกโครงการ
+
+ไม่สร้างข้อเสนอเดิมซ้ำทันที
+
+==================================================
+29. MULTI-ACTOR PLANNING & NEGOTIATION
+==================================================
+
+รองรับ Action ที่ต้องมีหลายบุคคล
+
+เช่น:
+
+โครงการวิจัย
+
+ภารกิจทีม
+
+การก่อตั้งธุรกิจ
+
+การสอน
+
+การร่วมลงทุน
+
+การทำงานร่วมกัน
+
+กระบวนการ:
+
+Actor A สร้าง Proposal
+
+ตรวจคุณสมบัติ Actor B
+
+Actor B ประเมิน Proposal
+
+ตอบรับ
+
+ปฏิเสธ
+
+ขอเปลี่ยนเงื่อนไข
+
+หรือรอข้อมูลเพิ่มเติม
+
+หากทุกฝ่ายยอมรับ:
+
+สร้าง Commitment Record
+
+จองทรัพยากรที่จำเป็น
+
+เริ่ม Action หรือ Project
+
+ห้ามทุก NPC ตอบตกลง
+เพราะผู้เล่นเป็นบุคคลสำคัญ
+
+ห้ามนับ Proposal
+เป็นโครงการที่สำเร็จแล้ว
+
+ห้ามใช้ Resource เดียวกัน
+กับหลายแผนที่ขัดแย้งกัน
+
+หากมีข้อเสนอแข่งขันกัน:
+
+ใช้ Authority
+
+Eligibility
+
+Utility
+
+Resource Reservation
+
+และ Stable Conflict Resolution
+
+==================================================
+30. COMMITMENT & RESPONSIBILITY
+==================================================
+
+ใช้ Commitment Framework เดิม
+
+ทุก NPC สามารถมีภาระผูกพัน:
+
+Employment
+
+Education
+
+Family Responsibilities
+
+Project Responsibilities
+
+Mission Agreement
+
+Training Schedule
+
+Financial Obligations
+
+Personal Promises
+
+Organization Duties
+
+Commitment Record:
+
+commitmentId
+participants
+ownerId
+requiredActions
+resourceObligations
+startWorldMonth
+dueWorldMonth
+status
+originRecordIds
+
+NPC ต้องพิจารณา Commitment
+ก่อนเลือก Action ใหม่
+
+หากไม่สามารถทำตามได้:
+
+เจรจาใหม่
+
+เปลี่ยนผู้รับผิดชอบ
+
+เลื่อนกำหนด
+
+ยกเลิกตามกฎ
+
+หรือรับผลของการไม่ทำตาม
+
+ห้าม NPC ลืมคำสัญญาทุกเดือน
+
+ห้าม Commitment
+ค้างอยู่ตลอดไปโดยไม่มีเงื่อนไขปิด
+
+==================================================
+31. FAMILY & HOUSEHOLD INTELLIGENCE
+==================================================
+
+NPC ที่อยู่ในครอบครัว
+ต้องมีความสัมพันธ์กับ Household State
+
+ตัวอย่าง:
+
+การจัดสรรรายได้
+
+ค่าใช้จ่ายครัวเรือน
+
+การดูแลเด็ก
+
+การเลือกสถานศึกษา
+
+การวางแผนที่อยู่อาศัย
+
+การดูแลสมาชิกที่เจ็บป่วย
+
+การสนับสนุนอาชีพ
+
+การส่งต่อความรู้
+
+แต่ละคนยังมี Personal Goals
+
+ไม่บังคับทุกคนในครอบครัว
+มีเป้าหมายเหมือนกัน
+
+รองรับ Household Decisions
+จากบุคคลที่มีบทบาทจริง
+
+การเปลี่ยนแปลงสำคัญ
+อาจต้องได้รับความยินยอม
+จากผู้เกี่ยวข้องตามกฎโลก
+
+ความสัมพันธ์แบบผู้ใหญ่
+ต้องเป็นไปตามเกณฑ์อายุ
+
+อย่างน้อย 18 ปี
+หรือเกณฑ์ที่เข้มงวดกว่าตาม Lore
+
+ห้ามสร้างคู่ชีวิตหรือลูก
+ให้ผู้เล่นโดยไม่มีการตัดสินใจ
+และเงื่อนไขรองรับ
+
+==================================================
+32. INDIVIDUAL ECONOMIC BEHAVIOR
+==================================================
+
+NPC ต้องมีพฤติกรรมทางเศรษฐกิจ
+แตกต่างกันตามชีวิต
+
+ตัวอย่าง:
+
+ผู้เน้นความมั่นคง
+
+ผู้เน้นการลงทุน
+
+ผู้เน้นการศึกษา
+
+ผู้ให้ความสำคัญกับครอบครัว
+
+ผู้บริโภคตามงานอดิเรก
+
+ผู้ประหยัดเพื่อเป้าหมายระยะยาว
+
+ใช้ Economy Engine เดิม
+
+NPC สามารถ:
+
+วางแผนค่าใช้จ่าย
+
+ออมเงิน
+
+ซื้อสินค้า
+
+ลงทุน
+
+กู้เงินตามเงื่อนไข
+
+ชำระหนี้
+
+สนับสนุนครอบครัว
+
+ปรับแผนเมื่อรายได้เปลี่ยน
+
+ห้าม NPC มีเงินไม่จำกัด
+
+ห้าม NPC ซื้อสินค้าที่ไม่มี Inventory
+
+ห้ามธุรกรรมเกิดจาก Utility Score
+โดยไม่มี Transaction จริง
+
+ห้าม NPC ทุกคน
+กลายเป็นนักลงทุนเหมือนกัน
+
+==================================================
+33. AUTONOMOUS RESEARCH & INVENTION
+==================================================
+
+NPC ที่มีความรู้และทรัพยากร
+สามารถเริ่มโครงการวิจัยเอง
+
+ใช้ Research Project Framework เดิม
+
+ตัวอย่าง Isekai:
+
+ศึกษาสมุนไพร
+
+ค้นคว้าเวทมนตร์
+
+สร้างอุปกรณ์
+
+พัฒนาวิชาการรักษา
+
+ศึกษาศาสตร์การเกษตร
+
+ตัวอย่าง Hunter:
+
+ศึกษาพลังต่างมิติ
+
+พัฒนาอุปกรณ์ตรวจวัด
+
+พัฒนาวิธีสนับสนุนภารกิจ
+
+วิเคราะห์วัสดุจาก Gate
+
+วิจัยความสามารถเฉพาะทาง
+
+ทุกโครงการต้องมี:
+
+Objective
+
+Research Requirements
+
+Participants
+
+Knowledge
+
+Budget
+
+Progress
+
+Risks
+
+Completion Conditions
+
+Actual Outcome
+
+NPC สามารถล้มเหลว
+
+ปรับวิธีวิจัย
+
+ร่วมมือกับบุคคลอื่น
+
+หรือยุติโครงการ
+
+ห้ามทุกเดือน
+เกิดการค้นพบระดับโลก
+
+ผลการวิจัยที่สำเร็จ
+ต้องมี Definition หรือ Effect จริง
+
+==================================================
+34. PERSONAL STORY GENERATION
+==================================================
+
+NPC สามารถมี Personal Story
+ที่เกิดจากชีวิตของตนเอง
+
+Story Sources:
+
+Life Goals
+
+Career Changes
+
+Relationship Changes
+
+Family Events
+
+Research Projects
+
+Power Development
+
+Success and Failure
+
+World Conditions
+
+Personal Conflicts
+
+ตัวอย่าง:
+
+NPC อยากเป็นนักเวท
+
+แต่ครอบครัวมีทรัพยากรจำกัด
+
+NPC พยายามหาทุนการศึกษา
+
+ได้รับโอกาสเรียนรู้
+
+พบอาจารย์
+
+เลือกสาขาที่สนใจ
+
+ประสบความสำเร็จหรือเปลี่ยนแผน
+
+เรื่องราวนี้สามารถดำเนินไป
+แม้ผู้เล่นไม่เข้าร่วม
+
+ใช้ Story Thread Framework เดิม
+
+ไม่สร้าง NPC Story Engine แยก
+
+NPC Story ไม่ต้องเป็นเรื่องดราม่าเสมอไป
+
+ชีวิตปกติที่มีความก้าวหน้า
+ถือเป็นเรื่องราวที่สมบูรณ์ได้
+
+==================================================
+35. NPC RELATIONSHIP WITH PLAYER
+==================================================
+
+NPC ต้องจดจำผู้เล่นเป็นบุคคลหนึ่ง
+ในเครือข่ายชีวิตของตน
+
+ไม่ใช่ศูนย์กลางของโลก
+
+หากเคยเป็นเพื่อนวัยเด็ก:
+
+สามารถรักษาความสัมพันธ์
+
+ห่างเหิน
+
+กลับมาพบกัน
+
+ร่วมงานกัน
+
+แข่งขันกัน
+
+หรือมีความสนใจต่างกัน
+
+ตามเหตุการณ์จริง
+
+หากผู้เล่นมีชื่อเสียง:
+
+NPC อาจรับรู้ชื่อเสียง
+ผ่านช่องทางข้อมูลที่เหมาะสม
+
+แต่ Fame สูง
+ไม่รับประกันความไว้วางใจ
+
+หากผู้เล่นมีพลังสูง:
+
+NPC อาจสนใจความสามารถ
+
+แต่ไม่จำเป็นต้องยอมทำทุกอย่าง
+
+ห้ามบังคับ NPC
+รักหรือภักดีต่อผู้เล่น
+
+ห้ามสร้างความสัมพันธ์พิเศษ
+โดยไม่ผ่านประสบการณ์และการตัดสินใจจริง
+
+==================================================
+36. NPC DEATH & PERSONAL LEGACY
+==================================================
+
+NPC มีอายุขัยและสุขภาพของตนเอง
+
+เมื่อเสียชีวิต:
+
+Resolve Death ผ่าน Kernel
+
+บันทึก Death Record
+
+ปิดกิจกรรมที่ไม่สามารถดำเนินต่อ
+
+จัดการภาระผูกพัน
+
+จัดการมรดกตามกฎ
+
+ปรับตำแหน่งในองค์กร
+
+ประเมิน Story Threads ที่ได้รับผลกระทบ
+
+รักษาความทรงจำของผู้เกี่ยวข้อง
+
+NPC ที่มีผลงานสำคัญ
+สามารถทิ้ง Historical Legacy
+
+เช่น:
+
+ตำราที่เขียนขึ้นจริง
+
+งานวิจัย
+
+เทคโนโลยี
+
+กิจการ
+
+ลูกศิษย์
+
+สถาบัน
+
+สิ่งประดิษฐ์
+
+ประวัติศาสตร์ครอบครัว
+
+ห้าม NPC ที่เสียชีวิต
+กลับมาทำกิจกรรมในปัจจุบัน
+
+ห้ามสร้างบุคคลใหม่ด้วย ID เดิม
+
+ลูกหลานสามารถเรียนรู้ผลงาน
+จากหลักฐานที่ยังเข้าถึงได้
+
+ไม่รับความทรงจำหรือ Mastery ฟรี
+
+==================================================
+37. NPC SIMULATION LOD 2.0
+==================================================
+
+รักษา Simulation Tiers จาก Phase 11
+
+DETAILED NPC:
+
+ประมวลผล Cognition อย่างละเอียด
+
+เหมาะกับ:
+
+ครอบครัว
+
+เพื่อน
+
+อาจารย์
+
+บุคคลใน Active Story
+
+ผู้ร่วมภารกิจ
+
+ผู้สืบทอด
+
+บุคคลที่มีปฏิสัมพันธ์สำคัญ
+
+STANDARD NPC:
+
+ใช้ Goal Progression
+
+Career Progression
+
+Resource Changes
+
+Relationship Changes ที่สำคัญ
+
+DORMANT / DISTANT NPC:
+
+ใช้การประมวลผลแบบลดรายละเอียด
+
+รักษา Lifecycle และภาระผูกพัน
+
+AGGREGATE POPULATION:
+
+จำลองข้อมูลระดับกลุ่ม
+
+ไม่สร้าง Individual Cognition
+ให้ประชากรทุกคนโดยไม่จำเป็น
+
+LOD Transition ต้องรักษา:
+
+Identity
+
+Age
+
+Location
+
+Family
+
+Career
+
+Resources
+
+Power
+
+Skills
+
+Existing Memories
+
+Commitments
+
+Goals
+
+ห้าม Promote NPC
+แล้วสุ่มประวัติชีวิตใหม่ทั้งหมด
+
+ห้ามลด Tier
+จน NPC หยุดมีอายุ
+
+==================================================
+38. NPC DECISION SCHEDULING
+==================================================
+
+ไม่จำเป็นต้องให้ NPC ทุกคน
+วางแผนใหม่ทุกเดือน
+
+ใช้ Event-Driven Reevaluation
+ร่วมกับ Periodic Evaluation
+
+ตัวอย่าง Trigger:
+
+Goal Completed
+
+Goal Blocked
+
+Resource Shortage
+
+Career Opportunity
+
+Health Change
+
+Location Change
+
+New Knowledge
+
+Family Change
+
+Organization Change
+
+World Crisis
+
+Relevant Relationship Change
+
+หากไม่มี Trigger ที่สำคัญ:
+
+ดำเนินแผนเดิมต่อ
+
+กำหนด Planning Interval
+ตาม Simulation Tier
+
+ใช้ World Clock เดียวกัน
+
+ห้ามสร้าง NPC Timer แยก
+
+ห้าม NPC Cognition
+เรียก Monthly Tick เพิ่ม
+
+Mandatory Lifecycle Processing
+ต้องเกิดตามเวลาแม้ยังไม่ถึงรอบวางแผน
+
+==================================================
+39. PLAYER EVENT PROTECTION
+==================================================
+
+สำคัญมาก:
+
+การเพิ่ม NPC Intelligence
+ต้องไม่เพิ่ม Player Popup
+ตามจำนวน NPC Actions
+
+NPC Action
+
+ไม่เท่ากับ
+
+Player Event
+
+ทุก NPC Initiative
+ต้องเข้าสู่ Game Director เดิม
+
+ตรวจ:
+
+Player Relevance
+
+Knowledge Visibility
+
+Action Feasibility
+
+Existing Pending Choice
+
+Narrative Priority
+
+Semantic Signature
+
+Cooldown
+
+Decision Budget
+
+Expiry
+
+หาก NPC Action
+ไม่ต้องการการตัดสินใจของผู้เล่น:
+
+ให้ดำเนินการอัตโนมัติ
+
+แสดงผ่าน Life Log หรือข่าว
+เฉพาะเมื่อเกี่ยวข้อง
+
+ห้าม NPC Generator
+เปิด Popup โดยตรง
+
+Active Blocking Choice:
+สูงสุด 1 รายการในเวลาเดียวกัน
+
+Optional Personal Decision:
+สูงสุด 1 รายการต่อเดือน
+
+ตามกฎ Phase 11
+
+Required Continuations
+ต้องมี Origin Record และความจำเป็นจริง
+
+ไม่สะสม Optional Proposals
+เป็น Queue จำนวนมาก
+
+==================================================
+40. CHILDHOOD EVENT PROTECTION
+==================================================
+
+รักษา Childhood Pacing จาก Hotfix 10.5.1
+
+0-2 ปี:
+เน้น Automatic Development
+
+3-5 ปี:
+Optional Decision ประมาณทุก 6-12 เดือน
+
+6-8 ปี:
+Optional Decision ประมาณทุก 4-8 เดือน
+
+9-11 ปี:
+Optional Decision ประมาณทุก 3-6 เดือน
+
+เป็น Soft Targets
+
+ไม่บังคับให้เกิดครบจำนวน
+
+แม้เพื่อนของผู้เล่นมีหลายคน
+
+ไม่จำเป็นต้องให้ทุกคน
+มาชวนทำกิจกรรมในเดือนเดียวกัน
+
+หาก NPC หลายคน
+เสนอเรื่องที่คล้ายกัน:
+
+ให้ Director เลือกสถานการณ์
+ที่เกี่ยวข้องและเหมาะสมที่สุด
+
+ห้ามเปลี่ยนชื่อเพื่อน
+เพื่อข้าม Semantic Cooldown
+
+หากไม่มีโอกาสที่เหมาะสม:
+
+NO_OPTIONAL_EVENT
+
+ชีวิตดำเนินต่อได้ตามปกติ
+
+Mandatory Age 12 Milestone
+ต้องไม่ถูก Childhood Pacing ปิดกั้น
+
+==================================================
+41. NPC BEHAVIOR CONTENT PACK
+==================================================
+
+สร้างหรือปรับ Content Pack
+ผ่าน Framework จาก Phase 11
+
+เป้าหมายเบื้องต้น:
+
+24 Personality Archetypes
+
+72 Life Aspiration Definitions
+
+120 NPC Action Definitions
+
+60 Planning Strategies
+
+40 Social Initiative Archetypes
+
+48 Personal Story Archetypes
+
+จำนวนทั้งหมดเป็น Content Targets
+
+รวมของเดิมที่ผ่านการตรวจสอบได้
+
+ห้ามสร้าง Definitions ซ้ำ
+เพื่อให้ครบจำนวน
+
+NPC Action Definitions:
+
+COMMON:
+40 รายการ
+
+ISEKAI:
+40 รายการ
+
+HUNTER:
+40 รายการ
+
+ต้องครอบคลุม:
+
+การศึกษา
+
+อาชีพ
+
+ครอบครัว
+
+ความสัมพันธ์
+
+การฝึก
+
+การวิจัย
+
+การเดินทาง
+
+เศรษฐกิจ
+
+โครงการ
+
+การบริหาร
+
+การฟื้นฟู
+
+การปรับแผนชีวิต
+
+ทุก Action ต้องเชื่อม
+Universal Action Framework
+
+ทุก Story ต้องอ้างข้อมูลจริง
+
+ไม่เพิ่ม Event Frequency
+ตามจำนวน Content ที่เพิ่ม
+
+==================================================
+42. NPC PROFILE & PLAYER INFORMATION
+==================================================
+
+ปรับ NPC Profile เดิม
+
+แสดงเฉพาะข้อมูล
+ที่ผู้เล่นสามารถรับรู้ได้จริง
+
+ตัวอย่าง:
+
+ชื่อ
+
+อายุล่าสุดที่ทราบ
+
+อาชีพ
+
+สถานที่ล่าสุดที่ทราบ
+
+ความสนใจที่เคยพูดถึง
+
+บุคลิกที่สังเกตได้
+
+ความสัมพันธ์
+
+ความทรงจำร่วมกัน
+
+เป้าหมายที่ NPC เคยเปิดเผย
+
+ผลงานที่ทราบ
+
+ข้อมูลการพบกันครั้งล่าสุด
+
+ห้ามแสดง Hidden Personality Scores
+เป็นตัวเลขทั้งหมดโดยอัตโนมัติ
+
+ห้ามแสดง:
+
+Private Thoughts
+
+Secret Plans
+
+Hidden Goals
+
+Private Financial Information
+
+Hidden Power Potential
+
+ความลับที่ยังไม่รู้
+
+หาก NPC ไม่ได้ติดต่อมาหลายปี:
+
+ข้อมูลอาจไม่เป็นปัจจุบัน
+
+แสดงเวลาที่ได้รับข้อมูลล่าสุด
+
+ห้าม UI อ่านข้อมูลลับ
+จาก Global State โดยตรง
+
+==================================================
+43. NPC COGNITION DEBUGGER
+==================================================
+
+เพิ่ม Developer Tools
+เฉพาะ Development Mode
+
+สามารถเลือก NPC
+จาก Test World
+
+ตรวจข้อมูล:
+
+Character ID
+
+Simulation Tier
+
+Personality
+
+Values
+
+Needs
+
+Known Facts
+
+Beliefs
+
+Goals
+
+Active Plans
+
+Commitments
+
+Available Resources
+
+Candidate Actions
+
+Rejected Actions
+
+Utility Components
+
+Selected Action
+
+Actual Outcome
+
+Replan Reason
+
+Origin Record IDs
+
+ตัวอย่าง Decision Trace:
+
+NPC อยากเป็นนักวิจัย
+
+พบโอกาสเรียนต่อ
+
+ตรวจคุณสมบัติผ่าน
+
+ตรวจเงินไม่พอ
+
+พิจารณาทุนการศึกษา
+
+เลือกสมัครทุน
+
+บันทึก Pending Application
+
+เครื่องมือช่วยอธิบาย
+ว่าเหตุใด NPC จึงทำสิ่งหนึ่ง
+
+ไม่ใช่เพียงแสดงคะแนนสุ่ม
+
+ห้าม Debugger
+เปิดเผยข้อมูลลับใน Production UI
+
+ห้ามแก้ Save จริงโดยไม่ตั้งใจ
+
+==================================================
+44. NPC BEHAVIOR INVARIANTS
+==================================================
+
+สร้าง Validation Rules
+
+NPC ต้องไม่:
+
+มี Character ID ซ้ำ
+
+มีอายุติดลบ
+
+ทำงานหลังเสียชีวิต
+
+มีพลังที่ยังไม่ปลดล็อก
+
+ใช้สกิลที่ยังไม่เรียน
+
+ใช้เงินที่ไม่มีอยู่จริง
+
+ทำหลายภารกิจที่ขัดแย้งกัน
+
+อยู่หลายสถานที่พร้อมกัน
+
+ได้รับตำแหน่งที่ไม่มีสิทธิ์
+
+รู้ข้อมูลที่ยังไม่รับรู้
+
+สร้าง Shared Memory ปลอม
+
+เปลี่ยนเป้าหมายแบบไร้เหตุผล
+
+รับ Reward จาก Action เดิมซ้ำ
+
+มี Relationship Reference ที่เสียหาย
+
+เพิ่ม Activity Budget เอง
+
+หากตรวจพบ Invalid Action:
+
+ปฏิเสธ Action
+
+บันทึก Diagnostic
+
+ประเมินทางเลือกที่ถูกต้อง
+
+ไม่สร้าง Generic Fallback Event
+
+ห้ามเลือก Action ผิดกฎ
+เพราะ Candidate Pool ว่าง
+
+==================================================
+45. SAVE MIGRATION & COMPATIBILITY
+==================================================
+
+รักษา Save Slots จำนวน 3 ช่อง
+
+ขยาย Save Schema เฉพาะที่จำเป็น
+
+ข้อมูลใหม่อาจประกอบด้วย:
+
+Personality Development
+
+Personal Values
+
+Needs
+
+Goals
+
+Plans
+
+Memories
+
+Beliefs
+
+Commitments
+
+Decision History
+
+Behavior Learning State
+
+หาก Save เดิมมีข้อมูลอยู่แล้ว:
+
+Map ข้อมูลเดิมเข้าสู่ Schema ใหม่
+
+ไม่สุ่มแทนข้อมูลที่มีอยู่จริง
+
+หากไม่มี Personal Values หรือ Goals:
+
+สามารถ Initialize จากบุคลิก
+และสถานการณ์ปัจจุบันที่ยืนยันได้
+
+บันทึกว่าเป็น Initialization
+ณ เวลาที่ Migration
+
+ห้ามสร้างประวัติย้อนหลังปลอม
+
+รักษา:
+
+Character IDs
+
+NPC Names
+
+Age
+
+World Month
+
+Relationships
+
+Money
+
+Career
+
+Power
+
+Skills
+
+Family Graph
+
+Story Threads
+
+Pending Choices
+
+Historical Records
+
+RNG State
+
+ห้ามสุ่มพรหรือ Awakening ใหม่
+
+ห้าม Save ที่ถูกลบกลับมา
+
+หาก Migration ล้มเหลว:
+
+รักษา Save ต้นฉบับ
+
+แสดง Recovery Options
+
+==================================================
+46. DETERMINISM & PERFORMANCE
+==================================================
+
+ใช้ Seeded RNG และ Kernel เดิม
+
+NPC Decisions ต้อง Reproduce ได้
+ภายใต้ State และ Version เดียวกัน
+
+ใช้ Stable Actor Ordering
+
+Resource Reservation
+
+Bounded Planning
+
+Indexed Action Candidates
+
+Relevant Memory Retrieval
+
+Sparse Social Graph
+
+Dirty Dependency Tracking
+
+Simulation LOD
+
+ไม่ใช้ Math.random ที่ไม่ถูกควบคุม
+ใน Gameplay Logic
+
+ไม่ใช้เวลาจริง
+กำหนดผล Simulation
+
+ไม่ให้การเปิด NPC Profile
+เปลี่ยนผลการตัดสินใจ
+
+ห้าม NPC Planning
+ประมวลผลซ้ำจาก React Rendering
+
+ห้ามข้ามเดือนเพื่อเพิ่ม Performance
+
+หาก Auto x10 ประมวลผลไม่ทัน:
+
+ใช้ Backpressure จาก Scheduler เดิม
+
+วัด:
+
+NPC Planning P95
+
+Candidate Actions Per NPC
+
+Memory Retrieval Duration
+
+Replanning Frequency
+
+Active Plan Count
+
+Monthly Tick P95
+
+Save Growth
+
+ใช้ Benchmark จาก Phase 11
+
+ไม่บังคับสร้างโลกปกติ
+ให้มี NPC ตามจำนวน Stress Fixture
+
+==================================================
+47. REQUIRED NPC INTELLIGENCE TESTS
+==================================================
+
+TEST 01:
+NPC บุคลิกต่างกัน
+สามารถเลือก Action ต่างกันตามบริบท
+
+TEST 02:
+NPC Archetype เดียวกัน
+ไม่จำเป็นต้องตัดสินใจเหมือนกัน
+
+TEST 03:
+Personal Values ส่งผลต่อ Utility จริง
+
+TEST 04:
+อารมณ์เปลี่ยนจากเหตุการณ์จริง
+
+TEST 05:
+อารมณ์ชั่วคราวลดลงตามกฎ
+
+TEST 06:
+บุคลิกไม่เปลี่ยนรุนแรงโดยไม่มีเหตุผล
+
+TEST 07:
+NPC มี Goal ที่ดำเนินการได้จริง
+
+TEST 08:
+Goal Progress เกิดจาก Action จริง
+
+TEST 09:
+NPC เปลี่ยนแผนเมื่อทรัพยากรไม่พอ
+
+TEST 10:
+NPC ไม่เปลี่ยนแผนทุกเดือนโดยไม่จำเป็น
+
+TEST 11:
+NPC ไม่รู้ Hidden Information
+
+TEST 12:
+ข่าวลือไม่เปลี่ยน World Truth
+
+TEST 13:
+Memory อ้างถึง Actor ที่ถูกต้อง
+
+TEST 14:
+ไม่มี Shared Memory ปลอม
+
+TEST 15:
+NPC เรียนรู้จากผลลัพธ์ที่รับรู้ได้
+
+TEST 16:
+NPC ทำกิจกรรมตามช่วงวัย
+
+TEST 17:
+ก่อนอายุ 12 ปีไม่มีพรพิเศษก่อนเวลา
+
+TEST 18:
+พิธีรับพรเกิดตาม Character Milestone
+
+TEST 19:
+First Gate เกิดครั้งเดียวต่อโลก
+
+TEST 20:
+NPC ที่ไม่ตื่นพลังมีอาชีพและเป้าหมาย
+
+TEST 21:
+NPC สมัครงานตามคุณสมบัติจริง
+
+TEST 22:
+NPC ฝึกพลังโดยใช้ทรัพยากรจริง
+
+TEST 23:
+NPC คิดค้นสกิลผ่านระบบวิจัยจริง
+
+TEST 24:
+NPC สร้างมิตรภาพระหว่าง NPC ได้เอง
+
+TEST 25:
+NPC ปฏิเสธข้อเสนอของผู้เล่นได้
+
+TEST 26:
+NPC เปลี่ยนแผนหลังถูกปฏิเสธ
+
+TEST 27:
+NPC ไม่ส่งข้อเสนอเดิมซ้ำทุกเดือน
+
+TEST 28:
+Multi-Actor Action ไม่ใช้ทรัพยากรซ้ำ
+
+TEST 29:
+Commitment ที่สำคัญไม่สูญหาย
+
+TEST 30:
+NPC ที่ย้ายเมืองไม่ปรากฏผิดสถานที่
+
+TEST 31:
+NPC ที่เสียชีวิตไม่ทำกิจกรรมต่อ
+
+TEST 32:
+NPC Story ดำเนินต่อได้โดยไม่มีผู้เล่น
+
+TEST 33:
+NPC LOD Transition รักษา Identity
+
+TEST 34:
+การเปิด NPC Profile ไม่เปลี่ยน RNG
+
+TEST 35:
+ไม่มี Popup ซ้อนกัน
+
+TEST 36:
+Childhood Event Budget ไม่ถูกข้าม
+
+TEST 37:
+Save / Load รักษา Active NPC Plans
+
+TEST 38:
+Migration ไม่สร้างอดีตปลอม
+
+TEST 39:
+Manual และ Auto x10 ให้ผลเทียบเท่ากัน
+
+TEST 40:
+NPC Cognition ไม่ทำให้ Engine ค้าง
+
+สร้าง Regression Tests
+ที่ใช้ Engine จริง
+
+ห้ามใช้ Mock แทนผลการทำงาน
+ของระบบหลักใน Integration Test
+
+==================================================
+48. NPC LIFETIME SIMULATION TEST
+==================================================
+
+ทดสอบ NPC Lifecycle
+ในทั้งสองโลก
+
+เป้าหมาย:
+
+200 World Seeds ต่อโลก
+
+จำลองช่วงเวลา:
+
+10 ปี
+
+25 ปี
+
+50 ปี
+
+100 ปี
+
+ตาม Lifecycle และทรัพยากรที่รองรับ
+
+เลือก NPC หลายรูปแบบ:
+
+เด็ก
+
+ผู้ใหญ่
+
+ผู้สูงอายุ
+
+ผู้มีพลัง
+
+ผู้ไม่มีพลัง
+
+นักวิจัย
+
+นักผจญภัย
+
+Hunter
+
+ผู้ประกอบการ
+
+ผู้บริหาร
+
+พลเรือนทั่วไป
+
+เก็บข้อมูล:
+
+Goal Completion Rate
+
+Goal Abandonment Rate
+
+Career Transition Frequency
+
+Average Plan Duration
+
+Invalid Action Count
+
+Resource Conflict Count
+
+Relationship Development
+
+NPC Story Progress
+
+Decision Diversity
+
+Behavior Repetition
+
+Population Stability
+
+ไม่ใช้ Goal Completion Rate
+เป็นตัวตัดสินคุณภาพ NPC เพียงอย่างเดียว
+
+ความล้มเหลวสามารถเป็นผลที่ถูกต้อง
+
+ตรวจว่าพฤติกรรมมีเหตุผล
+และสัมพันธ์กับข้อมูลจริง
+
+==================================================
+49. COUNTERFACTUAL NPC TESTS
+==================================================
+
+ใช้ Initial State เดียวกัน
+
+เปลี่ยนเฉพาะปัจจัยที่ต้องการทดสอบ
+
+CASE 1:
+
+NPC มีความสนใจด้านการวิจัย
+
+Branch A:
+ได้รับโอกาสศึกษาต่อ
+
+Branch B:
+ไม่ได้รับโอกาส
+
+ตรวจผลต่อแผนชีวิต
+และทางเลือกที่สามารถทำได้
+
+CASE 2:
+
+NPC เสนอร่วมกิจการกับผู้เล่น
+
+Branch A:
+ผู้เล่นตอบรับ
+
+Branch B:
+ผู้เล่นปฏิเสธ
+
+ตรวจโครงการ
+
+ทรัพยากร
+
+NPC Goal
+
+แผนทางเลือก
+
+ความสัมพันธ์
+
+CASE 3:
+
+NPC มีงานมั่นคง
+
+Branch A:
+องค์กรดำเนินงานตามปกติ
+
+Branch B:
+องค์กรปิดตัว
+
+ตรวจการตอบสนองต่อ Career Change
+
+CASE 4:
+
+NPC มีพรสวรรค์ธรรมดา
+
+Branch A:
+ได้รับการสอนและฝึกฝน
+
+Branch B:
+ไม่ได้รับโอกาสดังกล่าว
+
+ตรวจ Skill Development
+
+CASE 5:
+
+NPC ได้รับข้อมูลข่าวลือ
+
+Branch A:
+มีหลักฐานยืนยัน
+
+Branch B:
+ข้อมูลถูกหักล้าง
+
+ตรวจ Knowledge และ Belief Update
+
+ผลลัพธ์ไม่จำเป็นต้องต่างทุกค่า
+
+แต่ต้องสามารถตรวจสอบ
+การตอบสนองผ่านกลไกจริง
+
+==================================================
+50. AUTONOMOUS WORLD PLAYTEST
+==================================================
+
+ทดสอบโลกที่ผู้เล่น
+ไม่เข้าไปมีส่วนร่วมกับ NPC
+
+จำลองหลายสิบปี
+
+ตรวจว่า NPC สามารถ:
+
+ดำเนินการศึกษา
+
+พัฒนาอาชีพ
+
+สร้างความสัมพันธ์
+
+วางแผนชีวิต
+
+ทำโครงการ
+
+วิจัย
+
+สร้างกิจการ
+
+เข้าร่วมองค์กร
+
+เปลี่ยนเป้าหมาย
+
+แก้ไขความล้มเหลว
+
+มีส่วนร่วมกับ Main Story
+
+เกษียณ
+
+เสียชีวิต
+
+โลกต้องไม่หยุดดำเนินงาน
+
+NPC ไม่ต้องรอ Player Event
+เพื่อให้ชีวิตก้าวหน้า
+
+ห้าม Main Story ติดค้าง
+เพียงเพราะผู้เล่นไม่เข้าร่วม
+
+บันทึกตัวอย่าง NPC Life History
+ที่เกิดจาก Engine จริง
+
+ห้ามแต่งประวัติเพื่อใส่รายงาน
+
+==================================================
+51. CROSS-GENERATIONAL NPC INTELLIGENCE
+==================================================
+
+ทดสอบครอบครัวหลายชั่วอายุคน
+
+พ่อแม่สามารถถ่ายทอด:
+
+ความรู้
+
+โอกาสทางการศึกษา
+
+ทักษะผ่านการสอน
+
+ค่านิยมผ่านประสบการณ์ร่วม
+
+ทรัพย์สินตามสิทธิ์
+
+เครือข่ายที่เข้าถึงได้จริง
+
+ลูกหลานสามารถมี:
+
+บุคลิกต่างจากพ่อแม่
+
+ความสนใจต่างจากพ่อแม่
+
+อาชีพต่างจากพ่อแม่
+
+เป้าหมายต่างจากพ่อแม่
+
+ห้ามคัดลอก Personality ทั้งหมด
+
+ห้ามรับ Mastery ฟรี
+
+ห้ามคัดลอก Private Memory
+
+ห้ามบังคับทุกคนสืบทอดกิจการ
+
+เมื่อเปลี่ยน Active Character
+เป็นลูกหลาน:
+
+รักษา Goals และ Plans ของบุคคลนั้น
+
+ให้ผู้เล่นเป็นผู้ควบคุมการตัดสินใจใหม่
+
+ห้าม Autonomous NPC Planner
+ดำเนินการสำคัญแทนผู้เล่น
+
+รักษา World Timeline
+
+First Gate ต้องไม่เกิดซ้ำ
+
+==================================================
+52. CHILDHOOD REGRESSION PLAYTEST
+==================================================
+
+ทดสอบปัญหาที่ผู้เล่นเคยพบ
+
+จำลองช่วง 0-12 ปี
+
+เป้าหมาย:
+
+500 ชีวิตต่อโลก
+
+ใช้หลาย Focus
+
+หลาย Family Backgrounds
+
+หลาย Personality Profiles
+
+ตรวจ:
+
+Optional Popup Count
+
+Required Popup Count
+
+Maximum Simultaneous Popups
+
+Maximum Pending Queue Size
+
+Repeated Scenario Family Count
+
+NPC Initiative Frequency
+
+Invalid Age Event Count
+
+NPC Identity Errors
+
+เปรียบเทียบก่อนและหลัง Phase 11.1
+
+Optional Personal Decisions
+ของชีวิตวัยเด็กปกติ
+
+ตั้งเป้าประมาณ 15-25 ครั้ง
+ตลอดช่วงก่อนอายุ 12 ปี
+
+ไม่รวม Required Milestones
+และเหตุการณ์สำคัญที่มีเหตุผลจริง
+
+ไม่สร้าง Event เพื่อให้ครบเป้าหมาย
+
+หาก NPC Intelligence เพิ่มขึ้น
+แต่ Popup ซ้ำมากขึ้นอย่างผิดปกติ
+
+ให้ถือว่าเป็น Regression
+
+ตรวจ Game Director และ Initiative Rules
+
+==================================================
+53. FULL PHASE EXECUTION WORKFLOW
+==================================================
+
+ดำเนินการทั้งหมดภายใน Phase 11.1
+
+1. Verify Engine 2.0 implementation.
+
+2. Verify childhood hotfix.
+
+3. Protect existing saves.
+
+4. Establish NPC behavior baseline.
+
+5. Expand canonical NPC data contracts.
+
+6. Extend personality development.
+
+7. Integrate values and motivation.
+
+8. Implement contextual emotional states.
+
+9. Implement interests and preferences.
+
+10. Upgrade hierarchical goals.
+
+11. Integrate bounded action planning.
+
+12. Improve utility decisions.
+
+13. Prevent excessive replanning.
+
+14. Integrate knowledge and beliefs.
+
+15. Implement information propagation.
+
+16. Improve structured memory.
+
+17. Implement relevant memory retrieval.
+
+18. Integrate experience-based learning.
+
+19. Improve autonomous lifestyles.
+
+20. Integrate life-stage development.
+
+21. Protect age 12 milestones.
+
+22. Integrate education and careers.
+
+23. Integrate power development.
+
+24. Improve social intelligence.
+
+25. Implement NPC initiatives.
+
+26. Integrate multi-actor planning.
+
+27. Integrate commitments.
+
+28. Improve family and household behavior.
+
+29. Integrate economic behavior.
+
+30. Integrate autonomous research.
+
+31. Integrate personal NPC stories.
+
+32. Improve NPC legacy.
+
+33. Optimize simulation tiers.
+
+34. Protect player event pacing.
+
+35. Validate content packs.
+
+36. Improve NPC profiles.
+
+37. Implement development diagnostics.
+
+38. Migrate valid saves safely.
+
+39. Run NPC intelligence tests.
+
+40. Run counterfactual tests.
+
+41. Run lifetime simulations.
+
+42. Run childhood regression tests.
+
+43. Run cross-generational tests.
+
+44. Run performance benchmarks.
+
+45. Validate production build.
+
+46. Fix discovered regressions.
+
+47. Deliver final development report.
+
+ทั้งหมดเป็น Internal Workflow
+
+ไม่ใช่ Subphases
+
+ดำเนินการต่อเนื่อง
+โดยรักษา Working Implementation
+
+หากพบ Technical Blocker จริง:
+
+รายงานงานที่ทำสำเร็จ
+
+รายงานส่วนที่ยังไม่เสร็จ
+
+รักษา Last Verified Checkpoint
+
+ห้ามสร้าง Implementation ปลอม
+เพื่อประกาศว่า Phase เสร็จแล้ว
+
+==================================================
+54. DEFINITION OF DONE
+==================================================
+
+NPC INTELLIGENCE:
+
+- NPC มีบุคลิกเฉพาะตัว
+- ค่านิยมมีผลต่อการตัดสินใจ
+- มี Goals และ Plans ที่ทำงานจริง
+- สามารถเปลี่ยนแผนตามสถานการณ์
+- เรียนรู้จากประสบการณ์
+- ไม่รู้ข้อมูลที่ยังไม่รับรู้
+
+LIFE SIMULATION:
+
+- NPC มีการศึกษาและอาชีพ
+- NPC มีชีวิตประจำวัน
+- NPC พัฒนาความสามารถ
+- NPC มีความสัมพันธ์ระหว่างกัน
+- NPC สามารถทำโครงการและวิจัย
+- NPC มีประวัติชีวิตของตนเอง
+
+NARRATIVE:
+
+- NPC Stories ดำเนินได้เอง
+- NPC Initiatives มีเหตุผล
+- NPC ไม่รอผู้เล่นตลอดเวลา
+- ไม่มี Shared Memory ปลอม
+- ไม่มี Generic Repetitive Proposals
+- ไม่มี Popup ซ้อนกัน
+
+TECHNICAL:
+
+- ใช้ Simulation Kernel เดิม
+- ใช้ Universal Action Framework เดิม
+- ใช้ Game Director เดิม
+- ใช้ World Clock เดิม
+- ใช้ Entity Registry เดิม
+- มี Deterministic Results
+- มี Save Migration ที่ปลอดภัย
+- มี Performance Evidence
+
+==================================================
+55. FINAL DEVELOPMENT REPORT
+==================================================
+
+สร้างรายงานภายในโปรเจ็กต์:
+
+PHASE_11_1_NPC_INTELLIGENCE_REPORT.md
+
+NPC_BEHAVIOR_ARCHITECTURE.md
+
+NPC_CONTENT_VALIDATION_REPORT.md
+
+ใช้ชื่อไฟล์เดิมได้หากเหมาะสม
+
+รายงาน:
+
+1. Phase 11 Verification Status
+
+2. Original NPC Architecture
+
+3. Identified Problems
+
+4. Actual Cognition Improvements
+
+5. Personality System Changes
+
+6. Personal Values Implementation
+
+7. Goal Planning Implementation
+
+8. Emotional State Implementation
+
+9. Knowledge and Belief Implementation
+
+10. Memory Implementation
+
+11. Adaptive Learning Implementation
+
+12. Social Behavior Implementation
+
+13. NPC Initiative Implementation
+
+14. Autonomous Career Behavior
+
+15. Autonomous Power Development
+
+16. Autonomous Research Behavior
+
+17. NPC Story Progression
+
+18. Actual Personality Archetype Count
+
+19. Actual Aspiration Count
+
+20. Actual Action Definition Count
+
+21. Actual Planning Strategy Count
+
+22. Actual NPC Story Archetype Count
+
+23. Files Modified
+
+24. Save Migration Results
+
+25. NPC Behavior Test Results
+
+26. Counterfactual Test Results
+
+27. Actual Lifetime Simulations
+
+28. Actual Simulated NPC Months
+
+29. Childhood Popup Before / After
+
+30. Semantic Repetition Before / After
+
+31. Performance Before / After
+
+32. Maximum NPC Count Tested
+
+33. Tests Executed
+
+34. Tests Passed
+
+35. Tests Failed
+
+36. Tests Not Executed
+
+37. Production Build Result
+
+38. Known Limitations
+
+39. Remaining Technical Debt
+
+40. Overall Phase 11.1 Status
+
+สถานะ:
+
+COMPLETED
+
+INCOMPLETE
+
+BLOCKED
+
+ตามหลักฐานจริงเท่านั้น
+
+ห้ามนำจำนวนเป้าหมาย
+มาแทนจำนวนที่ Implement แล้ว
+
+ห้ามสร้าง NPC Life History ปลอม
+เพื่อแสดงว่า Simulation สำเร็จ
+
+==================================================
+56. PRESERVE ORIGINAL GAME VISION
+==================================================
+
+รักษาข้อกำหนดทั้งหมด:
+
+Text-Based Life Simulation RPG
+
+Mobile Portrait
+
+Isekai and Hunter Worlds
+
+Living World Engine 2.0
+
+Single Simulation Kernel
+
+One Month Per Tick
+
+Month Display 1-12
+
+Auto x1 x2 x4 x6 x8 x10
+
+Full-Screen Life Log
+
+Single-Row Focus Bar
+
+Read-Only Stats Popup
+
+Single Active Choice Popup
+
+HP-Based Health
+
+No Fatigue Meter
+
+Six Risk Levels
+
+Cultural NPC Naming
+
+Stable Character Identity
+
+Age 12 Blessing
+
+Age 12 Talent Discovery
+
+First Gate Once Per World
+
+Hunter Awakening
+
+Power Evolution
+
+Custom Skills
+
+Education and Careers
+
+Family and Relationships
+
+Living Economy
+
+Organizations
+
+Main Story
+
+Personal Story
+
+Butterfly Effect
+
+Generational Gameplay
+
+Inheritance
+
+Death and Legacy
+
+Three Save Slots
+
+Thai Localization
+
+No Runtime AI API
+
+ห้ามเพิ่มภาระการควบคุมรายวัน
+ให้ผู้เล่นโดยไม่จำเป็น
+
+ห้ามเปลี่ยนเกมเป็น
+NPC Management Simulator
+
+NPC ต้องสามารถดูแลชีวิตตนเองได้
+
+==================================================
+FINAL NPC DESIGN PHILOSOPHY
+==================================================
+
+An NPC is not an event generator.
+
+An NPC is a person within the world.
+
+NPC ทุกคนควรมีเหตุผล
+ในการเลือกเส้นทางชีวิตของตนเอง
+
+บางคนต้องการความยิ่งใหญ่
+
+บางคนต้องการความมั่นคง
+
+บางคนรักการเรียนรู้
+
+บางคนชอบการผจญภัย
+
+บางคนอยากดูแลครอบครัว
+
+บางคนเปลี่ยนความฝันเมื่อเติบโต
+
+NPC สามารถประสบความสำเร็จ
+โดยไม่มีผู้เล่นช่วยเหลือ
+
+NPC สามารถปฏิเสธผู้เล่น
+
+NPC สามารถเลือกเส้นทางใหม่
+
+NPC สามารถสร้างผลงาน
+ที่ส่งผลต่อโลกในอนาคต
+
+ความสัมพันธ์ต้องมีประวัติ
+
+การตัดสินใจต้องมีแรงจูงใจ
+
+ความทรงจำต้องมีที่มา
+
+ทุกชีวิตต้องดำเนินไปตามเวลา
+
+โลกต้องเต็มไปด้วยผู้คน
+ที่มีเรื่องราวเป็นของตัวเอง
+
+==================================================
+FINAL EXECUTION COMMAND
+==================================================
+
+IMPLEMENT THE ENTIRE PHASE 11.1 NOW.
+
+EXTEND LIVING WORLD ENGINE 2.0.
+
+IMPLEMENT ADVANCED NPC INTELLIGENCE.
+
+IMPLEMENT AUTONOMOUS LIFE PLANNING.
+
+IMPLEMENT INDIVIDUAL PERSONALITIES.
+
+IMPLEMENT PERSONAL VALUES AND MOTIVATION.
+
+IMPLEMENT CONTEXTUAL EMOTIONAL STATES.
+
+IMPLEMENT GOAL-ORIENTED ACTION PLANNING.
+
+IMPLEMENT KNOWLEDGE AND BELIEF SYSTEMS.
+
+IMPLEMENT STRUCTURED NPC MEMORY.
+
+IMPLEMENT EXPERIENCE-BASED LEARNING.
+
+IMPLEMENT AUTONOMOUS SOCIAL BEHAVIOR.
+
+IMPLEMENT MEANINGFUL NPC INITIATIVES.
+
+MAKE NPCS LIVE INDEPENDENTLY.
+
+MAKE NPCS DEVELOP REAL CAREERS.
+
+MAKE NPCS CREATE REAL ACHIEVEMENTS.
+
+MAKE NPC STORIES EMERGE FROM SIMULATION.
+
+PRESERVE CHILDHOOD EVENT PACING.
+
+PRESERVE CULTURAL NPC NAMING.
+
+PRESERVE AGE 12 MILESTONES.
+
+PRESERVE ALL VALID PLAYER SAVES.
+
+USE EXISTING ENGINE CONTRACTS.
+
+DO NOT CREATE DUPLICATE ENGINES.
+
+DO NOT CREATE UNNECESSARY POPUPS.
+
+DO NOT FORCE REPETITIVE EVENTS.
+
+DO NOT CREATE FAKE HISTORIES.
+
+DO NOT CREATE PLACEHOLDER SYSTEMS.
+
+RUN REAL REGRESSION TESTS.
+
+RUN REAL NPC LIFETIME SIMULATIONS.
+
+REPORT ACTUAL IMPLEMENTATION RESULTS.
+
+NO RUNTIME AI API.
+
+START FULL PHASE 11.1 IMPLEMENTATION NOW.

@@ -1,0 +1,1694 @@
+
+# PHASE 8.8 — MAIN MENU, SETTINGS & SAVE MANAGEMENT
+# ONE LIFE, TWO WORLDS
+# COMPLETE GAME MENU / 3 SAVE SLOTS
+# GAME SETTINGS / CONTINUE GAME / LEGACY ARCHIVE
+# MOBILE FIRST / OFFLINE SAVE / NO RUNTIME AI API
+
+ROLE:
+
+คุณคือทีมพัฒนาเกมระดับ Senior ประกอบด้วย:
+
+- Lead Game UX/UI Designer
+- Game Frontend Architect
+- Save Data Engineer
+- Game State Management Engineer
+- Senior React/TypeScript Developer
+- Mobile Game Designer
+- Automated QA Engineer
+
+จงพัฒนาเกม ONE LIFE, TWO WORLDS
+ต่อจาก Phase 8.7 ในโปรเจ็กต์ปัจจุบัน
+
+เป้าหมาย:
+
+สร้างหน้าเริ่มเกมและระบบเมนูให้สมบูรณ์
+เหมือนเกม RPG ที่พร้อมเปิดให้เล่นจริง
+
+เพิ่ม:
+- Main Menu
+- Continue Game
+- New Game
+- Load Game
+- Save Slots จำนวน 3 ช่อง
+- Settings
+- Legacy Archive
+- How to Play
+- Feedback & Bug Report
+- About Game
+- In-Game Pause Menu
+
+ห้ามสร้างเกมใหม่
+ห้ามรีเซ็ต Save เดิม
+ห้ามสร้างระบบเวลาใหม่
+ห้ามใช้ AI API ระหว่างเล่น
+
+====================================
+1. PRESERVE EXISTING GAME SYSTEMS
+====================================
+
+ตรวจสอบ Source Code ปัจจุบันก่อนเริ่ม
+
+รักษาระบบจาก Phase 1-8.7 ทั้งหมด:
+
+- Isekai / Hunter World
+- Previous Life Prologue
+- World Genesis
+- NPC Generation
+- NPC Autonomous Life
+- Monthly Simulation
+- Month Display 1-12
+- Focus System
+- Life Path Memory
+- Power Awakening
+- Power Status
+- Skills / Skill Mastery
+- Hunter Rank
+- Career / Education
+- Family / Relationships
+- Finance / Business
+- Event Engine
+- Continuous Story Chains
+- True Choice Consequences
+- Main Story
+- Butterfly Effect
+- World History
+- Death & Legacy
+- Auto Play x1 x2 x4 x6 x8 x10
+
+Phase นี้เน้นระบบเมนูและการจัดการเซฟ
+
+ห้ามแก้ระบบ Gameplay ที่ไม่เกี่ยวข้อง
+จนทำให้ Logic เดิมเสียหาย
+
+====================================
+2. MAIN MENU DESIGN
+====================================
+
+สร้าง Main Menu เป็นหน้าแรกของเกม
+
+เมื่อเปิดเว็บไซต์หรือแอป
+ต้องเข้าสู่ Main Menu ก่อน
+
+ห้ามเริ่มเดินเวลาอัตโนมัติ
+ตั้งแต่เปิดเว็บไซต์
+
+องค์ประกอบ:
+
+TOP SECTION:
+- โลโก้ ONE LIFE, TWO WORLDS
+- ชื่อภาษาไทย ชีวิตเดียว สองโลก
+- Subtitle: Isekai x Hunter Life Simulator
+
+BACKGROUND:
+แบ่งบรรยากาศออกเป็นสองโลก
+
+ด้านซ้าย:
+Fantasy Kingdom
+Magic Crystals
+Purple / Gold
+บรรยากาศ Isekai
+
+ด้านขวา:
+Modern City
+Dimensional Gate
+Electric Blue / Cyan
+บรรยากาศ Hunter
+
+ตรงกลาง:
+ประตูมิติที่เชื่อมทั้งสองโลก
+
+ใช้ CSS / SVG / Existing Assets
+ตามความเหมาะสม
+
+ไม่จำเป็นต้องใช้ภาพหรือ Animation หนัก
+
+MENU BUTTONS:
+
+1. เล่นต่อ
+2. เริ่มชีวิตใหม่
+3. โหลดเกม
+4. บันทึกชีวิตที่ผ่านมา
+5. ตั้งค่า
+6. วิธีเล่น
+7. แจ้งปัญหาและเสนอแนะ
+8. เกี่ยวกับเกม
+
+FOOTER:
+- Game Version จริง
+- Development Status
+- Offline Simulation
+
+ทุกเมนูต้องใช้งานได้จริง
+
+ห้ามมีปุ่มที่กดแล้วไม่มีอะไรเกิดขึ้น
+
+====================================
+3. GAME NAVIGATION ARCHITECTURE
+====================================
+
+สร้างหรือขยาย Navigation Controller เดิม
+
+รองรับหน้าจอ:
+
+MAIN_MENU
+SAVE_SLOT_SELECTION
+WORLD_SELECTION
+PREVIOUS_LIFE_PROLOGUE
+WORLD_GENERATION
+GAMEPLAY
+LOAD_GAME
+SETTINGS
+HOW_TO_PLAY
+LEGACY_ARCHIVE
+FEEDBACK
+ABOUT_GAME
+DEATH_SUMMARY
+
+ใช้ Navigation State ที่ชัดเจน
+
+ห้ามสร้าง Gameplay Instance ใหม่
+ทุกครั้งที่เปลี่ยนหน้า
+
+ห้ามเริ่ม Simulation
+นอกหน้า GAMEPLAY
+
+เมื่อกลับ Main Menu:
+หยุด Monthly Engine
+และยกเลิก Timer ที่เกี่ยวข้อง
+
+การเปิด Main Menu หรือ Settings
+ต้องไม่ทำให้อายุเพิ่ม
+
+====================================
+4. THREE SAVE SLOT SYSTEM
+====================================
+
+สร้างระบบเซฟจำนวน 3 ช่องเท่านั้น
+
+SAVE SLOT 01
+SAVE SLOT 02
+SAVE SLOT 03
+
+แต่ละช่องต้องเป็นชีวิตอิสระ
+
+ผู้เล่นสามารถ:
+
+- สร้างเกมใหม่ในช่องว่าง
+- โหลดเกมจากแต่ละช่อง
+- เล่นต่อจากจุดที่บันทึก
+- บันทึกความคืบหน้า
+- ลบเซฟ
+- ส่งออกไฟล์เซฟ
+- นำเข้าไฟล์เซฟ
+- เริ่มชีวิตใหม่ทับช่องเดิม
+  หลังยืนยันอย่างชัดเจน
+
+ห้าม Auto Save สร้างช่องที่ 4
+
+Backup ภายในระบบสามารถมีได้
+แต่ไม่นับเป็นช่องเล่นเพิ่มเติม
+
+====================================
+5. SAVE SLOT ISOLATION
+====================================
+
+สำคัญมาก:
+
+แต่ละ Save Slot ต้องเก็บ World State
+แยกจากกันอย่างสมบูรณ์
+
+ตัวอย่าง:
+
+SLOT 01:
+โลก Hunter
+ตัวละครชาย อายุ 24 ปี
+Hunter Rank C
+
+SLOT 02:
+โลก Isekai
+ตัวละครหญิง อายุ 36 ปี
+เจ้าของกิจการค้า
+
+SLOT 03:
+ช่องว่าง
+
+ข้อมูลจากแต่ละ Slot
+ห้ามปะปนกัน
+
+ต้องแยก:
+
+- World Seed
+- Player ID
+- Player Stats
+- NPC Registry
+- NPC Relationships
+- World History
+- Main Story
+- Career
+- Power Status
+- Skills
+- Family
+- Finance
+- Event History
+- Pending Choices
+- Scheduled Consequences
+- Life Path Memory
+- RNG State
+
+NPC จาก Slot 1
+ต้องไม่ปรากฏใน Slot 2
+เพราะการแชร์ Global State ผิดพลาด
+
+เมื่อเปลี่ยน Slot:
+
+1. หยุด Simulation เดิม
+2. บันทึก Slot ปัจจุบันอย่างปลอดภัย
+3. ล้าง Runtime State และ Cache ที่เกี่ยวข้อง
+4. โหลด State ของ Slot ที่เลือก
+5. Validate State
+6. เริ่ม Gameplay ตามสถานะที่ถูกต้อง
+
+ห้ามใช้ NPC Registry ร่วมกัน
+ยกเว้น Static Content Definitions
+ที่เป็นข้อมูลอ่านอย่างเดียว
+
+====================================
+6. SAVE SLOT DATA MODEL
+====================================
+
+ปรับ Save Schema เดิมให้รองรับ 3 Slots
+
+ตัวอย่างโครงสร้าง:
+
+SaveSlot {
+  slotId: 1 | 2 | 3
+  status
+  metadata
+  gameState
+  saveVersion
+  createdAt
+  lastSavedAt
+  revision
+}
+
+SaveMetadata {
+  characterName
+  worldType
+  gender
+  race
+  ageMonths
+  careerName
+  powerStatus
+  certifiedRank
+  combatRating
+  alive
+  currentFocus
+  worldSeed
+  playtimeSeconds
+  lastSavedAt
+  gameVersion
+}
+
+สถานะ Slot:
+
+EMPTY
+ช่องว่าง
+
+ACTIVE
+ตัวละครยังมีชีวิต
+
+COMPLETED
+ตัวละครเสียชีวิตและจบชีวิตแล้ว
+
+CORRUPTED
+ข้อมูลเสียหาย
+
+Metadata ต้องสร้างจาก Game State จริง
+
+ห้ามให้ชื่อ อายุ หรือ Rank
+ของ Save Preview ไม่ตรงกับเซฟจริง
+
+====================================
+7. SAVE SLOT UI
+====================================
+
+ออกแบบ Save Slot เป็น Card
+
+แสดงข้อมูล:
+
+- หมายเลขช่องเซฟ
+- ชื่อตัวละคร
+- โลก Isekai / Hunter
+- อายุ ปี และเดือน
+- เพศ
+- เผ่าพันธุ์
+- อาชีพ
+- Rank
+- สถานะพลัง
+- เวลาบันทึกล่าสุด
+- สถานะชีวิต
+- เวลาเล่นสะสม
+
+ตัวอย่าง:
+
+SAVE SLOT 01
+
+อาเรน วาเลนไทน์
+โลก: Hunter
+อายุ: 24 ปี เดือนที่ 6
+อาชีพ: Hunter Rank C
+พลัง: คลื่นสั่นสะเทือน
+สถานะ: ยังมีชีวิต
+
+บันทึกล่าสุด: เวลาจริงจาก Save Metadata
+
+ปุ่ม:
+- เล่นต่อ
+- ส่งออกเซฟ
+- จัดการเซฟ
+
+สำหรับช่องว่าง:
+
+SAVE SLOT 03
+
+ยังไม่มีบันทึกชีวิต
+
+ปุ่ม:
+- เริ่มชีวิตใหม่
+- นำเข้าเซฟ
+
+สำหรับตัวละครที่เสียชีวิต:
+
+แสดงสถานะ:
+จบชีวิตแล้ว
+
+ปุ่ม:
+- ดูบันทึกชีวิต
+- ส่งออกเซฟ
+- เริ่มชีวิตใหม่ในช่องนี้
+
+ห้ามโหลดตัวละครที่เสียชีวิต
+กลับมาเล่นต่อเหมือนยังมีชีวิต
+
+====================================
+8. CONTINUE GAME SYSTEM
+====================================
+
+ปุ่ม "เล่นต่อ" บน Main Menu
+
+ต้องค้นหา Slot ที่:
+
+- มี Save ที่ Valid
+- ตัวละครยังมีชีวิต
+- มีเวลาบันทึกล่าสุดที่สุด
+
+ใช้ lastSavedAt
+จากการบันทึกที่สำเร็จจริง
+
+ห้ามเปลี่ยนเวลาบันทึก
+เพียงเพราะเปิดดู Save Preview
+
+หากมี Active Save:
+แสดงชื่อและรายละเอียดตัวละคร
+ที่สามารถเล่นต่อได้
+
+หากไม่มี Active Save:
+Disable ปุ่มเล่นต่อ
+
+แสดงข้อความ:
+"ยังไม่มีชีวิตที่สามารถเล่นต่อได้"
+
+หาก Slot ล่าสุดเป็นตัวละครที่เสียชีวิต:
+เลือก Active Save ล่าสุดที่ยังเล่นได้
+
+ห้ามเริ่มเกมใหม่โดยอัตโนมัติ
+เมื่อผู้เล่นกด Continue
+
+====================================
+9. NEW GAME FLOW
+====================================
+
+เมื่อกด "เริ่มชีวิตใหม่"
+
+ลำดับ:
+
+MAIN MENU
+→ SELECT SAVE SLOT
+→ SELECT WORLD
+→ WORLD GENERATION
+→ PREVIOUS LIFE PROLOGUE (ISEKAI)
+→ CHARACTER BIRTH
+→ INITIAL SAVE
+→ GAMEPLAY
+
+สามารถปรับลำดับ Prologue
+ตาม New Game Flow ที่มีอยู่จริง
+
+แต่ต้องรับประกันว่า:
+โลกและ NPC ถูกสร้างสมบูรณ์
+ก่อนเข้าสู่ Gameplay
+
+หากเลือก Slot ที่มีข้อมูลอยู่แล้ว:
+
+แสดง Confirmation Popup:
+
+"ช่องบันทึกนี้มีชีวิตอยู่แล้ว
+การเริ่มชีวิตใหม่จะเขียนทับข้อมูลเดิม"
+
+แสดงชื่อตัวละครและอายุเดิม
+
+ปุ่ม:
+- ยกเลิก
+- เริ่มชีวิตใหม่และเขียนทับ
+
+ห้ามลบเซฟเดิม
+ก่อน World Generation ใหม่สำเร็จ
+
+เมื่อสร้างโลกใหม่สำเร็จและ Validate แล้ว
+จึง Commit Save ใหม่แทนช่องเดิม
+
+หาก World Generation ล้มเหลว:
+รักษา Save เดิมไว้
+
+====================================
+10. WORLD SELECTION SCREEN
+====================================
+
+สร้างหน้าเลือกโลกที่ชัดเจน
+
+WORLD A — ISEKAI
+
+ชื่อ:
+เกิดใหม่ในโลกแฟนตาซี
+
+รายละเอียด:
+- มีชีวิตก่อนเกิดใหม่
+- เผ่าพันธุ์หลากหลาย
+- พรจากเทพ
+- เวทมนตร์
+- อาณาจักร
+- นักผจญภัย
+- ดันเจี้ยน
+- สงครามและการเมือง
+
+Theme:
+Purple / Gold / Crystal Fantasy
+
+WORLD B — HUNTER
+
+ชื่อ:
+ชีวิตในยุคแห่ง Gate
+
+รายละเอียด:
+- เกิดในโลกปัจจุบัน
+- Gate เปิดเมื่ออายุ 12 ปี
+- มีโอกาสตื่นพลัง
+- Hunter Rank F ถึง SSS
+- กิลด์และสมาคม
+- การต่อสู้และวิจัย Gate
+- ชีวิตพลเรือน
+
+Theme:
+Electric Blue / Cyan / Neon Purple
+
+แสดงคำอธิบายว่า:
+
+การเลือกโลก Hunter
+ไม่ได้รับประกันว่าจะตื่นพลัง
+
+การเลือก Isekai
+ไม่ได้รับประกันว่าจะมีพรระดับสูง
+
+หลังเลือกโลก:
+ใช้ Character Generation เดิม
+
+ห้ามให้การเลือกโลก
+เปลี่ยนกฎสมดุลที่มีอยู่โดยไม่จำเป็น
+
+====================================
+11. WORLD GENERATION LOADING SCREEN
+====================================
+
+เพิ่มหน้าจอระหว่างสร้างโลก
+
+แสดงขั้นตอนจากการทำงานจริง:
+
+- กำลังสร้างโลก
+- กำลังสร้างภูมิภาคและเมือง
+- กำลังสร้างประชากร NPC
+- กำลังสร้างครอบครัว
+- กำลังสร้างประวัติศาสตร์โลก
+- กำลังตรวจสอบข้อมูล
+- กำลังเตรียมชีวิตใหม่
+
+ห้ามสร้าง Progress Bar ปลอม
+
+หากไม่มีค่าความคืบหน้าที่วัดได้จริง
+ให้แสดง Loading Indicator
+พร้อมชื่อขั้นตอนปัจจุบัน
+
+เมื่อเสร็จสมบูรณ์
+เข้าสู่ Prologue หรือ Character Birth
+
+หากเกิด Error:
+แจ้งข้อผิดพลาดและให้ลองใหม่
+
+ห้ามเข้าสู่โลกที่ NPC Registry ไม่ครบ
+
+====================================
+12. AUTO SAVE SYSTEM
+====================================
+
+เพิ่มหรือปรับ Auto Save เดิม
+
+Auto Save ต้องเขียนข้อมูล
+เฉพาะ Active Save Slot
+
+ค่าเริ่มต้น:
+เปิด Auto Save
+
+กำหนดช่วงบันทึก:
+
+- ทุก 1 เดือน
+- ทุก 3 เดือน
+- ทุก 6 เดือน
+- ทุก 12 เดือน
+
+ค่าเริ่มต้นที่เสนอ:
+ทุก 3 เดือน
+
+ต้องปรับตามประสิทธิภาพของเกมจริง
+
+บันทึกเป็นพิเศษเมื่อ:
+
+- ตื่นพลังสำเร็จ
+- ผ่าน Milestone สำคัญ
+- มี Pending Choice
+- Resolve Choice สำเร็จ
+- เปลี่ยนอาชีพ
+- เลื่อน Rank
+- เปลี่ยนสถานะครอบครัว
+- ผู้เล่นเสียชีวิต
+- กลับ Main Menu
+
+การปิด Auto Save:
+ปิดการบันทึกตามรอบเดือน
+
+แต่ยังมี Critical Recovery Checkpoint
+สำหรับเหตุการณ์ที่เสี่ยงต่อข้อมูลเสียหาย
+
+ต้องอธิบายความแตกต่าง
+ในหน้า Settings ให้ชัดเจน
+
+ห้าม Auto Save ระหว่าง Transaction
+ที่ยัง Commit ไม่เสร็จ
+
+====================================
+13. MANUAL SAVE SYSTEM
+====================================
+
+เพิ่มปุ่มบันทึกเกมภายใน Gameplay
+
+เมื่อกดบันทึก:
+
+1. ตรวจสอบว่าไม่มี Tick กำลัง Commit
+2. รอให้ State อยู่ในสถานะที่ถูกต้อง
+3. Validate Game State
+4. บันทึกลง Active Save Slot
+5. ตรวจสอบว่าการเขียนสำเร็จ
+6. อัปเดต Save Metadata
+7. แสดงข้อความยืนยัน
+
+ข้อความ:
+
+"บันทึกเกมเรียบร้อยแล้ว"
+
+หรือ
+
+"ไม่สามารถบันทึกเกมได้
+ข้อมูลเซฟเดิมยังคงอยู่"
+
+ห้ามแสดงข้อความสำเร็จ
+หากการเขียนข้อมูลล้มเหลว
+
+ห้าม Manual Save
+ทำให้เดือนเพิ่มหรือสุ่ม Event ใหม่
+
+====================================
+14. SAVE DURING PENDING CHOICE
+====================================
+
+ผู้เล่นต้องสามารถรักษาเซฟ
+ขณะมี Event ที่ยังไม่ได้ตัดสินใจ
+
+ข้อมูลที่ต้องบันทึก:
+
+- Pending Event ID
+- Event Template ID
+- Actor Bindings
+- Choice IDs
+- Context Snapshot
+- Available Choices
+- RNG State
+- Playback State
+
+เมื่อ Load กลับมา:
+
+ต้องพบ Event เดิม
+NPC คนเดิม
+ตัวเลือกเดิม
+และสถานะเดิม
+
+ห้ามสุ่ม Event ใหม่
+เพื่อหลีกเลี่ยงทางเลือกที่ไม่ต้องการ
+
+ห้ามให้ Reward ก่อนเลือก
+
+หากผู้เล่นบันทึกหลัง Resolve Choice:
+ต้องไม่สามารถ Resolve ซ้ำ
+
+หากเซฟค้างอยู่ในฉากผลลัพธ์:
+โหลดกลับมาแล้วแสดงผลเดิม
+
+ห้ามบังคับเริ่มชีวิตใหม่
+เพราะมี Pending Choice
+
+====================================
+15. IMPORT & EXPORT SAVE
+====================================
+
+ทุก Save Slot สามารถส่งออก JSON
+
+ชื่อไฟล์ตัวอย่าง:
+
+one-life-two-worlds-slot01-hunter.json
+
+ข้อมูลต้องประกอบด้วย:
+
+- Save Version
+- Metadata
+- Complete Game State
+- World Seed
+- RNG State
+- Player
+- NPC Registry
+- Story State
+- Pending Choices
+- Consequences
+- Event History
+
+ไฟล์ต้องเพียงพอ
+สำหรับกลับมาเล่นต่อจริง
+
+ไม่ใช่ส่งออกเฉพาะ Character Stats
+
+IMPORT:
+
+1. เลือก Slot ปลายทาง
+2. เลือกไฟล์ JSON
+3. ตรวจสอบ File Format
+4. Validate Schema
+5. ตรวจสอบ Save Version
+6. ทำ Migration หากจำเป็น
+7. แสดง Save Preview
+8. ขอคำยืนยันหากจะเขียนทับ
+9. Commit Save
+
+หากไฟล์ไม่ถูกต้อง:
+ห้ามเขียนทับข้อมูลเดิม
+
+ห้าม Execute Code
+จากข้อมูลที่นำเข้า
+
+====================================
+16. SAVE DELETE CONFIRMATION
+====================================
+
+เมื่อต้องการลบเซฟ
+
+แสดงรายละเอียดตัวละครก่อน
+
+ตัวอย่าง:
+
+"คุณกำลังจะลบบันทึกชีวิตของ
+อาเรน วาเลนไทน์ อายุ 24 ปี"
+
+"ข้อมูลชีวิตนี้จะถูกนำออกจากช่องบันทึก"
+
+ปุ่ม:
+- ยกเลิก
+- ส่งออกเซฟก่อนลบ
+- ยืนยันการลบ
+
+ห้ามลบ Save Slot อื่น
+
+ห้ามลบ Settings ทั้งหมด
+
+ห้ามลบ Legacy Archive
+โดยไม่มีคำยืนยันแยกต่างหาก
+
+====================================
+17. COMPLETE SETTINGS MENU
+====================================
+
+สร้าง Settings แบ่งเป็น 5 หมวด
+
+CATEGORY A — GAMEPLAY
+
+- ความเร็วเริ่มต้น x1-x10
+- เปิด/ปิดเริ่ม Auto เมื่อเข้าชีวิตใหม่
+- เปิด/ปิด Auto Save ตามรอบ
+- ความถี่ Auto Save
+- เปิด/ปิดเลื่อน Life Log ตามอัตโนมัติ
+- เปิด/ปิดคำแนะนำสำหรับผู้เล่นใหม่
+
+CATEGORY B — DISPLAY
+
+- ขนาดตัวอักษร
+- เอฟเฟกต์เคลื่อนไหว
+- ลด Animation
+- ความโปร่งใสของ Popup
+  หาก UI รองรับอย่างเหมาะสม
+- แสดงหรือซ่อนรายละเอียด Log ที่ไม่สำคัญ
+- Theme ตามโลก
+
+CATEGORY C — AUDIO
+
+หากเกมมีระบบเสียงอยู่จริง:
+
+- เปิด/ปิดเสียงทั้งหมด
+- ระดับเสียงหลัก
+- ระดับเสียงเพลง
+- ระดับเสียงเอฟเฟกต์
+
+หากยังไม่มีระบบเสียง:
+ห้ามสร้าง Slider ปลอมที่ไม่มีผล
+
+ซ่อนหมวด Audio
+หรือเพิ่มเฉพาะเมื่อมีระบบเสียงจริง
+
+CATEGORY D — LANGUAGE
+
+ค่าเริ่มต้น:
+ภาษาไทย
+
+ห้ามมีภาษาจีนหลุดออกมา
+
+หากยังไม่มีภาษาอื่นที่แปลครบ:
+ให้แสดงเฉพาะภาษาไทย
+
+ห้ามมีตัวเลือกภาษาที่ไม่ทำงาน
+
+CATEGORY E — DATA MANAGEMENT
+
+- จัดการ Save Slots
+- Export Save
+- Import Save
+- ตรวจสอบพื้นที่จัดเก็บ
+  หาก Browser รองรับ
+- คืนค่าการตั้งค่าเริ่มต้น
+
+การคืนค่า Settings
+ต้องไม่ลบ Save หรือ Legacy
+
+====================================
+18. SETTINGS DATA PERSISTENCE
+====================================
+
+แยก Settings ออกจาก Game State
+ตามขอบเขตของข้อมูล
+
+Global Settings:
+
+- ขนาดตัวอักษร
+- Language
+- Reduced Motion
+- UI Preferences
+- Audio Preferences
+- Default Auto Save Settings
+- Default Game Speed
+
+Per-Save Settings:
+
+- Current Speed
+- Current Focus
+- Skill Priority
+- Playback Preferences
+- การตั้งค่าเฉพาะชีวิตที่มีอยู่จริง
+
+Global Settings ต้องใช้ได้กับทั้ง 3 Slot
+
+แต่ Current Focus และสถานะการเล่น
+ของแต่ละ Slot ต้องไม่ปะปนกัน
+
+การเปลี่ยนความเร็วเริ่มต้นใน Settings
+ไม่ควรเขียนทับความเร็วที่บันทึกไว้
+ของทุกชีวิตโดยไม่แจ้งผู้เล่น
+
+เมื่อปิดและเปิดเกมใหม่:
+Settings ต้องยังคงอยู่
+
+====================================
+19. DEFAULT SETTINGS
+====================================
+
+กำหนดค่าเริ่มต้นที่เหมาะสม
+
+Language:
+ภาษาไทย
+
+Default Speed:
+x1
+
+Auto Play:
+ใช้กฎการเริ่มเล่นเดิม
+
+Auto Save:
+เปิด
+
+Auto Save Interval:
+3 เดือน
+
+Text Size:
+ปกติ
+
+Animation:
+เปิด
+
+Reduced Motion:
+ตามการตั้งค่าของอุปกรณ์
+
+Life Log Auto Scroll:
+เปิดเฉพาะเมื่ออ่าน Log ล่าสุด
+
+แสดงคำแนะนำ:
+เปิดสำหรับผู้เล่นใหม่
+
+ค่าข้างต้นเป็นค่าเริ่มต้นที่เสนอ
+
+หากโปรเจ็กต์มี User Settings เดิม
+ให้รักษาค่าที่ผู้เล่นเคยตั้งไว้
+
+ห้ามรีเซ็ต Settings หลังอัปเดตเกม
+
+====================================
+20. IN-GAME PAUSE MENU
+====================================
+
+เพิ่มปุ่ม Menu ภายใน Gameplay
+
+เมื่อเปิด Menu:
+หยุด Auto ตาม Navigation Rules
+
+แสดง:
+
+[หยุดเกม]
+
+- เล่นต่อ
+- บันทึกเกม
+- ตั้งค่า
+- วิธีเล่น
+- แจ้งปัญหา
+- บันทึกและกลับหน้าแรก
+
+เมื่อกดเล่นต่อ:
+กลับ Gameplay
+
+Resume เฉพาะเมื่อ Auto ทำงาน
+ก่อนเปิด Menu
+
+หากผู้เล่น Pause เองก่อนเปิด Menu:
+ต้องยัง Pause อยู่
+
+เมื่อกดบันทึกและกลับหน้าแรก:
+
+1. หยุด Monthly Engine
+2. บันทึก Valid State
+3. ตรวจว่าบันทึกสำเร็จ
+4. กลับ Main Menu
+
+หาก Save ล้มเหลว:
+แจ้งผู้เล่นก่อนออกจาก Gameplay
+
+ห้ามมีปุ่ม Exit Game
+ที่อ้างว่าสามารถปิด Browser ได้เอง
+
+สำหรับ Web Game:
+ใช้ "กลับหน้าแรก" เป็นหลัก
+
+====================================
+21. AUTO PLAY NAVIGATION RULES
+====================================
+
+รักษาความเร็วเดิม:
+
+x1 = 1500ms
+x2 = 750ms
+x4 = 375ms
+x6 = 250ms
+x8 = 187.5ms
+x10 = 150ms
+
+ใช้ Scheduler เดิม
+
+Auto Play ต้องไม่ทำงานขณะอยู่ใน:
+
+- Main Menu
+- Save Slot Selection
+- World Selection
+- Loading Screen
+- Settings
+- Legacy Archive
+- How to Play
+- Feedback
+- About Game
+- Death Summary
+
+Character Stats Popup:
+ยังสามารถดูระหว่าง Auto ได้
+
+Required Choice:
+หยุด Auto ตามกฎเดิม
+
+ห้ามเดินเวลาระหว่างสลับ Save Slot
+
+ห้ามสะสม Offline Time
+แล้วเพิ่มอายุหลายเดือนเมื่อกลับมา
+
+ทุกชีวิตเดินเวลาตาม Monthly Tick
+เมื่ออยู่ใน Gameplay เท่านั้น
+
+====================================
+22. LEGACY ARCHIVE
+====================================
+
+สร้างเมนูบันทึกชีวิตที่ผ่านมา
+โดยขยาย Death & Legacy System เดิม
+
+เมื่อผู้เล่นเสียชีวิต:
+
+บันทึก Life Summary ลง Legacy Archive
+เพียงครั้งเดียวต่อ Life ID
+
+แสดง:
+
+- ชื่อตัวละคร
+- โลก
+- อายุที่เสียชีวิต
+- ชาติกำเนิด
+- เผ่าพันธุ์
+- อาชีพสุดท้าย
+- อาชีพสำคัญที่ผ่านมา
+- Rank สูงสุด
+- พลังและสกิลสำคัญ
+- ความมั่งคั่ง
+- ครอบครัว
+- ความสำเร็จ
+- เหตุการณ์สำคัญ
+- ผลกระทบต่อ NPC
+- ผลกระทบต่อโลก
+- สาเหตุการเสียชีวิต
+
+สำหรับ Isekai:
+แสดง Previous Life ด้วยหากมีข้อมูล
+
+เพิ่ม Filter:
+
+- ทั้งหมด
+- Isekai
+- Hunter
+
+เพิ่ม Sort:
+
+- ล่าสุด
+- อายุยืนที่สุด
+- ความมั่งคั่งสูงที่สุด
+- Rank สูงที่สุด
+
+การจัดอันดับใช้ข้อมูลจริง
+
+ห้ามเปรียบเทียบหน่วยเงินต่างโลก
+โดยไม่มีระบบมูลค่าที่เทียบกันได้
+
+สามารถเก็บ Legacy Archive
+แยกจาก Active Save Slots
+
+การเริ่มชีวิตใหม่ทับช่องเดิม
+ไม่ควรลบบันทึกชีวิตที่จบแล้ว
+
+ห้ามนำ Legacy Archive
+มาเปลี่ยน World State ของชีวิตใหม่
+
+====================================
+23. HOW TO PLAY MENU
+====================================
+
+สร้างคู่มือภาษาไทย
+
+SECTION 1:
+พื้นฐานเกม
+
+- 1 Tick = 1 เดือน
+- 12 เดือน = 1 ปี
+- เลือก Focus
+- ใช้ Auto Play
+- ตัดสินใจเมื่อมีเหตุการณ์สำคัญ
+
+SECTION 2:
+การพัฒนาตัวละคร
+
+- STR
+- AGI
+- VIT
+- INT
+- SENSE
+- MANA
+- LUCK
+- Health
+- Skills
+- Power Status
+
+อธิบายตามกลไกจริงในเกม
+
+SECTION 3:
+โลก Isekai
+
+- Previous Life
+- การเกิดใหม่
+- เผ่าพันธุ์
+- Blessing
+- เวทมนตร์
+- นักผจญภัย
+- อาณาจักร
+
+SECTION 4:
+โลก Hunter
+
+- First Gate
+- Awakening
+- การขึ้นทะเบียน Hunter
+- Rank
+- กิลด์
+- Dungeon
+- เส้นทางพลเรือน
+
+SECTION 5:
+ความสัมพันธ์และโลก
+
+- NPC มีชีวิตของตัวเอง
+- ความทรงจำ
+- ผลจากการตัดสินใจ
+- Butterfly Effect
+- Main Story
+
+SECTION 6:
+การบันทึกเกม
+
+- Save Slots
+- Auto Save
+- Manual Save
+- Import / Export
+
+คู่มือต้องไม่เปิดเผยเนื้อเรื่องลับ
+หรือพลังที่ยังไม่ค้นพบ
+
+====================================
+24. FEEDBACK & BUG REPORT
+====================================
+
+เพิ่มหน้าแจ้งปัญหา
+
+ประเภท:
+
+- Bug
+- Event ไม่สมจริง
+- NPC ผิดปกติ
+- Power / Skill
+- Save / Load
+- UI
+- Performance
+- ข้อเสนอแนะ
+
+ช่องข้อมูล:
+
+- หัวข้อ
+- รายละเอียด
+- ขั้นตอนที่ทำให้เกิดปัญหา
+
+สามารถแนบ Developer Diagnostic
+โดยให้ผู้เล่นตรวจสอบก่อน
+
+ข้อมูล Diagnostic:
+
+- Game Version
+- Save Schema Version
+- World Type
+- AgeMonths
+- Current Event ID
+- Error Code
+- Relevant Engine State
+
+ห้ามแนบ Save ทั้งหมด
+หรือข้อมูลส่วนตัวโดยอัตโนมัติ
+
+ถ้ามีระบบ Feedback Backend จริง:
+ใช้ระบบเดิม
+
+ถ้ายังไม่มี Backend:
+ให้มีปุ่มคัดลอกรายงาน
+หรือส่งออกรายงานเป็นไฟล์
+
+ห้ามแสดงข้อความว่า
+"ส่งรายงานสำเร็จ"
+หากไม่มีการส่งจริง
+
+====================================
+25. ABOUT GAME MENU
+====================================
+
+สร้างหน้า About Game
+
+แสดง:
+
+ONE LIFE, TWO WORLDS
+
+ชีวิตเดียว สองโลก
+
+ประเภท:
+Text-Based Life Simulation RPG
+
+รายละเอียด:
+เกมจำลองชีวิตในโลกแฟนตาซี Isekai
+และโลก Hunter ที่ผู้เล่นสามารถ
+สร้างเส้นทางชีวิตของตัวเองได้
+
+ข้อมูล:
+
+- Game Version
+- Save Schema Version
+- Content Version
+- Development Phase
+- Credits
+- Changelog
+
+ใช้ข้อมูล Version ที่มีอยู่จริง
+
+ห้ามประกาศว่าเกม Release สมบูรณ์
+หากยังอยู่ระหว่างพัฒนา
+
+====================================
+26. MOBILE PORTRAIT DESIGN
+====================================
+
+ทุกหน้าออกแบบ Mobile First
+
+รองรับหน้าจอ:
+
+320px
+360px
+375px
+390px
+430px
+
+ใช้:
+100dvh
+Safe Area Insets
+Responsive Layout
+
+Main Menu:
+เลื่อนดูได้เมื่อหน้าจอมีพื้นที่จำกัด
+
+Save Slot Cards:
+เรียงแนวตั้ง
+อ่านข้อมูลได้ชัดเจน
+
+Settings:
+แบ่งหมวดด้วย Tabs หรือ Sections
+
+ปุ่มต้องมีพื้นที่สัมผัสอย่างน้อย 44px
+
+ห้าม:
+- Horizontal Overflow
+- Popup ล้นจอ
+- ปุ่มถูกบัง
+- ตัวอักษรเล็กเกินไป
+- Animation หนักเกินจำเป็น
+
+เมื่อเข้าสู่ Gameplay:
+รักษา Life Log ให้เต็มพื้นที่เหมือนเดิม
+
+====================================
+27. SAVE STORAGE ARCHITECTURE
+====================================
+
+ตรวจสอบระบบ Storage เดิม
+
+หากใช้ IndexedDB อยู่แล้ว:
+ให้ขยายระบบเดิม
+
+หากใช้ localStorage:
+ประเมินขนาดของ World State
+NPC Registry และ Event History
+
+ถ้าข้อมูลใหญ่เกินความเหมาะสม:
+ให้พิจารณา Migration ไป IndexedDB
+
+ห้ามสร้าง Storage สองชุด
+ที่เขียนข้อมูลคนละ Version
+จนเกิดความขัดแย้ง
+
+Save Slot ต้องเขียนข้อมูลแบบปลอดภัย
+
+แนวทาง:
+
+1. สร้าง Snapshot ที่ Valid
+2. เขียนเป็น Revision ใหม่
+3. ตรวจสอบการเขียนสำเร็จ
+4. อัปเดต Active Revision
+5. เก็บ Revision ก่อนหน้าเป็น Backup
+
+ใช้ Transaction ของ Storage
+หากระบบรองรับ
+
+ห้ามลบ Backup ล่าสุด
+ก่อน Save ใหม่สำเร็จ
+
+ป้องกัน Race Condition
+เมื่อ Auto Save และ Manual Save
+ถูกเรียกใกล้กัน
+
+====================================
+28. SAVE RECOVERY SYSTEM
+====================================
+
+หาก Save Slot เสียหาย
+
+แสดง:
+
+"ตรวจพบปัญหาในช่องบันทึกนี้"
+
+ตัวเลือก:
+
+- ลองกู้คืนจาก Backup
+- ส่งออกข้อมูลที่ยังเข้าถึงได้
+- กลับหน้าแรก
+- ลบเซฟหลังยืนยัน
+
+ห้ามลบข้อมูลเสียหายโดยอัตโนมัติ
+
+หาก Storage เต็ม:
+แจ้งปัญหาอย่างชัดเจน
+
+ห้ามแสดงว่าบันทึกสำเร็จ
+
+หากเปิดเกมหลาย Browser Tabs:
+ป้องกันการเขียนทับกันจากหลาย Session
+
+ใช้ Revision Validation
+หรือกลไก Lock ที่เหมาะสม
+
+ห้ามให้เซฟเก่า
+เขียนทับเซฟใหม่กว่าโดยไม่แจ้งเตือน
+
+====================================
+29. MIGRATION FROM EXISTING SAVE
+====================================
+
+สำหรับ Save เดิม
+ก่อนมีระบบ 3 Slots
+
+หากพบ Save ที่ Valid:
+
+สำรองข้อมูลเดิม
+
+หาก Slot 1 ว่าง:
+ย้ายข้อมูลเดิมเข้า Slot 1
+
+หาก Slot 1 ไม่ว่าง:
+เลือกช่องว่างที่เหมาะสม
+
+หากทุกช่องเต็ม:
+ห้ามเขียนทับโดยอัตโนมัติ
+
+ให้ผู้เล่นเลือกจัดการข้อมูลเดิม
+
+Migration ต้องรักษา:
+
+- ชื่อตัวละคร
+- อายุ
+- พลัง
+- Skills
+- Rank
+- เงิน
+- ครอบครัว
+- NPC
+- โลก
+- Story Threads
+- Pending Choice
+- RNG State
+- Previous Life
+
+Migration ต้องทำเพียงครั้งเดียว
+
+ห้ามเปิดเกมใหม่
+แล้วคัดลอก Save เดิมซ้ำทุกครั้ง
+
+ลบ Storage รูปแบบเดิมได้
+เมื่อมี Backup และยืนยันว่า Migration สำเร็จ
+
+====================================
+30. THAI LOCALIZATION INTEGRITY
+====================================
+
+รักษาระบบภาษาไทย Phase 8.6
+
+ทุกเมนูต้องใช้ภาษาไทยเป็นหลัก
+
+อนุญาตศัพท์เฉพาะ:
+Hunter
+Gate
+Rank
+MANA
+HP
+Skill
+Focus
+
+ห้ามปรากฏ:
+
+- ภาษาจีนที่ยังไม่ได้แปล
+- Missing Translation
+- <NPC Name>
+- <Player Name>
+- undefined
+- null
+- NaN
+
+ตรวจทุกข้อความ
+รวมถึง Error Messages และ Save Metadata
+
+ห้ามใช้ข้อความ Placeholder
+เป็นเนื้อหาจริงใน UI
+
+====================================
+31. SETTINGS MUST ACTUALLY WORK
+====================================
+
+ทุกการตั้งค่าต้องเชื่อมกับระบบจริง
+
+ตัวอย่าง:
+
+เปลี่ยน Text Size:
+ข้อความใน Life Log และ Popup
+ต้องเปลี่ยนจริง
+
+ปิด Animation:
+ลดหรือหยุด Animation ที่กำหนดไว้จริง
+
+เปลี่ยน Default Speed:
+ชีวิตใหม่ต้องใช้ค่าที่ตั้งไว้
+
+เปลี่ยน Auto Save Interval:
+ระบบต้องบันทึกตามรอบใหม่
+
+ปิด Auto Scroll:
+Life Log ต้องไม่เลื่อนเอง
+
+ปิด Audio:
+ระบบเสียงที่มีอยู่ต้องหยุดจริง
+
+ห้ามสร้าง Toggle หรือ Slider
+ที่เปลี่ยนเพียงค่า UI
+แต่ไม่มีผลกับระบบ
+
+====================================
+32. AUTOMATED TESTS
+====================================
+
+สร้าง Tests สำหรับ:
+
+MAIN MENU:
+- Initial Navigation
+- Continue Availability
+- Continue Latest Active Save
+- New Game Flow
+- World Selection
+
+SAVE:
+- Create Slot 1
+- Create Slot 2
+- Create Slot 3
+- Maximum 3 Slots
+- Slot Isolation
+- Manual Save
+- Auto Save
+- Load Save
+- Delete Confirmation
+- Overwrite Confirmation
+- Import / Export
+- Corrupted Save Recovery
+- Storage Failure
+- Save Migration
+- Concurrent Save Prevention
+
+SETTINGS:
+- Settings Persistence
+- Default Speed
+- Font Size
+- Animation
+- Auto Scroll
+- Auto Save Interval
+- Reset Settings
+
+GAMEPLAY:
+- Auto Pause on Menu
+- Resume Correctly
+- No Tick Outside Gameplay
+- Pending Choice Persistence
+- Death State
+- Legacy Archive
+- Month Display 1-12
+
+====================================
+33. INTEGRATION TEST SCENARIOS
+====================================
+
+TEST A — THREE DIFFERENT LIVES
+
+Slot 1:
+Hunter ที่ตื่นพลังแล้ว
+
+Slot 2:
+Isekai ที่มีธุรกิจและครอบครัว
+
+Slot 3:
+Hunter ที่ไม่ตื่นพลัง
+
+สลับเล่นทั้ง 3 ช่อง
+
+ตรวจว่า:
+World, NPC, Power, Career และ Money
+ไม่ปะปนกัน
+
+TEST B — CONTINUE GAME
+
+บันทึก Slot 2 ล่าสุด
+
+กลับ Main Menu
+
+กดเล่นต่อ
+
+ต้องโหลด Slot 2
+
+TEST C — SAVE DURING EVENT
+
+บันทึกขณะมี Required Choice
+
+กลับ Main Menu
+
+โหลดเกมอีกครั้ง
+
+ต้องเจอ Event เดิม
+
+TEST D — AUTO PLAY NAVIGATION
+
+เปิด Auto x10
+
+เข้า Settings
+
+เวลาต้องหยุด
+
+กลับ Gameplay
+
+ต้องกลับสู่ Playback State ที่ถูกต้อง
+
+TEST E — OVERWRITE PROTECTION
+
+เริ่มชีวิตใหม่ใน Slot ที่มีข้อมูล
+
+ยกเลิก Confirmation
+
+Save เดิมต้องยังอยู่
+
+ทดสอบ World Generation ล้มเหลว
+
+Save เดิมต้องยังอยู่เช่นกัน
+
+TEST F — LEGACY
+
+เล่นจนเสียชีวิต
+
+ตรวจ Legacy Archive
+
+เริ่มชีวิตใหม่ทับ Slot เดิม
+
+Legacy ของชีวิตก่อนต้องยังอยู่
+
+TEST G — OLD SAVE MIGRATION
+
+โหลด Save จาก Phase ก่อนหน้า
+
+ตรวจข้อมูลทั้งหมด
+
+ห้ามสูญเสีย NPC, Skills หรือ Power Status
+
+TEST H — CORRUPTED SAVE
+
+จำลอง Save ที่เสียหาย
+
+ตรวจว่าระบบแจ้งเตือน
+และสามารถใช้ Backup ที่ Valid ได้
+
+TEST I — OFFLINE PLAY
+
+เมื่อ Asset และเกมโหลดพร้อมแล้ว
+
+ทดสอบ Gameplay โดยไม่ใช้ AI API
+
+Local Save และ Load ต้องทำงาน
+
+หาก Offline Reload ยังไม่รองรับ
+ให้รายงานตามจริง
+
+====================================
+34. DEVELOPMENT ORDER
+====================================
+
+STEP 1:
+Audit Navigation & Existing Save System
+
+STEP 2:
+Create Main Menu
+
+STEP 3:
+Implement 3 Save Slots
+
+STEP 4:
+Implement Save Slot Isolation
+
+STEP 5:
+Continue / New Game / Load Game
+
+STEP 6:
+World Selection & Generation Flow
+
+STEP 7:
+Manual Save / Auto Save
+
+STEP 8:
+Import / Export / Recovery
+
+STEP 9:
+Complete Settings Menu
+
+STEP 10:
+In-Game Pause Menu
+
+STEP 11:
+Legacy Archive
+
+STEP 12:
+How to Play / Feedback / About
+
+STEP 13:
+Existing Save Migration
+
+STEP 14:
+Mobile UI Polish
+
+STEP 15:
+Automated Tests & Regression Tests
+
+ห้ามทำลาย Gameplay เดิม
+
+หลังแต่ละ Step
+เกมต้องยังสามารถใช้งานได้
+
+====================================
+35. DEFINITION OF DONE
+====================================
+
+Phase 8.8 สำเร็จเมื่อ:
+
+MAIN MENU:
+- มีหน้าเริ่มเกมสมบูรณ์
+- มีเมนูครบ 8 รายการ
+- ทุกปุ่มใช้งานได้จริง
+- มี World Selection
+
+SAVE:
+- มี Save Slot 3 ช่อง
+- แต่ละช่องเก็บโลกอิสระ
+- เล่นต่อจากเซฟล่าสุดได้
+- โหลดเกมได้
+- Auto Save ทำงาน
+- Manual Save ทำงาน
+- Export / Import ทำงาน
+- ลบเซฟได้อย่างปลอดภัย
+- Save เดิมไม่สูญหาย
+- Pending Choice ไม่หาย
+
+SETTINGS:
+- ตั้งค่าการเล่นได้
+- ตั้งค่าการแสดงผลได้
+- ตั้งค่าการบันทึกได้
+- Settings คงอยู่หลังปิดเกม
+- ทุกการตั้งค่ามีผลจริง
+
+EXTRA MENU:
+- Legacy Archive
+- How to Play
+- Feedback & Bug Report
+- About Game
+- In-Game Pause Menu
+
+CORE:
+- ไม่มี Double Tick
+- ไม่มี Timer ทำงานหลังกลับ Main Menu
+- ไม่มีข้อมูลข้าม Save Slot
+- Month Display 1-12
+- Auto x1-x10
+- Mobile Portrait
+- Full-Screen Life Log
+- Choice Popup
+- Stats Popup
+- ไม่ใช้ Runtime AI API
+
+หลังเสร็จให้รายงาน:
+
+1. เมนูที่สร้างเสร็จจริง
+2. ระบบ Save Slots
+3. วิธีจัดเก็บ Save
+4. ผล Migration
+5. การตั้งค่าที่ใช้งานได้
+6. ผลการทดสอบจริง
+7. ปัญหาที่ยังเหลือ
+
+ห้ามสร้างผลการทดสอบปลอม
+
+IMPLEMENT PHASE 8.8
+INTO THE EXISTING PROJECT NOW.
+
+MAKE THE GAME MENU COMPLETE,
+POLISHED, MOBILE FRIENDLY,
+AND SAFE FOR MULTIPLE SAVE SLOTS.

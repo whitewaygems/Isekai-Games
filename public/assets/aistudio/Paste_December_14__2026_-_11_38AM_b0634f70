@@ -1,0 +1,5387 @@
+
+# PHASE 11.8 — ADVANCED RELATIONSHIPS & SOCIAL INTELLIGENCE
+# ONE LIFE, TWO WORLDS
+# LIVING WORLD ENGINE 2.0
+# RELATIONSHIP ENGINE 3.0
+# ADVANCED EMOTIONAL SIMULATION
+# AUTONOMOUS SOCIAL INTELLIGENCE
+# PERSONAL AND SHARED MEMORIES
+# DYNAMIC FRIENDSHIP
+# ADVANCED ROMANCE
+# MARRIAGE AND FAMILY LIFE
+# MENTORSHIP AND RIVALRY
+# SOCIAL CIRCLES
+# MULTI-GENERATIONAL RELATIONSHIPS
+# NO RUNTIME AI API
+
+==================================================
+ROLE & EXECUTION INSTRUCTION
+==================================================
+
+Act as a professional AAA game development team:
+
+- Executive Game Director
+- Principal Game Architect
+- Lead Social Simulation Engineer
+- NPC Cognitive Systems Architect
+- Relationship Systems Designer
+- Emotional Simulation Designer
+- Character Psychology Designer
+- Family Simulation Engineer
+- Procedural Narrative Designer
+- RPG Gameplay Designer
+- Senior TypeScript Developer
+- Database Architect
+- Mobile UI/UX Engineer
+- Thai Localization Specialist
+- Performance Engineer
+- Automated QA Engineer
+
+Continue developing the EXISTING project:
+
+ONE LIFE, TWO WORLDS
+ชีวิตเดียว สองโลก
+
+Continue directly after:
+
+Phase 11.7 — Global Economy & Industrial Simulation
+
+Use Living World Engine 2.0.
+
+Implement the ENTIRE Phase 11.8
+as one integrated development task.
+
+DO NOT split into user-facing subphases.
+
+DO NOT require another continuation prompt.
+
+DO NOT deliver only a relationship design document.
+
+Inspect the actual existing source code.
+
+Extend the existing Relationship Framework.
+
+Implement actual relationship gameplay.
+
+Integrate NPC Cognition and Narrative Framework.
+
+Preserve all valid existing saves.
+
+Run actual automated tests.
+
+ห้ามสร้างโปรเจ็กต์ใหม่
+ห้ามสร้าง Relationship Engine ซ้ำ
+ห้ามสร้าง NPC Engine ซ้ำ
+ห้ามสร้าง Family Graph ซ้ำ
+ห้ามสร้าง Narrative Engine ซ้ำ
+ห้ามสร้าง Simulation Kernel ซ้ำ
+ห้ามสร้าง Scheduler ซ้ำ
+ห้ามรีเซ็ตโลกเดิม
+ห้ามลบ Feature ที่ใช้งานได้
+ห้ามใช้ Runtime AI API
+
+==================================================
+1. ADVANCED RELATIONSHIP DESIGN VISION
+==================================================
+
+เปลี่ยนระบบความสัมพันธ์จาก:
+
+AFFECTION SCORE + RANDOM SOCIAL EVENTS
+
+เป็น:
+
+LIVING INTERPERSONAL RELATIONSHIP SIMULATION
+
+NPC ทุกคนควรมี:
+
+Individual Personality
+
+Personal Values
+
+Personal Goals
+
+Emotional State
+
+Individual Preferences
+
+Personal Boundaries
+
+Social Needs
+
+Personal Memories
+
+Relationship History
+
+Social Responsibilities
+
+Independent Decisions
+
+NPC ต้องสามารถ:
+
+สร้างมิตรภาพ
+
+พัฒนาความไว้วางใจ
+
+สนิทสนมกับบุคคลอื่น
+
+พัฒนาความรัก
+
+ปฏิเสธความสัมพันธ์
+
+แต่งงานตามเงื่อนไข
+
+สร้างครอบครัว
+
+ดูแลลูกหลาน
+
+สร้างเครือข่ายอาชีพ
+
+เป็นอาจารย์
+
+เป็นลูกศิษย์
+
+เป็นคู่แข่ง
+
+เผชิญความขัดแย้ง
+
+ปรับความเข้าใจ
+
+รักษาระยะห่าง
+
+หรือยุติความสัมพันธ์
+
+โดยไม่จำเป็นต้องรอผู้เล่น
+
+ผู้เล่นไม่ใช่ศูนย์กลาง
+ของทุกความสัมพันธ์ในโลก
+
+NPC สามารถมีชีวิตที่มีความสุข
+ประสบความสำเร็จ
+สร้างครอบครัว
+และสร้างเรื่องราวของตนเอง
+
+แม้ผู้เล่นจะไม่เคยพบ NPC คนนั้นเลย
+
+==================================================
+2. VERIFY EXISTING ENGINE
+==================================================
+
+ตรวจ Implementation จาก:
+
+Phase 9.4 — Advanced Relationships
+
+Phase 9.7 — Dynasty and Inheritance
+
+Phase 11 — Living World Engine 2.0
+
+Phase 11.1 — Advanced NPC Intelligence
+
+Phase 11.2 — Infinite Narrative Framework
+
+Phase 11.3 — Living Society
+
+Hotfix 11.3.1 — Milestone Popup and Time Pause
+
+Phase 11.4 — Advanced Career Simulation
+
+Phase 11.5 — Ultimate Power System
+
+Phase 11.6 — Dynamic Civilization
+
+Phase 11.7 — Global Economy
+
+ตรวจระบบจริง:
+
+Character Registry
+
+NPC Personality
+
+NPC Goals and Planning
+
+NPC Knowledge
+
+NPC Memory
+
+Relationship Graph
+
+Family Graph
+
+Household Registry
+
+Social Network
+
+Communication
+
+Commitments
+
+Career and Organizations
+
+Economy Ledger
+
+Inheritance
+
+Story Threads
+
+Game Director
+
+Event Arbitration
+
+Modal Manager
+
+Simulation Pause Lock
+
+Save Manager
+
+สร้าง Baseline Report
+
+แยกสถานะ:
+
+IMPLEMENTED_AND_VERIFIED
+
+IMPLEMENTED_UNVERIFIED
+
+PARTIAL
+
+BROKEN
+
+MISSING
+
+DUPLICATED
+
+ตรวจ Historical Bugs:
+
+ชื่อ NPC ซ้ำผิดปกติ
+
+ชื่อกับนามสกุลผิดวัฒนธรรม
+
+NPC ผิดช่วงอายุ
+
+NPC มีความสัมพันธ์ย้อนหลังปลอม
+
+เหตุการณ์วัยเด็กซ้ำ
+
+Popup ซ้อน
+
+Popup รับพรไม่หยุดเวลา
+
+Save ถูกลบแล้วกลับมา
+
+หากพบ Dependency ไม่สมบูรณ์:
+
+แก้เฉพาะส่วนที่จำเป็น
+
+รักษา Canonical State เดิม
+
+เพิ่ม Regression Tests
+
+==================================================
+3. RELATIONSHIP DOMAIN ARCHITECTURE
+==================================================
+
+ขยาย Relationship Domain เดิม
+
+รองรับ Entity Types:
+
+Relationship Edge
+
+Mutual Relationship Status
+
+Relationship Role
+
+Social Interaction
+
+Personal Memory
+
+Shared Experience
+
+Social Commitment
+
+Relationship Boundary
+
+Relationship Milestone
+
+Social Circle
+
+Family Relationship
+
+Household Membership
+
+Mentorship
+
+Professional Partnership
+
+Relationship Conflict
+
+Reconciliation Record
+
+Relationship History
+
+ทุก Entity ต้องมี Stable ID
+
+แยก:
+
+Immutable Definition
+
+Runtime Instance
+
+Historical Record
+
+Derived Read Model
+
+กำหนด State Ownership:
+
+NPC Domain:
+บุคลิก เป้าหมาย ความรู้ การตัดสินใจ
+
+Relationship Domain:
+ความสัมพันธ์และประสบการณ์ร่วม
+
+Family Domain:
+เครือญาติและสถานะครอบครัว
+
+Society Domain:
+ชุมชนและสถาบัน
+
+Economy Domain:
+ทรัพย์สิน การเงิน และภาระทางเศรษฐกิจ
+
+Narrative Domain:
+การนำเสนอเรื่องราว
+
+ห้าม Relationship Domain
+คัดลอกข้อมูลจาก Domain อื่น
+เป็น Authoritative State ชุดใหม่
+
+ทุกการเปลี่ยนแปลงผ่าน:
+
+Command Processor
+
+Transaction Engine
+
+Domain Event Bus
+
+Causal History
+
+==================================================
+4. DIRECTIONAL RELATIONSHIP GRAPH
+==================================================
+
+ใช้ Directed Relationship Graph
+
+ความรู้สึกของ A ต่อ B
+ไม่จำเป็นต้องเหมือน
+ความรู้สึกของ B ต่อ A
+
+RelationshipEdge {
+  edgeId
+  subjectCharacterId
+  targetCharacterId
+  familiarity
+  affection
+  trust
+  respect
+  attachment
+  romanticInterest
+  professionalConfidence
+  unresolvedConflict
+  knownInformationRefs
+  relevantMemoryRefs
+  interactionHistoryRefs
+  activeCommitmentIds
+  lastInteractionMonth
+  relationshipVersion
+}
+
+ตัวอย่าง Schema เป็นแนวทาง
+
+Map เข้ากับ Architecture จริง
+
+ห้ามใช้ชื่อ NPC เป็น Key
+
+ใช้ Character ID เสมอ
+
+A อาจไว้ใจ B มาก
+
+แต่ B อาจยังไม่ไว้ใจ A
+
+A อาจสนใจ B ในเชิงโรแมนติก
+
+แต่ B อาจมอง A เป็นเพื่อนเท่านั้น
+
+Mutual Relationship Status
+เช่น การตกลงเป็นคู่รัก
+
+ต้องมี Record ของความตกลง
+จากทั้งสองฝ่าย
+
+ห้ามสร้างสถานะร่วม
+จากคะแนนของฝ่ายเดียว
+
+==================================================
+5. MULTIDIMENSIONAL RELATIONSHIP MODEL
+==================================================
+
+แยกความสัมพันธ์หลายมิติ
+
+FAMILIARITY
+ความคุ้นเคย
+
+AFFECTION
+ความชื่นชอบและความรู้สึกที่ดี
+
+TRUST
+ความไว้วางใจ
+
+RESPECT
+ความเคารพ
+
+ATTACHMENT
+ความผูกพัน
+
+ROMANTIC INTEREST
+ความสนใจเชิงโรแมนติก
+
+PROFESSIONAL CONFIDENCE
+ความเชื่อมั่นทางวิชาชีพ
+
+UNRESOLVED CONFLICT
+ความขัดแย้งที่ยังไม่คลี่คลาย
+
+อาจใช้มิติเดิม
+ที่มีความหมายเทียบเท่ากัน
+
+ไม่บังคับทุก Relationship
+ต้องมีทุกมิติ
+
+ตัวอย่าง:
+
+เพื่อนร่วมงานอาจมี Respect สูง
+
+แต่ Affection อยู่ในระดับปานกลาง
+
+คู่แข่งอาจมี Conflict สูง
+
+แต่ยังเคารพความสามารถของอีกฝ่าย
+
+เพื่อนสนิทอาจมี Trust สูง
+
+แต่ Romantic Interest เป็นศูนย์
+
+ห้ามคะแนนความสนิทเพียงค่าเดียว
+ปลดล็อกทุกความสัมพันธ์
+
+หากใช้ Scale 0-100:
+
+กำหนด Bounds ชัดเจน
+
+ห้าม NaN หรือ Infinity
+
+ห้ามค่าสะสมเกินขอบเขต
+
+==================================================
+6. PERSONALITY & PERSONAL VALUES
+==================================================
+
+ใช้ NPC Personality Framework เดิม
+
+ขยายเฉพาะมิติที่ยังขาด
+
+ตัวอย่าง Personality Dimensions:
+
+Sociability
+
+Agreeableness
+
+Openness
+
+Conscientiousness
+
+Patience
+
+Empathy
+
+Independence
+
+Ambition
+
+Emotional Reactivity
+
+Risk Preference
+
+Personal Values ตัวอย่าง:
+
+Family
+
+Friendship
+
+Freedom
+
+Knowledge
+
+Security
+
+Achievement
+
+Tradition
+
+Compassion
+
+Creativity
+
+Professional Commitment
+
+ตัวละครสามารถมีค่านิยมหลายด้าน
+
+บางครั้งค่านิยมอาจขัดกัน
+
+ตัวอย่าง:
+
+NPC ให้ความสำคัญกับครอบครัว
+
+ขณะเดียวกันก็ต้องการ
+ศึกษาต่อต่างเมือง
+
+ให้ NPC พิจารณาทางเลือก
+จาก Goal และ Context จริง
+
+ไม่จำเป็นต้องเลือกทางเดียวกันทุกครั้ง
+
+ห้ามใช้เพศ สัญชาติ
+เชื้อชาติ หรือวัฒนธรรม
+กำหนดบุคลิกแบบตายตัว
+
+ห้ามสุ่มเปลี่ยน Personality
+ทั้งหมดทุกเดือน
+
+บุคลิกสามารถเปลี่ยนได้
+อย่างค่อยเป็นค่อยไป
+จากประสบการณ์ที่มีความหมาย
+
+==================================================
+7. EMOTIONAL STATE SIMULATION
+==================================================
+
+สร้างหรือขยาย Emotional Model
+
+เชื่อมกับ Mood และ Stress เดิม
+
+ห้ามเพิ่ม Emotional Stats
+ที่ซ้ำกับระบบเดิมโดยไม่จำเป็น
+
+รองรับสภาวะทางอารมณ์ เช่น:
+
+ความสุข
+
+ความภาคภูมิใจ
+
+ความตื่นเต้น
+
+ความกังวล
+
+ความผิดหวัง
+
+ความเสียใจ
+
+ความเหงา
+
+ความรู้สึกได้รับการสนับสนุน
+
+ความรู้สึกไม่มั่นคง
+
+ความพึงพอใจในชีวิต
+
+Emotional Response ต้องเกิดจาก:
+
+Actual Event
+
+Personal Interpretation
+
+Personality
+
+Existing Relationship
+
+Current Goals
+
+Relevant Memory
+
+Current Circumstances
+
+อารมณ์เป็น Temporary State
+
+ไม่ใช่ Permanent Personality
+
+ใช้ Emotional Decay
+ตามช่วงเวลาในเกม
+
+แต่เหตุการณ์สำคัญ
+อาจมีผลระยะยาวผ่าน Memory
+
+ห้ามอารมณ์ชั่วคราว
+เปลี่ยนความสัมพันธ์ทั้งหมดทันที
+
+ห้าม NPC ทุกคน
+ตอบสนองต่อเหตุการณ์เดียวกัน
+เหมือนกันทั้งหมด
+
+สำหรับผู้เล่น:
+
+สามารถปรับ Mood และ Stress
+ตามกลไกที่กำหนด
+
+แต่ห้าม Narrative
+บังคับว่าผู้เล่นตกหลุมรัก
+เกลียด หรือให้อภัยบุคคลใด
+
+ผู้เล่นเป็นผู้กำหนดการตอบสนอง
+ผ่านการตัดสินใจของตนเอง
+
+==================================================
+8. SOCIAL CHEMISTRY & COMPATIBILITY
+==================================================
+
+สร้าง Contextual Compatibility Model
+
+พิจารณา:
+
+Shared Interests
+
+Communication Preferences
+
+Personal Values
+
+Life Goals
+
+Lifestyle Compatibility
+
+Professional Interests
+
+Relationship Expectations
+
+Actual Interaction History
+
+Known Boundaries
+
+ห้ามใช้ Compatibility Score
+เป็นคำทำนายความสัมพันธ์ตายตัว
+
+บุคคลที่มีบุคลิกแตกต่างกัน
+
+สามารถเป็นเพื่อนหรือคู่ชีวิตได้
+
+หากมีความเข้าใจและการปรับตัวจริง
+
+บุคคลที่มีความสนใจเหมือนกัน
+
+ไม่จำเป็นต้องรักกัน
+
+Compatibility สามารถมีผลต่อ:
+
+โอกาสเริ่มบทสนทนา
+
+ความสนใจในกิจกรรมร่วมกัน
+
+ความร่วมมือ
+
+ความเข้าใจ
+
+การพัฒนาความสัมพันธ์
+
+แต่ไม่รับประกันผลลัพธ์
+
+ห้าม NPC รู้ Compatibility
+กับบุคคลที่ไม่เคยรู้จัก
+
+ไม่ใช้ Hidden Stats
+ในการตัดสินใจแทนข้อมูลที่ NPC ทราบ
+
+==================================================
+9. PERSONAL MEMORY SYSTEM
+==================================================
+
+ขยาย Memory Framework
+จาก Phase 11.1
+
+MemoryRecord {
+  memoryId
+  ownerCharacterId
+  subjectCharacterIds
+  sourceEventId
+  worldMonth
+  memoryType
+  factualReferences
+  personalInterpretation
+  emotionalSignificance
+  relevanceTags
+  confidence
+  lastRecalledMonth
+  retentionPolicy
+  visibilityScope
+}
+
+Memory Types:
+
+First Meeting
+
+Shared Activity
+
+Conversation
+
+Support Received
+
+Promise
+
+Fulfilled Commitment
+
+Broken Commitment
+
+Professional Collaboration
+
+Conflict
+
+Reconciliation
+
+Major Life Event
+
+Family Milestone
+
+Farewell
+
+Reunion
+
+แยก:
+
+WORLD TRUTH
+
+สิ่งที่เกิดขึ้นจริง
+
+PERSONAL KNOWLEDGE
+
+สิ่งที่ตัวละครทราบ
+
+PERSONAL INTERPRETATION
+
+การตีความของตัวละคร
+
+MEMORY
+
+สิ่งที่ตัวละครจดจำจากอดีต
+
+ตัวละครสองคนสามารถ
+ตีความประสบการณ์เดียวกันต่างกันได้
+
+ห้าม Memory Generator
+สร้างเหตุการณ์ที่ไม่เคยเกิดขึ้น
+
+ห้าม NPC จำผู้เล่น
+ก่อนเคยพบหรือรับรู้ข้อมูลจริง
+
+ห้าม Memory Recall
+สร้าง Relationship Reward ซ้ำ
+
+==================================================
+10. SHARED EXPERIENCE ENGINE
+==================================================
+
+สร้าง Shared Experience Records
+จากกิจกรรมที่เกิดขึ้นจริง
+
+ตัวอย่าง:
+
+เรียนในสถานศึกษาเดียวกัน
+
+ทำกิจกรรมชมรมร่วมกัน
+
+ฝึกวิชากับอาจารย์คนเดียวกัน
+
+ทำโครงการวิจัยร่วมกัน
+
+เดินทางด้วยกัน
+
+ทำงานในองค์กรเดียวกัน
+
+ช่วยเหลือกันในช่วงสำคัญ
+
+ทำภารกิจร่วมกัน
+
+สร้างกิจการร่วมกัน
+
+ดูแลสมาชิกครอบครัวร่วมกัน
+
+SharedExperience {
+  experienceId
+  participantIds
+  sourceActivityIds
+  locationId
+  startWorldMonth
+  endWorldMonth
+  actualOutcomeRefs
+  contributionRecords
+  relationshipEffects
+}
+
+ทุก Participant ต้องเข้าร่วมจริง
+
+ห้ามเพิ่มชื่อ NPC เข้าในอดีต
+เพื่อสร้างความสนิทในปัจจุบัน
+
+ให้ผู้เข้าร่วมแต่ละคน
+มี Memory ของตนเอง
+
+ความทรงจำอาจแตกต่างกัน
+
+Relationship Change
+ต้องเกิดจาก Outcome Handler
+
+ไม่เพิ่ม Affection
+ให้ทุกคนในสถานที่เดียวกันอัตโนมัติ
+
+==================================================
+11. SOCIAL INTERACTION FRAMEWORK
+==================================================
+
+ใช้ Universal Action Framework เดิม
+
+รองรับ Social Actions เช่น:
+
+Introduce Self
+
+Start Conversation
+
+Share Interests
+
+Ask for Advice
+
+Offer Help
+
+Accept Help
+
+Decline Request
+
+Study Together
+
+Practice Together
+
+Invite to Activity
+
+Visit Friend
+
+Send Message
+
+Discuss Future Plans
+
+Express Appreciation
+
+Express Concern
+
+Apologize
+
+Set Boundary
+
+Negotiate Commitment
+
+Resolve Disagreement
+
+Maintain Contact
+
+ทุก Action ต้องตรวจ:
+
+Actor Identity
+
+Target Identity
+
+Age Eligibility
+
+Availability
+
+Location
+
+Communication Access
+
+Relevant Relationship
+
+Known Boundaries
+
+Time and Resource Costs
+
+หาก Action ต้องใช้ความยินยอม:
+
+ตรวจการตอบรับจากอีกฝ่าย
+
+ไม่ถือว่าคะแนน Affection สูง
+เป็นการยินยอมล่วงหน้า
+
+ทุกผลลัพธ์ต้องมี
+Actual State Changes
+
+ห้าม Social Interaction
+สร้างเพียงข้อความโดยไม่มีผลจริง
+
+==================================================
+12. NATURAL CONVERSATION SYSTEM
+==================================================
+
+ไม่ใช้ Runtime AI API
+
+ใช้ Contextual Dialogue Templates
+ร่วมกับ Narrative Framework เดิม
+
+Conversation Context:
+
+Speaker
+
+Listener
+
+Current Location
+
+Relationship Roles
+
+Known Information
+
+Current Topic
+
+Personal Goals
+
+Emotional Context
+
+Relevant Memories
+
+Recent Life Events
+
+Dialogue Categories:
+
+ทำความรู้จัก
+
+สนทนาเรื่องทั่วไป
+
+พูดคุยเรื่องความสนใจ
+
+แลกเปลี่ยนความรู้
+
+ปรึกษาปัญหา
+
+แสดงความยินดี
+
+ให้กำลังใจ
+
+เจรจาความร่วมมือ
+
+พูดถึงอดีต
+
+ปรับความเข้าใจ
+
+พูดถึงอนาคต
+
+บทสนทนาต้องสัมพันธ์
+กับตัวละครและสถานการณ์จริง
+
+ห้าม NPC กล่าวถึงข้อมูล
+ที่ยังไม่ทราบ
+
+ห้ามผู้เสียชีวิต
+เริ่มบทสนทนาใหม่ในปัจจุบัน
+
+เว้นแต่เป็น Historical Record
+หรือกลไกเหนือธรรมชาติที่ Lore รองรับ
+
+ห้ามใช้ข้อความเดิม
+เพียงเปลี่ยนชื่อ NPC
+
+ห้ามมี Placeholder เช่น:
+
+<NPC Name>
+
+undefined
+
+null
+
+ห้ามมีภาษาจีน
+หรือภาษาอื่นหลุดจาก Template
+
+ภาษาหลักของเกมยังคงเป็นภาษาไทย
+
+==================================================
+13. FRIENDSHIP LIFE CYCLE
+==================================================
+
+รองรับมิตรภาพหลายรูปแบบ
+
+ACQUAINTANCE
+คนรู้จัก
+
+CASUAL FRIEND
+เพื่อนทั่วไป
+
+CLOSE FRIEND
+เพื่อนสนิท
+
+LONG-TERM FRIEND
+เพื่อนที่รู้จักกันมานาน
+
+DISTANT FRIEND
+เพื่อนที่ห่างกันตามสถานการณ์
+
+FORMER FRIEND
+มิตรภาพที่สิ้นสุด
+
+RECONNECTED FRIEND
+เพื่อนที่กลับมาสานสัมพันธ์
+
+สถานะไม่จำเป็นต้องเป็น
+Linear Progression
+
+มิตรภาพสามารถเกิดจาก:
+
+กิจกรรมร่วมกัน
+
+ความสนใจร่วมกัน
+
+ความไว้วางใจ
+
+ความช่วยเหลือ
+
+ประสบการณ์สำคัญ
+
+การรักษาคำสัญญา
+
+ห้ามเพื่อนทุกคน
+กลายเป็นเพื่อนสนิทในที่สุด
+
+ห้าม Relationship Decay
+รุนแรงเพียงเพราะไม่ได้คุยหนึ่งเดือน
+
+พิจารณา:
+
+ความผูกพันเดิม
+
+ความคาดหวังในการติดต่อ
+
+ระยะทาง
+
+ช่วงวัย
+
+ภาระครอบครัว
+
+ภาระอาชีพ
+
+ประวัติความสัมพันธ์
+
+รองรับมิตรภาพที่คงอยู่
+แม้ไม่ได้พบกันหลายปี
+
+==================================================
+14. CHILDHOOD SOCIAL DEVELOPMENT
+==================================================
+
+พัฒนาความสัมพันธ์ตามช่วงวัย
+
+AGE 0-2:
+
+ผู้ปกครอง
+
+ผู้ดูแล
+
+สมาชิกครอบครัว
+
+ประสบการณ์พื้นฐาน
+
+ดำเนินกิจกรรมส่วนใหญ่อัตโนมัติ
+
+AGE 3-5:
+
+เพื่อนเล่น
+
+สมาชิกชุมชน
+
+การเรียนรู้การเข้าสังคม
+
+กิจกรรมที่เหมาะสมตามวัย
+
+AGE 6-8:
+
+เพื่อนร่วมชั้น
+
+กิจกรรมการศึกษา
+
+งานอดิเรก
+
+มิตรภาพพื้นฐาน
+
+AGE 9-11:
+
+กลุ่มเพื่อน
+
+ความสนใจเฉพาะตัว
+
+การทำกิจกรรมร่วมกัน
+
+การพัฒนาความไว้วางใจ
+
+AGE 12-17:
+
+การเปลี่ยนแปลงตามวัย
+
+การศึกษา
+
+เป้าหมายในอนาคต
+
+มิตรภาพที่ลึกขึ้น
+
+กิจกรรมทางสังคมตามวัย
+
+ก่อนอายุ 18 ปี:
+
+ห้ามสร้าง Adult Romance
+
+ห้าม Marriage Proposal
+
+ห้าม Adult Relationship Actions
+
+ห้าม Pregnancy หรือ Adult Family Events
+
+หากมีเรื่องความชื่นชอบแบบวัยเรียน:
+
+ต้องเหมาะสมตามวัย
+
+ไม่เป็นเนื้อหาสำหรับผู้ใหญ่
+
+ไม่สร้าง Commitment สำหรับชีวิตคู่
+
+ตัวละครผู้ใหญ่ห้ามพัฒนา
+ความสัมพันธ์เชิงโรแมนติกกับผู้เยาว์
+
+ใช้ Age Requirements
+ร่วมกับ Species Lifecycle
+
+สำหรับเผ่าพันธุ์สมมติ:
+
+ต้องมีอายุอย่างน้อย 18 ปี
+และผ่านเกณฑ์วัยผู้ใหญ่ของเผ่าพันธุ์
+
+ห้ามใช้ Lore เพื่อข้ามเงื่อนไขนี้
+
+==================================================
+15. ADVANCED ROMANCE FRAMEWORK
+==================================================
+
+ความรักต้องเป็นหนึ่งใน
+เส้นทางชีวิตที่เลือกได้
+
+ไม่ใช่ระบบบังคับ
+
+NPC ที่เป็นผู้ใหญ่สามารถ:
+
+มีความสนใจเชิงโรแมนติก
+
+ทำความรู้จัก
+
+ชวนทำกิจกรรม
+
+แสดงความรู้สึก
+
+ขอพัฒนาความสัมพันธ์
+
+ตอบรับ
+
+ปฏิเสธ
+
+ขอเวลา
+
+ตั้งขอบเขต
+
+หรือยุติความสัมพันธ์
+
+การพัฒนาความรักต้องพิจารณา:
+
+Mutual Interest
+
+Actual Familiarity
+
+Personal Compatibility
+
+Known Preferences
+
+Trust
+
+Shared Experiences
+
+Current Relationship Status
+
+Life Goals
+
+Individual Readiness
+
+Age Eligibility
+
+ห้าม Affection >= Threshold
+ทำให้เป็นคู่รักโดยอัตโนมัติ
+
+ห้ามความร่ำรวย
+
+ตำแหน่ง
+
+Hunter Rank
+
+Rarity ของพร
+
+ระดับพลัง
+
+รับประกันความรักจาก NPC
+
+ห้ามสกิลหรือพรพิเศษ
+บังคับความยินยอมของ NPC
+
+ผู้เล่นสามารถเลือก:
+
+ไม่สนใจความรัก
+
+เป็นเพื่อนต่อไป
+
+ทำความรู้จักเพิ่มเติม
+
+เริ่มความสัมพันธ์
+
+ปฏิเสธความสัมพันธ์
+
+ได้อย่างอิสระ
+
+==================================================
+16. PERSONAL PREFERENCES & BOUNDARIES
+==================================================
+
+NPC แต่ละคนสามารถมี:
+
+Relationship Preferences
+
+Personal Boundaries
+
+Communication Preferences
+
+Commitment Expectations
+
+Family Goals
+
+Preferred Lifestyle
+
+Interest in Romance
+
+Interest in Marriage
+
+Interest in Parenthood
+
+บาง NPC อาจไม่สนใจความรัก
+
+บาง NPC อาจไม่ต้องการแต่งงาน
+
+บาง NPC อาจยังไม่พร้อม
+สำหรับความสัมพันธ์ในช่วงชีวิตปัจจุบัน
+
+ความต้องการเหล่านี้
+สามารถเปลี่ยนแปลงได้ตามชีวิต
+
+แต่ไม่เปลี่ยนเพียงเพื่อ
+ให้ผู้เล่นได้รับผลลัพธ์ที่ต้องการ
+
+เมื่อ NPC ปฏิเสธ:
+
+รักษาการตัดสินใจนั้น
+
+ห้ามเสนอเหตุการณ์เดิม
+ซ้ำทุกเดือน
+
+ห้ามเพิ่ม Relationship Progress
+จากการขอซ้ำโดยไม่มีบริบทใหม่
+
+หาก NPC ตั้งขอบเขตถาวร:
+
+Respect Boundary
+
+ไม่เปิดเส้นทางเดิมอีก
+เว้นแต่ NPC เปลี่ยนใจด้วยตนเอง
+ตามการเปลี่ยนแปลงที่มีหลักฐานจริง
+
+ของขวัญและความช่วยเหลือ
+ไม่สามารถซื้อความยินยอมได้
+
+==================================================
+17. ROMANTIC RELATIONSHIP LIFECYCLE
+==================================================
+
+รองรับสถานะตามความเหมาะสม
+
+SINGLE
+
+GETTING_TO_KNOW
+
+MUTUAL_ROMANTIC_INTEREST
+
+DATING
+
+COMMITTED_RELATIONSHIP
+
+ENGAGED
+
+MARRIED
+
+SEPARATED
+
+FORMER_PARTNERS
+
+WIDOWED
+
+ไม่บังคับทุกคู่
+เดินผ่านทุกสถานะ
+
+สถานะ DATING, COMMITTED,
+ENGAGED และ MARRIED
+
+ต้องมี Mutual Agreement จริง
+
+Relationship Proposal Record:
+
+proposalId
+initiatorId
+recipientId
+proposalType
+originRecordIds
+proposalWorldMonth
+responseStatus
+responseWorldMonth
+agreedTerms หากมี
+
+ผลลัพธ์:
+
+ACCEPTED
+
+DECLINED
+
+DEFERRED
+
+WITHDRAWN
+
+EXPIRED
+
+ห้าม Proposal
+เปลี่ยน Mutual Status
+ก่อนผู้รับตอบรับ
+
+ห้ามให้ NPC หลายคน
+ตกหลุมรักผู้เล่นพร้อมกัน
+โดยไม่มี Individual Development
+
+==================================================
+18. RELATIONSHIP AGREEMENTS
+==================================================
+
+รองรับความคาดหวังและข้อตกลง
+
+เช่น:
+
+ความสัมพันธ์แบบคู่เดียว
+
+ข้อตกลงเกี่ยวกับการใช้ชีวิตร่วมกัน
+
+ขอบเขตส่วนตัว
+
+การวางแผนอนาคต
+
+การดูแลครอบครัว
+
+ความรับผิดชอบร่วมกัน
+
+หาก World Pack เดิม
+รองรับความสัมพันธ์หลายคู่:
+
+ต้องตรวจความสมัครใจ
+ของผู้ใหญ่ทุกฝ่ายที่เกี่ยวข้อง
+
+ตรวจ Relationship Agreements
+
+ตรวจ Legal และ Cultural Rules
+
+ห้ามเพิ่มระบบหลายคู่
+เพียงเพื่อเพิ่มจำนวนคู่รักของผู้เล่น
+
+ห้ามซ่อนสถานะหรือความขัดแย้ง
+จากผู้เกี่ยวข้องโดยไม่มีเหตุผลของเรื่อง
+
+ห้าม Relationship Score
+ลบข้อตกลงเดิมโดยอัตโนมัติ
+
+การเปลี่ยนข้อตกลง
+ต้องผ่านการตกลงใหม่
+
+รองรับการเลือกชีวิตโสด
+โดยไม่มีบทลงโทษถาวร
+
+==================================================
+19. MARRIAGE SYSTEM
+==================================================
+
+ขยาย Marriage Framework เดิม
+
+การแต่งงานต้องตรวจ:
+
+Adult Eligibility
+
+Mutual Agreement
+
+Current Legal Status
+
+World Pack Marriage Rules
+
+Existing Commitments
+
+Legal Authority หากจำเป็น
+
+MarriageRecord {
+  marriageId
+  participantIds
+  jurisdictionId
+  agreementRecordIds
+  marriageWorldMonth
+  householdArrangement
+  propertyArrangement
+  legalRights
+  legalObligations
+  status
+  historicalRecordIds
+}
+
+แยก:
+
+Romantic Relationship
+
+Marriage Legal Status
+
+Household Membership
+
+Property Ownership
+
+Family Relationship
+
+บุคคลที่แต่งงานกัน
+ไม่จำเป็นต้องรวมทรัพย์สินทั้งหมด
+
+ไม่จำเป็นต้องย้ายบ้านทันที
+
+ไม่จำเป็นต้องเปลี่ยนนามสกุล
+
+ให้ใช้กฎหมายและธรรมเนียม
+ของ World Pack
+
+ห้ามการแต่งงาน:
+
+แจกเงิน
+
+แจกตำแหน่ง
+
+แจกพลัง
+
+แจกพรสวรรค์
+
+หรือคัดลอกทรัพย์สินของคู่สมรส
+
+โดยไม่มีสิทธิ์และธุรกรรมจริง
+
+==================================================
+20. MARRIED LIFE & LONG-TERM PARTNERSHIP
+==================================================
+
+หลังแต่งงาน
+ความสัมพันธ์ยังคงพัฒนาต่อ
+
+รองรับ:
+
+Shared Goals
+
+Household Planning
+
+Career Coordination
+
+Relocation Decisions
+
+Financial Planning
+
+Shared Responsibilities
+
+Family Activities
+
+Mutual Support
+
+Personal Development
+
+Relationship Maintenance
+
+Retirement Planning
+
+คู่สมรสสามารถมีอาชีพ
+และเป้าหมายของตนเอง
+
+ห้าม NPC คู่สมรส
+เลิกพัฒนาอาชีพโดยอัตโนมัติ
+
+ห้าม NPC สูญเสีย Personality
+
+ห้ามผู้เล่นได้รับ Authority
+เหนือการตัดสินใจทั้งหมดของคู่สมรส
+
+ตัวอย่าง:
+
+คู่สมรสได้รับโอกาสทำงานต่างเมือง
+
+สามารถเสนอทางเลือก:
+
+ย้ายไปด้วยกัน
+
+รักษาที่อยู่อาศัยเดิม
+
+ใช้การเดินทางหรือการติดต่อระยะไกล
+
+เลื่อนแผน
+
+ปฏิเสธโอกาสด้วยตนเอง
+
+ผลต้องเกิดจาก Goal,
+Resource และ Mutual Decision จริง
+
+==================================================
+21. FAMILY FORMATION & PARENTHOOD
+==================================================
+
+ขยาย Family Graph และ Household
+
+รองรับ:
+
+ครอบครัวที่มีบุตร
+
+ครอบครัวที่ไม่มีบุตร
+
+ครอบครัวบุญธรรม
+
+ครอบครัวเลี้ยงเดี่ยว
+
+ครอบครัวหลายชั่วอายุคน
+
+ผู้ปกครองตามกฎหมาย
+
+ใช้เฉพาะรูปแบบที่ Lore รองรับ
+
+การมีบุตรต้องตรวจ:
+
+Adult Eligibility
+
+Parenthood Readiness
+
+Individual Consent
+
+Biological หรือ Adoption Rules
+
+Relevant Health Conditions
+
+Family Circumstances
+
+ใช้การนำเสนอแบบไม่โจ่งแจ้ง
+
+ห้าม Marriage
+ทำให้เกิดบุตรโดยอัตโนมัติ
+
+ห้ามสร้างบุตรเพียงเพราะ
+เกมต้องการผู้สืบทอด
+
+ห้าม NPC มีบุตรทุกปี
+โดยไม่ตรวจ Family State
+
+หากระบบมี Pregnancy State:
+
+ใช้ระยะเวลาและ Lifecycle จริง
+
+ใช้ Monthly Kernel เดิม
+
+ตรวจ Parent IDs และ Birth Record
+
+รองรับ Adoption
+ตามกฎของโลก
+
+การรับบุตรบุญธรรมต้องเป็น
+Family Relation จริง
+
+ไม่สร้างทายาทเพื่อเติม Save
+
+เด็กทุกคนต้องมี Stable Character ID
+
+==================================================
+22. ADVANCED PARENTING SYSTEM
+==================================================
+
+ผู้ปกครองสามารถกำหนดแนวทางเลี้ยงดู
+
+ตัวอย่าง:
+
+สนับสนุนการศึกษา
+
+ส่งเสริมความคิดสร้างสรรค์
+
+ส่งเสริมความเป็นอิสระ
+
+ส่งเสริมกิจกรรมทางกาย
+
+ถ่ายทอดความรู้ในครอบครัว
+
+สนับสนุนความสนใจของเด็ก
+
+ให้ความสำคัญกับเวลาครอบครัว
+
+Parenting ต้องสัมพันธ์กับ:
+
+Available Time
+
+Household Resources
+
+Parent Skills
+
+Child Age
+
+Child Personality
+
+Child Interests
+
+Education Access
+
+Actual Family Relationships
+
+เด็กต้องสามารถพัฒนา
+ความสนใจของตนเอง
+
+ห้ามเด็กทุกคน
+ประกอบอาชีพตามผู้ปกครอง
+
+ห้าม Parenting Style
+กำหนด Personality ทั้งหมด
+
+ห้ามความร่ำรวยของครอบครัว
+รับประกันพรระดับสูง
+
+ห้ามการเลี้ยงดู
+ข้าม Age 12 Milestone
+
+ผู้ปกครองอาจถ่ายทอดความรู้ทั่วไป
+
+แต่ไม่แจก Divine Blessing,
+Awakening หรือ Mastery ฟรี
+
+กิจกรรมการเลี้ยงดูทั่วไป
+ให้ดำเนินอัตโนมัติตามแนวทางที่เลือก
+
+ไม่เปิด Popup เรื่องบุตรทุกเดือน
+
+==================================================
+23. FAMILY BONDS & SIBLING RELATIONSHIPS
+==================================================
+
+ขยายความสัมพันธ์เครือญาติ
+
+Parent–Child
+
+Sibling
+
+Grandparent–Grandchild
+
+Uncle–Aunt
+
+Cousin
+
+Adoptive Family
+
+Stepfamily
+
+Guardian
+
+In-Law
+
+ตาม Family Graph จริง
+
+แยก:
+
+Kinship
+ความเป็นญาติ
+
+Emotional Bond
+ความผูกพัน
+
+Legal Responsibility
+หน้าที่ตามกฎหมาย
+
+Household Membership
+การอาศัยร่วมกัน
+
+ญาติที่มีสายเลือดเดียวกัน
+ไม่จำเป็นต้องสนิทกันทุกคน
+
+บุคคลที่ไม่ใช่ญาติทางสายเลือด
+สามารถมีความผูกพันเหมือนครอบครัวได้
+
+รองรับ:
+
+พี่น้องที่ช่วยเหลือกัน
+
+พี่น้องที่มีเป้าหมายต่างกัน
+
+ลูกหลานที่กลับมาเยี่ยมบ้าน
+
+ญาติที่ห่างกันตามอาชีพ
+
+ครอบครัวที่ทำกิจการร่วมกัน
+
+ความขัดแย้งเกี่ยวกับหน้าที่
+
+ความร่วมมือระหว่างรุ่น
+
+ห้ามสร้าง Family Relationship
+จากชื่อหรือนามสกุลที่เหมือนกัน
+
+ตรวจ Family Graph Cycles
+
+ตรวจอายุผู้ปกครองและบุตร
+
+ตรวจ Birth และ Adoption Records
+
+==================================================
+24. SOCIAL COMMITMENT & PROMISE SYSTEM
+==================================================
+
+สร้างหรือขยาย Commitment Framework
+
+Commitment Types:
+
+ นัดหมาย
+
+สัญญาว่าจะช่วยเหลือ
+
+กิจกรรมร่วมกัน
+
+การร่วมโครงการ
+
+ความรับผิดชอบต่อครอบครัว
+
+การให้คำแนะนำ
+
+Mentorship Agreement
+
+Relationship Agreement
+
+Professional Obligation
+
+CommitmentRecord {
+  commitmentId
+  participantIds
+  commitmentType
+  originRecordId
+  agreedWorldMonth
+  dueWorldMonth หากมี
+  requiredResources
+  requiredActions
+  amendmentRules
+  currentStatus
+  resolutionRecordIds
+}
+
+สถานะ:
+
+PROPOSED
+
+ACCEPTED
+
+IN_PROGRESS
+
+FULFILLED
+
+PARTIALLY_FULFILLED
+
+RENEGOTIATED
+
+CANCELLED
+
+BROKEN
+
+EXPIRED
+
+ห้ามทุก Commitment
+กลายเป็น Mandatory Popup
+
+Routine Commitment
+สามารถดำเนินอัตโนมัติ
+ตามสิ่งที่ผู้เล่นอนุมัติแล้ว
+
+หากมีการเปลี่ยนแปลงสำคัญ:
+
+เสนอทางเลือกตาม Context
+
+การผิดนัดต้องพิจารณา:
+
+สาเหตุ
+
+ความรุนแรง
+
+ความคาดหวัง
+
+การแจ้งล่วงหน้า
+
+ประวัติความสัมพันธ์
+
+ผลกระทบจริง
+
+ห้ามผิดนัดครั้งเดียว
+ทำลายมิตรภาพตลอดชีวิตทันที
+
+==================================================
+25. TRUST, LOYALTY & RELIABILITY
+==================================================
+
+Trust ต้องเกิดจากหลักฐานจริง
+
+Trust Sources:
+
+Keeping Promises
+
+Honest Communication
+
+Reliable Professional Work
+
+Mutual Support
+
+Respecting Boundaries
+
+Responsible Decisions
+
+Shared Challenges
+
+Consistent Behavior
+
+Trust สามารถลดลงจาก:
+
+Broken Commitments
+
+Verified Deception
+
+Unresolved Conflicts
+
+Irresponsible Actions
+
+Repeated Boundary Violations
+
+ไม่ใช่ลดจาก RNG ล้วน ๆ
+
+Loyalty ต้องมี Scope
+
+ตัวอย่าง:
+
+Loyalty to Family
+
+Loyalty to Organization
+
+Loyalty to Mentor
+
+Loyalty to Professional Partner
+
+Loyalty to Personal Principles
+
+ห้าม Loyalty สูง
+ทำให้ NPC เชื่อฟังทุกคำสั่ง
+
+NPC ยังสามารถปฏิเสธ
+สิ่งที่ขัดกับค่านิยม
+
+ข้อจำกัด
+
+ความรับผิดชอบ
+
+ความปลอดภัย
+
+หรือสิทธิ์ของตนเอง
+
+ห้าม Trust หรือ Loyalty
+ให้ Authority ทางกฎหมายโดยอัตโนมัติ
+
+==================================================
+26. SOCIAL CONFLICT & DISAGREEMENT
+==================================================
+
+รองรับความขัดแย้งหลายรูปแบบ
+
+Personal Disagreement
+
+Misunderstanding
+
+Professional Competition
+
+Different Life Goals
+
+Broken Commitments
+
+Financial Disagreement
+
+Family Responsibility Conflict
+
+Institutional Conflict
+
+ConflictRecord {
+  conflictId
+  participantIds
+  originRecordIds
+  issueType
+  knownFacts
+  personalInterpretations
+  affectedCommitments
+  unresolvedIssues
+  severity
+  status
+  resolutionRecordIds
+}
+
+ห้ามทุกความขัดแย้ง
+กลายเป็นความเกลียดชัง
+
+ตัวละครอาจ:
+
+ไม่เห็นด้วยกัน
+
+แต่ยังรักษามิตรภาพ
+
+มีความเห็นต่างเรื่องงาน
+
+แต่ยังร่วมงานกันได้
+
+มีเป้าหมายชีวิตแตกต่างกัน
+
+แต่ยังเคารพกัน
+
+ห้ามสร้างดราม่าทุกเดือน
+เพื่อเพิ่มความตื่นเต้น
+
+ห้ามสุ่ม NPC ทรยศ
+เพียงเพราะสัมพันธ์กับผู้เล่นมานาน
+
+ความขัดแย้งรุนแรงต้องมีสาเหตุ
+และบริบทที่ตรวจสอบได้
+
+==================================================
+27. RECONCILIATION & RELATIONSHIP REPAIR
+==================================================
+
+รองรับการปรับความเข้าใจ
+
+ตัวเลือกอาจประกอบด้วย:
+
+ขอรับฟังอีกฝ่าย
+
+อธิบายสถานการณ์
+
+ยอมรับข้อผิดพลาด
+
+ขอโทษ
+
+ชดเชยความเสียหายตามจริง
+
+ปรับข้อตกลง
+
+ขอเวลา
+
+รักษาระยะห่าง
+
+ยุติความสัมพันธ์
+
+ผลขึ้นกับ:
+
+Actual Issue
+
+Previous Behavior
+
+Personality
+
+Trust
+
+Willingness
+
+Existing Boundaries
+
+Meaningful Corrective Actions
+
+ห้ามการขอโทษครั้งเดียว
+ลบ Conflict ทั้งหมดโดยอัตโนมัติ
+
+ห้ามเงินหรือของขวัญ
+ลบประวัติความขัดแย้ง
+
+หาก NPC ไม่ต้องการคืนดี:
+
+รักษาการตัดสินใจนั้น
+
+ผู้เล่นยังสามารถดำเนินชีวิตต่อ
+
+Reconciliation ที่สำเร็จ
+ต้องรักษา Historical Records
+
+ไม่เขียนอดีตใหม่
+
+==================================================
+28. SEPARATION, DIVORCE & MOVING ON
+==================================================
+
+ความสัมพันธ์สามารถสิ้นสุดได้
+
+สาเหตุอาจเกิดจาก:
+
+เป้าหมายชีวิตเปลี่ยน
+
+ความคาดหวังไม่ตรงกัน
+
+ความรู้สึกเปลี่ยน
+
+ความขัดแย้งที่ยังไม่คลี่คลาย
+
+การตกลงร่วมกัน
+
+การตัดสินใจของฝ่ายใดฝ่ายหนึ่ง
+
+ห้ามบังคับ NPC
+ต้องอยู่ในความสัมพันธ์ต่อ
+
+ห้ามบังคับผู้เล่น
+ต้องรักษาความสัมพันธ์ไว้
+
+เมื่อยุติความสัมพันธ์:
+
+Update Mutual Status
+
+Resolve Applicable Commitments
+
+Preserve Relationship History
+
+Update Household Arrangements
+
+Resolve Legal and Property Rights
+
+Update Parenting Responsibilities
+
+ตามกฎที่เกี่ยวข้อง
+
+ห้ามลบ Family Graph ของบุตร
+เมื่อผู้ปกครองแยกทาง
+
+ห้ามทรัพย์สินทุกอย่าง
+เปลี่ยนเจ้าของโดยอัตโนมัติ
+
+อดีตคู่รักอาจ:
+
+รักษาความสัมพันธ์แบบเพื่อน
+
+ร่วมดูแลครอบครัว
+
+มีปฏิสัมพันธ์ตามความจำเป็น
+
+หรือไม่ติดต่อกันอีก
+
+ตามการตัดสินใจและขอบเขตจริง
+
+ห้ามสร้าง NPC ที่ติดตามรบกวนผู้เล่น
+ซ้ำเพียงเพราะเคยเป็นคู่รัก
+
+==================================================
+29. MENTORSHIP & DISCIPLE SYSTEM
+==================================================
+
+เชื่อม Education, Career,
+Knowledge และ Power Systems
+
+MentorshipRecord {
+  mentorshipId
+  mentorId
+  studentId
+  subjectDefinitionIds
+  learningGoals
+  startWorldMonth
+  agreedActivities
+  knowledgeAccessRules
+  progressRecords
+  status
+}
+
+รองรับ:
+
+อาจารย์ด้านการศึกษา
+
+อาจารย์ด้านเวทมนตร์
+
+ผู้ฝึกสอน Hunter
+
+ผู้เชี่ยวชาญวิชาชีพ
+
+ช่างฝีมือและลูกศิษย์
+
+นักวิจัยอาวุโส
+
+ผู้แนะนำด้านธุรกิจ
+
+ผู้ปกครองที่ถ่ายทอดวิชา
+
+Mentor ต้องมีความรู้จริง
+
+ต้องมีความสามารถในการสอน
+
+ต้องมีเวลา
+
+ต้องสมัครใจ
+
+Student ต้องมี Eligibility
+
+และเข้าร่วม Learning Activities
+
+ห้าม Mentorship
+แจก Mastery ฟรี
+
+ห้ามอาจารย์ทุกคน
+กลายเป็นผู้ติดตามของผู้เล่น
+
+ลูกศิษย์สามารถ:
+
+พัฒนาวิชา
+
+เลือกแนวทางใหม่
+
+เปลี่ยนอาชีพ
+
+สร้างผลงานที่เหนือกว่าอาจารย์
+
+กลายเป็นอาจารย์ของคนรุ่นถัดไป
+
+ทุกผลงานต้องมี Origin Record จริง
+
+==================================================
+30. PROFESSIONAL RELATIONSHIP & PARTNERSHIP
+==================================================
+
+เชื่อม Phase 11.4 และ Phase 11.7
+
+รองรับ:
+
+Colleague
+
+Supervisor
+
+Subordinate
+
+Professional Mentor
+
+Research Partner
+
+Business Partner
+
+Supplier
+
+Client
+
+Investor
+
+Co-Founder
+
+Guild Teammate
+
+Professional Rival
+
+แยก Personal Affection
+ออกจาก Professional Confidence
+
+บุคคลอาจไม่สนิทกันเป็นการส่วนตัว
+
+แต่ยังร่วมงานกันได้ดี
+
+Professional Partnership ต้องมี:
+
+Shared Objective
+
+Relevant Qualifications
+
+Actual Agreement
+
+Role Allocation
+
+Resources
+
+Rights and Obligations
+
+ตัวอย่าง:
+
+เพื่อนสมัยเด็กกลายเป็นนักวิจัย
+
+ผู้เล่นกลายเป็นผู้ประกอบการ
+
+ทั้งสองอาจร่วมพัฒนาเทคโนโลยี
+
+หากมี Knowledge, Funding,
+Authority และ Mutual Agreement จริง
+
+ห้าม Friendship
+สร้างหุ้นในบริษัทฟรี
+
+ห้าม Romance
+ข้าม Job Eligibility
+
+ห้ามแต่งงาน
+แล้วได้ตำแหน่งในองค์กรโดยอัตโนมัติ
+
+==================================================
+31. RIVALRY & RESPECT SYSTEM
+==================================================
+
+คู่แข่งต้องเป็น NPC จริง
+
+มี:
+
+Personal Goals
+
+Relevant Capability
+
+Independent Career
+
+Actual Opportunities
+
+Available Resources
+
+รองรับ Rivalry ในด้าน:
+
+การศึกษา
+
+การฝึกวิชา
+
+งานวิจัย
+
+กีฬา
+
+ศิลปะ
+
+งานช่าง
+
+ธุรกิจ
+
+การเลื่อนตำแหน่ง
+
+ภารกิจ Hunter
+
+การบริหารองค์กร
+
+การแข่งขันต้องเกิดจาก
+เป้าหมายหรือโอกาสที่ทับซ้อนกันจริง
+
+ห้าม NPC ได้รับพลังฟรี
+ตามความก้าวหน้าของผู้เล่น
+
+ห้ามคู่แข่งทุกคน
+กลายเป็นศัตรู
+
+Rivalry สามารถพัฒนาเป็น:
+
+Healthy Competition
+
+Mutual Respect
+
+Professional Cooperation
+
+Friendship
+
+Long-Term Conflict
+
+หรือจบลงเมื่อเป้าหมายเปลี่ยน
+
+ห้ามบังคับผู้เล่น
+แข่งขันกับ NPC คนเดิมตลอดชีวิต
+
+==================================================
+32. SOCIAL CIRCLE & GROUP DYNAMICS
+==================================================
+
+ใช้ Social Network Framework เดิม
+
+รองรับ:
+
+กลุ่มเพื่อนวัยเด็ก
+
+เพื่อนร่วมชั้น
+
+ชมรม
+
+กลุ่มงานอดิเรก
+
+กลุ่มนักวิจัย
+
+กลุ่มวิชาชีพ
+
+ทีม Hunter
+
+กลุ่มนักผจญภัย
+
+ชุมชนเวทมนตร์
+
+กลุ่มครอบครัว
+
+SocialCircle {
+  circleId
+  circleType
+  memberIds
+  sharedInterests
+  originRecordIds
+  activityHistory
+  activeCommitments
+  membershipRules
+  lifecycleStatus
+}
+
+กลุ่มสามารถ:
+
+ก่อตัว
+
+รับสมาชิก
+
+เปลี่ยนกิจกรรม
+
+แยกย้าย
+
+เปลี่ยนสถานที่
+
+กลับมาพบกัน
+
+หรือสิ้นสุด
+
+สมาชิกกลุ่มไม่จำเป็นต้อง
+มี Affection ต่อกันเท่ากัน
+
+ห้ามสร้าง Relationship Edge
+ระหว่างสมาชิกทุกคนแบบอัตโนมัติ
+
+ใช้ Sparse Graph
+
+ความสัมพันธ์รายบุคคล
+ต้องเกิดจาก Interaction จริง
+
+NPC สามารถเข้าร่วมหลายกลุ่ม
+
+ตรวจ Time Allocation และ Commitments
+
+==================================================
+33. DISTANCE, COMMUNICATION & REUNION
+==================================================
+
+ความสัมพันธ์ต้องเชื่อม Location
+
+รองรับการติดต่อ:
+
+การพบกันโดยตรง
+
+จดหมาย
+
+ข้อความ
+
+โทรศัพท์
+
+ช่องทางสื่อสารเวทมนตร์
+
+ช่องทางสื่อสารที่พัฒนาตามยุค
+
+ใช้เฉพาะ Technology
+ที่มีจริงใน World State
+
+ห้ามตัวละครพบกัน
+ทั้งที่อยู่คนละภูมิภาค
+โดยไม่มีการเดินทาง
+
+ห้ามเด็กในโลก Isekai
+ใช้โทรศัพท์หาก Lore ไม่รองรับ
+
+Long-Distance Relationships
+สามารถดำเนินต่อได้
+
+หากมีช่องทางติดต่อ
+
+และทั้งสองฝ่ายต้องการรักษา
+
+การกลับมาพบกันต้องตรวจ:
+
+Actual Character ID
+
+Existing Relationship History
+
+Current Location
+
+Current Age
+
+Current Availability
+
+Alive Status
+
+Known Information
+
+ห้ามสร้างเพื่อนวัยเด็กคนใหม่
+เพื่อใช้ใน Reunion Event
+
+ตัวอย่าง:
+
+ผู้เล่นกลับบ้านเกิดเมื่ออายุ 45 ปี
+
+พบเพื่อนที่เคยเรียนด้วยกัน
+
+เพื่อนต้องมีอายุ อาชีพ
+ครอบครัว และประวัติชีวิตจริง
+
+ตาม Simulation ที่ดำเนินมา
+
+ไม่ใช่ NPC คนใหม่
+ที่ใช้ชื่อเดิม
+
+==================================================
+34. KNOWLEDGE, RUMORS & SOCIAL INFORMATION
+==================================================
+
+ใช้ Information Propagation
+จาก NPC Intelligence
+
+แยกข้อมูล:
+
+Confirmed Fact
+
+Personal Observation
+
+Public Information
+
+Private Information
+
+Second-Hand Information
+
+Unverified Rumor
+
+Information ที่ส่งต่อ
+ต้องมี Source Record
+
+NPC ไม่ควรรู้ความสัมพันธ์ลับ
+ที่ไม่มีช่องทางรับรู้
+
+ข่าวลือไม่ใช่ World Truth
+
+ข่าวลือสามารถมีผลต่อ:
+
+ความเชื่อ
+
+ความคาดหวัง
+
+การตัดสินใจ
+
+ความไว้วางใจชั่วคราว
+
+แต่ต้องพิจารณา:
+
+Source Reliability
+
+Existing Knowledge
+
+Relevant Evidence
+
+Personal Judgment
+
+ห้ามข่าวลือ
+เปลี่ยน Family Graph
+
+Marriage Record
+
+Ownership
+
+Career Qualification
+
+หรือ Historical Truth โดยตรง
+
+ผู้เล่นอาจเลือก:
+
+ตรวจสอบข้อมูล
+
+สอบถามผู้เกี่ยวข้อง
+
+ไม่เชื่อข่าวลือ
+
+หรือไม่เข้าไปเกี่ยวข้อง
+
+ห้ามสร้างบทสนทนา
+ที่เปิดเผย Hidden Thoughts ของ NPC
+
+โดยไม่มีช่องทางรับรู้จริง
+
+==================================================
+35. NPC-TO-NPC AUTONOMOUS RELATIONSHIPS
+==================================================
+
+NPC ทุกคนสามารถสร้าง
+ความสัมพันธ์กับ NPC อื่น
+
+โดยใช้กลไกเดียวกับผู้เล่น
+
+NPC Social Decision ต้องพิจารณา:
+
+Social Opportunities
+
+Known Characters
+
+Personal Goals
+
+Personality
+
+Relationship History
+
+Individual Preferences
+
+Available Time
+
+Location
+
+Age Eligibility
+
+Current Commitments
+
+NPC สามารถ:
+
+พบเพื่อนใหม่
+
+รักษามิตรภาพ
+
+สร้างกลุ่มสังคม
+
+ทำงานร่วมกัน
+
+พัฒนาความรักเมื่อเป็นผู้ใหญ่
+
+แต่งงาน
+
+สร้างครอบครัว
+
+ช่วยเหลือกัน
+
+ปรับความเข้าใจ
+
+แยกทาง
+
+เกษียณ
+
+ถ่ายทอดความรู้
+
+ห้าม NPC ทุกคนรอผู้เล่น
+ก่อนเริ่มความสัมพันธ์
+
+ห้าม NPC ที่ผู้เล่นไม่เลือก
+ถูกลบออกจากโลก
+
+ห้าม NPC ทุกคน
+หยุดมีความสัมพันธ์อื่น
+เพียงเพราะรู้จักผู้เล่น
+
+NPC Actions ต้องมี
+Origin Record และ Outcome จริง
+
+ใช้ Bounded Planning
+
+ไม่ประเมินความสัมพันธ์
+กับ NPC ทุกคนในโลกทุกเดือน
+
+==================================================
+36. LIFE EVENTS, LOSS & GRIEF
+==================================================
+
+ความสัมพันธ์เปลี่ยนตามชีวิต
+
+ตัวอย่าง:
+
+การสำเร็จการศึกษา
+
+การเริ่มอาชีพ
+
+การย้ายถิ่นฐาน
+
+การสร้างครอบครัว
+
+การเปลี่ยนบทบาท
+
+การเกษียณ
+
+การเจ็บป่วย
+
+การสูญเสียบุคคลสำคัญ
+
+ใช้ Life Event Framework เดิม
+
+เมื่อ NPC เสียชีวิต:
+
+Update Alive Status
+
+Close หรือ Resolve Commitments
+
+Update Family Relationships
+
+Update Legal Status
+
+Process Estate ตามระบบเดิม
+
+Preserve Personal Memories
+
+Preserve Historical Records
+
+ผู้เกี่ยวข้องอาจตอบสนองแตกต่างกัน
+
+ตาม Relationship History
+
+บุคลิก
+
+ความผูกพัน
+
+และสถานการณ์จริง
+
+ไม่บังคับผู้เล่นมีความรู้สึกแบบเดียว
+
+ไม่กำหนดว่าทุกคน
+ต้องผ่านขั้นตอนความเศร้าเหมือนกัน
+
+รองรับการได้รับความช่วยเหลือ
+
+การรำลึกถึงอดีต
+
+การดำเนินชีวิตต่อ
+
+และการรักษามรดกของผู้เสียชีวิต
+
+ห้าม NPC ที่เสียชีวิต
+กลับมามีอาชีพหรือความสัมพันธ์ใหม่
+
+ห้ามสร้าง Loss Event
+เพื่อบังคับให้ผู้เล่นเสียใจทุกช่วงชีวิต
+
+==================================================
+37. GENERATIONAL RELATIONSHIP CONTINUITY
+==================================================
+
+เชื่อม Dynasty System เดิม
+
+เมื่อเปลี่ยนไปเล่นผู้สืบทอด:
+
+รักษา World ID
+
+World Month
+
+Character Registry
+
+Family Graph
+
+Relationship Graph
+
+Households
+
+NPC Ages
+
+Marriage Records
+
+Mentorship Records
+
+Social Circles
+
+Business Partnerships
+
+Knowledge Records
+
+ผู้สืบทอดใช้ Relationship State
+ของตัวละครที่ได้รับเลือกจริง
+
+ไม่คัดลอกความสัมพันธ์
+ทั้งหมดของตัวละครก่อนหน้า
+
+ตัวอย่าง:
+
+บรรพบุรุษมีเพื่อนสนิท
+
+เพื่อนคนนั้นอาจรู้จักลูกหลาน
+
+หากมีประวัติการพบกันจริง
+
+อาจรู้จักชื่อเสียงของครอบครัว
+
+แต่ไม่จำเป็นต้องไว้ใจลูกหลาน
+เท่ากับบรรพบุรุษ
+
+แยก:
+
+Personal Relationship
+
+Family Reputation
+
+Dynasty Reputation
+
+Inherited Obligations
+
+Institutional Connection
+
+Shared Family History
+
+ห้ามลูกหลานได้รับ:
+
+Romantic Interest ของบรรพบุรุษ
+
+Personal Trust ฟรี
+
+ความทรงจำส่วนตัวฟรี
+
+Friendship Status ฟรี
+
+ตำแหน่งหรือ Authority ฟรี
+
+ความสัมพันธ์ใหม่
+ต้องพัฒนาจากประสบการณ์
+ของผู้สืบทอดเอง
+
+==================================================
+38. RELATIONSHIP-DRIVEN NARRATIVE
+==================================================
+
+เชื่อม Infinite Narrative Framework
+
+สร้าง Storylets จาก:
+
+Shared Childhood
+
+Personal Goals
+
+Friendship Development
+
+Professional Collaboration
+
+Mutual Support
+
+Romantic Interest ระหว่างผู้ใหญ่
+
+Family Planning
+
+Mentorship
+
+Long-Distance Relationships
+
+Commitments
+
+Conflict
+
+Reconciliation
+
+Life Transition
+
+Reunion
+
+Retirement
+
+Family Legacy
+
+Relationship Storylet ต้องมี:
+
+Actual Context
+
+Bound Character IDs
+
+Relevant Memory Records
+
+Known Information
+
+Valid Age
+
+Existing Relationship State
+
+Personal Motivation
+
+Feasible Choices
+
+Meaningful Outcome
+
+Semantic Signature
+
+ห้าม Generic Event เช่น:
+
+"เพื่อนชวนคุณไปเที่ยว"
+
+โดยไม่มีเพื่อนที่เกี่ยวข้องจริง
+
+ห้าม NPC สารภาพรัก
+จากการสุ่ม Event เพียงอย่างเดียว
+
+ห้าม NPC ที่ไม่เคยพบผู้เล่น
+มี Shared Childhood Memory
+
+ห้าม Narrative
+บังคับผู้เล่นตอบรับความรัก
+
+ห้ามเลือกคำตอบแทนผู้เล่น
+
+==================================================
+39. DYNAMIC RELATIONSHIP CHOICES
+==================================================
+
+ตัวเลือกต้องเกิดจาก Context จริง
+
+ตัวอย่าง:
+
+เพื่อนที่รู้จักกันมานาน
+กำลังจะย้ายไปทำงานต่างเมือง
+
+ตัวเลือกอาจเป็น:
+
+ร่วมแสดงความยินดี
+
+พูดคุยเรื่องการรักษาการติดต่อ
+
+เสนอความช่วยเหลือที่ทำได้จริง
+
+นัดพบกันในอนาคต
+
+หรือไม่เข้าไปเปลี่ยนแปลงแผนของเขา
+
+หากผู้เล่นมีความรู้
+ตรงกับงานของ NPC
+
+อาจมีตัวเลือกเสนอความร่วมมือ
+
+หากผู้เล่นไม่มีทรัพยากรเพียงพอ:
+
+ไม่แสดงตัวเลือกที่ทำไม่ได้
+
+หรือแสดงเหตุผลที่ยังไม่ผ่านเงื่อนไข
+
+ห้ามทุก Event มีตัวเลือก:
+
+ใช้พรสวรรค์พิเศษ
+
+แสดงเสน่ห์พิเศษ
+
+ใช้อำนาจ
+
+เพิ่มค่าความสนิท
+
+โดยไม่มี Action ที่ชัดเจน
+
+ใช้ Shared Risk Engine
+เมื่อเหมาะสมกับ Action
+
+แต่ Romantic Acceptance
+ไม่ใช่ผลสำเร็จของการสุ่ม
+ที่สามารถข้ามความสมัครใจได้
+
+NPC ต้องตอบสนองผ่าน
+Social Decision Contract จริง
+
+==================================================
+40. SOCIAL INTERACTION BALANCE
+==================================================
+
+ป้องกัน Relationship Grinding
+
+Repeated Gifts
+
+Repeated Compliments
+
+Repeated Invitations
+
+Repeated Apologies
+
+Repeated Assistance
+
+ไม่ควรเพิ่ม Affection
+แบบไม่จำกัดโดยไม่มี Context ใหม่
+
+ใช้:
+
+Semantic Repetition
+
+Interaction Relevance
+
+Diminishing Returns
+
+Relationship Expectations
+
+Available Time
+
+Actual Gift Value and Purpose
+
+Known Boundaries
+
+ห้ามของขวัญราคาแพง
+รับประกันผลลัพธ์ด้านความรัก
+
+ห้ามช่วย NPC หนึ่งครั้ง
+เพิ่มความสัมพันธ์ทุกมิติพร้อมกัน
+
+ห้าม Relationship Decay
+บังคับให้ผู้เล่นต้องคุยกับทุกคนทุกเดือน
+
+Routine Contact ที่มีข้อตกลงแล้ว
+สามารถดำเนินอัตโนมัติ
+
+ห้ามใช้ Gift Loop
+เพื่อสร้างเงินหรือ Item ฟรี
+
+ทุก Gift Transfer
+ต้องผ่าน Inventory และ Ledger เดิม
+
+==================================================
+41. RELATIONSHIP FOCUS & AUTOMATION
+==================================================
+
+ขยาย Focus System เดิม
+
+ตัวอย่าง Focus:
+
+ใช้เวลากับครอบครัว
+
+รักษามิตรภาพ
+
+ทำกิจกรรมทางสังคม
+
+สร้างเครือข่ายวิชาชีพ
+
+ดูแลความสัมพันธ์ที่มีอยู่
+
+เรียนรู้จากอาจารย์
+
+ถ่ายทอดความรู้
+
+ทำกิจกรรมกับบุตร
+
+พักผ่อนและใช้ชีวิตส่วนตัว
+
+แสดงเฉพาะ Focus ที่เหมาะสม
+กับช่วงวัยและสถานการณ์
+
+Focus ต้องเปลี่ยน
+Activity Allocation จริง
+
+ไม่ใช่เพิ่ม Event Weight อย่างเดียว
+
+Social Focus ไม่ใช่
+การอนุญาตให้ระบบ:
+
+ตอบรับความรักแทนผู้เล่น
+
+แต่งงานแทนผู้เล่น
+
+ตัดสินใจมีบุตรแทนผู้เล่น
+
+ตัดความสัมพันธ์แทนผู้เล่น
+
+โอนทรัพย์สินสำคัญแทนผู้เล่น
+
+ให้ Routine Social Activities
+ดำเนินอัตโนมัติได้
+
+การตัดสินใจเปลี่ยนชีวิต
+ต้องมี Player Agency
+
+==================================================
+42. RELATIONSHIP & CHARACTER UI
+==================================================
+
+รักษาหน้าหลัก:
+
+Full-Screen Life Log
+
+Single-Row Focus Bar
+
+Auto x1 x2 x4 x6 x8 x10
+
+Read-Only Stats Popup
+
+Exclusive Blocking Popup
+
+เพิ่มหรือขยายเมนูรอง:
+
+"ความสัมพันธ์"
+
+หมวด:
+
+ครอบครัว
+
+เพื่อน
+
+คู่ชีวิต หากมี
+
+อาจารย์และลูกศิษย์
+
+เพื่อนร่วมงาน
+
+หุ้นส่วน
+
+คู่แข่ง
+
+บุคคลที่เคยรู้จัก
+
+กลุ่มสังคม
+
+แสดงเฉพาะตัวละคร
+ที่ผู้เล่นรู้จักหรือมีข้อมูลจริง
+
+NPC Profile แสดง:
+
+ชื่อ
+
+อายุที่ทราบ
+
+สถานะชีวิต
+
+อาชีพที่ทราบ
+
+สถานที่ที่ทราบ
+
+ความสัมพันธ์กับผู้เล่น
+
+ประสบการณ์ร่วมกัน
+
+การติดต่อครั้งล่าสุด
+
+ข้อมูลสาธารณะที่เกี่ยวข้อง
+
+ไม่เปิดเผย Hidden Personality
+
+Private Goals
+
+Private Memories
+
+Hidden Romantic Interest
+
+หรือข้อมูลส่วนตัวที่ไม่ทราบ
+
+อาจแสดงความสัมพันธ์เชิงคุณภาพ เช่น:
+
+เพื่อนสนิท
+
+มีความไว้วางใจสูง
+
+ไม่ค่อยได้ติดต่อกัน
+
+มีเรื่องที่ยังต้องปรับความเข้าใจ
+
+โดยอ้างอิงข้อมูลที่ผู้เล่นรับรู้ได้
+
+คะแนนภายในแบบละเอียด
+ใช้ใน Developer Tools
+
+==================================================
+43. RELATIONSHIP TIMELINE & SOCIAL JOURNAL
+==================================================
+
+สร้างหรือขยาย Personal Journal
+
+แต่ละ NPC ที่ผู้เล่นรู้จัก
+สามารถมี Relationship Timeline
+
+ตัวอย่าง:
+
+อายุ 6 ปี เดือน 2
+พบกันครั้งแรกในสถานศึกษา
+
+อายุ 10 ปี เดือน 7
+ทำกิจกรรมร่วมกัน
+
+อายุ 18 ปี เดือน 4
+ร่วมโครงการศึกษา
+
+อายุ 25 ปี เดือน 1
+อีกฝ่ายย้ายไปทำงานต่างเมือง
+
+อายุ 38 ปี เดือน 8
+กลับมาพบกันอีกครั้ง
+
+ทุกบรรทัดต้องมาจาก
+Historical Record จริง
+
+แสดงอายุของผู้เล่น
+และ NPC ให้ถูกต้องตามบริบท
+
+ห้ามใช้ตัวเลขอายุปัจจุบัน
+แทนอายุ ณ เวลาที่เกิดเหตุการณ์
+
+รองรับการกรอง:
+
+ช่วงวัย
+
+ความสัมพันธ์
+
+สถานที่
+
+กิจกรรมร่วมกัน
+
+เหตุการณ์สำคัญ
+
+ห้ามสร้างสรุปที่แต่งอดีตเพิ่ม
+
+หากไม่มีข้อมูล:
+
+แสดงว่าไม่มีบันทึก
+
+การเปิด Timeline
+ต้องไม่สร้าง Memory ใหม่
+
+==================================================
+44. FAMILY TREE & HOUSEHOLD PRESENTATION
+==================================================
+
+ขยาย Family Tree UI เดิม
+
+แสดง:
+
+บิดาและมารดา
+
+ผู้ปกครอง
+
+พี่น้อง
+
+คู่สมรส
+
+บุตร
+
+บุตรบุญธรรม
+
+หลาน
+
+ปู่ย่าตายาย
+
+บรรพบุรุษ
+
+เครือญาติที่ทราบ
+
+แยกประเภท Edge:
+
+Biological Relation
+
+Adoptive Relation
+
+Marriage Relation
+
+Guardian Relation
+
+แสดงสถานะ:
+
+ยังมีชีวิต
+
+เสียชีวิต
+
+สถานที่ที่ทราบ
+
+อาชีพที่ทราบ
+
+อายุ
+
+ช่วงเวลาที่มีชีวิต
+
+Household Profile แสดง:
+
+สมาชิกที่อาศัยร่วมกันจริง
+
+ทรัพยากรครอบครัว
+
+หน้าที่ที่เกี่ยวข้อง
+
+กิจกรรมครอบครัว
+
+เป้าหมายร่วมกัน
+
+ไม่เปิดเผยข้อมูลส่วนตัว
+ของสมาชิกทั้งหมดโดยอัตโนมัติ
+
+ห้าม Family Tree
+สร้าง Character ใหม่จาก UI
+
+ใช้ Family Graph เดิม
+
+รองรับหลายชั่วอายุคน
+
+ใช้ Lazy Loading สำหรับเครือญาติขนาดใหญ่
+
+==================================================
+45. RELATIONSHIP CONTENT PACK TARGETS
+==================================================
+
+ตรวจ Content Registry เดิม
+
+เพิ่มเฉพาะช่องว่างจริง
+
+เสนอเป้าหมายคลังเนื้อหารวม:
+
+48 Social Interaction Archetypes
+
+60 Contextual Dialogue Families
+
+40 Shared Experience Archetypes
+
+30 Commitment Templates
+
+24 Social Circle Archetypes
+
+40 Family Interaction Archetypes
+
+30 Conflict and Reconciliation Patterns
+
+240 Relationship Storylet Archetypes
+
+36 Long-Term Relationship Story Arcs
+
+Storylet Distribution:
+
+COMMON:
+100 Archetypes
+
+ISEKAI:
+70 Archetypes
+
+HUNTER:
+70 Archetypes
+
+จำนวนเป็น Content Targets
+
+รวม Definition เดิม
+ที่ทำงานจริงและผ่าน Validation ได้
+
+ห้ามสร้าง Text Variants
+เพื่อเพิ่มจำนวน
+
+ทุก Archetype ต้องแตกต่าง
+ในระดับสถานการณ์หรือ Gameplay
+
+ทุก Action ต้องมี Handler จริง
+
+ห้ามเพิ่มความถี่ Popup
+ตามจำนวน Content ที่เพิ่ม
+
+==================================================
+46. LONG-TERM RELATIONSHIP STORY ARCS
+==================================================
+
+COMMON — 12 ARCS
+
+01. มิตรภาพที่เติบโตจากวัยเด็ก
+
+02. เพื่อนสนิทที่เลือกเส้นทางชีวิตต่างกัน
+
+03. การกลับมาพบเพื่อนเก่า
+
+04. ความสัมพันธ์ที่พัฒนาจากความเข้าใจ
+
+05. ความรักที่เติบโตอย่างค่อยเป็นค่อยไป
+
+06. การสร้างชีวิตคู่ตามเป้าหมายร่วมกัน
+
+07. ครอบครัวที่เปลี่ยนผ่านตามช่วงวัย
+
+08. การเลี้ยงดูบุตรที่มีความฝันของตนเอง
+
+09. ความขัดแย้งและการปรับความเข้าใจ
+
+10. การเริ่มต้นใหม่หลังความสัมพันธ์สิ้นสุด
+
+11. จากลูกศิษย์สู่อาจารย์
+
+12. มิตรภาพที่คงอยู่จนถึงวัยชรา
+
+ISEKAI — 12 ARCS
+
+01. เพื่อนร่วมหมู่บ้านกับเส้นทางต่างกัน
+
+02. มิตรภาพที่เปลี่ยนไปหลังพิธีรับพร
+
+03. ศิษย์ร่วมสำนักเวท
+
+04. นักเวทและช่างฝีมือผู้ร่วมสร้างศาสตร์
+
+05. การพบอาจารย์ผู้เปลี่ยนเส้นทางชีวิต
+
+06. มิตรภาพระหว่างผู้คนต่างอาณาจักร
+
+07. ความรักท่ามกลางเส้นทางอาชีพที่ต่างกัน
+
+08. คู่แข่งผู้กลายเป็นสหาย
+
+09. ครอบครัวนักปราชญ์ข้ามรุ่น
+
+10. การกลับสู่บ้านเกิดหลังเดินทางหลายปี
+
+11. การถ่ายทอดวิชาให้ลูกศิษย์รุ่นใหม่
+
+12. ความทรงจำของตระกูลผ่านหลายยุคสมัย
+
+HUNTER — 12 ARCS
+
+01. เพื่อนวัยเด็กก่อน First Gate
+
+02. มิตรภาพหลังผล Awakening แตกต่างกัน
+
+03. Hunter และเพื่อนที่ไม่ตื่นพลัง
+
+04. การสร้างทีมภารกิจที่ไว้ใจกัน
+
+05. ความร่วมมือระหว่างนักวิจัยและ Hunter
+
+06. คู่แข่งในวงการอาชีพ
+
+07. การเปลี่ยนบทบาทหลังออกจากกิลด์
+
+08. ความสัมพันธ์ท่ามกลางยุคสังคมเปลี่ยนแปลง
+
+09. ชีวิตคู่ของผู้มีอาชีพแตกต่างกัน
+
+10. การสร้างครอบครัวในยุค Gate
+
+11. การกลับมาพบเพื่อนหลังเกษียณ
+
+12. ลูกหลานของบุคคลจากทีมภารกิจในอดีต
+
+ทุก Arc ต้องมี:
+
+Actual Entry Conditions
+
+Persistent Actor IDs
+
+Meaningful Relationship Development
+
+Multiple Valid Paths
+
+Player Agency
+
+Actual Consequences
+
+Termination Conditions
+
+ไม่บังคับทุก Arc
+จบด้วยความรักหรือการแต่งงาน
+
+ไม่บังคับทุก Arc
+จบด้วยดราม่าหรือความขัดแย้ง
+
+==================================================
+47. CHILDHOOD PACING PROTECTION
+==================================================
+
+CRITICAL REQUIREMENT
+
+รักษา Hotfix 10.5.1
+
+AGE 0-2:
+
+Automatic Development
+
+AGE 3-5:
+
+Optional Decision
+ประมาณทุก 6-12 เดือน
+
+AGE 6-8:
+
+Optional Decision
+ประมาณทุก 4-8 เดือน
+
+AGE 9-11:
+
+Optional Decision
+ประมาณทุก 3-6 เดือน
+
+ความถี่เป็น Soft Targets
+
+เป้าหมายเดิม:
+
+ประมาณ 15-25 Optional Personal Decisions
+ตลอดวัยเด็กปกติก่อนอายุ 12 ปี
+
+ไม่บังคับให้เกิดครบจำนวน
+
+Relationship Domain ไม่มีสิทธิ์
+เปิด Popup โดยตรง
+
+ทุก Candidate เข้าสู่
+Game Director เดียวกัน
+
+Optional Personal Decision:
+
+สูงสุด 1 รายการต่อเดือน
+รวมทุก Domain
+
+ไม่ใช่ 1 Event ต่อ NPC
+
+ไม่ใช่ 1 Event ต่อ Relationship
+
+ห้ามสะสม Optional Queue
+
+ห้ามทุกครั้งที่พบเพื่อน
+กลายเป็น Required Event
+
+ห้ามเพื่อนวัยเด็กคนเดิม
+ชวนทำกิจกรรมเดิมทุกเดือน
+
+Routine Social Activity
+ต้องดำเนินอัตโนมัติได้
+
+ตรวจ Semantic Signature
+จากสถานการณ์ เป้าหมาย
+Actor และประเภทผลลัพธ์
+
+ไม่ตรวจ Event ID เพียงอย่างเดียว
+
+หากไม่มีเหตุการณ์ที่เหมาะสม:
+
+NO_OPTIONAL_EVENT
+
+==================================================
+48. MILESTONE POPUP & TIME LOCK PROTECTION
+==================================================
+
+CRITICAL REQUIREMENT
+
+รักษา Hotfix 11.3.1 อย่างเคร่งครัด
+
+Milestone ที่ต้องหยุดเวลา:
+
+Blessing Ceremony
+
+Blessing Result
+
+Talent Discovery
+
+First Gate
+
+Awakening Result
+
+Non-Awakening Result
+
+Second Awakening
+
+Major Power Evolution
+
+Major Breakthrough
+
+Important Result Screens
+
+Relationship Decisions
+ที่เปลี่ยนแปลงชีวิตจริง
+
+ต้องใช้ BLOCKING_DECISION
+
+ผลสำคัญที่ต้องอ่านและรับทราบ
+
+ใช้ BLOCKING_ACKNOWLEDGEMENT
+ตาม Presentation Policy
+
+ไม่เปิด Blocking Popup
+สำหรับทุกการเพิ่ม Affection
+
+ทุกการพบเพื่อน
+
+ทุกบทสนทนา
+
+ทุก Routine Family Activity
+
+เมื่อ Blocking Popup เปิดอยู่:
+
+Acquire Simulation Pause Lock
+
+Prevent New Monthly Ticks
+
+Invalidate Stale Timer Callbacks
+
+รักษา Pending Presentation
+
+ห้าม Relationship Event แทรก
+
+ห้าม Romantic Proposal แทรก
+
+ห้าม Family Event แทรก
+
+ห้าม Career Event แทรก
+
+ห้าม Economic Event แทรก
+
+ห้าม NPC Interaction Popup แทรก
+
+ระหว่างอ่านผลรับพร:
+
+World Month ไม่เปลี่ยน
+
+Character AgeMonths ไม่เปลี่ยน
+
+NPC Age ไม่เปลี่ยน
+
+Relationship Monthly Decay ไม่ทำงาน
+
+Pregnancy หรือ Family Progress
+ไม่ประมวลผลเดือนใหม่
+
+Commitment Deadline ไม่เดินหน้า
+
+Salary ไม่เพิ่ม
+
+Research ไม่เดินหน้า
+
+ไม่มี Auto Dismiss
+
+ไม่มี Tick Catch-Up
+
+Active Blocking Popup <= 1
+
+กรณีมี Required Presentations:
+
+แสดงตามลำดับ Dependency
+
+ส่งต่อ Pause Lock อย่างต่อเนื่อง
+
+ห้าม Monthly Tick แทรก
+
+Resume เฉพาะเมื่อ
+ไม่มี Blocking Reason คงเหลือ
+
+รักษา Manual
+
+รักษา User Pause
+
+รักษา Auto Speed เดิม
+
+Save / Load ต้องรักษา
+Pending Presentation และ Acknowledgement
+
+==================================================
+49. AGE 12 & WORLD ERA PROTECTION
+==================================================
+
+รักษากฎเดิม:
+
+AGE 12 = 144 CHARACTER AGE MONTHS
+
+ISEKAI:
+
+Mandatory Blessing Milestone
+ตามอายุและ Lore
+
+ก่อนอายุ 12 ปี:
+
+ห้ามเปิดเผยพรสวรรค์พิเศษ
+
+ห้ามใช้พลังที่ยังไม่ค้นพบ
+
+HUNTER:
+
+First Gate เกิดครั้งเดียวต่อโลก
+
+World Month 144
+ใน Scenario เริ่มต้นเดิม
+
+Awakening ต้องตรวจอายุ
+และสถานะ First Gate
+
+ห้าม NPC ตื่นพลัง
+เพียงเพราะเป็นเพื่อนกับผู้เล่น
+
+ห้ามตัวละครได้รับพรระดับสูง
+เพียงเพราะครอบครัวมีชื่อเสียง
+
+ห้าม Relationship Event
+ข้ามกฎ Age หรือ World Era
+
+NPC และ Player
+ต้องอยู่ภายใต้กฎเดียวกัน
+
+==================================================
+50. MULTI-SCALE SOCIAL SIMULATION
+==================================================
+
+ใช้ Engine 2.0 Simulation LOD
+
+TIER 1 — DETAILED CHARACTERS
+
+ผู้เล่น
+
+สมาชิกครอบครัว
+
+บุคคลใกล้ชิด
+
+NPC สำคัญต่อเรื่องราว
+
+ประมวลผล:
+
+Personal Goals
+
+Relevant Memories
+
+Relationship Changes
+
+Commitments
+
+Social Decisions
+
+TIER 2 — STANDARD CHARACTERS
+
+NPC ที่รู้จัก
+
+บุคคลที่อยู่ในเครือข่าย
+
+NPC สำคัญต่อภูมิภาค
+
+ประมวลผลตามรอบที่เหมาะสม
+
+รักษา Identity และ Life History
+
+TIER 3 — AGGREGATE POPULATION
+
+ประชากรที่ไม่มี Named Identity
+
+จำลองแนวโน้มระดับกลุ่ม
+
+Household Formation
+
+Demographic Changes
+
+Social Participation
+
+ไม่สร้าง Relationship Edge
+ระหว่างประชากรทุกคน
+
+หาก Promote NPC เป็น Detailed:
+
+รักษาข้อมูลจริงที่มีอยู่
+
+ไม่สร้าง Shared Memory
+กับผู้เล่นย้อนหลัง
+
+หาก NPC เป็นสมาชิกครอบครัว
+หรือมี Commitment สำคัญ:
+
+ห้าม LOD ทำให้ข้อมูลสูญหาย
+
+ใช้ Sparse Relationship Graph
+
+Indexed Social Opportunities
+
+Memory Relevance Index
+
+Commitment Due-Date Index
+
+Location-Based Interaction Index
+
+Bounded NPC Planning
+
+Memory Archiving
+
+ห้ามสแกน NPC ทุกคู่ทุกเดือน
+
+==================================================
+51. MEMORY RETENTION & HISTORICAL ARCHIVING
+==================================================
+
+ป้องกัน Save Size เพิ่มไม่จำกัด
+
+แยก Memory:
+
+ACTIVE MEMORY
+
+เกี่ยวข้องกับการตัดสินใจปัจจุบัน
+
+SIGNIFICANT MEMORY
+
+เหตุการณ์สำคัญระยะยาว
+
+ROUTINE MEMORY
+
+ประสบการณ์ทั่วไป
+
+ARCHIVED MEMORY
+
+ข้อมูลที่ไม่จำเป็นต้อง
+อยู่ใน Active Working Set
+
+Routine Memories
+สามารถรวมเป็น Summary
+จาก Source Records จริง
+
+แต่ต้องรักษา:
+
+First Meeting
+
+Major Commitments
+
+Marriage History
+
+Family History
+
+Major Conflicts
+
+Important Shared Achievements
+
+Mentorship History
+
+Death Records
+
+Historical References
+
+ห้าม Archive
+ทำให้ NPC ลืมครอบครัวทั้งหมด
+
+ห้ามลบ Commitment ที่ยังมีผล
+
+ห้ามสร้าง Summary
+ที่เปลี่ยนข้อเท็จจริงในอดีต
+
+ใช้ Reference-Based Storage
+แทนการคัดลอกข้อมูลเต็มชุด
+
+==================================================
+52. SAVE MIGRATION & SOCIAL PERSISTENCE
+==================================================
+
+รักษา Save Slots จำนวน 3 ช่อง
+
+สำรอง Last Valid Save
+
+รักษา:
+
+World ID
+
+World Month
+
+Character IDs
+
+NPC Names
+
+NPC Ages
+
+NPC Personalities
+
+Relationship Scores
+
+Relationship Roles
+
+Family Graph
+
+Households
+
+Marriage Records
+
+Children
+
+Mentorship
+
+Known Memories
+
+Social Commitments
+
+Career Partnerships
+
+Ownership Records
+
+Story Threads
+
+Pending Choices
+
+Pending Milestone Presentations
+
+Acknowledgement Status
+
+RNG State
+
+หาก Save เดิมมี Affection ค่าเดียว:
+
+ใช้ Explicit Migration Rule
+
+นำค่าที่ทราบมาใช้
+เฉพาะมิติที่มีหลักฐานรองรับ
+
+ห้ามอนุมานว่า Affection สูง
+หมายถึง Romantic Interest สูง
+
+ห้ามสร้าง Marriage
+จากความสนิทเดิม
+
+ห้ามสร้างความทรงจำร่วมย้อนหลัง
+
+หากข้อมูลบางมิติไม่มี:
+
+ใช้ Neutral Initialization
+หรือ Unknown State ที่เหมาะสม
+
+บันทึก Migration Origin
+
+รักษาความสัมพันธ์เดิมที่ถูกต้อง
+
+ห้ามสุ่มเปลี่ยนคู่สมรส
+
+ห้ามสร้างลูกหลานใหม่
+
+ห้ามเปลี่ยนชื่อ NPC
+
+Migration ต้อง Idempotent
+
+หาก Migration ล้มเหลว:
+
+รักษาต้นฉบับ
+
+ไม่เขียนทับ Save
+
+ห้าม Save ที่ถูกลบกลับมา
+
+==================================================
+53. RELATIONSHIP INVARIANTS
+==================================================
+
+ตรวจ:
+
+Stable Character IDs
+
+Valid Actor References
+
+Valid Age Eligibility
+
+Valid Relationship Direction
+
+Valid Mutual Agreement
+
+Valid Family Graph
+
+Valid Marriage Status
+
+Valid Household Membership
+
+Valid Memory Origins
+
+Valid Commitment Origins
+
+Valid Location Context
+
+Valid Knowledge Access
+
+Valid Authority
+
+ห้าม:
+
+NPC มี Relationship Edge กับตนเอง
+
+NPC พบผู้เล่นก่อนเกิด
+
+NPC ผู้เสียชีวิตเริ่ม Action ใหม่ผิดกฎ
+
+Adult Romance กับผู้เยาว์
+
+Marriage ที่ขาด Mutual Agreement
+
+บุตรที่ไม่มี Birth หรือ Adoption Record
+
+Family Graph ที่มี Invalid Cycle
+
+Relationship Rewards ซ้ำ
+
+Gift Transaction ซ้ำ
+
+Memory ถูกสร้างย้อนหลังปลอม
+
+NPC ได้รับ Mastery ฟรีจาก Friendship
+
+NPC ได้รับ Wealth ฟรีจาก Marriage
+
+NPC ทุกคนรู้ข้อมูลลับพร้อมกัน
+
+Popup Overlap
+
+Double Tick
+
+หาก Validation ไม่ผ่าน:
+
+Reject Transaction
+
+Rollback ตาม Engine Contract
+
+รักษา Last Valid State
+
+บันทึก Diagnostic
+
+==================================================
+54. RELATIONSHIP DEVELOPER TOOLS
+==================================================
+
+ขยาย Developer Tools เดิม
+
+รองรับ:
+
+Relationship Graph Inspector
+
+Directional Relationship Viewer
+
+NPC Personality Inspector
+
+Social Decision Trace
+
+Memory Origin Inspector
+
+Shared Experience Viewer
+
+Compatibility Inspector
+
+Relationship Boundary Inspector
+
+Commitment Tracker
+
+Family Graph Validator
+
+Marriage Status Inspector
+
+Social Circle Viewer
+
+Relationship Story Trace
+
+Popup Arbitration Inspector
+
+ตัวอย่าง Trace:
+
+NPC ได้รับข้อเสนอร่วมกิจกรรม
+
+→ ตรวจ Age Eligibility
+
+→ ตรวจ Location
+
+→ ตรวจ Availability
+
+→ ตรวจ Known Information
+
+→ ตรวจ Existing Commitments
+
+→ ประเมิน Personal Goals
+
+→ ตรวจ Personal Boundaries
+
+→ ตัดสินใจตอบรับหรือปฏิเสธ
+
+→ Resolve Actual Activity
+
+→ Commit Relationship Changes
+
+→ Record Experience
+
+→ ส่ง Narrative Candidate
+  เข้า Game Director หากเหมาะสม
+
+ต้องแสดง Record ID จริง
+
+ไม่สร้าง Trace สมมติ
+
+ใช้ Development Mode เท่านั้น
+
+ไม่เปิดเผย Hidden NPC Information
+ผ่าน Production UI ปกติ
+
+==================================================
+55. REQUIRED RELATIONSHIP REGRESSION TESTS
+==================================================
+
+IDENTITY AND GRAPH:
+
+01. Relationship Edge ใช้ Character ID
+
+02. A ต่อ B ไม่เท่ากับ B ต่อ A โดยอัตโนมัติ
+
+03. NPC ชื่อเหมือนกันไม่รวม Identity
+
+04. ชื่อ NPC สอดคล้องกับ Naming Culture
+
+05. Shared Experience มี Participant จริง
+
+06. Personal Memory มี Origin จริง
+
+07. NPC ไม่จำเหตุการณ์ที่ไม่เคยเกิด
+
+08. NPC ที่เสียชีวิตไม่เริ่ม Social Action
+
+09. Location Validation ถูกต้อง
+
+10. Relationship Graph ไม่มี Invalid Self-Edge
+
+SOCIAL INTELLIGENCE:
+
+11. NPC บุคลิกต่างกันตอบสนองต่างกัน
+
+12. Personal Values มีผลต่อการตัดสินใจ
+
+13. Emotional State ไม่เปลี่ยน Personality ทันที
+
+14. Friendship ไม่เท่ากับ Romance
+
+15. Trust ไม่เท่ากับ Authority
+
+16. ความสัมพันธ์สองฝ่ายเปลี่ยนต่างกันได้
+
+17. NPC ปฏิเสธข้อเสนอได้
+
+18. NPC Boundary ได้รับการรักษา
+
+19. Repeated Gifts ไม่เพิ่ม Affection ไม่จำกัด
+
+20. Repeated Invitations ไม่ข้าม Rejection
+
+21. ข่าวลือไม่เปลี่ยน World Truth
+
+22. NPC ไม่รู้ Hidden Information
+
+ROMANCE AND FAMILY:
+
+23. ผู้เยาว์ไม่เข้าสู่ Adult Romance
+
+24. ผู้ใหญ่ไม่เริ่ม Romance กับผู้เยาว์
+
+25. Romantic Proposal ไม่รับประกัน Acceptance
+
+26. Mutual Status ต้องมี Agreement จริง
+
+27. Marriage ตรวจ Age และ Legal Rules
+
+28. Marriage ไม่คัดลอก Wealth
+
+29. Marriage ไม่เปลี่ยนชื่ออัตโนมัติผิดกฎ
+
+30. การแต่งงานไม่สร้างบุตรอัตโนมัติ
+
+31. บุตรทุกคนมี Character ID และ Birth Record
+
+32. Adoption ตรวจ Family Rules
+
+33. Parenting ไม่แจก Mastery ฟรี
+
+34. Family Graph ไม่มี Invalid Cycle
+
+35. การแยกทางไม่ลบเครือญาติของบุตร
+
+36. Household Membership ตรงกับ State จริง
+
+37. ผู้เล่นสามารถเลือกชีวิตโสดได้ตลอดชีวิต
+
+PROFESSIONAL AND SOCIAL LIFE:
+
+38. Mentor ต้องมี Knowledge จริง
+
+39. Student ต้องเรียนรู้ผ่านกิจกรรมจริง
+
+40. Professional Partner ต้องมี Agreement
+
+41. Friendship ไม่ข้าม Career Eligibility
+
+42. Rivalry ไม่แจก Stats ให้ NPC ฟรี
+
+43. NPC สร้างมิตรภาพกับ NPC อื่นได้
+
+44. NPC สร้างครอบครัวได้โดยไม่มีผู้เล่น
+
+45. Social Circle ไม่สร้าง Edge ทุกคู่
+
+46. Commitment Resolve ครั้งเดียว
+
+47. Conflict มี Origin Record จริง
+
+48. Reconciliation ไม่ลบ Historical Records
+
+49. Reunion ใช้ NPC คนเดิม
+
+50. Relationship Decay ไม่บังคับ Monthly Grind
+
+DYNASTY AND NARRATIVE:
+
+51. ผู้สืบทอดไม่รับ Affection ฟรี
+
+52. ผู้สืบทอดไม่รับ Personal Memories ฟรี
+
+53. Family Relationships คงอยู่ข้ามรุ่น
+
+54. Relationship Storylet มี Context จริง
+
+55. NPC Stories ดำเนินต่อเองได้
+
+56. ไม่มี Generic Special Choice
+
+57. ไม่มี Event เดิมวนผิดปกติ
+
+58. ไม่มี Optional Relationship Queue สะสม
+
+AGE AND POPUP:
+
+59. Childhood Event Budget ไม่ถูกข้าม
+
+60. ไม่มี Adult Social Event ในวัยเด็ก
+
+61. พิธีรับพรเกิดตามกฎอายุ 12 ปี
+
+62. First Gate เกิดครั้งเดียว
+
+63. Blessing Popup หยุดเวลาที่ Auto x10
+
+64. Relationship Popup ไม่แทรก Blessing Popup
+
+65. ค้างอ่านผลรับพร 60 วินาที
+    World Month และ Character Age ไม่เปลี่ยน
+
+66. ไม่มี Social Decay ระหว่าง Blocking Popup
+
+67. กดรับทราบซ้ำไม่สร้าง Reward ซ้ำ
+
+68. Resume กลับ Playback เดิม
+
+69. User Pause ไม่ถูกยกเลิก
+
+SAVE AND ENGINE:
+
+70. Save / Load รักษา Relationship History
+
+71. Save / Load รักษา Pending Milestone
+
+72. Save Migration ไม่สร้าง Romance ย้อนหลัง
+
+73. Save Migration ไม่เปลี่ยน Family Graph
+
+74. Delete Save ไม่ทำให้ข้อมูลเดิมกลับมา
+
+75. Manual และ Auto x10
+    ให้ Canonical State เทียบเท่ากัน
+    เมื่อ Seed และ Commands เหมือนกัน
+
+76. Production Build และ Integration ผ่าน
+
+ทุก Core Integration Test
+ต้องใช้ Engine จริง
+
+ห้ามใช้ Mock
+เป็นหลักฐานแทน Core Gameplay
+
+==================================================
+56. FUNCTIONAL RELATIONSHIP VERTICAL SLICES
+==================================================
+
+SLICE 01 — CHILDHOOD FRIENDSHIP
+
+เกิดในครอบครัว
+
+พบเพื่อนตามอายุ
+
+เรียนและทำกิจกรรมร่วมกัน
+
+เติบโตจนถึงอายุ 12 ปี
+
+ได้รับพรหรือผ่าน World Milestone
+
+ตรวจมิตรภาพต่อเนื่อง
+
+ตรวจ Event Pacing
+
+SLICE 02 — LONG-DISTANCE FRIENDSHIP
+
+รู้จักเพื่อนจริง
+
+อีกฝ่ายย้ายถิ่นฐาน
+
+รักษาหรือเปลี่ยนรูปแบบการติดต่อ
+
+ผ่านไปหลายปี
+
+กลับมาพบกันตาม Location จริง
+
+ตรวจ Identity และ Memories
+
+SLICE 03 — ADULT ROMANCE
+
+ตัวละครทั้งสองเป็นผู้ใหญ่
+
+ทำความรู้จัก
+
+พัฒนาความสนใจ
+
+เสนอความสัมพันธ์
+
+ตรวจ Acceptance และ Rejection Paths
+
+ตรวจ Mutual Agreement
+
+SLICE 04 — MARRIAGE AND FAMILY
+
+ตัวละครผู้ใหญ่ตกลงแต่งงาน
+
+กำหนด Household Arrangement
+
+ดำเนินชีวิตและอาชีพของตน
+
+พิจารณาการมีบุตรหรือไม่มีบุตร
+
+ตรวจ Legal และ Financial Rights
+
+SLICE 05 — FAMILY DEVELOPMENT
+
+ผู้ปกครองดูแลบุตร
+
+บุตรมีความสนใจของตนเอง
+
+เรียนรู้และเติบโต
+
+ได้รับ Milestone ตามอายุ
+
+เลือกอาชีพตามเป้าหมาย
+
+ตรวจว่าไม่มี Mastery หรือ Blessing ฟรี
+
+SLICE 06 — MENTOR AND STUDENT
+
+พบอาจารย์จริง
+
+ตกลง Mentorship
+
+เรียนรู้ศาสตร์
+
+พัฒนาความเชี่ยวชาญ
+
+สร้างผลงาน
+
+ตรวจ Knowledge Transfer
+
+SLICE 07 — PROFESSIONAL PARTNERSHIP
+
+เพื่อนสองคนเติบโตคนละอาชีพ
+
+มีโอกาสร่วมโครงการ
+
+เจรจาสิทธิ์และหน้าที่
+
+ดำเนินโครงการจริง
+
+ตรวจ Economy, Research,
+Relationship และ Career
+
+SLICE 08 — CONFLICT AND RECONCILIATION
+
+เกิดความเห็นต่างจากเหตุจริง
+
+ทั้งสองฝ่ายตีความต่างกัน
+
+เสนอการแก้ไข
+
+ตรวจผลตอบรับ
+
+รองรับคืนดีหรือไม่คืนดี
+
+SLICE 09 — AUTONOMOUS NPC FAMILY
+
+NPC สองคนรู้จักกันเอง
+
+พัฒนาความสัมพันธ์
+
+ตัดสินใจสร้างครอบครัวตามกฎ
+
+ดำเนินอาชีพและชีวิตต่อ
+
+ผู้เล่นไม่เข้าไปเกี่ยวข้องเลย
+
+SLICE 10 — GENERATIONAL SOCIAL LEGACY
+
+ผู้เล่นสร้างครอบครัวและเครือข่าย
+
+เสียชีวิตตาม Lifecycle
+
+เลือกผู้สืบทอดจริง
+
+ตรวจว่าผู้สืบทอด
+มี Relationship State ของตนเอง
+
+พบ NPC รุ่นก่อน
+หากยังมีชีวิตและเข้าถึงได้จริง
+
+ทุก Slice ต้องตรวจ
+ทั้ง Successful และ Unsuccessful Paths
+
+ห้าม Hardcode ให้ทุกความสัมพันธ์สำเร็จ
+
+==================================================
+57. COUNTERFACTUAL SOCIAL TESTS
+==================================================
+
+ใช้ Initial State และ Seed
+ที่เทียบเคียงได้
+
+CASE A:
+
+รักษาคำสัญญา
+
+เทียบกับ
+
+ผิดคำสัญญาโดยไม่มีเหตุผล
+
+ตรวจ Trust และ Memory
+
+CASE B:
+
+เพื่อนมีความสนใจร่วมกัน
+
+เทียบกับ
+
+เพื่อนมีความสนใจต่างกัน
+
+ตรวจ Social Opportunities
+โดยไม่บังคับผลลัพธ์
+
+CASE C:
+
+NPC ได้รับข้อมูลจริง
+
+เทียบกับ
+
+NPC ได้รับข่าวลือ
+
+ตรวจ Knowledge และ Interpretation
+
+CASE D:
+
+ทั้งสองฝ่ายสมัครใจพัฒนาความสัมพันธ์
+
+เทียบกับ
+
+ฝ่ายหนึ่งไม่สนใจ
+
+ตรวจ Mutual Status และ Boundaries
+
+CASE E:
+
+รักษาการติดต่อระยะไกล
+
+เทียบกับ
+
+ไม่ได้ติดต่อเป็นเวลานาน
+
+ตรวจ Familiarity และ Long-Term Bond
+
+CASE F:
+
+ผู้ปกครองสนับสนุนความสนใจของบุตร
+
+เทียบกับ
+
+มีทรัพยากรจำกัด
+
+ตรวจ Education และ Personal Development
+
+CASE G:
+
+ผู้เล่นเสนอความร่วมมือกับ NPC
+
+เทียบกับ
+
+ผู้เล่นไม่เข้าร่วม
+
+ตรวจ NPC Autonomous Plans
+
+CASE H:
+
+ผู้สืบทอดเคยรู้จักเพื่อนของบรรพบุรุษ
+
+เทียบกับ
+
+ไม่เคยพบกันเลย
+
+ตรวจ Personal Relationship
+และ Family Reputation
+
+ผลไม่จำเป็นต้องแตกต่างทุกค่า
+
+แต่ต้องอธิบายได้
+ด้วย Causal Records จริง
+
+==================================================
+58. MASS RELATIONSHIP SIMULATION
+==================================================
+
+ใช้ Headless Test Harness เดิม
+
+เป้าหมาย:
+
+10,000 Social Interaction Resolutions
+
+5,000 Commitment Resolution Cases
+
+5,000 Relationship Eligibility Cases
+
+2,000 Family Graph Test Cases
+
+1,000 ชีวิตในโลก Isekai
+
+1,000 ชีวิตในโลก Hunter
+
+แยก Property-Based Tests
+ออกจาก Full Lifetime Simulations
+
+ตรวจ:
+
+Friendship Formation
+
+Relationship Diversity
+
+Trust Development
+
+Relationship Duration
+
+Romantic Acceptance and Rejection
+
+Single-Life Viability
+
+Marriage Formation
+
+Family Formation
+
+Conflict Frequency
+
+Reconciliation Outcomes
+
+Professional Networks
+
+Mentorship Outcomes
+
+Relationship Memory Integrity
+
+Social Boundary Violations
+
+Invalid Age Events
+
+Invalid Family Records
+
+Semantic Repetition
+
+Popup Count
+
+ไม่บังคับทุกชีวิต
+ต้องมีคู่รักหรือครอบครัว
+
+ไม่บังคับให้ NPC ทุกคน
+มีจำนวนเพื่อนเท่ากัน
+
+ไม่ปรับ Probability
+เพียงเพื่อให้ Sample ตรงโควตา
+
+ตรวจทั้งชีวิตที่มีสังคมกว้าง
+
+และชีวิตที่มีความสัมพันธ์ใกล้ชิดเพียงไม่กี่คน
+
+==================================================
+59. LONG-TERM SOCIAL & FAMILY STRESS TEST
+==================================================
+
+ทดสอบทั้งสองโลก
+
+ช่วงเวลา:
+
+10 ปี
+
+50 ปี
+
+100 ปี
+
+300 ปี
+
+500 ปี
+
+1,000 ปี
+
+หาก Environment รองรับ:
+
+5,000 ปี
+
+10,000 ปี
+
+เป้าหมาย Standard Test:
+
+100 World Seeds ต่อโลก
+
+Long World Test:
+
+อย่างน้อย 10 Seeds ต่อโลก
+
+ตรวจ:
+
+Relationship Graph Growth
+
+Population Conservation
+
+Family Graph Integrity
+
+Generational Relationships
+
+NPC Identity Stability
+
+Social Circle Lifecycle
+
+Marriage and Household Consistency
+
+Memory Archive Growth
+
+Historical Reference Integrity
+
+Relationship Planning Performance
+
+Save Size Growth
+
+Monthly Tick Performance
+
+ห้ามสร้างทายาทปลอม
+เพื่อให้ทดสอบครบจำนวนปี
+
+หากสายตระกูลสิ้นสุด:
+
+ใช้ World-Only Simulation Fixture
+
+รายงานจำนวนปี
+และจำนวน Seed ที่รันได้จริง
+
+==================================================
+60. CHILDHOOD & MILESTONE RELEASE GATE
+==================================================
+
+ทดสอบวัยเด็กทั้งสองโลก
+
+เป้าหมาย:
+
+200 Childhood Runs ต่อโลก
+
+ตรวจ:
+
+Total Popup Count
+
+Optional Popup Count
+
+Required Popup Count
+
+Continuation Popup Count
+
+Acknowledgement Popup Count
+
+Semantic Repetition Rate
+
+Invalid Age Social Events
+
+Premature Power Unlocks
+
+Missing Milestones
+
+ทดสอบ Auto x10
+
+ดำเนินชีวิตจนถึงอายุ 12 ปี
+
+เปิด Blessing Result Popup
+
+ค้างอ่านรายละเอียด 60 วินาที
+
+ส่ง Stale Timer Callback
+ที่ถูกตั้งไว้ก่อน Acquire Pause Lock
+
+ทดสอบ Relationship Presentation
+ที่เข้าสู่ Arbitration ตามกฎ
+
+EXPECTED:
+
+World Month Delta = 0
+
+Character AgeMonths Delta = 0
+
+NPC Age Delta = 0
+
+New Monthly Tick Count = 0
+
+New Monthly Social Progress Count = 0
+
+Popup Interruption Count = 0
+
+Duplicate Reward Count = 0
+
+Active Presentation ID ไม่เปลี่ยน
+
+ผลพรไม่เปลี่ยน
+
+ทดสอบ:
+
+Refresh
+
+Save / Load
+
+Main Menu
+
+Save Slot Transition
+
+Double Acknowledgement
+
+Manual Play
+
+User Pause
+
+Speed Change
+
+Required Popup Continuation
+
+หาก Critical Test ไม่ผ่าน:
+
+ห้ามประกาศ Phase 11.8 COMPLETED
+
+==================================================
+61. PERFORMANCE REQUIREMENTS
+==================================================
+
+ใช้ Single Simulation Kernel
+
+ไม่สร้าง Relationship Timer
+
+ใช้ World Clock เดิม
+
+ใช้ Relevant Actor Indexes
+
+ใช้ Sparse Graph
+
+ใช้ Deterministic Work Budgets
+
+ใช้ Incremental Relationship Updates
+
+ใช้ Memory Relevance Filtering
+
+ใช้ Bounded Replanning
+
+ใช้ Archive Read Models
+
+ไม่ให้ NPC ทุกคน
+ประเมินทุกความสัมพันธ์ทุกเดือน
+
+ไม่จำลองบทสนทนาทุกประโยค
+สำหรับ NPC ทั้งโลก
+
+Routine Social Activities
+สามารถใช้ Aggregate Resolution
+
+แต่ต้องรักษา Identity,
+Relationship Effects และ Source Records
+
+ห้ามข้าม Mandatory Commitments
+เพียงเพื่อเพิ่ม Performance
+
+หาก Auto x10 ประมวลผลไม่ทัน:
+
+ใช้ Scheduler Backpressure
+
+ห้ามข้ามเดือน
+
+รักษาความถูกต้องของ State
+
+ทำ Benchmark ก่อนและหลัง
+
+รายงาน Actual Tick Duration
+
+Memory Usage
+
+Active Relationship Edge Count
+
+Memory Record Count
+
+Save Size
+
+UI Responsiveness
+
+ห้ามสร้าง Benchmark ปลอม
+
+==================================================
+62. FULL PHASE EXECUTION WORKFLOW
+==================================================
+
+ดำเนินงานทั้งหมดภายใน Phase 11.8 เดียว
+
+1. Audit existing Relationship Domain.
+
+2. Verify previous Engine phases.
+
+3. Verify NPC Intelligence.
+
+4. Verify Infinite Narrative Framework.
+
+5. Verify Hotfix 11.3.1.
+
+6. Protect all valid saves.
+
+7. Establish relationship baseline.
+
+8. Consolidate Relationship Domain contracts.
+
+9. Implement directional relationships.
+
+10. Improve multidimensional relationship state.
+
+11. Integrate personality and personal values.
+
+12. Integrate emotional simulation.
+
+13. Improve contextual compatibility.
+
+14. Upgrade personal memories.
+
+15. Implement shared experiences.
+
+16. Expand social interactions.
+
+17. Improve contextual dialogue.
+
+18. Expand friendship lifecycle.
+
+19. Protect childhood social development.
+
+20. Upgrade adult romance.
+
+21. Implement personal boundaries.
+
+22. Implement mutual relationship agreements.
+
+23. Improve marriage mechanics.
+
+24. Implement long-term partnership.
+
+25. Improve family formation.
+
+26. Expand parenting.
+
+27. Improve sibling and family bonds.
+
+28. Integrate promises and commitments.
+
+29. Implement trust and loyalty.
+
+30. Improve conflict resolution.
+
+31. Implement reconciliation.
+
+32. Support relationship separation.
+
+33. Expand mentorship.
+
+34. Integrate professional partnerships.
+
+35. Improve rivalry.
+
+36. Implement social circles.
+
+37. Integrate distance and reunion.
+
+38. Integrate information visibility.
+
+39. Implement autonomous NPC relationships.
+
+40. Integrate life events and family history.
+
+41. Integrate generational relationships.
+
+42. Connect Narrative Framework.
+
+43. Improve contextual social choices.
+
+44. Protect against relationship grinding.
+
+45. Integrate Social Focus automation.
+
+46. Improve relationship UI.
+
+47. Improve relationship timelines.
+
+48. Improve family tree presentation.
+
+49. Expand validated Content Packs.
+
+50. Protect childhood event pacing.
+
+51. Protect milestone time locks.
+
+52. Optimize social simulation.
+
+53. Implement memory archiving.
+
+54. Migrate valid saves safely.
+
+55. Validate relationship invariants.
+
+56. Add developer diagnostics.
+
+57. Run relationship regression tests.
+
+58. Run functional vertical slices.
+
+59. Run counterfactual tests.
+
+60. Run mass relationship simulations.
+
+61. Run long-world stress tests.
+
+62. Run childhood regression tests.
+
+63. Run milestone popup tests.
+
+64. Validate production build.
+
+65. Fix discovered regressions.
+
+66. Deliver final development report.
+
+ทั้งหมดเป็น Internal Workflow
+
+ไม่ใช่ Subphases
+
+ไม่ต้องรอคำสั่งใหม่จากผู้ใช้
+
+รักษา Working Implementation
+ตลอดการพัฒนา
+
+หาก Environment มีข้อจำกัด:
+
+รักษา Last Verified Checkpoint
+
+รายงานสิ่งที่ทำสำเร็จจริง
+
+รายงานสิ่งที่ยังไม่สำเร็จ
+
+ระบุ Technical Blockers
+
+ห้ามสร้าง Placeholder
+เพื่อประกาศว่า Phase เสร็จแล้ว
+
+==================================================
+63. DEFINITION OF DONE
+==================================================
+
+RELATIONSHIP DEPTH:
+
+- ความสัมพันธ์มีหลายมิติ
+- ความรู้สึกสองฝ่ายแตกต่างกันได้
+- มิตรภาพเกิดจากประสบการณ์จริง
+- NPC มีความต้องการและขอบเขตของตนเอง
+- ความสัมพันธ์เปลี่ยนแปลงตามชีวิต
+
+EMOTIONAL DEPTH:
+
+- NPC ตอบสนองตามบริบท
+- ความทรงจำมีผลต่อการตัดสินใจ
+- ความไว้วางใจมีที่มา
+- ความขัดแย้งไม่เกิดแบบไร้เหตุผล
+- การคืนดีไม่ถูกบังคับ
+
+ROMANCE AND FAMILY:
+
+- ความรักเกิดจากความสมัครใจ
+- Age Eligibility ถูกต้อง
+- การแต่งงานมี Agreement จริง
+- ครอบครัวมี Identity และ History จริง
+- ลูกหลานมีเป้าหมายของตนเอง
+- ผู้เล่นสามารถเลือกชีวิตโสดได้
+
+AUTONOMOUS WORLD:
+
+- NPC สร้างความสัมพันธ์กันเอง
+- NPC สร้างครอบครัวกันเองตามกฎ
+- NPC มีอาชีพและเป้าหมายของตนเอง
+- โลกไม่หยุดรอผู้เล่น
+- ความสัมพันธ์ดำเนินต่อข้ามรุ่นได้
+
+NARRATIVE:
+
+- เรื่องราวอ้างอิงอดีตจริง
+- NPC Identity คงเดิม
+- ไม่มีความทรงจำย้อนหลังปลอม
+- ไม่มี Generic Special Choices
+- ไม่มี Event Spam
+- ไม่มีดราม่าที่ถูกบังคับ
+
+PLAYER EXPERIENCE:
+
+- ไม่บังคับจัดการทุกความสัมพันธ์
+- ไม่บังคับผู้เล่นแต่งงาน
+- ไม่บังคับมีบุตร
+- ไม่บังคับรักษาทุกมิตรภาพ
+- ไม่บังคับผู้เล่นแสดงความรู้สึก
+- ไม่มี Popup ซ้อน
+- Blessing Popup หยุดเวลาจริง
+
+TECHNICAL:
+
+- ใช้ Single Simulation Kernel
+- ใช้ Single World Clock
+- ใช้ Relationship Graph เดิม
+- ใช้ Family Graph เดิม
+- ใช้ NPC Cognition เดิม
+- ใช้ Modal Manager เดิม
+- Save Migration ปลอดภัย
+- ไม่มี P0/P1 Blocker
+- Critical Regression Tests ผ่านจริง
+- Production Build ผ่านจริง
+
+ห้ามประกาศ COMPLETED
+หาก Core Requirement ยังไม่ทำงาน
+
+==================================================
+64. FINAL DEVELOPMENT REPORT
+==================================================
+
+สร้างรายงานภายในโปรเจ็กต์:
+
+PHASE_11_8_RELATIONSHIP_REPORT.md
+
+RELATIONSHIP_DOMAIN_ARCHITECTURE.md
+
+NPC_SOCIAL_INTELLIGENCE_GUIDE.md
+
+FAMILY_AND_RELATIONSHIP_VALIDATION_REPORT.md
+
+SOCIAL_SIMULATION_TEST_REPORT.md
+
+รายงาน:
+
+1. Previous Phase Verification
+
+2. Hotfix 11.3.1 Verification
+
+3. Original Relationship Architecture
+
+4. Identified Problems
+
+5. Actual Architecture Changes
+
+6. Directional Relationship Implementation
+
+7. Multidimensional Relationship Model
+
+8. Personality Integration
+
+9. Emotional Simulation
+
+10. Social Compatibility
+
+11. Personal Memory System
+
+12. Shared Experience System
+
+13. Social Interaction Framework
+
+14. Contextual Dialogue
+
+15. Friendship Lifecycle
+
+16. Childhood Social Development
+
+17. Adult Romance Implementation
+
+18. Age Eligibility Validation
+
+19. Personal Boundary Implementation
+
+20. Mutual Agreement Validation
+
+21. Marriage Implementation
+
+22. Family Formation
+
+23. Parenting Implementation
+
+24. Family Graph Integrity
+
+25. Commitment Framework
+
+26. Trust and Loyalty
+
+27. Conflict and Reconciliation
+
+28. Professional Relationships
+
+29. Mentorship
+
+30. Rivalry
+
+31. Social Circles
+
+32. Distance and Reunion
+
+33. NPC Autonomous Relationships
+
+34. Generational Continuity
+
+35. Narrative Integration
+
+36. Actual Social Action Count
+
+37. Actual Dialogue Family Count
+
+38. Actual Storylet Count
+
+39. Actual Story Arc Count
+
+40. Vertical Slice Results
+
+41. Counterfactual Test Results
+
+42. Social Boundary Test Results
+
+43. Actual Simulated Lives
+
+44. Actual Social Interactions Tested
+
+45. Actual Simulated World Years
+
+46. Relationship Diversity Metrics
+
+47. Family Integrity Metrics
+
+48. Childhood Popup Before / After
+
+49. Semantic Repetition Before / After
+
+50. Blessing Popup Pause Result
+
+51. Tick Count During Popup
+
+52. Popup Interruption Count
+
+53. Save Migration Results
+
+54. Performance Measurements
+
+55. Memory Archive Growth
+
+56. Files Modified
+
+57. Tests Executed
+
+58. Tests Passed
+
+59. Tests Failed
+
+60. Tests Not Executed
+
+61. Production Build Result
+
+62. Remaining P0 and P1 Issues
+
+63. Known Limitations
+
+64. Deferred Content
+
+65. Remaining Technical Debt
+
+66. Overall Phase 11.8 Status
+
+สถานะ:
+
+COMPLETED
+
+INCOMPLETE
+
+BLOCKED
+
+รายงานตามหลักฐานจริงเท่านั้น
+
+ห้ามนำ Content Targets
+มาแทนจำนวนที่ Implement สำเร็จ
+
+ห้ามสร้างผลการทดสอบปลอม
+
+ห้ามสร้าง Relationship Story
+แล้วอ้างว่าเกิดจาก Engine จริง
+
+หากยังไม่ได้รัน Test:
+
+รายงาน NOT_EXECUTED
+
+==================================================
+65. PRESERVE ORIGINAL GAME VISION
+==================================================
+
+รักษาข้อกำหนดทั้งหมด:
+
+ONE LIFE, TWO WORLDS
+
+Living World Engine 2.0
+
+Text-Based Life Simulation RPG
+
+Mobile Portrait
+
+Isekai and Hunter
+
+Single Simulation Kernel
+
+Single World Clock
+
+One Month Per Tick
+
+Month Display 1-12
+
+Auto x1 x2 x4 x6 x8 x10
+
+Full-Screen Life Log
+
+Single-Row Focus Bar
+
+Read-Only Stats Popup
+
+Single Active Blocking Popup
+
+Centralized Pause Locks
+
+HP-Based Health
+
+No Fatigue Meter
+
+Six Risk Levels
+
+Cultural NPC Naming
+
+Stable NPC Identity
+
+Age 12 Blessing
+
+Age 12 Talent Discovery
+
+First Gate Once Per World
+
+Hunter Awakening
+
+Unique Power Evolution
+
+Custom Skills
+
+Autonomous NPC Intelligence
+
+Infinite Narrative Framework
+
+Living Society
+
+Advanced Career Simulation
+
+Dynamic Civilization
+
+Global Economy
+
+Organizations
+
+Politics
+
+Personal Main Story
+
+World Main Story
+
+Butterfly Effect
+
+Generational Gameplay
+
+Inheritance
+
+Death and Legacy
+
+Three Save Slots
+
+Thai Localization
+
+No Runtime AI API
+
+ห้ามเปลี่ยนเกมเป็น Dating Simulator
+
+ห้ามเปลี่ยนเกมเป็น Social Management Game
+
+ห้ามบังคับผู้เล่น
+ต้องเพิ่มคะแนนความสนิททุกเดือน
+
+ห้ามบังคับความรัก
+เป็นเป้าหมายหลักของทุกชีวิต
+
+ให้ความสัมพันธ์เป็นส่วนหนึ่งของชีวิต
+
+ให้ผู้เล่นเลือกเส้นทางชีวิตของตนเอง
+
+==================================================
+FINAL RELATIONSHIP DESIGN PHILOSOPHY
+==================================================
+
+A relationship is not a progress bar.
+
+A character is not a reward.
+
+NPC ไม่ใช่รางวัล
+ที่ผู้เล่นจะได้รับเมื่อสะสมคะแนนครบ
+
+ทุกตัวละครควรมีชีวิตของตนเอง
+
+ทุกความไว้วางใจควรมีที่มา
+
+ทุกมิตรภาพควรมีประสบการณ์
+
+ทุกความรักควรมีความสมัครใจ
+
+ทุกครอบครัวควรมีเรื่องราว
+
+เพื่อนในวัยเด็ก
+
+อาจกลายเป็นบุคคลสำคัญในชีวิต
+
+อาจกลายเป็นคู่แข่ง
+
+อาจกลายเป็นผู้ร่วมสร้างผลงาน
+
+หรืออาจแยกย้ายไปตามความฝัน
+
+และกลับมาพบกันอีกครั้งในอนาคต
+
+คู่ชีวิตไม่ควรสูญเสียความฝันของตนเอง
+
+ลูกหลานไม่ควรถูกกำหนดอนาคตทั้งหมด
+
+อาจารย์สามารถภาคภูมิใจในลูกศิษย์
+
+ลูกศิษย์สามารถก้าวข้ามอาจารย์
+
+ความขัดแย้งสามารถคลี่คลาย
+
+ความสัมพันธ์สามารถสิ้นสุด
+
+ความทรงจำสามารถคงอยู่
+
+แม้บุคคลนั้นจะจากโลกไปแล้ว
+
+ให้ NPC มีความสัมพันธ์ของตนเอง
+
+ให้ผู้เล่นมีอิสระในการเลือก
+
+ให้ประสบการณ์ร่วมกันมีความหมาย
+
+ให้ทุกชีวิตสามารถสร้างเรื่องราว
+
+ที่ไม่มีใครจำเป็นต้องเหมือนกัน
+
+==================================================
+FINAL EXECUTION COMMAND
+==================================================
+
+IMPLEMENT THE ENTIRE PHASE 11.8 NOW.
+
+EXTEND LIVING WORLD ENGINE 2.0.
+
+UPGRADE THE EXISTING RELATIONSHIP FRAMEWORK.
+
+IMPLEMENT DIRECTIONAL RELATIONSHIP GRAPHS.
+
+IMPLEMENT MULTIDIMENSIONAL RELATIONSHIPS.
+
+IMPLEMENT ADVANCED SOCIAL INTELLIGENCE.
+
+IMPLEMENT CONTEXTUAL EMOTIONAL SIMULATION.
+
+IMPLEMENT PERSONAL MEMORY SYSTEMS.
+
+IMPLEMENT REAL SHARED EXPERIENCES.
+
+IMPLEMENT DYNAMIC FRIENDSHIPS.
+
+IMPLEMENT AGE-APPROPRIATE SOCIAL DEVELOPMENT.
+
+IMPLEMENT MUTUALLY CONSENSUAL ADULT ROMANCE.
+
+IMPLEMENT INDIVIDUAL PERSONAL BOUNDARIES.
+
+IMPLEMENT MUTUAL RELATIONSHIP AGREEMENTS.
+
+IMPLEMENT FUNCTIONAL MARRIAGE SYSTEMS.
+
+IMPLEMENT FAMILY FORMATION AND PARENTING.
+
+IMPLEMENT ADVANCED FAMILY RELATIONSHIPS.
+
+IMPLEMENT SOCIAL COMMITMENTS.
+
+IMPLEMENT TRUST AND LOYALTY.
+
+IMPLEMENT CONFLICT AND RECONCILIATION.
+
+IMPLEMENT MENTORSHIP AND DISCIPLE SYSTEMS.
+
+IMPLEMENT PROFESSIONAL PARTNERSHIPS.
+
+IMPLEMENT CONTEXTUAL RIVALRIES.
+
+IMPLEMENT DYNAMIC SOCIAL CIRCLES.
+
+IMPLEMENT LONG-DISTANCE RELATIONSHIPS.
+
+IMPLEMENT HISTORICALLY ACCURATE REUNIONS.
+
+IMPLEMENT AUTONOMOUS NPC-TO-NPC RELATIONSHIPS.
+
+IMPLEMENT GENERATIONAL RELATIONSHIP CONTINUITY.
+
+CONNECT ADVANCED NPC INTELLIGENCE.
+
+CONNECT INFINITE NARRATIVE FRAMEWORK.
+
+CONNECT LIVING SOCIETY.
+
+CONNECT ADVANCED CAREER SIMULATION.
+
+CONNECT THE ULTIMATE POWER SYSTEM.
+
+CONNECT DYNAMIC CIVILIZATION.
+
+CONNECT GLOBAL ECONOMY.
+
+MAKE EVERY NPC AN INDEPENDENT INDIVIDUAL.
+
+MAKE EVERY RELATIONSHIP STATE-BASED.
+
+MAKE EVERY MEMORY TRACEABLE.
+
+MAKE EVERY COMMITMENT MEANINGFUL.
+
+MAKE EVERY FAMILY HISTORICALLY CONSISTENT.
+
+PRESERVE ALL VALID PLAYER SAVES.
+
+PRESERVE CULTURAL NPC NAMING.
+
+PRESERVE AGE 12 MILESTONES.
+
+PRESERVE FIRST GATE WORLD RULES.
+
+PRESERVE CHILDHOOD EVENT PACING.
+
+PRESERVE HOTFIX 11.3.1.
+
+NEVER INTERRUPT BLESSING RESULT POPUPS.
+
+NEVER ADVANCE TIME WHILE READING
+BLOCKING MILESTONE RESULTS.
+
+DO NOT CREATE DUPLICATE ENGINES.
+
+DO NOT CREATE DUPLICATE SCHEDULERS.
+
+DO NOT FORCE ROMANTIC RELATIONSHIPS.
+
+DO NOT FORCE PLAYER EMOTIONS.
+
+DO NOT FORCE NPC ACCEPTANCE.
+
+DO NOT CREATE FAKE MEMORIES.
+
+DO NOT CREATE FAKE FAMILY HISTORIES.
+
+DO NOT CREATE REPETITIVE SOCIAL EVENTS.
+
+DO NOT CREATE PLACEHOLDER SYSTEMS.
+
+DO NOT USE RUNTIME AI APIS.
+
+RUN REAL RELATIONSHIP REGRESSION TESTS.
+
+RUN REAL FAMILY GRAPH VALIDATION.
+
+RUN REAL SOCIAL SIMULATIONS.
+
+RUN REAL MILESTONE PAUSE TESTS.
+
+REPORT ACTUAL IMPLEMENTATION RESULTS.
+
+START FULL PHASE 11.8 IMPLEMENTATION NOW.

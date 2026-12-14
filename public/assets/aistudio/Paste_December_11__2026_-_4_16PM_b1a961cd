@@ -1,0 +1,5021 @@
+
+# PHASE 11.4 — ADVANCED CAREER & PROFESSIONAL LIFE SIMULATION
+# ONE LIFE, TWO WORLDS
+# LIVING WORLD ENGINE 2.0
+# NEXT-GENERATION CAREER FRAMEWORK
+# UNIQUE PROFESSIONAL GAMEPLAY LOOPS
+# DYNAMIC LABOR MARKET
+# ADVANCED SPECIALIZATION
+# PROFESSIONAL PROJECTS
+# CAREER MAIN STORIES
+# CROSS-PROFESSION INNOVATION
+# PROFESSIONAL LEGACY
+# NO RUNTIME AI API
+
+==================================================
+ROLE & EXECUTION INSTRUCTION
+==================================================
+
+Act as a professional AAA game development team:
+
+- Executive Game Director
+- Principal Game Architect
+- Lead RPG Systems Designer
+- Career Simulation Engineer
+- Economic Simulation Architect
+- Progression Systems Designer
+- NPC Cognitive Systems Engineer
+- Professional Gameplay Designer
+- Procedural Narrative Designer
+- Senior TypeScript Developer
+- Mobile UI/UX Engineer
+- Thai Localization Specialist
+- Performance Engineer
+- Automated QA Engineer
+
+Continue developing the EXISTING project:
+
+ONE LIFE, TWO WORLDS
+ชีวิตเดียว สองโลก
+
+Continue directly after:
+
+Phase 11.3 — Living Society
+Hotfix 11.3.1 — Milestone Popup & Time Pause Fix
+
+Use Living World Engine 2.0.
+
+Implement the ENTIRE Phase 11.4
+as one integrated development task.
+
+DO NOT split into user-facing subphases.
+
+DO NOT require another continuation prompt.
+
+DO NOT deliver only a career design document.
+
+Inspect the actual source code.
+
+Extend existing career architecture.
+
+Implement functional career gameplay.
+
+Integrate NPC Intelligence.
+
+Integrate Living Society.
+
+Integrate Infinite Narrative Framework.
+
+Preserve all valid existing saves.
+
+Run actual automated tests.
+
+ห้ามสร้างโปรเจ็กต์ใหม่
+ห้ามสร้าง Career Engine ซ้ำ
+ห้ามสร้าง Simulation Kernel ซ้ำ
+ห้ามสร้าง Scheduler ซ้ำ
+ห้ามรีเซ็ต Save เดิม
+ห้ามลบ Feature ที่ใช้งานได้
+ห้ามใช้ Runtime AI API
+
+==================================================
+1. ADVANCED CAREER DESIGN VISION
+==================================================
+
+เปลี่ยนระบบอาชีพจาก:
+
+JOB TITLE + SALARY + MONTHLY STATS
+
+เป็น:
+
+COMPLETE PROFESSIONAL LIFE SIMULATION
+
+ทุกอาชีพหลักควรมี:
+
+Unique Gameplay Loop
+
+Entry Requirements
+
+Education Path
+
+Professional Qualifications
+
+Specialization Paths
+
+Career Progression
+
+Professional Projects
+
+Workplace Relationships
+
+Professional Reputation
+
+Income Opportunities
+
+Career Risks
+
+Long-Term Goals
+
+Career Storylines
+
+Professional Legacy
+
+ตัวละครสามารถ:
+
+ศึกษา
+
+เรียนรู้จากอาจารย์
+
+ฝึกงาน
+
+สมัครงาน
+
+พัฒนาความเชี่ยวชาญ
+
+เปลี่ยนสายงาน
+
+ทำอาชีพเสริม
+
+สร้างกิจการ
+
+คิดค้นผลงานใหม่
+
+ถ่ายทอดความรู้
+
+เกษียณ
+
+กลับมาทำงานอีกครั้ง
+
+ไม่บังคับทุกอาชีพ
+ต้องมีการต่อสู้
+
+ไม่บังคับทุกชีวิต
+ต้องประสบความสำเร็จระดับโลก
+
+ผู้เล่นต้องสามารถเลือกได้ว่า
+
+จะเป็นผู้เชี่ยวชาญ
+
+เป็นผู้บริหาร
+
+เป็นผู้ประกอบการ
+
+เป็นนักวิชาการ
+
+หรือใช้ชีวิตทำงานตามปกติ
+
+==================================================
+2. VERIFY PREVIOUS IMPLEMENTATION
+==================================================
+
+ตรวจ Source Code จริงจาก:
+
+Phase 6 — Career and Economy
+
+Phase 9.3 — Organizations
+
+Phase 9.5 — Advanced Economy
+
+Phase 11 — Engine 2.0
+
+Phase 11.1 — NPC Intelligence
+
+Phase 11.2 — Narrative Framework
+
+Phase 11.3 — Living Society
+
+Hotfix 11.3.1 — Milestone Popup
+
+ตรวจระบบ:
+
+Career Registry
+
+Education
+
+Skill Registry
+
+Power Registry
+
+Universal Action Framework
+
+Progression Framework
+
+Organization Registry
+
+Economy Ledger
+
+NPC Goals
+
+NPC Planning
+
+Knowledge and Memory
+
+Opportunity System
+
+Project System
+
+Story Threads
+
+Game Director
+
+Modal Manager
+
+Pause Lock
+
+Save Manager
+
+หากระบบพื้นฐานยังไม่สมบูรณ์:
+
+แก้เฉพาะ Dependency ที่จำเป็น
+
+ใช้ Canonical State เดิม
+
+ห้ามสร้างระบบใหม่ทับของเดิม
+
+ตรวจ Historical Bugs ก่อนเริ่ม:
+
+Event ซ้อน
+
+Event ซ้ำ
+
+NPC ชื่อผิดวัฒนธรรม
+
+Event ผิดช่วงอายุ
+
+พิธีรับพรไม่เกิดตามกำหนด
+
+Popup รับพรไม่หยุดเวลา
+
+Save ที่ลบแล้วกลับมา
+
+หากพบ Regression:
+
+แก้ Root Cause
+
+เพิ่ม Regression Tests
+
+รักษา Last Verified Implementation
+
+==================================================
+3. CAREER DOMAIN ARCHITECTURE
+==================================================
+
+ขยาย Career Domain เดิม
+
+แยกข้อมูลเป็น:
+
+Career Definition
+
+Specialization Definition
+
+Qualification Definition
+
+Position Definition
+
+Job Vacancy
+
+Employment Contract
+
+Professional Practice
+
+Professional Project
+
+Career Goal
+
+Career History
+
+Professional Portfolio
+
+Professional Reputation
+
+Career Story Thread
+
+ทุก Entity ต้องมี Stable ID
+
+แยก Immutable Definition
+ออกจาก Runtime Instance
+
+ห้ามใช้ชื่ออาชีพเป็น Primary Key
+
+ห้ามคัดลอก Career Definition
+ทั้งชุดไปไว้ใน NPC ทุกคน
+
+Employment ต้องอ้างถึง:
+
+characterId
+organizationId
+positionId
+careerDefinitionId
+contractId
+
+Career Domain ต้องเชื่อมกับ:
+
+Education Domain
+Skill Domain
+Power Domain
+Economy Domain
+Organization Domain
+Society Domain
+NPC Cognition
+Narrative Domain
+
+ทุกการเปลี่ยนแปลงใช้:
+
+Command Processor
+
+Transaction Engine
+
+Domain Event Bus
+
+ห้าม Career UI
+แก้ Gameplay State โดยตรง
+
+==================================================
+4. UNIVERSAL CAREER DEFINITION
+==================================================
+
+สร้างหรือปรับ CareerDefinition
+
+ตัวอย่าง Contract:
+
+CareerDefinition {
+  id
+  version
+  nameTh
+  descriptionTh
+  worldScope
+  eraRequirements
+  ageRequirements
+  occupationFamilyId
+  educationRequirements
+  qualificationRequirements
+  powerRequirements
+  skillRequirements
+  locationRequirements
+  entryRoutes
+  specializationIds
+  availableActionIds
+  progressionGraphId
+  projectTemplateIds
+  workplaceTypes
+  incomeModel
+  riskProfile
+  reputationScope
+  narrativeTags
+  retirementRules
+}
+
+ใช้ Interface ที่เหมาะสม
+กับ Architecture จริง
+
+ไม่บังคับให้ทุกอาชีพ
+มี Requirements เหมือนกัน
+
+นักวิจัยอาจต้องมีวุฒิการศึกษา
+
+ช่างฝีมืออาจใช้ประสบการณ์
+หรือการฝึกงานเป็นหลัก
+
+ผู้ประกอบการอาจต้องมี
+เงินทุนและสิทธิ์ในการดำเนินกิจการ
+
+Hunter ต้องผ่านกฎพลัง
+และการรับรองตาม Lore
+
+ทุก Entry Route
+ต้องเข้าถึงได้ผ่าน Gameplay จริง
+
+ห้ามสร้างอาชีพบน UI
+ที่ไม่มีวิธีเริ่มต้น
+
+==================================================
+5. CAREER FAMILY SYSTEM
+==================================================
+
+จัดกลุ่มอาชีพตามลักษณะงาน
+
+COMMON PROFESSION FAMILIES:
+
+Education
+
+Research
+
+Healthcare
+
+Craftsmanship
+
+Commerce
+
+Agriculture
+
+Engineering
+
+Administration
+
+Arts and Culture
+
+Public Service
+
+Transportation
+
+Hospitality
+
+Independent Professions
+
+ISEKAI PROFESSION FAMILIES:
+
+Magic
+
+Alchemy
+
+Adventuring
+
+Knight and Defense
+
+Magical Craftsmanship
+
+Enchantment
+
+Healing Arts
+
+Ancient Knowledge
+
+Merchant Networks
+
+Kingdom Administration
+
+HUNTER PROFESSION FAMILIES:
+
+Hunter Operations
+
+Gate Research
+
+Hunter Support
+
+Gate Engineering
+
+Dimensional Materials
+
+Hunter Equipment
+
+Guild Administration
+
+Gate Safety
+
+Awakening Research
+
+Post-Gate Industry
+
+กลุ่มอาชีพที่เกี่ยวข้องกับ Gate
+ต้องมี Era Requirements
+
+ก่อน First Gate:
+
+อนุญาตเฉพาะอาชีพสมัยใหม่
+ที่มีอยู่ตาม Lore
+
+หลัง First Gate:
+
+อาชีพใหม่ต้องเกิดจาก
+Research, Institutions,
+Technology และ Job Demand จริง
+
+ห้ามเปิดทุกอาชีพทันที
+เพียงเพราะ World Month ถึง 144
+
+==================================================
+6. CAREER CONTENT EXPANSION
+==================================================
+
+ตรวจ Career Registry เดิมก่อนเพิ่ม
+
+เป้าหมายคลังอาชีพรวม:
+
+COMMON:
+30 อาชีพ
+
+ISEKAI:
+35 อาชีพ
+
+HUNTER:
+35 อาชีพ
+
+TOTAL:
+ประมาณ 100 Career Definitions
+
+จำนวนเป็น Content Target
+
+รวมอาชีพเดิมที่ตรวจสอบแล้วได้
+
+ไม่จำเป็นต้องสร้างใหม่ทั้งหมด
+
+ตัวอย่าง COMMON:
+
+ครู
+อาจารย์
+แพทย์
+พยาบาล
+นักวิจัย
+นักเขียน
+ศิลปิน
+นักดนตรี
+เกษตรกร
+ช่างฝีมือ
+พ่อค้า
+ผู้ประกอบการ
+นักบัญชี
+นักบริหาร
+เจ้าหน้าที่รัฐ
+นักกฎหมาย
+นักออกแบบ
+นักกีฬา
+ผู้ให้บริการ
+ผู้ดูแลครอบครัว
+
+ตัวอย่าง ISEKAI:
+
+นักเวท
+นักเวทธาตุ
+นักเวทสนับสนุน
+นักเล่นแร่แปรธาตุ
+นักปรุงโอสถ
+นักอัญเชิญ
+นักจารึกอาคม
+นักสร้างค่ายกล
+ช่างตีเหล็ก
+ช่างสร้างศาสตราเวท
+นักผจญภัย
+นักสำรวจ
+อัศวิน
+นักรักษา
+นักวิชาการเวท
+นักโบราณคดี
+ผู้ฝึกสอนวิชา
+พ่อค้าต่างแดน
+ผู้บริหารสำนักเวท
+ผู้บริหารอาณาจักร
+
+ตัวอย่าง HUNTER:
+
+Hunter สายจู่โจม
+Hunter สายป้องกัน
+Hunter สายสนับสนุน
+Hunter สายสำรวจ
+Hunter สายรักษา
+นักวิเคราะห์ Gate
+นักวิจัยพลังต่างมิติ
+วิศวกรอุปกรณ์ Hunter
+นักวิจัยวัสดุ
+ผู้ผลิตอุปกรณ์
+ผู้ประเมินความเสี่ยง
+ผู้วางแผนภารกิจ
+ผู้ประสานงานกิลด์
+นักวิจัยการตื่นพลัง
+เจ้าหน้าที่สมาคม
+ผู้เชี่ยวชาญการกู้ภัย
+ผู้ขนส่งทรัพยากร
+ผู้บริหารกิลด์
+ผู้ประกอบการอุตสาหกรรม Gate
+นักพัฒนาเทคโนโลยี
+
+แยก Career Family
+ออกจาก Specialization
+
+ตัวอย่าง Hunter สายจู่โจม
+อาจเป็น Specialization
+ของอาชีพ Hunter
+
+ห้ามนับสายย่อยเป็นอาชีพใหม่
+เพื่อเพิ่มจำนวนโดยไม่มี Gameplay ต่างกัน
+
+ห้ามสร้างอาชีพจากข้อความเพียงอย่างเดียว
+
+==================================================
+7. UNIQUE CAREER GAMEPLAY LOOPS
+==================================================
+
+ทุก Career Family สำคัญ
+ต้องมี Gameplay Loop เฉพาะตัว
+
+ตัวอย่าง:
+
+RESEARCH LOOP:
+
+Identify Research Question
+→ Acquire Knowledge
+→ Form Hypothesis
+→ Secure Resources
+→ Conduct Experiment
+→ Analyze Results
+→ Validate Findings
+→ Publish or Apply
+
+CRAFTING LOOP:
+
+Acquire Materials
+→ Design Blueprint
+→ Prepare Equipment
+→ Produce
+→ Quality Assessment
+→ Improve Technique
+→ Sell or Use
+
+COMMERCE LOOP:
+
+Analyze Demand
+→ Source Products
+→ Negotiate
+→ Transport
+→ Manage Inventory
+→ Sell
+→ Reinvest
+
+HUNTER LOOP:
+
+Evaluate Mission
+→ Prepare Equipment
+→ Assemble Team
+→ Execute Mission
+→ Resolve Risk
+→ Distribute Rewards
+→ Recover and Improve
+
+EDUCATION LOOP:
+
+Assess Students
+→ Prepare Instruction
+→ Teach
+→ Evaluate Learning
+→ Improve Curriculum
+→ Mentor
+→ Develop Institution
+
+HEALTHCARE LOOP:
+
+Evaluate Patient Context
+→ Select Supported Treatment
+→ Allocate Resources
+→ Provide Care
+→ Monitor Recovery
+→ Improve Professional Knowledge
+
+ทุก Loop ต้องใช้ Action Handler จริง
+
+ไม่สร้าง Progress
+จากข้อความ Routine เพียงอย่างเดียว
+
+กิจกรรมที่ไม่ต้องตัดสินใจ
+ดำเนินอัตโนมัติตาม Focus
+
+เฉพาะจุดสำคัญ
+จึงเสนอ Choice ให้ผู้เล่น
+
+==================================================
+8. CAREER ENTRY PATHWAYS
+==================================================
+
+ผู้เล่นและ NPC
+สามารถเข้าสู่อาชีพได้หลายทาง
+
+ตัวอย่าง Entry Routes:
+
+Formal Education
+
+Apprenticeship
+
+Professional Examination
+
+Qualification Recognition
+
+Mentor Recommendation
+
+Work Experience
+
+Organization Recruitment
+
+Independent Practice
+
+Business Founding
+
+Legal Appointment
+
+Inheritance of Eligible Position
+
+การแนะนำจากคนรู้จัก
+ไม่สามารถข้ามคุณสมบัติสำคัญ
+
+การสืบทอดกิจการ
+ไม่เท่ากับมีความเชี่ยวชาญ
+
+เด็กไม่สามารถเข้าสู่อาชีพผู้ใหญ่
+โดยข้ามกฎช่วงวัย
+
+ตรวจ Requirements
+ก่อนแสดงทางเลือก
+
+หากผู้เล่นยังไม่มีคุณสมบัติ:
+
+แสดงสิ่งที่ขาด
+
+แสดงช่องทางพัฒนา
+
+แสดงสถาบันหรือผู้สอน
+ที่สามารถเข้าถึงได้จริง
+
+ไม่สร้าง Job Offer ที่ทำไม่ได้
+
+==================================================
+9. EDUCATION & CAREER PREPARATION
+==================================================
+
+เชื่อม Education System
+จาก Phase 11.3
+
+เส้นทางอาชีพสามารถเริ่มจาก:
+
+ความสนใจในวัยเด็ก
+
+งานอดิเรก
+
+การศึกษาพื้นฐาน
+
+การพบอาจารย์
+
+การฝึกทักษะทั่วไป
+
+การฝึกงานตามวัย
+
+การศึกษาระดับสูง
+
+การสอบวิชาชีพ
+
+ก่อนอายุ 12 ปี:
+
+เน้นความสนใจ
+และทักษะทั่วไป
+
+ห้ามปลดล็อกพรพิเศษก่อนเวลา
+
+ห้ามผู้เล่นเป็น Hunter
+
+ห้ามเด็กได้รับตำแหน่งอาชีพ
+ที่ขัดกับอายุและ Lore
+
+หลังอายุ 12 ปี:
+
+พรสวรรค์สามารถเปิดโอกาสใหม่
+
+แต่ไม่ล็อกเส้นทางอาชีพ
+
+ผู้เล่นที่ได้รับพรเวทมนตร์
+สามารถเลือกเป็นพ่อค้าได้
+
+ผู้เล่นที่ตื่นพลัง
+สามารถเลือกเป็นนักวิจัยได้
+
+ผู้เล่นที่ไม่ตื่นพลัง
+สามารถสร้างความเชี่ยวชาญ
+และความสำเร็จในอาชีพอื่นได้
+
+==================================================
+10. PROFESSIONAL QUALIFICATION SYSTEM
+==================================================
+
+สร้างหรือขยาย Qualification Registry
+
+Qualification Types:
+
+Academic Degree
+
+Professional Certificate
+
+Trade Certificate
+
+Skill Examination
+
+Organization Accreditation
+
+Hunter License
+
+Specialized Mission Clearance
+
+Research Authorization
+
+Leadership Qualification
+
+Legal Appointment
+
+Qualification Record:
+
+qualificationId
+holderId
+issuerId
+definitionId
+issuedWorldMonth
+expiryWorldMonth หากมี
+assessmentRecordIds
+authorizedActivities
+status
+
+สถานะ:
+
+VALID
+
+EXPIRED
+
+SUSPENDED
+
+REVOKED
+
+PENDING_RENEWAL
+
+ใช้เฉพาะสถานะที่เกี่ยวข้อง
+
+ห้าม Qualification
+เท่ากับ Skill Mastery โดยตรง
+
+ผู้มีวุฒิการศึกษา
+อาจยังไม่มีประสบการณ์มาก
+
+ผู้มีความเชี่ยวชาญสูง
+อาจยังไม่ได้รับใบรับรอง
+
+การสอบต้องมี:
+
+Requirements
+
+Assessment Method
+
+Relevant Skills
+
+Actual Outcome
+
+Issuing Authority
+
+ห้ามแจกใบรับรอง
+จากการเปิดเมนู
+
+ห้ามได้รับใบรับรองซ้ำ
+เพื่อเพิ่มโบนัส
+
+==================================================
+11. MULTIDIMENSIONAL CAREER PROGRESSION
+==================================================
+
+ห้ามใช้ Career Level เดียว
+แทนทุกด้านของอาชีพ
+
+แยก:
+
+PROFESSIONAL MASTERY
+ความเชี่ยวชาญจริง
+
+WORK EXPERIENCE
+ประสบการณ์ที่สะสม
+
+QUALIFICATIONS
+คุณสมบัติที่ได้รับการรับรอง
+
+JOB POSITION
+ตำแหน่งงานปัจจุบัน
+
+AUTHORITY
+อำนาจหน้าที่จริง
+
+PORTFOLIO
+ผลงานที่ตรวจสอบได้
+
+PROFESSIONAL REPUTATION
+การยอมรับในวงการ
+
+INCOME
+รายได้จากกิจกรรมจริง
+
+ตัวอย่าง:
+
+นักวิจัยอาจเชี่ยวชาญสูง
+แต่ไม่ต้องการเป็นผู้บริหาร
+
+Hunter อาจมีพลังสูง
+แต่ไม่มีประสบการณ์นำทีม
+
+เจ้าของกิจการอาจร่ำรวย
+แต่ไม่ได้เชี่ยวชาญการผลิต
+
+ห้ามเพิ่มตำแหน่งโดยอัตโนมัติ
+เพียงเพราะ Mastery ถึงระดับหนึ่ง
+
+การเลื่อนตำแหน่งต้องพิจารณา:
+
+คุณสมบัติ
+
+ผลงาน
+
+ตำแหน่งว่าง
+
+อำนาจแต่งตั้ง
+
+ความต้องการองค์กร
+
+ความสมัครใจของบุคคล
+
+==================================================
+12. PROFESSIONAL SPECIALIZATION GRAPH
+==================================================
+
+สร้าง Specialization Graph
+ผ่าน Progression Framework เดิม
+
+ตัวอย่างนักวิจัย:
+
+General Research
+
+→ Fundamental Research
+
+→ Applied Research
+
+→ Experimental Science
+
+→ Research Management
+
+→ Independent Research
+
+ตัวอย่างนักเวท:
+
+General Magic
+
+→ Elemental Magic
+
+→ Healing Magic
+
+→ Enchantment
+
+→ Summoning
+
+→ Magical Theory
+
+ตัวอย่างช่างฝีมือ:
+
+General Crafting
+
+→ Precision Crafting
+
+→ Material Processing
+
+→ Equipment Design
+
+→ Magical Equipment
+
+→ Production Management
+
+Specialization Node:
+
+specializationId
+careerFamilyId
+requirements
+relatedSkillIds
+practiceActivities
+projectTypes
+progressCriteria
+unlockEffects
+restrictions
+relatedSpecializations
+
+อนุญาตให้เรียนหลายสาย
+
+แต่ต้องใช้เวลาและทรัพยากรจริง
+
+ห้ามได้รับทุก Specialization
+เพียงเพราะ Career Level สูง
+
+การเปลี่ยนสายเชี่ยวชาญ
+ไม่ทำให้ลืมความรู้เดิมทั้งหมด
+
+ทักษะที่ไม่ได้ใช้นาน
+สามารถมีผลตามระบบ Mastery เดิม
+
+ไม่สร้างบทลงโทษใหม่
+โดยไม่ตรวจ Balance
+
+==================================================
+13. DYNAMIC JOB MARKET
+==================================================
+
+เชื่อม Career Domain
+กับ Economy และ Organization
+
+ตำแหน่งงานต้องเกิดจาก:
+
+ความต้องการแรงงาน
+
+องค์กรที่ดำเนินงานจริง
+
+งบประมาณ
+
+โครงการใหม่
+
+การขยายกิจการ
+
+การเกษียณ
+
+การลาออก
+
+การเปลี่ยนแปลงเทคโนโลยี
+
+ความต้องการบริการในภูมิภาค
+
+Job Vacancy Record:
+
+vacancyId
+organizationId
+positionId
+careerFamilyId
+locationId
+requiredQualifications
+requiredSkills
+offeredCompensation
+employmentType
+availablePositions
+openingMonth
+closingMonth
+selectionRules
+status
+
+ตำแหน่งสามารถ:
+
+เปิดรับ
+
+ได้รับการสมัคร
+
+อยู่ระหว่างพิจารณา
+
+ถูกเติมเต็ม
+
+หมดอายุ
+
+ถูกยกเลิก
+
+ห้ามมีตำแหน่งงาน
+โดยไม่มี Organization หรือ Employer จริง
+
+งานอิสระต้องใช้
+Independent Practice Framework
+
+ไม่สร้าง Employer ปลอม
+
+ห้ามผู้เล่นได้รับงาน
+เพียงเพราะกดสมัคร
+
+NPC สามารถสมัครงาน
+และได้รับตำแหน่งเดียวกัน
+
+ตามคุณสมบัติและ Selection Rules
+
+ไม่สร้างการแข่งขันปลอม
+เพื่อขัดขวางผู้เล่น
+
+==================================================
+14. EMPLOYMENT CONTRACT SYSTEM
+==================================================
+
+ขยาย Employment Contract
+
+Contract Types:
+
+Full-Time
+
+Part-Time
+
+Temporary
+
+Project-Based
+
+Apprenticeship
+
+Independent Contractor
+
+Public Appointment
+
+Organization Leadership
+
+ตามกฎของแต่ละโลก
+
+Employment Contract:
+
+contractId
+employeeId
+employerId
+positionId
+startWorldMonth
+endWorldMonth หากมี
+compensationRules
+workResponsibilities
+activityAllocation
+benefits
+authorityScope
+terminationConditions
+status
+
+แยกเงินเดือน
+ออกจากรายได้ตามผลงาน
+
+ห้ามรับเงินเดือนซ้ำ
+
+ห้ามมี Employment Active
+หลังองค์กรปิดตัวโดยไม่มีการจัดการ
+
+ห้ามลาออกแล้ว
+ยังได้รับเงินเดือนต่อไม่จำกัด
+
+การจ่ายเงินต้องผ่าน Ledger
+
+หากองค์กรมีเงินไม่พอ:
+
+ใช้กฎ Arrears
+การลดงบประมาณ
+การปรับโครงสร้าง
+หรือการยุติสัญญา
+
+ตามระบบ Economy เดิม
+
+ไม่สร้างเงินจากความว่างเปล่า
+
+==================================================
+15. PROFESSIONAL PERFORMANCE SYSTEM
+==================================================
+
+ประเมินผลงานจากกิจกรรมจริง
+
+ตัวอย่าง Performance Dimensions:
+
+Work Quality
+
+Task Completion
+
+Reliability
+
+Professional Knowledge
+
+Team Contribution
+
+Resource Efficiency
+
+Innovation
+
+Service Quality
+
+Leadership
+
+ใช้เฉพาะมิติที่เกี่ยวข้องกับอาชีพ
+
+นักวิจัย:
+
+เน้นคุณภาพการวิจัย
+ความถูกต้องของผล
+และการทำโครงการ
+
+ช่างฝีมือ:
+
+เน้นคุณภาพผลิตภัณฑ์
+ความแม่นยำ
+และการใช้วัสดุ
+
+ครู:
+
+เน้นการสอนจริง
+และพัฒนาการของผู้เรียน
+
+Hunter:
+
+เน้นประสิทธิภาพภารกิจ
+ความร่วมมือ
+และการปฏิบัติตามเงื่อนไข
+
+ห้ามทุกอาชีพ
+ใช้ Combat Rating เป็นหลัก
+
+Performance ต้องไม่เพิ่ม
+จากการเปิด Career Profile
+
+การประเมินตามรอบ
+ใช้ Monthly Kernel เดิม
+
+==================================================
+16. PROFESSIONAL PROJECT FRAMEWORK
+==================================================
+
+ใช้ Project System จาก Engine 2.0
+
+ทุกอาชีพสำคัญ
+สามารถมี Professional Projects
+
+ตัวอย่าง:
+
+งานวิจัย
+
+การเขียนตำรา
+
+การสร้างอุปกรณ์
+
+การพัฒนาหลักสูตร
+
+การสร้างผลิตภัณฑ์
+
+การขยายตลาด
+
+การปรับปรุงกระบวนการผลิต
+
+การสำรวจพื้นที่
+
+การพัฒนาวิชา
+
+การก่อตั้งสถาบัน
+
+Project Definition:
+
+projectTypeId
+careerRequirements
+skillRequirements
+resourceRequirements
+requiredParticipants
+durationModel
+progressRules
+riskModel
+outputDefinitions
+completionConditions
+
+Project Instance:
+
+projectId
+ownerIds
+participantIds
+organizationId
+allocatedBudget
+reservedResources
+currentProgress
+currentStage
+status
+resultRecordIds
+
+สถานะ:
+
+PROPOSED
+
+APPROVED
+
+FUNDED
+
+IN_PROGRESS
+
+BLOCKED
+
+COMPLETED
+
+PARTIALLY_COMPLETED
+
+FAILED
+
+CANCELLED
+
+Project Progress ต้องเกิดจาก:
+
+Actual Activities
+
+Qualified Contributors
+
+Resource Consumption
+
+Allocated Time
+
+ไม่เพิ่ม Progress
+เพียงเพราะเวลาผ่านไป
+
+==================================================
+17. RESEARCH & ACADEMIC CAREER DEPTH
+==================================================
+
+ขยายอาชีพนักวิจัย
+ให้มี Gameplay เฉพาะ
+
+รองรับ Research Fields:
+
+วิทยาศาสตร์พื้นฐาน
+
+วัสดุศาสตร์
+
+การแพทย์
+
+วิศวกรรม
+
+เศรษฐศาสตร์
+
+เทคโนโลยี
+
+ศาสตร์เวท
+
+สมุนไพร
+
+อาคม
+
+พลังต่างมิติ
+
+การวิจัย Gate
+
+เฉพาะ World Era ที่รองรับ
+
+Research Workflow:
+
+Research Question
+
+Literature and Knowledge Review
+
+Hypothesis
+
+Research Plan
+
+Funding
+
+Experiment or Investigation
+
+Result Analysis
+
+Validation
+
+Knowledge Publication
+
+Practical Application
+
+ผลการทดลองอาจ:
+
+สนับสนุนสมมติฐาน
+
+ไม่สนับสนุนสมมติฐาน
+
+ให้ข้อมูลไม่เพียงพอ
+
+ต้องทดลองเพิ่มเติม
+
+นำไปสู่คำถามใหม่
+
+ห้ามทุกโครงการ
+สร้างเทคโนโลยีระดับตำนาน
+
+ผลสำเร็จต้องมี:
+
+Knowledge Record
+
+Research Result
+
+Actual Definition Unlock
+หากมีผลต่อ Gameplay
+
+Potential Application
+
+Usage Limitations
+
+สามารถสร้างสายอาชีพ:
+
+นักวิจัยเฉพาะทาง
+
+นักวิจัยอิสระ
+
+อาจารย์
+
+หัวหน้าโครงการ
+
+ผู้อำนวยการสถาบัน
+
+นักประดิษฐ์
+
+ผู้ประกอบการด้านนวัตกรรม
+
+โดยมีเงื่อนไขต่างกันจริง
+
+==================================================
+18. MAGIC PROFESSIONAL CAREERS
+==================================================
+
+โลก Isekai
+
+ขยายอาชีพที่เกี่ยวข้องกับเวทมนตร์
+
+รองรับ:
+
+Magic Theory
+
+Spell Practice
+
+Elemental Specialization
+
+Healing Arts
+
+Enchantment
+
+Magical Research
+
+Alchemy
+
+Magical Equipment
+
+Magic Education
+
+ใช้ Power Framework เดิม
+
+แยก:
+
+พรสวรรค์ที่ได้รับ
+
+ความสามารถในการใช้เวท
+
+ความรู้ทฤษฎี
+
+ความชำนาญเฉพาะวิชา
+
+ประสบการณ์ประยุกต์ใช้
+
+ใบรับรองหรือสถานะอาชีพ
+
+ผู้ไม่มีพรด้านเวทโดยตรง
+อาจศึกษาทฤษฎีเวทได้
+หาก Lore อนุญาต
+
+แต่ห้ามใช้พลัง
+ที่ไม่มีคุณสมบัติรองรับ
+
+นักเวทสามารถเลือกเส้นทาง:
+
+นักเวทภาคสนาม
+
+นักเวทประจำสถาบัน
+
+นักวิชาการเวท
+
+ผู้คิดค้นศาสตร์ใหม่
+
+ผู้ผลิตอุปกรณ์เวท
+
+อาจารย์
+
+ผู้ก่อตั้งสำนักเวท
+
+ผลงานที่สร้างขึ้น
+สามารถถูกถ่ายทอดและพัฒนา
+โดย NPC คนอื่นได้ในอนาคต
+
+==================================================
+19. CRAFTSMANSHIP & PRODUCT QUALITY
+==================================================
+
+ขยายอาชีพช่างฝีมือ
+
+ใช้ Production Framework เดิม
+
+Workflow:
+
+Blueprint
+
+Material Selection
+
+Tool Preparation
+
+Production
+
+Quality Assessment
+
+Rework หากทำได้
+
+Delivery or Sale
+
+Product Quality พิจารณาจาก:
+
+Relevant Skill Mastery
+
+Blueprint Knowledge
+
+Material Properties
+
+Equipment Quality
+
+Production Method
+
+Time Allocation
+
+Actual Conditions
+
+ห้ามคุณภาพสูง
+เกิดจากชื่อสินค้าเพียงอย่างเดียว
+
+ผลิตภัณฑ์ต้องมี Item Instance
+หรือ Inventory Record จริง
+
+ผลผลิตอาจมี:
+
+คุณภาพแตกต่างกัน
+
+ต้นทุนแตกต่างกัน
+
+ประสิทธิภาพแตกต่างกัน
+
+ข้อจำกัดในการใช้งาน
+
+ห้ามสร้างโบนัสไม่มีที่สิ้นสุด
+
+ช่างฝีมือสามารถสร้าง:
+
+ผลงานเฉพาะตัว
+
+แบบแปลนใหม่
+
+เทคนิคการผลิตใหม่
+
+สูตรหรือวิธีการใหม่
+
+มาตรฐานคุณภาพใหม่
+
+ชื่อเสียงต้องเกิดจากผลงาน
+ที่ผู้คนเข้าถึงหรือรับรู้ได้
+
+==================================================
+20. HUNTER PROFESSIONAL CAREER
+==================================================
+
+โลก Hunter
+
+แยก Hunter ออกจาก
+ผู้ที่ตื่นพลังทั่วไป
+
+Hunter ต้องมี:
+
+Awakening ที่ถูกต้อง
+
+Usable Ability
+
+Age Eligibility
+
+Relevant Qualifications
+
+Hunter License
+
+Mission Eligibility
+
+ตาม Lore เดิม
+
+รองรับ Specialization:
+
+Assault
+
+Defense
+
+Mobility
+
+Support
+
+Healing
+
+Reconnaissance
+
+Detection
+
+Control
+
+Mission Leadership
+
+Specialized Gate Operations
+
+ไม่บังคับให้ทุก Hunter
+ต้องเชี่ยวชาญการต่อสู้โดยตรง
+
+Hunter Performance พิจารณา:
+
+Mission Record
+
+Team Compatibility
+
+Relevant Abilities
+
+Professional Conduct
+
+Risk Management
+
+Objective Completion
+
+Experience
+
+Hunter Rank ที่รับรอง
+ไม่เท่ากับตำแหน่งในกิลด์
+
+Hunter ระดับสูง
+ไม่จำเป็นต้องเป็นหัวหน้าทีม
+
+รองรับ:
+
+การทำงานกับกิลด์
+
+การทำงานอิสระ
+
+การเข้าร่วมทีมชั่วคราว
+
+การเป็นผู้ฝึกสอน
+
+การเปลี่ยนสายงาน
+
+การเกษียณจากภารกิจ
+
+รักษา HP-Based Health
+
+ไม่เพิ่ม Fatigue Meter
+
+==================================================
+21. NON-AWAKENED PROFESSIONAL GAMEPLAY
+==================================================
+
+สำคัญมาก:
+
+ผู้เล่นที่ไม่ตื่นพลัง
+ต้องมี Gameplay ที่ลึกและสนุก
+
+ไม่ใช่เพียงทางเลือกสำรอง
+
+อาชีพพลเรือนในโลก Hunter
+สามารถมีบทบาทสำคัญผ่าน:
+
+Research
+
+Engineering
+
+Healthcare
+
+Education
+
+Logistics
+
+Business
+
+Data Analysis
+
+Manufacturing
+
+Public Administration
+
+Infrastructure
+
+Gate Safety
+
+Equipment Design
+
+ตามคุณสมบัติและ World Era
+
+ตัวอย่าง:
+
+นักวิจัยที่ไม่ตื่นพลัง
+
+สามารถพัฒนาเทคโนโลยี
+ที่ช่วยเพิ่มความปลอดภัยของ Hunter
+
+ผู้ประกอบการที่ไม่ตื่นพลัง
+
+สามารถพัฒนาห่วงโซ่อุปทาน
+และสร้างงานให้ประชากร
+
+แพทย์ที่ไม่ตื่นพลัง
+
+สามารถพัฒนาวิธีดูแลผู้บาดเจ็บ
+ตาม Health Framework
+
+ห้ามอาชีพพลเรือน
+ได้รับรายได้และความก้าวหน้า
+ต่ำกว่าอาชีพ Hunter เสมอ
+
+Balance ต้องพิจารณา:
+
+รายได้
+
+ความเสี่ยง
+
+ต้นทุน
+
+เวลา
+
+ความมั่นคง
+
+อิสระในการเลือกชีวิต
+
+ไม่บังคับให้พลเรือน
+ต้องเข้าสู่ Gate โดยตรง
+
+==================================================
+22. ENTREPRENEURIAL CAREER DEPTH
+==================================================
+
+ขยายเส้นทางผู้ประกอบการ
+ผ่าน Business และ Economy เดิม
+
+รองรับ:
+
+Market Research
+
+Business Planning
+
+Capital Allocation
+
+Product Development
+
+Supplier Negotiation
+
+Recruitment
+
+Production
+
+Distribution
+
+Marketing
+
+Customer Relations
+
+Expansion
+
+Restructuring
+
+Succession
+
+ธุรกิจต้องใช้ทรัพยากรจริง
+
+แยก:
+
+Revenue
+
+Operating Expenses
+
+Cash Flow
+
+Profit
+
+Debt
+
+Assets
+
+Equity
+
+Owner Compensation
+
+ห้ามรายได้ทั้งหมดของธุรกิจ
+กลายเป็นเงินสดผู้เล่นทันที
+
+ผู้ประกอบการสามารถ:
+
+ก่อตั้งกิจการ
+
+บริหารเอง
+
+จ้างผู้จัดการ
+
+ลงทุนในกิจการอื่น
+
+ขายกิจการตามกฎ
+
+ส่งต่อกิจการให้ลูกหลาน
+
+ปิดกิจการ
+
+หรือเริ่มต้นใหม่
+
+ให้ระบบ Delegation
+รองรับการบริหารอัตโนมัติ
+
+ไม่บังคับผู้เล่น
+จัดการทุก Transaction รายเดือน
+
+==================================================
+23. EDUCATOR & MENTOR CAREERS
+==================================================
+
+ขยายอาชีพครู อาจารย์
+และผู้ถ่ายทอดวิชา
+
+รองรับ:
+
+Teaching
+
+Student Assessment
+
+Curriculum Development
+
+Mentorship
+
+Knowledge Publication
+
+Institutional Research
+
+Professional Training
+
+การสอนต้องมี:
+
+Teacher Skill
+
+Relevant Knowledge
+
+Student Eligibility
+
+Available Time
+
+Learning Resources
+
+Instruction Method
+
+ผลการเรียนต้องเข้าสู่:
+
+Education System
+
+Skill Mastery System
+
+Knowledge System
+
+ห้ามนักเรียนได้รับความรู้
+เพียงเพราะมีอาจารย์เก่ง
+
+ต้องมีการเรียนจริง
+
+นักเรียนสามารถ:
+
+มีความสนใจแตกต่างกัน
+
+เลือกเปลี่ยนสาขา
+
+เรียนสำเร็จ
+
+เรียนไม่สำเร็จ
+
+นำความรู้ไปใช้ต่อ
+
+คิดค้นศาสตร์ใหม่จากพื้นฐานเดิม
+
+อาจารย์สามารถสร้างผลกระทบ
+ผ่านลูกศิษย์หลายรุ่น
+
+ทุกผลต้องมี Causal Record
+
+==================================================
+24. PUBLIC SERVICE & ADMINISTRATION
+==================================================
+
+รองรับอาชีพบริหารสังคม
+
+เช่น:
+
+เจ้าหน้าที่รัฐ
+
+ผู้บริหารชุมชน
+
+ผู้บริหารเมือง
+
+นักวิเคราะห์นโยบาย
+
+ผู้บริหารสถาบัน
+
+เจ้าหน้าที่สมาคม Hunter
+
+ขุนนาง
+
+ผู้บริหารอาณาจักร
+
+ใช้ Organization และ Governance
+จาก Engine 2.0
+
+Gameplay:
+
+Assess Current Conditions
+
+Evaluate Proposals
+
+Allocate Authorized Resources
+
+Coordinate Departments
+
+Implement Approved Projects
+
+Review Outcomes
+
+Respond to Changing Conditions
+
+ทุกการกระทำต้องตรวจ Authority
+
+ผู้มีตำแหน่งต่ำ
+สามารถเสนอความเห็น
+
+แต่ไม่สามารถอนุมัติงบประมาณ
+เกินอำนาจของตน
+
+ชื่อเสียงสูงหรือพลังสูง
+ไม่สามารถใช้แทนอำนาจทางกฎหมาย
+
+ห้ามผู้เล่นแก้ปัญหาทั้งอาณาจักร
+ด้วยการกดตัวเลือกเดียว
+
+รองรับการมอบหมายงาน
+และการบริหารอัตโนมัติ
+
+==================================================
+25. OTHER PROFESSIONAL GAMEPLAY LOOPS
+==================================================
+
+เติม Gameplay Loop
+ให้กลุ่มอาชีพอื่นที่มีอยู่จริง
+
+AGRICULTURE:
+
+วางแผนผลผลิต
+
+จัดหาปัจจัยการผลิต
+
+เพาะปลูกตามฤดูกาล
+
+ดูแลทรัพยากร
+
+เก็บเกี่ยว
+
+จัดจำหน่าย
+
+ปรับปรุงวิธีผลิต
+
+HEALTHCARE:
+
+ศึกษาและประเมินข้อมูลผู้รับบริการ
+
+จัดสรรทรัพยากรตามคุณสมบัติ
+
+ให้บริการผ่าน Health Handler
+
+ติดตามผล
+
+พัฒนาความเชี่ยวชาญ
+
+ARTS AND CULTURE:
+
+ฝึกฝน
+
+สร้างผลงาน
+
+รับข้อเสนอ
+
+จัดแสดงหรือเผยแพร่
+
+รับรายได้ตามสัญญา
+
+พัฒนาเอกลักษณ์
+
+ENGINEERING:
+
+ศึกษาปัญหา
+
+ออกแบบ
+
+จัดหาทรัพยากร
+
+สร้างต้นแบบ
+
+ทดสอบ
+
+ปรับปรุง
+
+นำไปใช้งาน
+
+TRANSPORTATION:
+
+ประเมินเส้นทาง
+
+จัดสรรยานพาหนะ
+
+รับงานขนส่ง
+
+บริหารความจุ
+
+ส่งมอบ
+
+จัดการต้นทุน
+
+ไม่จำเป็นต้องเพิ่มอาชีพทั้งหมด
+หากระบบพื้นฐานยังไม่รองรับ
+
+ให้เลือกพัฒนาจากช่องว่างจริง
+
+ทุก Gameplay Loop
+ต้องมี Functional Vertical Slice
+
+==================================================
+26. CAREER PORTFOLIO
+==================================================
+
+สร้าง Professional Portfolio
+จาก Historical Records
+
+ผลงานตัวอย่าง:
+
+โครงการวิจัย
+
+บทความวิชาการ
+
+ตำรา
+
+สิ่งประดิษฐ์
+
+ผลิตภัณฑ์
+
+ภารกิจที่สำเร็จ
+
+การสอน
+
+กิจการ
+
+โครงการสาธารณะ
+
+ผลงานศิลปะ
+
+ความสำเร็จด้านวิชาชีพ
+
+Portfolio Record:
+
+portfolioRecordId
+creatorIds
+careerFamilyId
+projectId
+completionWorldMonth
+outputEntityIds
+contributionScope
+verifiedOutcome
+publicationStatus
+recognitionRecordIds
+
+แยกผู้มีส่วนร่วมจากเจ้าของผลงาน
+
+ห้ามให้ผู้เล่น
+เป็นผู้คิดค้นเพียงคนเดียว
+หากมีทีมทำงานร่วมกัน
+
+ห้ามนับผลงานเดิมซ้ำ
+
+ห้ามสร้าง Portfolio ย้อนหลังปลอม
+
+Portfolio สามารถใช้ในการ:
+
+สมัครงาน
+
+ขอทุน
+
+สมัครโครงการ
+
+เลื่อนตำแหน่ง
+
+ขอใบรับรอง
+
+สร้างความร่วมมือ
+
+แต่ไม่ข้าม Hard Requirements
+
+==================================================
+27. PROFESSIONAL REPUTATION
+==================================================
+
+ใช้ Scoped Reputation
+จาก Phase 11.3
+
+แยกชื่อเสียงตามวงการ:
+
+Academic Reputation
+
+Craftsmanship Reputation
+
+Business Reputation
+
+Hunter Reputation
+
+Teaching Reputation
+
+Medical Reputation
+
+Public Service Reputation
+
+Reputation ต้องเกิดจาก:
+
+Verified Achievements
+
+Actual Work Quality
+
+Professional Conduct
+
+Known Contributions
+
+Published Works
+
+Successful Projects
+
+Relationships
+
+ห้ามชื่อเสียงแพร่ไปทุกภูมิภาคทันที
+
+ต้องมีช่องทางเผยแพร่จริง
+
+ผู้เล่นอาจมีชื่อเสียงสูงในวงการวิจัย
+
+แต่ไม่เป็นที่รู้จักในวงการ Hunter
+
+ชื่อเสียงไม่เท่ากับความน่าเชื่อถือ
+ในทุกสถานการณ์
+
+ใช้ Knowledge Visibility เดิม
+
+==================================================
+28. PROFESSIONAL COMPETITION
+==================================================
+
+NPC สามารถเป็น:
+
+เพื่อนร่วมงาน
+
+คู่แข่ง
+
+ผู้ร่วมวิจัย
+
+อาจารย์
+
+ลูกศิษย์
+
+ผู้สมัครตำแหน่งเดียวกัน
+
+ผู้ประกอบการในตลาดเดียวกัน
+
+คู่แข่งต้องมี:
+
+Actual Goals
+
+Relevant Skills
+
+Available Resources
+
+Career History
+
+Independent Decisions
+
+ห้ามสร้างคู่แข่ง
+เพียงเพื่อขัดขวางผู้เล่น
+
+ห้าม NPC ได้รับ Stats เพิ่มฟรี
+เมื่อผู้เล่นพัฒนาเร็วขึ้น
+
+การแข่งขันต้องมีทรัพยากรจำกัดจริง
+
+เช่น:
+
+ตำแหน่งงาน
+
+ทุนวิจัย
+
+ลูกค้า
+
+สัญญาทางธุรกิจ
+
+รางวัลวิชาชีพ
+
+โครงการที่เปิดรับ
+
+คู่แข่งสามารถกลายเป็นผู้ร่วมงานได้
+เมื่อมีเหตุผลจาก Goal และ Relationship
+
+ไม่บังคับทุก Rivalry
+กลายเป็นความขัดแย้งส่วนตัว
+
+==================================================
+29. WORKPLACE RELATIONSHIPS
+==================================================
+
+เชื่อม Career กับ Relationship Graph
+
+รองรับ:
+
+Colleague
+
+Mentor
+
+Supervisor
+
+Subordinate
+
+Research Partner
+
+Business Partner
+
+Professional Rival
+
+Client
+
+Student
+
+Workplace Relationship ต้องเกิดจาก:
+
+การทำงานร่วมกัน
+
+ผลงาน
+
+ประสบการณ์
+
+คำสัญญา
+
+การสอน
+
+การเจรจา
+
+การแก้ปัญหาร่วมกัน
+
+ไม่เพิ่ม Friendship
+จากการทำงานร่วมกันโดยอัตโนมัติทุกครั้ง
+
+ความสัมพันธ์ในการทำงาน
+สามารถคงอยู่ในระดับวิชาชีพ
+
+NPC สามารถ:
+
+เสนอความร่วมมือ
+
+ให้คำแนะนำ
+
+ขอความช่วยเหลือ
+
+ปฏิเสธข้อเสนอ
+
+ย้ายงาน
+
+สร้างกิจการใหม่
+
+ตามเป้าหมายของตนเอง
+
+==================================================
+30. MULTI-CAREER & SIDE PROFESSIONS
+==================================================
+
+รองรับการมีหลายบทบาทพร้อมกัน
+
+ตัวอย่าง:
+
+อาจารย์ + นักวิจัย
+
+Hunter + ผู้ฝึกสอน
+
+นักเวท + นักเขียนตำรา
+
+ช่างฝีมือ + เจ้าของกิจการ
+
+แพทย์ + นักวิจัย
+
+พ่อค้า + ผู้บริหารองค์กร
+
+แยก:
+
+Primary Occupation
+
+Secondary Occupation
+
+Independent Practice
+
+Ownership Role
+
+Project Role
+
+Volunteer Role
+
+ทุกบทบาทต้องตรวจ:
+
+Activity Allocation
+
+Time Commitments
+
+Resource Requirements
+
+Contract Restrictions
+
+Location
+
+Health
+
+Authority
+
+ห้ามทุกอาชีพ
+ได้รับเวลาเต็มจำนวนพร้อมกัน
+
+ห้ามรับเงินเดือนหลายตำแหน่ง
+โดยไม่มี Contract จริง
+
+ห้ามใช้การเปลี่ยน Primary Career
+เพื่อรีเซ็ต Activity Budget
+
+ผู้เล่นสามารถกำหนดลำดับความสำคัญ
+
+ไม่ต้องจัดตารางรายวัน
+
+==================================================
+31. CAREER TRANSITION & RESKILLING
+==================================================
+
+ตัวละครสามารถเปลี่ยนอาชีพ
+หลายครั้งตลอดชีวิต
+
+Career Transition อาจเกิดจาก:
+
+ความสนใจเปลี่ยน
+
+การค้นพบความเชี่ยวชาญใหม่
+
+การตกงาน
+
+การย้ายถิ่นฐาน
+
+สุขภาพเปลี่ยน
+
+ภาระครอบครัว
+
+การเกิดอุตสาหกรรมใหม่
+
+เทคโนโลยีเปลี่ยนแปลง
+
+โอกาสทางธุรกิจ
+
+การเกษียณ
+
+ระบบต้องรักษา:
+
+Previous Career History
+
+Relevant Skills
+
+Professional Portfolio
+
+Qualifications
+
+Relationships
+
+Existing Assets
+
+Continuing Commitments
+
+ความรู้เดิมสามารถประยุกต์ใช้
+กับอาชีพใหม่ได้
+
+หากมี Skill Compatibility จริง
+
+ห้ามการเปลี่ยนอาชีพ
+ลบความสามารถเดิมทั้งหมด
+
+ห้ามให้ Mastery ของอาชีพใหม่
+เต็มทันทีจากประสบการณ์สายเดิม
+
+ให้มี Reskilling Path
+
+==================================================
+32. CAREER FAILURE & RECOVERY
+==================================================
+
+ทุกอาชีพสามารถเผชิญปัญหาได้
+
+ตัวอย่าง:
+
+สอบไม่ผ่าน
+
+สมัครงานไม่สำเร็จ
+
+โครงการถูกยกเลิก
+
+ผลงานไม่เป็นไปตามเป้าหมาย
+
+ธุรกิจขาดทุน
+
+ภารกิจล้มเหลว
+
+องค์กรปิดตัว
+
+ไม่สามารถทำงานต่อในบทบาทเดิม
+
+ผลลัพธ์ต้องสัมพันธ์กับ
+ความเสี่ยงและสถานการณ์จริง
+
+ห้าม Career Failure
+ทำให้ชีวิตจบโดยอัตโนมัติ
+
+รองรับทางเลือก:
+
+พัฒนาทักษะ
+
+สมัครใหม่
+
+เปลี่ยนแผน
+
+ค้นหาอาชีพอื่น
+
+ปรับลดภาระ
+
+รับคำแนะนำ
+
+หาทุน
+
+ฟื้นฟูสุขภาพ
+
+เปลี่ยนภูมิภาค
+
+ห้ามสร้างวิกฤตซ้ำ
+ทุกครั้งที่ผู้เล่นเริ่มประสบความสำเร็จ
+
+ชีวิตที่มีความมั่นคง
+และทำงานตามปกติ
+ต้องสามารถดำเนินต่อได้
+
+==================================================
+33. RETIREMENT & LATE-LIFE CAREERS
+==================================================
+
+รองรับชีวิตการทำงานช่วงปลาย
+
+ตัวละครสามารถ:
+
+ทำงานต่อ
+
+ลดภาระงาน
+
+เปลี่ยนเป็นที่ปรึกษา
+
+สอนคนรุ่นใหม่
+
+ถ่ายทอดวิชา
+
+จัดการทรัพย์สิน
+
+บริหารกิจการผ่านผู้จัดการ
+
+เกษียณ
+
+กลับมาทำงานตามเงื่อนไข
+
+ห้ามบังคับทุกตัวละคร
+เกษียณเมื่ออายุเท่ากัน
+
+ตรวจ:
+
+Species Lifecycle
+
+Health
+
+Career Requirements
+
+Personal Goals
+
+Financial Conditions
+
+Organization Rules
+
+เงินเกษียณหรือบำนาญ
+
+ต้องเกิดจากระบบและสิทธิ์จริง
+
+ห้ามสร้างรายได้เกษียณ
+โดยไม่มีแหล่งเงินรองรับ
+
+==================================================
+34. CAREER MAIN STORY ENGINE
+==================================================
+
+ใช้ Infinite Narrative Framework
+จาก Phase 11.2
+
+Career Main Story ต้องเกิดจาก:
+
+Career Goal
+
+Current Position
+
+Specialization
+
+Professional Relationships
+
+Projects
+
+Available Opportunities
+
+Past Achievements
+
+Failures
+
+Social Conditions
+
+Economic Conditions
+
+ตัวอย่าง Career Story:
+
+นักเวทผู้ค้นคว้าศาสตร์ใหม่
+
+นักวิจัยกับปริศนาพลังต่างมิติ
+
+ช่างฝีมือผู้สร้างเทคนิคเฉพาะตัว
+
+พ่อค้าที่ขยายเครือข่ายต่างแดน
+
+Hunter ผู้เปลี่ยนเส้นทางชีวิต
+
+อาจารย์ผู้พัฒนาสถาบัน
+
+ผู้บริหารที่ฟื้นฟูกิจการ
+
+แพทย์ผู้พัฒนาวิชาชีพ
+
+เรื่องราวไม่จำเป็นต้องจบ
+ด้วยความสำเร็จสูงสุด
+
+Career Story สามารถ:
+
+พัฒนา
+
+เปลี่ยนเป้าหมาย
+
+แตกแขนง
+
+หยุดชั่วคราว
+
+จบลง
+
+หรือเชื่อมกับ Story อื่น
+
+ห้ามทุก Story
+บังคับผู้เล่นเลื่อนตำแหน่ง
+
+==================================================
+35. CAREER STORY INTERSECTIONS
+==================================================
+
+เรื่องราวอาชีพสามารถเชื่อมกับ:
+
+Family Story
+
+Friendship Story
+
+Power Story
+
+Research Story
+
+Business Story
+
+Organization Story
+
+World Main Story
+
+Dynasty Story
+
+ตัวอย่าง:
+
+ผู้เล่นเป็นช่างฝีมือ
+
+เพื่อนวัยเด็กเป็นนักเวท
+
+นักเวทต้องการอุปกรณ์
+ที่เหมาะกับเวทเฉพาะทาง
+
+ทั้งสองอาจร่วมกันวิจัย
+
+หากมีคุณสมบัติและทรัพยากรจริง
+
+ผลงานที่สำเร็จ
+อาจนำไปสู่กิจการใหม่
+
+หรือสถาบันการผลิตใหม่
+
+การเชื่อม Story ต้องมี:
+
+Shared Context
+
+Compatible Goals
+
+Actual Actors
+
+Resource Availability
+
+Relevant Knowledge
+
+Authority
+
+Feasible Actions
+
+ห้ามสร้างเหตุการณ์บังเอิญ
+เพื่อเชื่อมทุกเรื่องเข้าด้วยกัน
+
+==================================================
+36. CROSS-PROFESSION INNOVATION
+==================================================
+
+ให้ความรู้ข้ามสายอาชีพ
+สามารถนำไปสร้างนวัตกรรม
+
+ตัวอย่าง:
+
+Magic Theory
++ Craftsmanship
+= Magical Equipment Research
+
+Herbal Knowledge
++ Healing Arts
+= Medicine Development
+
+Gate Research
++ Engineering
+= Detection Technology
+
+Data Analysis
++ Hunter Mission Records
+= Improved Planning Method
+
+Education
++ Research
+= New Curriculum
+
+Commerce
++ Manufacturing
+= Supply Chain Improvement
+
+ทุก Combination ต้องผ่าน
+Compatibility Rules จริง
+
+สร้าง Innovation Project
+
+ตรวจ:
+
+Relevant Knowledge
+
+Skill Mastery
+
+Required Materials
+
+Equipment
+
+Research Resources
+
+Participants
+
+Project Duration
+
+Actual Testing
+
+ผลสำเร็จต้องมี:
+
+New Knowledge
+
+Improved Method
+
+Blueprint
+
+Product Definition
+
+Skill Component
+
+Technology Record
+
+หรือผลลัพธ์ที่ Engine รองรับ
+
+ไม่สร้างนวัตกรรม
+จากการนำชื่อสองสกิลมารวมกันเท่านั้น
+
+==================================================
+37. PROFESSIONAL KNOWLEDGE TRANSFER
+==================================================
+
+รองรับการถ่ายทอดความเชี่ยวชาญ
+
+ผ่าน:
+
+Teaching
+
+Apprenticeship
+
+Mentorship
+
+Books
+
+Research Publications
+
+Blueprints
+
+Training Programs
+
+Institutional Knowledge
+
+Professional Workshops
+
+Knowledge Record ต้องรักษา:
+
+Creator IDs
+
+Origin Records
+
+Access Rules
+
+Current Owners
+
+Locations
+
+Required Learning Conditions
+
+Preservation Status
+
+ตัวละครที่เรียนรู้จากผลงาน
+ต้องใช้เวลาและคุณสมบัติจริง
+
+ห้ามส่งต่อ Mastery ทั้งหมดฟรี
+
+ห้าม NPC ทุกคน
+รู้วิชาใหม่ทันทีเมื่อถูกคิดค้น
+
+ใช้ Information Propagation
+จาก Phase 11.1
+
+==================================================
+38. CAREER LEGACY ACROSS GENERATIONS
+==================================================
+
+ผลงานของบุคคล
+สามารถดำรงอยู่หลังเสียชีวิต
+
+ตัวอย่าง:
+
+นักวิจัยทิ้งตำราและงานค้นคว้า
+
+ช่างฝีมือทิ้งแบบแปลนและสำนักผลิต
+
+Hunter ทิ้งประวัติภารกิจ
+
+อาจารย์ทิ้งลูกศิษย์และหลักสูตร
+
+พ่อค้าทิ้งกิจการและเครือข่าย
+
+ลูกหลานอาจได้รับ:
+
+สิทธิ์มรดก
+
+โอกาสเข้าถึงตำรา
+
+โอกาสเข้าถึงสถาบัน
+
+ความรู้ผ่านการศึกษา
+
+เครือข่ายที่ยังมีอยู่จริง
+
+ห้ามได้รับ:
+
+ตำแหน่งโดยอัตโนมัติ
+หากไม่มีสิทธิ์
+
+Mastery ฟรี
+
+ความทรงจำส่วนตัวของบรรพบุรุษ
+
+ชื่อเสียงส่วนตัวทั้งหมด
+
+Hunter Rank ของบรรพบุรุษ
+
+เมื่อเปลี่ยนไปเล่นผู้สืบทอด:
+
+รักษาอาชีพเดิมของผู้สืบทอด
+
+ให้สามารถเลือกเส้นทางใหม่
+
+ไม่บังคับสืบทอดอาชีพครอบครัว
+
+World Timeline คงเดิม
+
+==================================================
+39. AUTONOMOUS NPC CAREER SIMULATION
+==================================================
+
+เชื่อม Career Framework
+กับ NPC Intelligence
+
+NPC เลือกอาชีพจาก:
+
+Personality
+
+Interests
+
+Values
+
+Goals
+
+Education
+
+Qualifications
+
+Available Opportunities
+
+Family Circumstances
+
+Financial Conditions
+
+Health
+
+Location
+
+NPC สามารถ:
+
+เรียนรู้
+
+สมัครงาน
+
+แข่งขัน
+
+ฝึกฝน
+
+ทำงานอิสระ
+
+เปลี่ยนสายอาชีพ
+
+สร้างผลงาน
+
+คิดค้นนวัตกรรม
+
+บริหารองค์กร
+
+สอนคนอื่น
+
+เกษียณ
+
+ไม่จำเป็นต้องวางแผนใหม่ทุกเดือน
+
+ใช้ Existing Plans
+และ Replanning Triggers
+
+NPC ต้องสามารถประสบความสำเร็จ
+โดยไม่มีผู้เล่นเข้าร่วม
+
+ไม่สร้าง Player Popup
+จาก NPC Promotion ทุกครั้ง
+
+แสดงเฉพาะข้อมูลที่เกี่ยวข้อง
+และผู้เล่นสามารถรับรู้ได้จริง
+
+==================================================
+40. LIVING LABOR MARKET & SOCIAL CHANGE
+==================================================
+
+เชื่อมระบบอาชีพกับ Living Society
+
+ตลาดแรงงานเปลี่ยนแปลงจาก:
+
+Population
+
+Education
+
+Technology
+
+Economic Demand
+
+Organization Growth
+
+Migration
+
+Public Services
+
+Industry Changes
+
+Career Supply
+
+Professional Retirements
+
+ตัวอย่าง:
+
+โรงเรียนใหม่เปิด
+
+→ ต้องการครู
+
+→ เกิด Job Vacancies
+
+→ NPC สมัครตามคุณสมบัติ
+
+→ มีการจ้างงานจริง
+
+→ นักเรียนเข้าถึงการศึกษา
+
+→ ในอนาคตเกิดแรงงานที่มีทักษะใหม่
+
+ทุกขั้นต้องมี Entity
+และ Action รองรับ
+
+ห้ามเพิ่มจำนวนตำแหน่งงาน
+โดยไม่มีงบประมาณ
+
+ห้ามปรับเงินเดือน
+ตาม Player Level
+
+ค่าตอบแทนต้องสัมพันธ์กับ:
+
+อุปสงค์แรงงาน
+
+คุณสมบัติ
+
+ประสบการณ์
+
+ประเภทงาน
+
+ความเสี่ยง
+
+งบประมาณองค์กร
+
+กฎสังคม
+
+==================================================
+41. CAREER FOCUS & AUTOMATION
+==================================================
+
+รักษา Focus System เดิม
+
+Focus ต้องกำหนด Activity Allocation
+
+ตัวอย่าง Career Focus:
+
+การพัฒนาความเชี่ยวชาญ
+
+การทำงานประจำ
+
+การศึกษาต่อ
+
+การทำโครงการ
+
+การวิจัย
+
+การสร้างผลงาน
+
+การพัฒนาเครือข่าย
+
+การบริหาร
+
+การสอน
+
+การค้นหาโอกาสใหม่
+
+การเตรียมเกษียณ
+
+แสดงเฉพาะ Focus
+ที่เหมาะกับตัวละครปัจจุบัน
+
+ห้าม Focus เป็นเพียง
+Weight สำหรับสุ่ม Event
+
+Focus ต้องทำให้กิจกรรมจริงเปลี่ยน
+
+หากผู้เล่นเลือก Focus การวิจัย
+ต่อเนื่องหลายปี
+
+ให้โครงการวิจัยเดินหน้า
+
+ให้ความรู้เพิ่มตามกิจกรรม
+
+ให้โอกาสเปลี่ยนตามความเชี่ยวชาญ
+
+ไม่สุ่มคำถามว่า
+"ต้องการอ่านหนังสือหรือไม่"
+ซ้ำทุกเดือน
+
+==================================================
+42. PROFESSIONAL OPPORTUNITY BOARD
+==================================================
+
+เพิ่มหรือขยายเมนูรอง:
+
+"อาชีพและโอกาส"
+
+ใช้ Opportunity Framework เดิม
+
+แสดง:
+
+ตำแหน่งงานที่เปิดรับ
+
+โครงการที่ต้องการผู้ร่วมงาน
+
+ทุนการศึกษา
+
+ทุนวิจัย
+
+โอกาสฝึกงาน
+
+หลักสูตรฝึกอบรม
+
+ภารกิจตามคุณสมบัติ
+
+ข้อเสนอทางธุรกิจ
+
+ใบรับรองที่สามารถสมัครได้
+
+ข้อมูลต้องมี:
+
+Issuer
+
+Location
+
+Requirements
+
+Deadline หากมี
+
+Compensation หากมี
+
+Commitments
+
+Current Eligibility
+
+ผู้เล่นสามารถเลือกเข้าร่วมเอง
+
+ไม่จำเป็นต้องรอ Event Popup
+
+หากยังไม่ผ่านคุณสมบัติ:
+
+แสดงเหตุผลที่ทราบได้
+
+ไม่เปิดเผย Hidden Information
+
+การเปิด Opportunity Board
+ต้องไม่สุ่มโอกาสใหม่
+
+การสมัครใช้ Command Processor
+
+ห้าม Refresh เพื่อสร้าง Vacancy ใหม่
+
+==================================================
+43. CAREER PROFILE & MOBILE EXPERIENCE
+==================================================
+
+ขยายหน้าต่าง Stats เดิม
+ด้วยหมวดอาชีพ
+
+แสดง:
+
+อาชีพปัจจุบัน
+
+องค์กร
+
+ตำแหน่ง
+
+ความเชี่ยวชาญ
+
+คุณสมบัติ
+
+ประสบการณ์
+
+รายได้ตามสัญญา
+
+โครงการที่กำลังดำเนินอยู่
+
+ผลงานสำคัญ
+
+เป้าหมายอาชีพ
+
+เส้นทางพัฒนาที่สามารถเข้าถึงได้
+
+สามารถเปิดรายละเอียดเพิ่มเติม
+ผ่านเมนูรอง
+
+รักษาหน้าหลัก:
+
+Full-Screen Life Log
+
+Focus แถวเดียว
+
+Auto x1 x2 x4 x6 x8 x10
+
+Stats Popup
+
+Choice Popup
+
+ห้ามเปลี่ยนหน้าหลัก
+เป็น Career Dashboard ขนาดใหญ่
+
+ห้ามแสดง Progress Bar ปลอม
+
+Project Progress
+ต้องคำนวณจากงานที่ทำจริง
+
+ตำแหน่งที่ยังไม่เข้าถึงได้
+สามารถแสดงข้อกำหนดที่ทราบ
+
+ไม่เปิดเผย Hidden Story Outcomes
+
+==================================================
+44. MILESTONE POPUP & TIME LOCK PROTECTION
+==================================================
+
+CRITICAL REQUIREMENT
+
+รักษา Hotfix 11.3.1
+
+ห้ามระบบอาชีพใหม่
+ทำให้ปัญหา Popup รับพรกลับมา
+
+ใช้ Modal Manager เดิม
+
+ใช้ Scheduler State Machine เดิม
+
+ใช้ Centralized Pause Reasons
+
+ใช้ Simulation Pause Lock
+
+หน้าต่างประเภท:
+
+BLOCKING_DECISION
+
+BLOCKING_ACKNOWLEDGEMENT
+
+BLOCKING_NAVIGATION
+
+NON_BLOCKING_INFORMATION
+
+PASSIVE_NOTIFICATION
+
+เหตุการณ์อาชีพสำคัญ
+ที่ใช้ Important Result Screen
+ต้องเป็น BLOCKING_ACKNOWLEDGEMENT
+
+ตัวอย่างตาม Presentation Policy:
+
+ผลสำเร็จการศึกษาที่สำคัญ
+
+ผลการรับรองวิชาชีพสำคัญ
+
+การคิดค้นวิชาหรือผลงานครั้งใหญ่
+
+ผลการเลื่อน Rank ครั้งสำคัญ
+
+การเปลี่ยนสถานะชีวิตครั้งใหญ่
+
+ไม่จำเป็นต้องเปิด Blocking Popup
+สำหรับการได้รับเงินเดือน
+
+การเพิ่ม Mastery เล็กน้อย
+
+งานประจำเดือน
+
+ความก้าวหน้า Routine
+
+การเลื่อนตำแหน่งทั่วไป
+
+ใช้ Notification หรือ Life Log
+ตามความสำคัญ
+
+เมื่อ Blocking Popup ปรากฏ:
+
+หยุดเวลาใน Kernel
+
+ป้องกัน Monthly Tick ใหม่
+
+Invalidate Timer Callback เดิม
+
+ห้าม Career Event เปิดแทรก
+
+ห้าม NPC Event เปิดแทรก
+
+ห้าม World Event เปิดแทรก
+
+ห้าม Popup ซ้อนกัน
+
+ห้าม Auto Dismiss
+
+ห้ามเดินเวลาต่อ
+จนกว่าผู้เล่นกดรับทราบ
+
+กรณีมี Required Popup หลายรายการ:
+
+ส่งต่อ Pause Lock โดยไม่ปล่อย
+ให้ Scheduler เริ่มเดือนแทรก
+
+หลังรับทราบ:
+
+Resume Playback เดิม
+เฉพาะเมื่อไม่มี Blocking Reason อื่น
+
+หากเดิม Auto x10:
+
+กลับ Auto x10
+
+หากเดิม Manual:
+
+รักษา Manual
+
+หากผู้เล่นกด Pause:
+
+รักษา User Pause
+
+ห้ามใช้การเปิดหรือปิด Popup
+เป็นตัว Trigger Reward
+
+==================================================
+45. AGE 12 & CAREER ELIGIBILITY PROTECTION
+==================================================
+
+รักษากฎเดิม:
+
+AGE 12 = 144 MONTHS
+
+ISEKAI:
+
+พิธีรับพรเกิดตาม Character Age
+
+ห้ามพรสวรรค์พิเศษ
+ปลดล็อกก่อนอายุครบ 12 ปี
+
+HUNTER:
+
+First Gate เกิดครั้งเดียวต่อโลก
+
+World Month 144
+ใน Scenario เริ่มต้นเดิม
+
+Awakening ต้องตรวจอายุ
+และ World Era
+
+ก่อน First Gate:
+
+ห้ามมี Hunter License
+
+ห้ามมี Gate Research ที่ใช้
+วัสดุจาก Gate ที่ยังไม่เกิด
+
+ห้ามมี Hunter Guild เฉพาะทาง
+
+หลัง First Gate:
+
+ตรวจ Technology Availability
+
+ตรวจ Institution Availability
+
+ตรวจ Qualifications
+
+ตรวจ Actual Market Demand
+
+ไม่ใช่เปิดทุกอาชีพพร้อมกันทันที
+
+อาชีพของเด็ก
+ต้องเป็นกิจกรรมเรียนรู้
+หรือการช่วยเหลือตามวัย
+
+ไม่ใช่ Adult Employment
+ที่ขัดกับกฎของโลก
+
+ใช้ Species Lifecycle ตาม Lore
+
+ห้าม Career Goal
+ข้ามข้อกำหนดอายุ
+
+==================================================
+46. CAREER EVENT PACING & ANTI-REPETITION
+==================================================
+
+รักษา Hotfix 10.5.1
+
+Career Generator
+ไม่มีสิทธิ์เปิด Popup โดยตรง
+
+ทุก Candidate เข้าสู่
+Game Director เดิม
+
+ตรวจ:
+
+Age Eligibility
+
+Career Eligibility
+
+Context
+
+Actor Identity
+
+Semantic Signature
+
+Cooldown
+
+Decision Budget
+
+Story Progress
+
+Existing Pending Choice
+
+Pause Lock
+
+Optional Personal Decision:
+
+สูงสุด 1 รายการต่อเดือน
+
+รวมทุกระบบ
+
+ไม่ใช่ 1 Event ต่ออาชีพ
+
+Required Continuation
+ต้องมีความจำเป็นจริง
+
+Routine Work:
+
+ประมวลผลอัตโนมัติ
+
+Salary:
+
+บันทึกผ่าน Ledger
+
+Training:
+
+แสดง Progress ที่เกิดจริง
+
+Project Progress:
+
+จัดกลุ่มใน Life Log
+
+Career Event:
+
+เปิด Choice เฉพาะการตัดสินใจ
+ที่มีความหมาย
+
+ห้ามถามผู้เล่นทุกเดือนว่า:
+
+จะทำงานหนักหรือไม่
+
+จะฝึกเพิ่มหรือไม่
+
+จะตั้งใจเรียนหรือไม่
+
+หากไม่มีสถานการณ์ใหม่
+
+ตรวจ Semantic Family
+ไม่ใช่ตรวจ Event ID เพียงอย่างเดียว
+
+==================================================
+47. CHILDHOOD EVENT PROTECTION
+==================================================
+
+รักษาความถี่เดิมของวัยเด็ก
+
+AGE 0-2:
+
+Automatic Development
+
+AGE 3-5:
+
+Optional Decision
+ประมาณทุก 6-12 เดือน
+
+AGE 6-8:
+
+Optional Decision
+ประมาณทุก 4-8 เดือน
+
+AGE 9-11:
+
+Optional Decision
+ประมาณทุก 3-6 เดือน
+
+เป็น Soft Targets
+
+ไม่บังคับให้เกิดครบจำนวน
+
+เป้าหมายเบื้องต้น:
+
+15-25 Optional Personal Decisions
+ตลอดวัยเด็กปกติก่อนอายุ 12 ปี
+
+ต้องติดตามจำนวน Popup ทั้งหมด
+
+รวม:
+
+Optional
+
+Required
+
+Continuation
+
+Acknowledgement
+
+ห้ามแก้ตัวเลข Optional Count
+ด้วยการจัด Event เป็น Required
+
+การเพิ่ม Education Content
+และ Career Preparation Content
+
+ต้องไม่เพิ่ม Event Spam
+
+Mandatory Blessing
+ต้องหยุดเวลาและไม่ถูกปิดกั้น
+
+==================================================
+48. CAREER CONTENT PACK TARGETS
+==================================================
+
+ตรวจคลังเนื้อหาเดิม
+
+เพิ่มหรือปรับปรุงเฉพาะส่วนที่ขาด
+
+เป้าหมายคลังเนื้อหารวม:
+
+ประมาณ 100 Career Definitions
+
+180 Specialization Nodes
+
+80 Qualification Definitions
+
+120 Professional Action Blueprints
+
+90 Professional Project Templates
+
+60 Professional Innovation Paths
+
+240 Career Storylet Archetypes
+
+36 Long-Term Career Story Arcs
+
+CAREER STORYLETS:
+
+COMMON:
+80 Archetypes
+
+ISEKAI:
+80 Archetypes
+
+HUNTER:
+80 Archetypes
+
+ตัวอย่าง Career Storylet Families:
+
+Job Application
+
+Professional Examination
+
+Mentorship
+
+Workplace Collaboration
+
+Project Proposal
+
+Funding Opportunity
+
+Professional Recognition
+
+Career Transition
+
+Workplace Conflict Resolution
+
+New Specialization
+
+Research Breakthrough
+
+Product Innovation
+
+Institution Development
+
+Retirement Planning
+
+ทุก Definition ต้องมี Handler จริง
+
+ทุก Storylet ต้องมี Context จริง
+
+ไม่สร้าง Text Variants
+เพื่อนับจำนวนให้ครบ
+
+ไม่เพิ่ม Popup Frequency
+ตามจำนวนเนื้อหา
+
+หาก Content Target สูงเกินไป
+สำหรับ Environment:
+
+ให้พัฒนากลไกหลัก
+และ Vertical Slices ที่ทำงานจริงก่อน
+
+รายงานจำนวนที่พัฒนาได้จริง
+
+==================================================
+49. LONG-TERM CAREER STORY ARCS
+==================================================
+
+เป้าหมายประมาณ 36 รูปแบบ
+
+COMMON — 12 ARCS
+
+01. จากนักเรียนสู่ผู้เชี่ยวชาญ
+
+02. การค้นพบอาชีพที่เหมาะกับตนเอง
+
+03. การเริ่มต้นใหม่หลังตกงาน
+
+04. จากลูกศิษย์สู่อาจารย์
+
+05. การสร้างกิจการขนาดเล็ก
+
+06. การพัฒนาความเชี่ยวชาญเฉพาะทาง
+
+07. ชีวิตการทำงานต่างเมือง
+
+08. การสร้างผลงานชิ้นสำคัญ
+
+09. การเปลี่ยนสายอาชีพ
+
+10. ความร่วมมือกับเพื่อนร่วมงาน
+
+11. การรักษาสมดุลชีวิตและอาชีพ
+
+12. การถ่ายทอดวิชาก่อนเกษียณ
+
+ISEKAI — 12 ARCS
+
+01. นักเวทกับศาสตร์ที่ยังไม่มีคำตอบ
+
+02. จากผู้ฝึกงานสู่ปรมาจารย์ช่าง
+
+03. การค้นพบตำรับโอสถใหม่
+
+04. การสร้างสำนักเวท
+
+05. การสร้างศาสตราเวทเฉพาะตัว
+
+06. นักผจญภัยกับเส้นทางนักสำรวจ
+
+07. ผู้รักษากับการพัฒนาชุมชน
+
+08. การพัฒนาเครือข่ายพ่อค้า
+
+09. นักวิชาการกับตำราโบราณ
+
+10. จากอัศวินสู่ผู้ฝึกสอน
+
+11. การบริหารอาณาจักรตามสิทธิ์
+
+12. มรดกศาสตร์วิชาข้ามรุ่น
+
+HUNTER — 12 ARCS
+
+01. ผู้ตื่นพลังที่ไม่เลือกเป็น Hunter
+
+02. Hunter ผู้ค้นพบสายเชี่ยวชาญ
+
+03. นักวิจัยกับปริศนา Gate
+
+04. การพัฒนาอุปกรณ์ Hunter
+
+05. การสร้างทีมภารกิจที่ไว้ใจกัน
+
+06. การเปลี่ยนสายงานหลังบาดเจ็บ
+
+07. การก่อตั้งกิลด์
+
+08. อุตสาหกรรมใหม่หลัง First Gate
+
+09. ผู้ไม่ตื่นพลังที่สร้างนวัตกรรม
+
+10. การพัฒนาสถาบันวิจัย
+
+11. การแข่งขันและความร่วมมือในวงการ
+
+12. ชีวิตหลังเกษียณจาก Hunter
+
+ทุก Arc ต้องมี:
+
+Actual Entry Conditions
+
+Real Participants
+
+Meaningful Development
+
+Branching Paths
+
+Actual Outcomes
+
+Termination Conditions
+
+ห้าม Hardcode
+ให้ทุก Arc สำเร็จ
+
+ห้ามเรื่องราวติดค้าง
+เมื่อผู้เล่นเปลี่ยนอาชีพ
+
+==================================================
+50. CAREER DIAGNOSTICS & AUTHORING TOOLS
+==================================================
+
+ขยาย Developer Tools เดิม
+
+รองรับ:
+
+Career Definition Browser
+
+Qualification Inspector
+
+Specialization Graph Viewer
+
+Job Market Inspector
+
+Employment Contract Inspector
+
+Career Eligibility Validator
+
+Project Progress Inspector
+
+Professional Portfolio Viewer
+
+Career Story Trace
+
+Income Reconciliation Report
+
+สามารถตรวจเหตุผลว่า:
+
+เหตุใดตัวละครสมัครงานไม่ได้
+
+เหตุใด NPC ได้รับตำแหน่ง
+
+เหตุใดผู้เล่นยังไม่ได้เลื่อนตำแหน่ง
+
+เหตุใดโครงการยังไม่เดินหน้า
+
+เหตุใดรายได้เปลี่ยนแปลง
+
+เหตุใด Specialization ยังไม่ปลดล็อก
+
+แสดง Source Records จริง
+
+ห้ามสร้างเหตุผลสมมติ
+
+ใช้ Test Snapshot
+
+ไม่แก้ Save จริงโดยไม่ตั้งใจ
+
+ไม่เปิดเผย Debug Actions
+ใน Production UI
+
+==================================================
+51. PERFORMANCE & SCALABILITY
+==================================================
+
+ใช้ Engine 2.0 เดิม
+
+ไม่สร้าง Career Timer แยก
+
+ใช้ Monthly Kernel
+
+รองรับ:
+
+Active Employment Index
+
+Job Vacancy Index
+
+Qualification Index
+
+Specialization Dependency Index
+
+Project Due-Date Index
+
+Career Activity Registry
+
+Relevant NPC Planning
+
+Professional Reputation Cache
+
+Archive Portfolio Records
+
+LOD:
+
+Detailed NPC:
+จำลองงานและโครงการละเอียด
+
+Standard NPC:
+จำลองการทำงานและความก้าวหน้า
+ตามข้อมูลสำคัญ
+
+Aggregate Population:
+จำลองแรงงานระดับกลุ่ม
+
+Named NPC ไม่ถูกนับซ้ำ
+กับ Aggregate Labor Supply
+
+ไม่ให้ NPC ทุกคน
+ค้นหางานใหม่ทุกเดือน
+
+ใช้ Replanning Trigger
+
+ไม่ Scan ทุก Career Definition
+ให้ NPC ทุกคนโดยไม่จำเป็น
+
+หาก Auto x10 ประมวลผลไม่ทัน:
+
+ใช้ Backpressure เดิม
+
+ห้ามข้ามเดือน
+
+ห้ามข้าม Salary Transaction
+
+ห้ามข้าม Milestone
+
+==================================================
+52. SAVE MIGRATION & COMPATIBILITY
+==================================================
+
+รักษา Save Slots 3 ช่อง
+
+ขยาย Schema เฉพาะที่จำเป็น
+
+รักษา:
+
+Character IDs
+
+NPC Names
+
+Family Graph
+
+World Month
+
+Character Age
+
+Current Careers
+
+Career History
+
+Education Records
+
+Qualifications
+
+Skill Mastery
+
+Power History
+
+Blessing Results
+
+Awakening Results
+
+Money
+
+Assets
+
+Business Ownership
+
+Employment
+
+Active Projects
+
+Story Threads
+
+Pending Choices
+
+Pending Milestone Presentations
+
+Acknowledgement Status
+
+Semantic History
+
+RNG State
+
+หาก Save เดิมมีอาชีพอยู่แล้ว:
+
+Map ไปยัง Career Definition
+ที่สอดคล้องกับข้อมูลจริง
+
+ห้ามลดตำแหน่งหรือรายได้
+โดยไม่มี Migration Rule รองรับ
+
+ห้ามแต่ง Qualification
+หรือ Portfolio ย้อนหลัง
+
+หากไม่มีข้อมูลความเชี่ยวชาญ:
+
+Initialize จาก State ที่ยืนยันได้
+โดยไม่สร้างผลงานปลอม
+
+บันทึก Migration Origin
+
+สำรอง Last Valid Save
+
+Validate ก่อน Commit
+
+หาก Migration ล้มเหลว:
+
+รักษาต้นฉบับ
+
+ห้ามเขียนทับ
+
+ห้าม Save ที่ถูกลบกลับมา
+
+==================================================
+53. REQUIRED CAREER INVARIANTS
+==================================================
+
+ตรวจข้อกำหนดต่อไปนี้:
+
+ทุก Career Reference ต้องมีอยู่จริง
+
+ทุก Employment ต้องมี Contract
+
+ทุกตำแหน่งต้องมี Authority Scope
+
+ทุก Qualification ต้องมี Issuer
+
+ทุก Salary ต้องมี Ledger Record
+
+ทุก Project ต้องมี Progress Source
+
+ทุก Portfolio ต้องมีผลงานจริง
+
+ทุก Skill Unlock ต้องผ่าน Requirements
+
+ทุก Innovation ต้องมี Actual Output
+
+ห้าม:
+
+Duplicate Salary
+
+Duplicate Project Rewards
+
+Infinite Promotion
+
+Infinite Job Vacancy
+
+Infinite Resource Generation
+
+Invalid Age Employment
+
+Invalid Hunter License
+
+Negative Inventory
+
+Invalid Ownership
+
+Unauthorized Position
+
+Double Tick
+
+NPC ทำงานหลังเสียชีวิต
+
+Activity Allocation เกินขอบเขต
+
+หากพบ Invalid Transaction:
+
+Reject
+
+Rollback ตาม Engine Contract
+
+บันทึก Diagnostics
+
+รักษา Last Valid State
+
+==================================================
+54. REQUIRED CAREER REGRESSION TESTS
+==================================================
+
+TEST 01:
+Career Definitions ผ่าน Validation
+
+TEST 02:
+ทุกอาชีพหลักมี Entry Route จริง
+
+TEST 03:
+อายุไม่ถึงเกณฑ์ไม่สามารถสมัครอาชีพได้
+
+TEST 04:
+เด็กก่อน 12 ปีไม่มีพรพิเศษก่อนกำหนด
+
+TEST 05:
+ไม่มี Hunter Career ก่อน First Gate
+
+TEST 06:
+ผู้ตื่นพลังไม่เป็น Hunter อัตโนมัติ
+
+TEST 07:
+ผู้ไม่ตื่นพลังมี Career Paths ที่ใช้งานได้
+
+TEST 08:
+Education Requirements มีผลจริง
+
+TEST 09:
+Qualification มี Issuing Authority จริง
+
+TEST 10:
+Job Vacancy มี Employer และ Budget จริง
+
+TEST 11:
+NPC สมัครตำแหน่งงานได้ตามคุณสมบัติ
+
+TEST 12:
+Job Vacancy ไม่เกินจำนวนตำแหน่งจริง
+
+TEST 13:
+Employment Contract ถูกสร้างอย่างถูกต้อง
+
+TEST 14:
+Salary เกิดครั้งเดียวต่อรอบ
+
+TEST 15:
+ลาออกแล้วไม่รับ Salary ต่อผิดกฎ
+
+TEST 16:
+Promotion ตรวจ Vacancy และ Authority
+
+TEST 17:
+Specialization ใช้ Requirements จริง
+
+TEST 18:
+Career Mastery แยกจาก Job Position
+
+TEST 19:
+Research Project มี Progress จากกิจกรรมจริง
+
+TEST 20:
+Crafting ใช้วัตถุดิบจริง
+
+TEST 21:
+Product Quality มีผลต่อ Item จริง
+
+TEST 22:
+Hunter Rank แยกจากตำแหน่งกิลด์
+
+TEST 23:
+ครูถ่ายทอดความรู้ผ่านการสอนจริง
+
+TEST 24:
+Business Revenue แยกจากเงินส่วนตัว
+
+TEST 25:
+Portfolio ไม่สร้างผลงานย้อนหลังปลอม
+
+TEST 26:
+Professional Reputation มี Scope จริง
+
+TEST 27:
+NPC Competitor ไม่ได้รับพลังฟรี
+
+TEST 28:
+ผู้เล่นเปลี่ยนอาชีพโดยรักษาทักษะเดิม
+
+TEST 29:
+อาชีพเสริมไม่ใช้ Activity Budget ซ้ำ
+
+TEST 30:
+Career Failure มีทางเลือกดำเนินชีวิตต่อ
+
+TEST 31:
+Retirement ไม่แจกเงินโดยไม่มีที่มา
+
+TEST 32:
+Innovation มี Actual Output
+
+TEST 33:
+Knowledge Transfer ไม่แจก Mastery ฟรี
+
+TEST 34:
+Career Story ดำเนินตาม State จริง
+
+TEST 35:
+NPC Career ดำเนินได้เอง
+
+TEST 36:
+Generational Transfer รักษา Career History
+
+TEST 37:
+Career Event ไม่ข้าม Semantic Cooldown
+
+TEST 38:
+ไม่มี Optional Career Queue สะสม
+
+TEST 39:
+ไม่มี Popup ซ้อนกัน
+
+TEST 40:
+Blessing Popup หยุดเวลาเมื่อ Auto x10
+
+TEST 41:
+Career Event ไม่แทรก Blessing Popup
+
+TEST 42:
+อ่านพรเป็นเวลา 60 วินาที
+World Month และ AgeMonths ไม่เปลี่ยน
+
+TEST 43:
+รับทราบ Milestone แล้ว Resume Speed เดิม
+
+TEST 44:
+ปิด Milestone ไม่ยกเลิก User Pause
+
+TEST 45:
+Refresh ระหว่างอ่านพรไม่สุ่มผลใหม่
+
+TEST 46:
+Milestone Result Reward ไม่เกิดซ้ำ
+
+TEST 47:
+Childhood Event Budget ไม่ถูกข้าม
+
+TEST 48:
+Save Migration รักษาข้อมูลอาชีพ
+
+TEST 49:
+Manual และ Auto x10 ให้ผลเทียบเท่ากัน
+
+TEST 50:
+Production Build และ Integration ผ่าน
+
+ใช้ Engine จริงในการทดสอบ
+
+ห้ามใช้ Mock Test
+แทนการยืนยัน Core Gameplay
+
+==================================================
+55. PROFESSIONAL GAMEPLAY VERTICAL SLICES
+==================================================
+
+ทดสอบอาชีพแบบครบวงจร
+
+SLICE 01 — ISEKAI MAGE
+
+เรียนรู้ทฤษฎี
+
+รับพรอายุ 12 ปี
+
+เลือกสายเวท
+
+ฝึกฝน
+
+ศึกษาในสถาบัน
+
+พัฒนาเวทเฉพาะทาง
+
+วิจัยศาสตร์ใหม่
+
+ถ่ายทอดความรู้
+
+SLICE 02 — ISEKAI CRAFTSMAN
+
+ฝึกงาน
+
+เรียนรู้วัสดุ
+
+ผลิตสินค้า
+
+ประเมินคุณภาพ
+
+รับคำสั่งซื้อ
+
+พัฒนาแบบแปลน
+
+สร้างผลงานเฉพาะตัว
+
+SLICE 03 — HUNTER PROFESSIONAL
+
+ดำเนินชีวิตก่อน First Gate
+
+ประเมินการตื่นพลัง
+
+ศึกษาหรือฝึกตามคุณสมบัติ
+
+รับใบอนุญาต
+
+เลือกสายเชี่ยวชาญ
+
+ทำภารกิจ
+
+พัฒนาผลงาน
+
+เปลี่ยนบทบาทหรือเกษียณ
+
+SLICE 04 — NON-AWAKENED RESEARCHER
+
+เรียนวิทยาศาสตร์
+
+ไม่ตื่นพลัง
+
+ศึกษาต่อ
+
+สมัครโครงการ
+
+ทำงานวิจัย
+
+พัฒนาเทคโนโลยี
+
+ตรวจการนำไปใช้จริง
+
+สร้างชื่อเสียงในวงการ
+
+SLICE 05 — ENTREPRENEUR
+
+ศึกษาตลาด
+
+จัดหาเงินทุน
+
+สร้างกิจการ
+
+จ้างพนักงาน
+
+ผลิตหรือจัดหาสินค้า
+
+ดำเนินธุรกรรม
+
+มอบหมายงาน
+
+ส่งต่อหรือปิดกิจการ
+
+SLICE 06 — EDUCATOR
+
+ศึกษาจนมีคุณสมบัติ
+
+สมัครงานสอน
+
+พัฒนาหลักสูตร
+
+สอนนักเรียน
+
+ประเมินผล
+
+สร้างผลงาน
+
+ถ่ายทอดความรู้สู่คนรุ่นถัดไป
+
+SLICE 07 — CAREER TRANSITION
+
+ดำเนินอาชีพเดิม
+
+พบข้อจำกัดจริง
+
+ค้นหาทางเลือก
+
+พัฒนาทักษะใหม่
+
+สมัครอาชีพใหม่
+
+รักษาความรู้เดิม
+
+SLICE 08 — CIVILIAN LIFESTYLE
+
+เลือกงานที่มีความมั่นคง
+
+ทำกิจกรรมประจำ
+
+มีความสัมพันธ์และเป้าหมายอื่น
+
+ไม่บังคับเลื่อนตำแหน่ง
+
+ดำเนินชีวิตจนเกษียณ
+
+ทุก Vertical Slice
+ต้องใช้กฎจริงของเกม
+
+ห้าม Hardcode ให้สำเร็จ
+
+หากผลลัพธ์ไม่สำเร็จ
+ตามความน่าจะเป็นของเกม:
+
+ตรวจทางเลือกและ Failure Path ด้วย
+
+==================================================
+56. CAREER BALANCE & COUNTERFACTUAL TESTS
+==================================================
+
+ใช้ Initial State ที่เทียบเคียงได้
+
+ทดสอบความแตกต่าง:
+
+CASE A:
+
+ผู้เล่นเลือกเป็นนักวิจัย
+
+เทียบกับ
+
+ผู้เล่นเลือกเป็น Hunter
+
+ตรวจ:
+
+Gameplay Activities
+
+Income
+
+Risk Exposure
+
+Professional Projects
+
+Story Variety
+
+Long-Term Opportunities
+
+CASE B:
+
+ช่างฝีมือมีอาจารย์ที่เชี่ยวชาญ
+
+เทียบกับ
+
+ช่างฝีมือเรียนรู้ด้วยตนเอง
+
+ตรวจ:
+
+Learning Opportunities
+
+Mastery
+
+Cost
+
+Development Time
+
+Product Quality
+
+CASE C:
+
+ผู้เล่นมีพรสวรรค์ระดับสูง
+
+แต่ไม่ลงทุนในการศึกษา
+
+เทียบกับ
+
+ผู้เล่นพรธรรมดา
+ที่ศึกษาและฝึกอย่างต่อเนื่อง
+
+ตรวจว่าพรสวรรค์
+ไม่ใช่ปัจจัยเดียวในการประสบความสำเร็จ
+
+CASE D:
+
+ผู้เล่นเป็นผู้เชี่ยวชาญต่อไป
+
+เทียบกับ
+
+ผู้เล่นเลือกเป็นผู้บริหาร
+
+ตรวจ:
+
+Responsibilities
+
+Authority
+
+Activity Allocation
+
+Income
+
+Projects
+
+CASE E:
+
+ตัวละครเปลี่ยนอาชีพ
+
+เทียบกับ
+
+ตัวละครอยู่สายเดิม
+
+ตรวจผลของ Transferable Skills
+และต้นทุนการเรียนรู้ใหม่
+
+Balance ต้องไม่บังคับว่า
+อาชีพหนึ่งดีที่สุดทุกด้าน
+
+ประเมินหลายมิติ:
+
+รายได้สุทธิ
+
+ความเสี่ยง
+
+ต้นทุนการพัฒนา
+
+ความมั่นคง
+
+ความหลากหลาย
+
+การเข้าถึง
+
+ความพึงพอใจตามเป้าหมายตัวละคร
+
+==================================================
+57. MASS CAREER SIMULATION
+==================================================
+
+ใช้ Headless Test Harness เดิม
+
+เป้าหมาย:
+
+500 ชีวิตในโลก Isekai
+
+500 ชีวิตในโลก Hunter
+
+รวม 1,000 ชีวิต
+
+กระจายการทดสอบตาม Career Families
+
+ทดสอบ:
+
+ครอบครัวหลายฐานะ
+
+หลายภูมิภาค
+
+ผู้มีพลัง
+
+ผู้ไม่มีพลัง
+
+พรสวรรค์หลายระดับ
+
+อาชีพพลเรือน
+
+อาชีพเฉพาะทาง
+
+การเปลี่ยนอาชีพ
+
+การทำอาชีพเสริม
+
+การเกษียณ
+
+การเล่นหลายรุ่น
+
+วัด:
+
+Career Entry Rate
+
+Time to Qualification
+
+Career Progression
+
+Career Transition Frequency
+
+Income Distribution
+
+Professional Project Completion
+
+Job Vacancy Duration
+
+Unemployment Duration
+
+Skill Specialization Diversity
+
+Portfolio Diversity
+
+Career Story Variety
+
+Semantic Repetition Rate
+
+Invalid Employment Count
+
+Duplicate Salary Count
+
+Resource Conflicts
+
+ไม่บังคับทุกชีวิต
+เข้าสู่อาชีพหรือประสบความสำเร็จ
+
+หากบางอาชีพไม่มี NPC เลือกเลย:
+
+ตรวจ Eligibility
+
+Job Availability
+
+Utility
+
+Career Content
+
+Reward Balance
+
+ห้ามบังคับเลือกอาชีพแบบสุ่ม
+เพื่อทำให้สถิติดูสมดุล
+
+==================================================
+58. CHILDHOOD & POPUP REGRESSION GATE
+==================================================
+
+ทดสอบวัยเด็กทั้งสองโลก
+
+เป้าหมายเพิ่มเติม:
+
+200 Childhood Runs ต่อโลก
+
+รวม 400 Runs
+
+ตรวจ:
+
+จำนวน Popup ทั้งหมด
+
+จำนวน Optional Decisions
+
+จำนวน Required Decisions
+
+จำนวน Continuations
+
+Semantic Repetition
+
+Career Event Age Validation
+
+Mandatory Milestone Completion
+
+ทดสอบ UI จริงหากรองรับ
+
+SCENARIO:
+
+เปิด Auto x10
+
+ดำเนินชีวิตจนถึงอายุ 12 ปี
+
+รับพร
+
+เปิด Blessing Result Popup
+
+ค้างไว้ 60 วินาที
+
+บันทึก:
+
+World Month ก่อนและหลัง
+
+Character Age ก่อนและหลัง
+
+Committed Tick Count
+
+Active Blocking Popup Count
+
+Pending Presentation ID
+
+Career Event Interruption Count
+
+EXPECTED:
+
+World Month ไม่เปลี่ยน
+
+Character Age ไม่เปลี่ยน
+
+ไม่มี Tick ใหม่
+
+ไม่มี Popup แทรก
+
+พรสวรรค์ไม่เปลี่ยน
+
+เมื่อกดรับทราบ:
+
+กลับ Playback เดิม
+ตาม Pause Policy
+
+ทดสอบด้วย Fake Timers
+และ Browser UI Test หากทำได้
+
+หาก Test ใดไม่ผ่าน:
+
+ถือเป็น Regression Blocker
+
+ห้ามประกาศ Phase 11.4 Completed
+
+==================================================
+59. FULL PHASE EXECUTION WORKFLOW
+==================================================
+
+ดำเนินงานภายใน Phase 11.4 เดียว
+
+1. Verify Engine 2.0.
+
+2. Verify NPC Intelligence.
+
+3. Verify Infinite Narrative Framework.
+
+4. Verify Living Society.
+
+5. Verify Hotfix 11.3.1.
+
+6. Protect valid saves.
+
+7. Establish career baseline.
+
+8. Consolidate Career Domain contracts.
+
+9. Validate existing career definitions.
+
+10. Expand career entry pathways.
+
+11. Integrate education and qualifications.
+
+12. Implement multidimensional progression.
+
+13. Expand specialization graphs.
+
+14. Implement dynamic job opportunities.
+
+15. Integrate employment contracts.
+
+16. Integrate professional performance.
+
+17. Upgrade professional projects.
+
+18. Expand research gameplay.
+
+19. Expand magic professions.
+
+20. Expand crafting gameplay.
+
+21. Expand Hunter careers.
+
+22. Expand civilian careers.
+
+23. Expand entrepreneurship.
+
+24. Expand teaching and mentoring.
+
+25. Expand administration.
+
+26. Complete other supported career loops.
+
+27. Implement professional portfolios.
+
+28. Integrate scoped reputation.
+
+29. Integrate workplace competition.
+
+30. Integrate professional relationships.
+
+31. Support multiple career roles.
+
+32. Support career transitions.
+
+33. Support retirement.
+
+34. Integrate career main stories.
+
+35. Integrate story intersections.
+
+36. Implement cross-profession innovation.
+
+37. Integrate knowledge transfer.
+
+38. Integrate professional legacy.
+
+39. Integrate autonomous NPC careers.
+
+40. Connect labor market and society.
+
+41. Improve career focus automation.
+
+42. Implement opportunity read models.
+
+43. Improve mobile career UI.
+
+44. Protect milestone time locks.
+
+45. Protect childhood pacing.
+
+46. Expand validated content gaps.
+
+47. Implement developer diagnostics.
+
+48. Optimize measured bottlenecks.
+
+49. Migrate valid saves safely.
+
+50. Run career regression tests.
+
+51. Run functional vertical slices.
+
+52. Run counterfactual tests.
+
+53. Run career simulations.
+
+54. Run childhood regression tests.
+
+55. Run milestone popup tests.
+
+56. Validate production build.
+
+57. Fix discovered regressions.
+
+58. Deliver final development report.
+
+ทั้งหมดเป็น Internal Workflow
+
+ไม่ใช่ Subphases
+
+ไม่ต้องรอคำสั่งใหม่
+ระหว่างแต่ละ Module
+
+หาก Environment มีข้อจำกัด:
+
+ให้รักษา Last Verified Checkpoint
+
+รายงานงานที่พัฒนาสำเร็จจริง
+
+ระบุส่วนที่ยังขาด
+
+ห้ามสร้าง Placeholder
+เพื่อประกาศว่า Phase เสร็จแล้ว
+
+==================================================
+60. DEFINITION OF DONE
+==================================================
+
+CAREER DEPTH:
+
+- ทุกอาชีพหลักมี Gameplay Loop จริง
+- อาชีพต่างกันมีรูปแบบการเล่นต่างกัน
+- มีสายความเชี่ยวชาญที่แตกแขนง
+- การศึกษาและใบรับรองมีผลจริง
+- ผลงานมีความหมายในวงการ
+- ผู้เล่นเปลี่ยนอาชีพได้
+
+LIVING WORLD:
+
+- มีตลาดแรงงานตามความต้องการจริง
+- NPC สามารถสมัครและทำงานเอง
+- องค์กรมีตำแหน่งและงบประมาณจริง
+- โครงการสร้างผลกระทบต่อโลก
+- อาชีพเปลี่ยนตามยุคสมัย
+
+PLAYER FREEDOM:
+
+- ผู้ไม่ตื่นพลังเล่นได้อย่างสมบูรณ์
+- ไม่บังคับทุกคนเป็นผู้บริหาร
+- ไม่บังคับทุกคนทำภารกิจต่อสู้
+- สามารถทำอาชีพเสริม
+- สามารถเกษียณและใช้ชีวิตสงบ
+
+NARRATIVE:
+
+- Career Stories มี Context จริง
+- เรื่องราวอาชีพเชื่อมกับชีวิต
+- NPC มีเรื่องราวอาชีพของตนเอง
+- ไม่มี Event ซ้ำผิดปกติ
+- ไม่มี Generic Special Choices
+
+POPUP AND TIME:
+
+- ไม่มี Popup ซ้อนกัน
+- พิธีรับพรหยุดเวลาทันที
+- ไม่มี Career Event แทรกหน้าต่างรับพร
+- ไม่มีการเดินเดือนระหว่างอ่าน
+- Resume Playback เดิมอย่างปลอดภัย
+
+TECHNICAL:
+
+- ใช้ Engine 2.0 เดิม
+- ใช้ Monthly Kernel เดิม
+- ใช้ Game Director เดิม
+- ใช้ Modal Manager เดิม
+- Save Migration ปลอดภัย
+- ไม่มี Duplicate Transactions
+- Critical Regression Tests ผ่านจริง
+- Production Build ผ่านจริง
+
+==================================================
+61. FINAL DEVELOPMENT REPORT
+==================================================
+
+สร้างรายงานภายในโปรเจ็กต์:
+
+PHASE_11_4_CAREER_REPORT.md
+
+CAREER_DOMAIN_ARCHITECTURE.md
+
+PROFESSIONAL_CONTENT_GUIDE.md
+
+CAREER_BALANCE_TEST_REPORT.md
+
+รายงาน:
+
+1. Previous Phase Verification
+
+2. Hotfix 11.3.1 Verification
+
+3. Original Career Architecture
+
+4. Identified Career Problems
+
+5. Actual Architecture Changes
+
+6. Career Framework Implementation
+
+7. Actual Career Definition Count
+
+8. Actual Specialization Count
+
+9. Actual Qualification Count
+
+10. Actual Functional Gameplay Loops
+
+11. Dynamic Labor Market
+
+12. Employment Contract Implementation
+
+13. Professional Project Implementation
+
+14. Professional Portfolio Implementation
+
+15. Research Career Improvements
+
+16. Magic Career Improvements
+
+17. Craftsmanship Improvements
+
+18. Hunter Career Improvements
+
+19. Civilian Career Improvements
+
+20. NPC Career Integration
+
+21. Multi-Career Implementation
+
+22. Career Transition Implementation
+
+23. Career Story Implementation
+
+24. Innovation Implementation
+
+25. Knowledge Transfer
+
+26. Professional Legacy
+
+27. Actual Career Storylet Count
+
+28. Actual Career Story Arc Count
+
+29. Career Vertical Slice Results
+
+30. Counterfactual Test Results
+
+31. Actual Simulated Lives
+
+32. Career Balance Metrics
+
+33. Invalid Employment Count
+
+34. Duplicate Salary Count
+
+35. Childhood Popup Before / After
+
+36. Blessing Popup Pause Test Result
+
+37. Monthly Tick Count During Popup
+
+38. Popup Interruption Count
+
+39. Save Migration Results
+
+40. Performance Measurements
+
+41. Files Modified
+
+42. Tests Executed
+
+43. Tests Passed
+
+44. Tests Failed
+
+45. Tests Not Executed
+
+46. Production Build Result
+
+47. Remaining P0 and P1 Issues
+
+48. Known Limitations
+
+49. Remaining Technical Debt
+
+50. Overall Phase 11.4 Status
+
+สถานะ:
+
+COMPLETED
+
+INCOMPLETE
+
+BLOCKED
+
+รายงานตามหลักฐานจริงเท่านั้น
+
+ห้ามนำ Content Targets
+มาแทนจำนวนที่ Implement แล้ว
+
+ห้ามสร้างผลการทดสอบปลอม
+
+ห้ามใช้คำว่า Verified
+หากยังไม่ได้ตรวจสอบจริง
+
+==================================================
+62. PRESERVE ORIGINAL GAME VISION
+==================================================
+
+รักษาข้อกำหนดทั้งหมด:
+
+ONE LIFE, TWO WORLDS
+
+Living World Engine 2.0
+
+Text-Based Life Simulation RPG
+
+Mobile Portrait
+
+Isekai and Hunter
+
+Single Simulation Kernel
+
+Single World Clock
+
+One Month Per Tick
+
+Month Display 1-12
+
+Auto x1 x2 x4 x6 x8 x10
+
+Full-Screen Life Log
+
+Single-Row Focus Bar
+
+Read-Only Stats Popup
+
+Single Active Blocking Popup
+
+Centralized Pause Locks
+
+HP-Based Health
+
+No Fatigue Meter
+
+Six Risk Levels
+
+Cultural NPC Naming
+
+Stable Character Identity
+
+Age 12 Blessing
+
+Age 12 Talent Discovery
+
+First Gate Once Per World
+
+Hunter Awakening
+
+Power Evolution
+
+Custom Skills
+
+Autonomous NPC Intelligence
+
+Infinite Narrative Framework
+
+Living Society
+
+Living Economy
+
+Organizations
+
+Politics
+
+Relationships
+
+Family
+
+Personal Main Story
+
+World Main Story
+
+Butterfly Effect
+
+Generational Gameplay
+
+Inheritance
+
+Death and Legacy
+
+Three Save Slots
+
+Thai Localization
+
+No Runtime AI API
+
+ห้ามเปลี่ยนเกมเป็น
+Job Management Simulator
+ที่ต้องควบคุมทุกกิจกรรมด้วยตนเอง
+
+ห้ามเปลี่ยนเป็น Idle Clicker
+
+ห้ามบังคับทุกอาชีพ
+ใช้ Gameplay Loop เดียวกัน
+
+รักษา Auto Simulation เป็นแกนหลัก
+
+ให้ผู้เล่นกำหนดทิศทางชีวิต
+
+และตัดสินใจในจุดที่มีความหมาย
+
+==================================================
+FINAL CAREER DESIGN PHILOSOPHY
+==================================================
+
+A profession is not a title.
+
+A profession is a way of living.
+
+อาชีพไม่ควรเป็นเพียงข้อความ
+ที่อยู่ข้างชื่อตัวละคร
+
+ไม่ควรเป็นเพียงเงินเดือน
+ที่เพิ่มขึ้นทุกเดือน
+
+ไม่ควรเป็นเพียงระดับ
+ที่ต้องสะสมให้สูงที่สุด
+
+นักวิจัยควรสร้างความรู้
+
+ช่างฝีมือควรสร้างผลงาน
+
+นักเวทควรพัฒนาศาสตร์ของตน
+
+Hunter ควรมีความเชี่ยวชาญเฉพาะทาง
+
+พ่อค้าควรสร้างเครือข่ายและโอกาส
+
+อาจารย์ควรถ่ายทอดความรู้
+
+ผู้ประกอบการควรสร้างกิจการ
+ที่ดำเนินอยู่จริงในโลก
+
+ทุกอาชีพควรมีเส้นทางของตนเอง
+
+ทุกความเชี่ยวชาญควรมีที่มา
+
+ทุกผลงานควรมีผู้สร้าง
+
+ทุกความก้าวหน้าควรเกิดจาก
+การกระทำที่มีความหมาย
+
+ไม่ว่าผู้เล่นจะเกิดมาพร้อมพรระดับตำนาน
+
+หรือเกิดมาเป็นเพียงคนธรรมดา
+
+ก็สามารถสร้างเรื่องราวชีวิต
+ที่แตกต่างและน่าจดจำได้
+
+==================================================
+FINAL EXECUTION COMMAND
+==================================================
+
+IMPLEMENT THE ENTIRE PHASE 11.4 NOW.
+
+EXTEND LIVING WORLD ENGINE 2.0.
+
+IMPLEMENT ADVANCED PROFESSIONAL LIFE SIMULATION.
+
+IMPLEMENT UNIQUE CAREER GAMEPLAY LOOPS.
+
+IMPLEMENT DYNAMIC JOB MARKETS.
+
+IMPLEMENT REAL EMPLOYMENT CONTRACTS.
+
+IMPLEMENT PROFESSIONAL QUALIFICATIONS.
+
+IMPLEMENT CAREER SPECIALIZATION GRAPHS.
+
+IMPLEMENT MULTIDIMENSIONAL CAREER PROGRESSION.
+
+IMPLEMENT PROFESSIONAL PROJECTS.
+
+IMPLEMENT PROFESSIONAL PORTFOLIOS.
+
+IMPLEMENT AUTONOMOUS NPC CAREERS.
+
+IMPLEMENT MEANINGFUL CIVILIAN CAREERS.
+
+IMPLEMENT CAREER TRANSITIONS.
+
+IMPLEMENT CROSS-PROFESSION INNOVATION.
+
+IMPLEMENT PROFESSIONAL KNOWLEDGE TRANSFER.
+
+IMPLEMENT CAREER LEGACY.
+
+CONNECT NPC INTELLIGENCE.
+
+CONNECT INFINITE NARRATIVE FRAMEWORK.
+
+CONNECT LIVING SOCIETY.
+
+MAKE EVERY MAJOR CAREER FEEL DISTINCT.
+
+MAKE EVERY PROFESSIONAL ACHIEVEMENT TRACEABLE.
+
+MAKE CAREERS EVOLVE WITH THE WORLD.
+
+PRESERVE CHILDHOOD EVENT PACING.
+
+PRESERVE CULTURAL NPC NAMING.
+
+PRESERVE AGE 12 MILESTONES.
+
+PRESERVE HOTFIX 11.3.1.
+
+PRESERVE MILESTONE TIME LOCKS.
+
+NEVER INTERRUPT BLESSING RESULT POPUPS.
+
+NEVER ADVANCE TIME WHILE READING
+A BLOCKING MILESTONE.
+
+PRESERVE ALL VALID PLAYER SAVES.
+
+DO NOT CREATE DUPLICATE ENGINES.
+
+DO NOT CREATE DUPLICATE SCHEDULERS.
+
+DO NOT CREATE UNNECESSARY POPUPS.
+
+DO NOT FORCE REPETITIVE CAREER EVENTS.
+
+DO NOT CREATE FAKE PROFESSIONAL ACHIEVEMENTS.
+
+DO NOT CREATE PLACEHOLDER SYSTEMS.
+
+DO NOT USE RUNTIME AI APIS.
+
+RUN REAL CAREER REGRESSION TESTS.
+
+RUN REAL FUNCTIONAL VERTICAL SLICES.
+
+RUN REAL POPUP PAUSE TESTS.
+
+REPORT ACTUAL IMPLEMENTATION RESULTS.
+
+START FULL PHASE 11.4 IMPLEMENTATION NOW.

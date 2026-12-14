@@ -1,0 +1,3893 @@
+
+# PHASE 11 — AAA LIVING WORLD ENGINE OVERHAUL
+# ONE LIFE, TWO WORLDS
+# LIVING WORLD ENGINE 2.0
+# NEXT-GENERATION SIMULATION ARCHITECTURE
+# MASSIVE SYSTEMIC GAMEPLAY
+# ADVANCED NPC COGNITION
+# EMERGENT NARRATIVE INTELLIGENCE
+# MULTI-SCALE WORLD SIMULATION
+# CAUSAL CONSEQUENCE ENGINE
+# DATA-DRIVEN CONTENT FRAMEWORK
+# FUTURE EXPANSION ARCHITECTURE
+# NO RUNTIME AI API
+
+==================================================
+ROLE & EXECUTION INSTRUCTION
+==================================================
+
+Act as a professional AAA game development studio:
+
+- Executive Game Director
+- Principal Game Architect
+- Lead Engine Programmer
+- Senior Simulation Engineer
+- AI Gameplay Programmer
+- NPC Cognitive Systems Engineer
+- Procedural Narrative Architect
+- World Simulation Engineer
+- Economic Simulation Architect
+- RPG Systems Designer
+- Content Pipeline Engineer
+- Database Architect
+- Performance Engineer
+- Senior TypeScript Developer
+- Mobile Systems Engineer
+- Automated QA Engineer
+
+Continue developing the EXISTING project:
+
+ONE LIFE, TWO WORLDS
+ชีวิตเดียว สองโลก
+
+Continue after Phase 10.5.1.
+
+Implement the ENTIRE Phase 11
+as one integrated architectural overhaul.
+
+Do not split into user-facing subphases.
+
+Do not deliver only an architectural proposal.
+
+Inspect the actual source code.
+
+Implement the new architecture.
+
+Integrate all existing gameplay systems.
+
+Migrate existing valid saves safely.
+
+Run actual automated tests.
+
+Validate actual gameplay.
+
+Do not recreate the entire project blindly.
+
+Do not remove existing working functionality.
+
+Do not reset existing worlds.
+
+Do not create duplicate simulation engines.
+
+Do not use runtime AI APIs.
+
+Do not publish or deploy without permission.
+
+Use an internal incremental migration strategy.
+
+Every internal implementation checkpoint
+must preserve a working game.
+
+If the environment cannot complete the entire scope,
+preserve the last verified implementation
+and report the exact remaining work.
+
+==================================================
+1. ENGINE 2.0 DESIGN VISION
+==================================================
+
+Upgrade the current engine into:
+
+LIVING WORLD ENGINE 2.0
+
+Engine ต้องออกแบบเพื่อรองรับ:
+
+BREADTH
+ความกว้างของโลกและเนื้อหา
+
+DEPTH
+ความลึกของระบบและปฏิสัมพันธ์
+
+DETAIL
+ความละเอียดของตัวละครและสถานการณ์
+
+EMERGENCE
+เรื่องราวที่เกิดจากการทำงานร่วมกันของระบบ
+
+SCALABILITY
+ความสามารถในการรองรับโลกขนาดใหญ่
+
+EXTENSIBILITY
+การเพิ่มเนื้อหาในอนาคต
+
+PERSISTENCE
+ความต่อเนื่องของโลกและประวัติศาสตร์
+
+RELIABILITY
+ความถูกต้องและความปลอดภัยของข้อมูล
+
+เป้าหมายไม่ใช่สร้าง Engine
+ที่มีจำนวนไฟล์มากที่สุด
+
+แต่เป็น Engine ที่สามารถ
+พัฒนาเกมได้ต่อเนื่องหลายปี
+โดยไม่ต้องรื้อระบบหลักทุกครั้ง
+
+==================================================
+2. NON-NEGOTIABLE GAME DESIGN
+==================================================
+
+รักษาแนวคิดหลักทั้งหมด:
+
+- Text-Based Life Simulation RPG
+- Mobile Portrait
+- Isekai และ Hunter
+- Full-Screen Life Log
+- Focus Bar แถวเดียว
+- Stats Popup
+- Contextual Choice Popup
+- Auto x1 x2 x4 x6 x8 x10
+- 1 Tick = 1 เดือน
+- เดือนแสดงผล 1-12
+- HP-Based Health
+- ไม่เพิ่ม Fatigue Meter
+- Risk System 6 ระดับ
+- NPC มีชีวิตของตนเอง
+- โลกเปลี่ยนตามเวลา
+- พิธีรับพรและพรสวรรค์เมื่ออายุ 12 ปี
+- First Gate เกิดครั้งเดียวต่อโลก
+- เล่นต่อเป็นลูกหลานได้
+- Save Slots 3 ช่อง
+- ภาษาไทย
+- No Runtime AI API
+
+Engine ใหม่ต้องรองรับเกมเดิม
+
+ห้ามเปลี่ยนเกมเป็น Action RPG
+
+ห้ามเปลี่ยนเป็น Idle Clicker
+
+ห้ามบังคับผู้เล่นควบคุมกิจกรรม
+รายชั่วโมงหรือรายวัน
+
+==================================================
+3. COMPLETE ARCHITECTURAL AUDIT
+==================================================
+
+ตรวจโครงสร้าง Source Code ปัจจุบัน
+
+สร้าง Architecture Map ของระบบจริง
+
+ตรวจ:
+
+State Ownership
+Module Dependencies
+Event Sources
+Monthly Pipeline
+Scheduler
+NPC Registry
+World Registry
+Narrative Registry
+Power Registry
+Career Registry
+Economy
+Organizations
+Save Manager
+Historical Data
+React Components
+
+ค้นหา:
+
+God Objects
+
+Circular Dependencies
+
+Duplicate Engines
+
+Duplicated Business Logic
+
+Shared Mutable References
+
+Unbounded Event Queues
+
+Hardcoded Gameplay Rules
+
+Global State Mutation
+
+UI-driven Simulation
+
+Repeated Full-State Scans
+
+Unsupported Content Handlers
+
+ตรวจปัญหา Event ซ้อน
+และ Event ซ้ำในวัยเด็กโดยเฉพาะ
+
+ระบุ Root Cause จากหลักฐานจริง
+
+สร้าง Architecture Decision Records
+
+บันทึก:
+
+ปัญหาที่พบ
+
+แนวทางที่เลือก
+
+เหตุผลที่เลือก
+
+ทางเลือกอื่น
+
+ข้อแลกเปลี่ยน
+
+ผลกระทบต่อ Save และ Gameplay
+
+==================================================
+4. SAFE LARGE-SCALE REFACTORING
+==================================================
+
+ใช้ Incremental Replacement Strategy
+
+ไม่ใช้ Big Bang Rewrite
+ที่ลบ Engine เดิมทั้งหมดในครั้งเดียว
+
+สร้าง Compatibility Adapters
+ระหว่างระบบเดิมและระบบใหม่ตามความจำเป็น
+
+ขั้นตอนภายใน:
+
+1. Establish baseline.
+2. Protect valid saves.
+3. Define new system contracts.
+4. Extract the simulation kernel.
+5. Migrate modules individually.
+6. Verify each migrated module.
+7. Switch authoritative ownership.
+8. Remove obsolete implementations safely.
+9. Run full integration tests.
+
+หากใช้ Shadow Mode เปรียบเทียบ
+Engine เดิมกับ Engine ใหม่:
+
+Shadow Engine ต้องอ่าน Test Snapshot
+
+ห้ามแก้ Authoritative State
+
+ห้ามจ่ายเงินหรือ Reward จริง
+
+ห้ามมี Scheduler สองตัวใน Gameplay
+
+การเปลี่ยนแปลงที่ตั้งใจแก้ Bug
+สามารถให้ผลต่างจาก Engine เดิมได้
+
+แต่ต้องอธิบายและทดสอบความแตกต่าง
+
+==================================================
+5. SIMULATION KERNEL 2.0
+==================================================
+
+สร้าง Simulation Kernel กลาง
+
+ไม่ผูกกับ React Component Lifecycle
+
+Kernel ต้องสามารถรันได้:
+
+ผ่าน Gameplay UI
+
+ผ่าน Headless Test Harness
+
+ผ่าน Simulation Benchmark
+
+ผ่าน Developer Scenario Runner
+
+ใช้ Interface ที่เหมาะสมกับโปรเจ็กต์
+
+ตัวอย่าง:
+
+SimulationKernel
+  initializeWorld()
+  loadSnapshot()
+  dispatchCommand()
+  advanceMonth()
+  resumePendingDecision()
+  getReadModel()
+  validateState()
+  createSnapshot()
+
+ห้าม UI เปลี่ยน Gameplay State โดยตรง
+
+ห้าม useEffect ทำหน้าที่เป็น
+Gameplay Event Generator
+
+ห้ามการเปิดหน้าจอ
+ทำให้เวลา พลัง หรือเงินเพิ่มขึ้น
+
+UI มีหน้าที่ส่ง Command
+และอ่านข้อมูลที่ผ่านการ Commit แล้ว
+
+==================================================
+6. MODULAR DOMAIN ARCHITECTURE
+==================================================
+
+จัด Engine เป็น Domain Modules
+
+CORE:
+
+Simulation Kernel
+Time & Scheduler
+Command Processing
+Transaction Management
+Seeded RNG
+Validation
+
+WORLD:
+
+World Registry
+Region Simulation
+Spatial Simulation
+Population Simulation
+Political Simulation
+Civilization Simulation
+
+CHARACTER:
+
+Character Lifecycle
+NPC Cognition
+Activity System
+Education
+Career
+Health
+Power & Skills
+
+SOCIAL:
+
+Relationships
+Social Networks
+Family
+Households
+Commitments
+Dynasty
+
+SYSTEMIC GAMEPLAY:
+
+Economy
+Production
+Trade
+Organizations
+Missions
+Research
+Governance
+
+NARRATIVE:
+
+Story Director
+Scenario Composer
+Event Arbitration
+Narrative Realization
+Causal History
+Knowledge & Memory
+
+INFRASTRUCTURE:
+
+Persistence
+Migration
+Content Registry
+Diagnostics
+Testing
+Performance
+
+ทุก Module ต้องมี:
+
+State Ownership
+
+Input Contract
+
+Output Contract
+
+Dependencies
+
+Commands
+
+Domain Events
+
+Validation Rules
+
+ห้าม Module อื่นแก้ข้อมูล
+ที่ไม่ได้อยู่ในความรับผิดชอบโดยตรง
+
+ใช้ Typed Interfaces
+
+กำหนด Dependency Direction ชัดเจน
+
+ไม่บังคับใช้ ECS Framework ใหม่
+หาก Normalized Data Model
+ของโปรเจ็กต์เหมาะสมกว่า
+
+เลือก Architecture
+จาก Profiling และความจำเป็นจริง
+
+==================================================
+7. ENTITY REGISTRY 2.0
+==================================================
+
+ใช้ Entity Registry ที่รองรับ
+สิ่งต่าง ๆ ในโลกได้อย่างเป็นระบบ
+
+Entity Types ตัวอย่าง:
+
+Character
+Family
+Household
+Settlement
+Region
+Nation
+Organization
+Business
+Facility
+Item
+Resource
+Skill
+Power
+Mission
+Project
+Treaty
+Conflict
+StoryThread
+KnowledgeRecord
+HistoricalRecord
+
+ทุก Entity ต้องมี Stable ID
+
+ใช้ Namespace ตามประเภท
+หรือระบบ ID เดิมที่รับประกันความไม่ซ้ำ
+
+แยก:
+
+Immutable Definition
+ข้อมูลต้นแบบ
+
+Runtime Instance
+ข้อมูลของสิ่งที่มีอยู่จริงในโลก
+
+Historical Record
+ข้อมูลในอดีต
+
+Derived View
+ข้อมูลที่คำนวณเพื่อแสดงผล
+
+ตัวอย่าง:
+
+Skill Definition
+ไม่ควรถูกคัดลอกทั้งชุด
+เข้าไปใน NPC ทุกคน
+
+Character Skill Instance
+อ้างถึง Definition ID และ Version
+
+Custom Skill
+มี Definition ของตัวเอง
+พร้อมประวัติผู้คิดค้นและ Version
+
+ห้ามใช้ชื่อเป็น Primary Key
+
+ห้ามใช้ Array Index เป็น Identity
+
+ห้าม Entity ID ที่เลิกใช้งาน
+ถูกนำกลับมาใช้กับบุคคลใหม่
+
+==================================================
+8. COMMAND & TRANSACTION ARCHITECTURE
+==================================================
+
+ทุกการกระทำที่เปลี่ยน Gameplay State
+ต้องเข้าสู่ Command Processor
+
+ตัวอย่าง Commands:
+
+AdvanceMonth
+
+ChangeFocus
+
+AcceptOpportunity
+
+ResolveChoice
+
+ApplyForCareer
+
+StartTraining
+
+UseSkill
+
+JoinMission
+
+CreateResearchProject
+
+PurchaseResource
+
+EstablishBusiness
+
+AssignOrganizationTask
+
+TransferInheritance
+
+SelectSuccessor
+
+ทุก Command ต้องมี:
+
+commandId
+worldId
+actorId
+sessionId
+expectedStateRevision
+commandType
+payload
+
+กระบวนการ:
+
+RECEIVE
+
+→ VALIDATE
+
+→ PLAN EFFECTS
+
+→ CHECK INVARIANTS
+
+→ COMMIT
+
+→ PUBLISH DOMAIN EVENTS
+
+→ UPDATE READ MODELS
+
+→ PERSIST ACCORDING TO SAVE POLICY
+
+ห้ามการประมวลผลซ้ำ
+ทำให้เกิดผลลัพธ์สองครั้ง
+
+ใช้ Idempotency Keys
+
+ธุรกรรมที่แก้หลาย Domain
+ต้องมี Atomic Commit หรือ Recovery Protocol
+ที่รับประกันความสอดคล้อง
+
+ห้ามเงินถูกหัก
+แต่สินค้าไม่ถูกส่งมอบ
+
+ห้าม NPC รับตำแหน่ง
+แต่ Organization Membership ไม่เปลี่ยน
+
+ห้าม Player Transfer สำเร็จเพียงครึ่งเดียว
+
+==================================================
+9. DOMAIN EVENT BUS
+==================================================
+
+สร้างหรือปรับ Domain Event Bus
+ที่มี Typed Event Contracts
+
+แยก Domain Event ออกจาก Player Event
+
+DOMAIN EVENT:
+
+ข้อเท็จจริงที่เกิดขึ้นใน Simulation
+
+เช่น:
+
+CharacterBorn
+CharacterDied
+SkillLearned
+CareerChanged
+ResourceTransferred
+OrganizationFounded
+ResearchCompleted
+ConflictResolved
+BlessingGranted
+PowerAwakened
+
+PLAYER EVENT:
+
+สถานการณ์ที่ควรนำเสนอแก่ผู้เล่น
+
+Domain Event ไม่จำเป็นต้องสร้าง Popup
+
+เหตุการณ์ของ NPC จำนวนมาก
+สามารถดำเนินการเบื้องหลังได้
+
+Event Bus ต้องรักษา:
+
+Event ID
+Causal Origin
+World Month
+Affected Entity IDs
+Payload Version
+Processing Status
+
+Subscribers ต้องทำงานอย่าง Idempotent
+
+กำหนดลำดับ Processing ที่แน่นอน
+
+ป้องกัน Recursive Event Loops
+
+ป้องกัน Event Storms
+
+ห้าม Event Handler
+ส่ง Event เดิมกลับเข้าระบบไม่สิ้นสุด
+
+ใช้ Durable Processing Queue
+สำหรับผลกระทบสำคัญที่ต้องคงอยู่หลัง Save
+
+ไม่พึ่ง Event Bus ในหน่วยความจำเพียงอย่างเดียว
+สำหรับข้อมูลที่สูญหายไม่ได้
+
+==================================================
+10. MULTI-SCALE TIME ENGINE
+==================================================
+
+รักษา:
+
+1 Tick = 1 เดือน
+
+แต่ให้ Engine รองรับ
+ระบบที่ดำเนินงานหลายช่วงเวลา
+
+MONTHLY:
+
+กิจกรรมส่วนตัว
+
+การศึกษา
+
+การฝึก
+
+เงินเดือน
+
+ค่าใช้จ่าย
+
+NPC Activities
+
+QUARTERLY:
+
+การประเมินโครงการ
+
+แนวโน้มตลาด
+
+แผนงานองค์กร
+
+SEASONAL:
+
+การเกษตร
+
+เทศกาล
+
+ฤดูกาลท่องเที่ยว
+
+สภาพแวดล้อมตาม Lore
+
+YEARLY:
+
+การประเมินอาชีพ
+
+สถิติประชากร
+
+การเปลี่ยนแปลงนโยบาย
+
+การสรุปประวัติชีวิต
+
+DECADE / ERA:
+
+การเปลี่ยนยุคสมัย
+
+เทคโนโลยี
+
+อารยธรรม
+
+ประวัติศาสตร์ระยะยาว
+
+ทั้งหมดต้องใช้ World Clock เดียวกัน
+
+ห้ามสร้าง Timer แยก
+
+ระบบที่ถึงกำหนดประมวลผล
+ต้องทำงานผ่าน Monthly Kernel
+
+เหตุการณ์ที่มีหลายฉากในเดือนเดียว
+ใช้ Scene Progression
+
+ไม่เพิ่ม AgeMonths โดยพลการ
+
+ห้าม Scene ย่อย
+ทำให้เงินเดือนหรือ Training เกิดซ้ำ
+
+==================================================
+11. DETERMINISTIC SIMULATION PIPELINE
+==================================================
+
+สร้าง Dependency-Aware Pipeline
+
+ตัวอย่าง:
+
+Stage 1:
+Validate session and pending decisions.
+
+Stage 2:
+Advance canonical world time.
+
+Stage 3:
+Resolve due lifecycle milestones.
+
+Stage 4:
+Collect player and NPC intentions.
+
+Stage 5:
+Validate activity feasibility.
+
+Stage 6:
+Reserve contested resources.
+
+Stage 7:
+Resolve compatible activities.
+
+Stage 8:
+Resolve career, research and projects.
+
+Stage 9:
+Resolve missions and world conditions.
+
+Stage 10:
+Resolve economy and social changes.
+
+Stage 11:
+Commit authoritative consequences.
+
+Stage 12:
+Process causal dependencies.
+
+Stage 13:
+Update knowledge and memories.
+
+Stage 14:
+Advance story threads.
+
+Stage 15:
+Arbitrate player-facing events.
+
+Stage 16:
+Validate final state and persist.
+
+ลำดับจริงต้องสอดคล้องกับ Dependency
+และกฎของโปรเจ็กต์
+
+NPC Actions ควรใช้ข้อมูล
+จาก Snapshot ที่กำหนดชัดเจน
+
+เพื่อป้องกันปัญหา NPC ที่ประมวลผลก่อน
+ได้เปรียบทุกครั้งจากลำดับ Array
+
+เมื่อหลายบุคคลต้องการทรัพยากรเดียวกัน:
+
+ใช้ Reservation และ Conflict Resolution
+
+ห้ามทุกคนได้รับทรัพยากรชิ้นเดียวกัน
+
+หากมี Pending Choice:
+
+รักษา Transaction Continuation
+
+ไม่เริ่ม Monthly Tick เดิมใหม่
+
+==================================================
+12. NPC COGNITION ENGINE 2.0
+==================================================
+
+ยกระดับ NPC จาก Random Action
+เป็น Autonomous Agents
+
+ใช้การผสมผสาน:
+
+Utility-Based AI
+
+Goal-Oriented Planning
+
+Rule-Based Reasoning
+
+Contextual Behavior Selection
+
+Bounded Planning
+
+ไม่จำเป็นต้องใช้ LLM หรือ Neural Network
+
+NPC แต่ละคนมีข้อมูล:
+
+IDENTITY
+ชื่อ อายุ ชาติกำเนิด และวัฒนธรรม
+
+PERSONALITY
+บุคลิกและค่านิยม
+
+NEEDS
+ความต้องการที่เกี่ยวข้องกับชีวิต
+
+ABILITIES
+ทักษะและข้อจำกัด
+
+GOALS
+เป้าหมายระยะสั้นและระยะยาว
+
+BELIEFS
+ข้อมูลที่ NPC เชื่อหรือรับรู้
+
+MEMORIES
+ประสบการณ์ที่ผ่านมา
+
+RELATIONSHIPS
+ความสัมพันธ์กับบุคคลอื่น
+
+COMMITMENTS
+คำสัญญาและหน้าที่
+
+RESOURCES
+เงิน เวลา ทรัพย์สิน และสิทธิ์
+
+CURRENT PLAN
+แนวทางการดำเนินชีวิตปัจจุบัน
+
+NPC ไม่จำเป็นต้องฉลาดที่สุดเสมอ
+
+NPC อาจมีข้อมูลไม่ครบ
+
+NPC อาจประเมินความเสี่ยงต่างกัน
+
+NPC อาจเปลี่ยนใจเมื่อสถานการณ์เปลี่ยน
+
+ห้ามใช้วัฒนธรรม เชื้อชาติ หรือเพศ
+กำหนดความฉลาดหรือศีลธรรมโดยอัตโนมัติ
+
+==================================================
+13. NPC DECISION-MAKING PIPELINE
+==================================================
+
+ทุก NPC ที่ใช้ Detailed Simulation
+ดำเนินกระบวนการ:
+
+PERCEIVE
+
+รับรู้สถานการณ์ที่เข้าถึงได้
+
+EVALUATE
+
+ประเมินความต้องการและเป้าหมาย
+
+PLAN
+
+เลือกแผนที่เป็นไปได้
+
+RESERVE
+
+ตรวจและจองทรัพยากรที่ต้องใช้
+
+ACT
+
+ดำเนินการจริง
+
+OBSERVE
+
+รับรู้ผลลัพธ์ตามที่เกิดขึ้น
+
+LEARN
+
+ปรับความรู้และประสบการณ์
+
+REPLAN
+
+เปลี่ยนแผนเมื่อมีเหตุผล
+
+ตัวอย่าง Utility Components:
+
+Goal Relevance
+Expected Benefit
+Personal Values
+Relationship Influence
+Opportunity Quality
+Resource Cost
+Perceived Risk
+Time Cost
+Commitment Conflict
+
+Hard Requirements ต้องผ่านก่อน
+จึงคำนวณ Utility
+
+ห้ามคะแนน Utility สูง
+ทำให้ NPC ทำสิ่งที่เป็นไปไม่ได้
+
+จำกัดจำนวน Candidate Actions
+และ Planning Horizon
+
+ไม่ใช้การค้นหาแผนแบบไม่จำกัดขนาด
+
+ห้าม NPC Planning
+ทำให้ Mobile Engine ค้าง
+
+==================================================
+14. LONG-TERM NPC GOALS
+==================================================
+
+ให้ NPC มี Goals หลายช่วงเวลา
+
+SHORT-TERM:
+เช่น เรียนให้ผ่านเดือนนี้
+
+MEDIUM-TERM:
+เช่น สอบเข้าศึกษาต่อ
+
+LONG-TERM:
+เช่น เป็นนักวิจัยหรือสร้างกิจการ
+
+LIFE GOALS:
+เช่น ถ่ายทอดความรู้ให้คนรุ่นใหม่
+
+Goal Record ประกอบด้วย:
+
+goalId
+ownerId
+priority
+motivation
+requirements
+progress
+dependencies
+currentPlan
+status
+createdMonth
+deadline หากมีจริง
+resolutionReason
+
+Goals สามารถ:
+
+สำเร็จ
+
+ล้มเหลว
+
+เลื่อนออกไป
+
+ถูกยกเลิก
+
+ถูกแทนที่ด้วยเป้าหมายใหม่
+
+NPC ต้องมีความคืบหน้าจริง
+
+ห้ามมีเป้าหมาย
+ที่เป็นเพียงข้อความบน Profile
+
+ห้าม NPC สร้างเป้าหมายเดิมใหม่
+ทุกเดือนโดยไม่มีเหตุผล
+
+==================================================
+15. BELIEF, KNOWLEDGE & PERCEPTION
+==================================================
+
+แยกข้อมูล 3 ระดับ:
+
+WORLD TRUTH
+
+ข้อเท็จจริงของโลก
+
+CHARACTER KNOWLEDGE
+
+สิ่งที่ตัวละครรับรู้จริง
+
+CHARACTER BELIEF
+
+สิ่งที่ตัวละครเชื่อ
+ซึ่งอาจไม่ถูกต้องหรือไม่สมบูรณ์
+
+Knowledge Record ตัวอย่าง:
+
+subjectId
+factType
+knownValue
+sourceId
+acquiredWorldMonth
+confidence
+verificationStatus
+visibilityScope
+
+รองรับ:
+
+ประสบการณ์ตรง
+
+ข้อมูลจากเพื่อน
+
+ข่าวสาร
+
+ข้อมูลทางการ
+
+ข่าวลือ
+
+การศึกษา
+
+การค้นคว้า
+
+การสังเกต
+
+ห้าม NPC รู้ทุกสิ่งในโลก
+
+ห้ามผู้เล่นรู้เงินของ NPC
+หรือแผนลับขององค์กรโดยอัตโนมัติ
+
+ห้ามข่าวลือ
+ถูกใช้เป็น World Truth โดยไม่มีหลักฐาน
+
+การตัดสินใจต้องใช้ข้อมูล
+ที่บุคคลนั้นสามารถเข้าถึงจริง
+
+==================================================
+16. NPC MEMORY ENGINE
+==================================================
+
+สร้างหรือขยาย Structured Memory
+
+MEMORY TYPES:
+
+Personal Experience
+
+Shared Experience
+
+Important Decision
+
+Achievement
+
+Failure
+
+Promise
+
+Relationship Change
+
+Knowledge Discovery
+
+Major World Event
+
+Memory ต้องอ้างอิง:
+
+Origin Record
+Actor IDs
+World Month
+Context
+Actual Outcome
+Importance
+
+ความทรงจำอาจมีระดับความสำคัญต่างกัน
+
+แต่ข้อเท็จจริงใน World History
+ต้องไม่เปลี่ยนตามความจำของ NPC
+
+NPC สามารถตอบสนองต่ออดีตได้
+
+ตัวอย่าง:
+
+เพื่อนเคยช่วยเหลือเมื่อหลายปีก่อน
+
+อาจมีความไว้ใจมากขึ้น
+เมื่อเกิดโอกาสร่วมงาน
+
+อาจารย์เคยสอนทักษะหนึ่ง
+
+สามารถแนะนำการฝึกขั้นถัดไปได้
+หากมีความสามารถจริง
+
+ห้ามสร้าง Shared Memories ปลอม
+
+ห้าม NPC ทุกคนจดจำผู้เล่น
+เหมือนเป็นบุคคลสำคัญของโลก
+
+==================================================
+17. UNIVERSAL ACTION SYSTEM
+==================================================
+
+สร้าง Universal Action Framework
+
+ใช้ได้กับ:
+
+Player
+
+NPC
+
+Organization Agents
+
+Delegated Managers
+
+Action Definition ตัวอย่าง:
+
+id
+category
+actorRequirements
+targetRequirements
+worldRequirements
+ageRequirements
+knowledgeRequirements
+resourceCosts
+activityCost
+duration
+riskModel
+effectHandlers
+continuationRules
+
+Action Instance:
+
+actionId
+actorId
+targetIds
+definitionVersion
+startWorldMonth
+currentStage
+reservedResources
+status
+outcomeRecordIds
+
+กิจกรรมทั้งหมดใช้ Framework ร่วมกัน
+เท่าที่เหมาะสม
+
+เช่น:
+
+ฝึกฝน
+
+ศึกษา
+
+ทำงาน
+
+เดินทาง
+
+พบเพื่อน
+
+ทำวิจัย
+
+เข้าร่วมภารกิจ
+
+ค้าขาย
+
+บริหารองค์กร
+
+ไม่ต้องสร้าง Logic เฉพาะใหม่
+สำหรับทุก Event ที่ใช้การกระทำเดียวกัน
+
+แต่ Effect ต้องสัมพันธ์กับบริบทจริง
+
+==================================================
+18. ACTIVITY & TIME ALLOCATION
+==================================================
+
+ทุกตัวละครมีขีดความสามารถ
+ในการทำกิจกรรมต่อเดือน
+
+ใช้ Activity Allocation
+ที่เหมาะสมกับระบบเดิม
+
+แบ่งเวลาให้:
+
+หน้าที่ประจำ
+
+การเรียน
+
+งาน
+
+ครอบครัว
+
+การฝึก
+
+โครงการส่วนตัว
+
+การเดินทาง
+
+การฟื้นฟูสุขภาพ
+
+ไม่เพิ่ม Fatigue Meter
+
+ไม่บังคับผู้เล่นจัดตารางชีวิตรายวัน
+
+Focus เป็นนโยบายกำหนดลำดับความสำคัญ
+
+NPC Goals ใช้ Activity Allocation เดียวกัน
+
+ห้ามตัวละคร:
+
+ทำงานเต็มเวลา
+
+ฝึกทุกสกิลเต็มประสิทธิภาพ
+
+เดินทางไกล
+
+บริหารทุกองค์กร
+
+ทำทุกภารกิจ
+
+ในเดือนเดียวโดยไม่มีข้อจำกัด
+
+กิจกรรมระยะยาวต้องมี Progress จริง
+
+==================================================
+19. SPATIAL WORLD SIMULATION
+==================================================
+
+เพิ่มหรือปรับ Spatial Model
+
+ไม่จำเป็นต้องสร้างแผนที่ 3D
+
+โครงสร้างตัวอย่าง:
+
+World
+
+Continent
+
+Country / Kingdom
+
+Region
+
+Settlement
+
+District
+
+Facility
+
+Location
+
+ทุก Location ต้องมี Stable ID
+
+รองรับ:
+
+ระยะทางโดยประมาณ
+
+เส้นทาง
+
+ความเชื่อมโยง
+
+เงื่อนไขการเดินทาง
+
+ค่าใช้จ่าย
+
+ความปลอดภัย
+
+สภาพแวดล้อม
+
+บริการและทรัพยากร
+
+NPC ต้องมีตำแหน่งที่สอดคล้องกัน
+
+ห้าม NPC อยู่หลายเมืองพร้อมกัน
+
+ห้ามพบกันโดยตรง
+หากไม่สามารถเดินทางมาพบได้
+
+สามารถติดต่อระยะไกล
+ตามเทคโนโลยีหรือ Lore ที่รองรับ
+
+การเดินทางไม่ต้องมี Popup ทุกขั้น
+
+ใช้ Monthly Activity
+หรือ Mission Scene ตามความเหมาะสม
+
+==================================================
+20. MULTI-SCALE WORLD SIMULATION
+==================================================
+
+จำลองโลกหลายระดับ:
+
+LEVEL 1 — INDIVIDUAL
+
+ชีวิตของบุคคล
+
+LEVEL 2 — HOUSEHOLD
+
+ครอบครัวและทรัพยากรร่วม
+
+LEVEL 3 — COMMUNITY
+
+ชุมชน โรงเรียน สถานที่ทำงาน
+
+LEVEL 4 — SETTLEMENT
+
+เมือง การจ้างงาน ตลาด และบริการ
+
+LEVEL 5 — REGION
+
+ทรัพยากร การค้า และความมั่นคง
+
+LEVEL 6 — NATION
+
+การปกครอง นโยบาย และเศรษฐกิจ
+
+LEVEL 7 — WORLD
+
+อารยธรรม เทคโนโลยี ความสัมพันธ์
+และเหตุการณ์ระดับโลก
+
+ผลกระทบสามารถไหลระหว่างระดับได้
+
+ตัวอย่าง:
+
+ผลผลิตในภูมิภาคลดลงจริง
+
+→ อุปทานตลาดเปลี่ยน
+
+→ ราคาสินค้าเปลี่ยน
+
+→ ครัวเรือนมีค่าใช้จ่ายเพิ่ม
+
+→ NPC อาจเปลี่ยนแผนการใช้เงิน
+
+→ เกิดโอกาสหรือข้อจำกัดต่อผู้เล่น
+
+ห้ามสร้างผลกระทบทุกระดับเสมอ
+
+ผลกระทบต้องสัมพันธ์กับขนาดเหตุการณ์
+
+==================================================
+21. SIMULATION LEVEL OF DETAIL 2.0
+==================================================
+
+ใช้ Simulation LOD แบบ Adaptive
+
+DETAILED AGENTS:
+
+ผู้เล่น
+
+ครอบครัว
+
+เพื่อนสำคัญ
+
+ผู้ร่วมภารกิจ
+
+บุคคลที่มี Active Story
+
+ผู้สืบทอดที่เป็นไปได้
+
+STANDARD AGENTS:
+
+NPC ที่มีตัวตนในโลก
+
+มี Lifecycle, Career, Resources
+และ Goals ที่สำคัญ
+
+DORMANT / DISTANT AGENTS:
+
+NPC ที่ยังมีชีวิต
+แต่ไม่เกี่ยวข้องกับบริบทปัจจุบัน
+
+ลดรายละเอียดของการตัดสินใจ
+ไม่ลดทอนความถูกต้องของตัวตน
+
+AGGREGATE POPULATION:
+
+ประชากรที่ยังไม่มี Individual Identity
+
+ARCHIVED ENTITIES:
+
+ข้อมูลในอดีตที่ไม่ต้องดำเนินกิจกรรม
+
+LOD เปลี่ยนได้ตามความสำคัญจริง
+
+ห้ามลบ Character ID เมื่อเปลี่ยน LOD
+
+ห้าม Promote NPC
+แล้วสุ่มประวัติเดิมใหม่
+
+Milestones, Aging, Death,
+Ownership และ Scheduled Obligations
+ต้องถูกประมวลผลอย่างถูกต้องทุกระดับ
+
+Aggregate Population
+ต้องไม่ถูกนับซ้ำกับ Named NPCs
+
+==================================================
+22. WORLD ECONOMY & RESOURCE NETWORK
+==================================================
+
+ยกระดับเศรษฐกิจเป็นเครือข่ายทรัพยากร
+
+เชื่อม:
+
+Population Needs
+
+Labor Market
+
+Natural Resources
+
+Production Facilities
+
+Supply Chains
+
+Inventory
+
+Trade Routes
+
+Transportation
+
+Consumption
+
+Prices
+
+Income
+
+Tax
+
+Investment
+
+ทุกสินค้าและทรัพยากรมี Definition ID
+
+การผลิตต้องใช้วัตถุดิบจริง
+
+การขนส่งต้องใช้เส้นทางและเวลา
+
+การซื้อขายต้องเปลี่ยนกรรมสิทธิ์จริง
+
+รองรับทรัพยากรหลายระดับ:
+
+ครัวเรือน
+
+กิจการ
+
+องค์กร
+
+เมือง
+
+ประเทศ
+
+ห้ามทรัพยากรเพิ่ม
+โดยไม่มี Source หรือ Production Rule
+
+ห้ามเศรษฐกิจทุกเมือง
+มีราคาเดียวกันโดยไม่มีเหตุผล
+
+ใช้ Aggregate Economic Agents
+เมื่อไม่จำเป็นต้องสร้างผู้ซื้อรายบุคคล
+
+แต่ยังต้องตรวจ Stock และ Flow
+ให้สอดคล้องกัน
+
+==================================================
+23. CIVILIZATION & TECHNOLOGY ENGINE
+==================================================
+
+วางรากฐานสำหรับการพัฒนาอารยธรรม
+
+รองรับ:
+
+Technology
+
+Magic Knowledge
+
+Research
+
+Infrastructure
+
+Education
+
+Institutions
+
+Public Services
+
+Population Development
+
+Cultural Change
+
+ใช้ Project System ร่วมกัน
+
+ทุกความก้าวหน้าต้องมี:
+
+Prerequisites
+Knowledge
+Qualified Contributors
+Resources
+Research Progress
+Completion Evidence
+Adoption Process
+
+เทคโนโลยีที่ถูกคิดค้นแล้ว
+ไม่จำเป็นต้องถูกนำไปใช้ทันทีทั่วโลก
+
+การแพร่กระจายขึ้นกับ:
+
+การค้า
+
+การศึกษา
+
+ความสัมพันธ์
+
+การเข้าถึงข้อมูล
+
+ต้นทุน
+
+สถาบัน
+
+กฎของแต่ละโลก
+
+ห้ามสร้าง Technology Tree
+ที่ปลดล็อกเพียงเพราะเวลาผ่านไป
+
+ใน Phase นี้ให้สร้าง Framework
+และเชื่อม Research เดิม
+
+ไม่จำเป็นต้องสร้างเทคโนโลยี
+ใหม่หลายร้อยรายการ
+
+==================================================
+24. UNIVERSAL ORGANIZATION ENGINE
+==================================================
+
+ให้องค์กรทุกประเภท
+ใช้ Common Organization Framework
+
+เช่น:
+
+Guild
+
+Company
+
+Academy
+
+Magic School
+
+Research Institute
+
+Merchant Association
+
+Government
+
+Kingdom
+
+Future Organization Types
+
+Organization Definition:
+
+membershipRules
+governanceRules
+authorityModel
+resourceModel
+projectTypes
+progressionRules
+lifecycleRules
+
+Organization Instance:
+
+members
+leaders
+positions
+treasury
+assets
+goals
+policies
+projects
+commitments
+relationships
+
+รองรับการเพิ่มองค์กรประเภทใหม่
+โดยไม่สร้าง Management Engine ใหม่ทุกครั้ง
+
+อำนาจหน้าที่ต้องตรวจจริง
+
+การถือครองทรัพย์สิน
+ไม่เท่ากับอำนาจบริหารเสมอไป
+
+NPC สามารถบริหารองค์กรเองได้
+
+==================================================
+25. POWER & ABILITY FRAMEWORK 2.0
+==================================================
+
+เตรียมระบบพลังสำหรับอนาคต
+
+รองรับ Ability Domains เช่น:
+
+Physical
+
+Magic
+
+Elemental
+
+Healing
+
+Enhancement
+
+Control
+
+Summoning
+
+Perception
+
+Crafting
+
+Knowledge
+
+Social
+
+Research
+
+และ Domain ใหม่ที่เพิ่มภายหลังได้
+
+แยก:
+
+Power Definition
+
+Ability Definition
+
+Skill Component
+
+Effect Definition
+
+Character Skill Instance
+
+Mastery
+
+Evolution Graph
+
+Research Project
+
+Custom Skill
+
+ใช้ Typed Effect Handlers
+
+รองรับการประกอบ Skill
+จาก Components ที่ผ่าน Compatibility Rules
+
+ตัวอย่าง:
+
+SOURCE
+
+TARGET
+
+DELIVERY METHOD
+
+EFFECT
+
+COST
+
+DURATION
+
+LIMITATION
+
+SCALING
+
+ห้ามใช้ข้อความอธิบาย Skill
+เป็น Executable Logic
+
+ห้าม eval
+
+ห้ามสร้าง Script จากข้อความผู้เล่น
+
+ป้องกัน Recursive Fusion
+และ Infinite Effect Stacking
+
+รักษา Power และ Rank เดิม
+
+==================================================
+26. PROGRESSION FRAMEWORK
+==================================================
+
+สร้างหรือขยาย Common Progression Model
+
+รองรับ:
+
+Attribute Development
+
+Skill Mastery
+
+Education
+
+Career
+
+Professional Qualification
+
+Research
+
+Power Evolution
+
+Organization Progression
+
+Reputation
+
+Personal Projects
+
+ใช้ Progression Graph
+เมื่อเหมาะสมกับระบบ
+
+แต่ละ Node ประกอบด้วย:
+
+requirements
+progressRule
+activitySources
+unlockConditions
+costs
+effects
+limitations
+nextNodes
+
+ไม่บังคับให้ทุกระบบเป็น Level 1-100
+
+อาชีพและตำแหน่ง
+อาจต้องใช้ Qualification และ Vacancy
+
+พลังอาจต้องใช้ Mastery
+หรือ Breakthrough
+
+โครงการต้องใช้ทรัพยากรและผู้ร่วมงาน
+
+ห้ามความก้าวหน้าทุกระบบ
+กลายเป็นการเพิ่ม XP แบบเดียวกัน
+
+==================================================
+27. SYSTEMIC CONSEQUENCE ENGINE
+==================================================
+
+ทุกผลลัพธ์ต้องมี Causal Origin
+
+สร้างหรือขยาย Causal History Graph
+
+ตัวอย่าง Record:
+
+recordId
+worldId
+worldMonth
+actorIds
+affectedEntityIds
+sourceActionId
+parentRecordIds
+effectType
+beforeValues
+afterValues
+causalRelationship
+
+ประเภทความเชื่อมโยง:
+
+DIRECT_CAUSE
+
+CONTRIBUTING_CAUSE
+
+INDIRECT_INFLUENCE
+
+CONTEXT_ONLY
+
+ไม่กล่าวอ้างว่า
+ผู้เล่นเป็นต้นเหตุของทุกเหตุการณ์
+
+ตัวอย่าง:
+
+ผู้เล่นช่วยเพื่อนศึกษาต่อ
+
+→ เพื่อนมีคุณสมบัติเพิ่มขึ้น
+
+→ เพื่อนสมัครงานด้วยตนเอง
+
+→ เพื่อนได้รับตำแหน่งตามกฎ
+
+→ อาจมีโอกาสร่วมงานในอนาคต
+
+ทุกขั้นต้องเกิดขึ้นจริง
+
+ห้ามรับประกันผลในอนาคต
+เพียงเพราะมี Causal Link
+
+ห้ามเหตุการณ์เล็ก
+เปลี่ยนโลกทั้งใบโดยไม่มีเหตุผล
+
+==================================================
+28. INTELLIGENT GAME DIRECTOR 2.0
+==================================================
+
+สร้าง Game Director กลาง
+สำหรับการนำเสนอแก่ผู้เล่น
+
+แยกการเกิดเหตุการณ์จริง
+ออกจากการแสดงเหตุการณ์
+
+Game Director อ่านข้อมูล:
+
+Player Age
+
+Current Focus
+
+Life Goals
+
+Character History
+
+Known NPCs
+
+Current Activities
+
+Open Story Threads
+
+Available Opportunities
+
+World Conditions
+
+Recent Events
+
+Decision Load
+
+Narrative Pacing
+
+Game Director มีหน้าที่:
+
+รวบรวมสถานการณ์ที่เกี่ยวข้อง
+
+ตรวจ Eligibility
+
+ประเมินความสำคัญ
+
+ตรวจความซ้ำ
+
+เลือกวิธีนำเสนอ
+
+จัดลำดับ Required Decisions
+
+ไม่เปลี่ยนข้อเท็จจริงของโลก
+เพื่อสร้างความดราม่า
+
+ไม่สร้างวิกฤตปลอม
+
+ไม่ปรับผล RNG ลับ
+เพื่อบังคับให้ผู้เล่นแพ้หรือชนะ
+
+ไม่สร้าง Event ทุกเดือนโดยไม่มีเหตุผล
+
+==================================================
+29. EVENT CLASSIFICATION & PRESENTATION
+==================================================
+
+แยกเหตุการณ์เป็นหลายระดับ
+
+SIMULATION FACT:
+
+สิ่งที่เกิดขึ้นจริงในโลก
+
+BACKGROUND UPDATE:
+
+ข้อมูลที่ไม่ต้องนำเสนอทันที
+
+ROUTINE LOG:
+
+กิจกรรมประจำ
+
+RELEVANT NEWS:
+
+ข่าวที่ตัวละครรับรู้ได้
+
+PERSONAL STORY:
+
+เหตุการณ์ที่เกี่ยวข้องกับชีวิต
+
+OPPORTUNITY:
+
+ทางเลือกที่อาจเกิดขึ้น
+
+DECISION REQUIRED:
+
+เหตุการณ์ที่ต้องตัดสินใจจริง
+
+MANDATORY MILESTONE:
+
+เหตุการณ์สำคัญตามกฎ
+
+เหตุการณ์หนึ่งอาจถูกนำเสนอผ่าน:
+
+Life Log
+
+Grouped Summary
+
+Notification
+
+Story Journal
+
+Choice Popup
+
+Milestone Screen
+
+ไม่ใช่ทุก Domain Event
+ต้องกลายเป็น Choice Popup
+
+NPC ตัดสินใจเอง
+เมื่อผู้เล่นไม่มีอำนาจหรือบทบาทเกี่ยวข้อง
+
+==================================================
+30. EVENT ARBITRATION & INTERRUPTION CONTROL
+==================================================
+
+แก้โครงสร้าง Event ซ้อนอย่างถาวร
+
+ใช้ Event Arbitration Layer
+
+ทุก Generator ส่ง Candidate
+เข้าระบบกลางเท่านั้น
+
+ห้าม Generator เปิด Modal เอง
+
+ก่อนอนุมัติ Player Event ให้ตรวจ:
+
+Hard Eligibility
+
+Existing Pending Event
+
+Occurrence Key
+
+Semantic Signature
+
+Player Decision Budget
+
+Cooldown
+
+Causal Priority
+
+Expiry
+
+Actor Availability
+
+Dependency Conflicts
+
+ในเวลาเดียวกัน:
+
+มี Active Blocking Choice ได้เพียงหนึ่งรายการ
+
+Optional Personal Decisions:
+
+สูงสุดหนึ่งรายการต่อเดือน
+
+ยกเว้น Continuation ของฉากสำคัญ
+ที่จำเป็นต้องดำเนินการจริง
+
+ไม่สะสม Optional Candidates
+ทั้งหมดลง Persistent Queue
+
+Required Events ต้องไม่สูญหาย
+
+แต่ต้องแสดงตามลำดับ
+
+การกดปิด Popup
+ต้องไม่สุ่ม Event ใหม่ทันที
+
+การ Refresh
+ต้องไม่สร้าง Event Instance ใหม่
+
+ห้ามเปลี่ยน Optional Event เป็น Mandatory
+เพื่อข้าม Pacing Rules
+
+Mandatory ต้องมีเหตุผลจาก:
+
+Lifecycle Milestone
+
+Existing Commitment
+
+Actual Deadline
+
+Unresolved Critical Consequence
+
+Story Dependency ที่ตรวจสอบได้
+
+==================================================
+31. CHILDHOOD NARRATIVE PROTECTION
+==================================================
+
+รักษา Hotfix 10.5.1
+
+AGE 0-2:
+Automatic Development
+
+AGE 3-5:
+Optional Decision ประมาณทุก 6-12 เดือน
+
+AGE 6-8:
+Optional Decision ประมาณทุก 4-8 เดือน
+
+AGE 9-11:
+Optional Decision ประมาณทุก 3-6 เดือน
+
+ความถี่เป็น Soft Targets
+ไม่ใช่ Forced Event Quotas
+
+ใช้ Rolling Decision Budget
+
+เก็บ Last Presented Month
+
+Exact Event Cooldown
+
+Semantic Family Cooldown
+
+Persistent Event History
+
+ห้าม Focus เพิ่ม Popup
+เกิน Decision Budget
+
+Routine Activities:
+
+ให้ประมวลผลอัตโนมัติ
+และสรุปใน Life Log
+
+ห้าม NPC ชวนทำกิจกรรมเดิม
+ทุกเดือนโดยเปลี่ยนเพียงข้อความ
+
+ก่อนอายุ 12 ปี:
+
+ห้ามได้รับพรพิเศษก่อนเวลา
+
+ห้ามเปิดเผย Hidden Potential
+
+ห้ามเกิด Awakening ก่อนเงื่อนไข
+
+เมื่ออายุครบ 144 เดือน:
+
+ให้ Mandatory Milestone มี Priority
+
+ห้าม Childhood Budget ปิดกั้นพิธีรับพร
+
+First Gate ของ Scenario เดิม
+เกิดเมื่อ World Month 144
+
+เพียงครั้งเดียวต่อโลก
+
+==================================================
+32. PROCEDURAL SCENARIO COMPOSER
+==================================================
+
+ยกระดับจาก Static Event Selection
+เป็น Structured Scenario Composition
+
+ใช้ Storylet Architecture
+
+Scenario Contract ประกอบด้วย:
+
+scenarioId
+
+worldScope
+
+ageScope
+
+actorRoles
+
+requiredFacts
+
+forbiddenFacts
+
+situationType
+
+actorMotivations
+
+conflictOrOpportunity
+
+availableActionIntents
+
+outcomeRules
+
+followUpRules
+
+semanticFamily
+
+presentationRules
+
+Composer ทำงานจาก:
+
+CONTEXT
+
+→ ACTORS
+
+→ MOTIVATION
+
+→ SITUATION
+
+→ OBSTACLE OR OPPORTUNITY
+
+→ VALID ACTIONS
+
+→ ACTUAL CONSEQUENCES
+
+→ POSSIBLE CONTINUATION
+
+ตัวอย่าง:
+
+NPC ต้องการศึกษาต่อ
+
+มีข้อจำกัดด้านเงิน
+
+ผู้เล่นรู้จัก NPC คนนี้จริง
+
+มีสถานศึกษาที่เหมาะสมจริง
+
+ผู้เล่นอาจแนะนำทุนการศึกษา
+
+ช่วยศึกษาข้อมูล
+
+ให้คำแนะนำ
+
+สนับสนุนเงิน หากทำได้
+
+หรือไม่เข้าร่วม
+
+ทุก Action ต้องผ่าน Universal Action System
+
+ห้ามสุ่มส่วนประกอบที่เข้ากันไม่ได้
+
+ห้ามสร้างข้อเท็จจริงจาก Narrative Template
+
+ใช้ Data-Driven Grammar
+และ Typed Composition Rules
+
+ไม่ใช้ Runtime AI API
+
+==================================================
+33. SEMANTIC NOVELTY ENGINE
+==================================================
+
+ตรวจความหลากหลายเชิงความหมาย
+
+ไม่ใช่ตรวจเพียง Event ID
+
+Semantic Signature ควรประกอบด้วย:
+
+Scenario Family
+
+Narrative Purpose
+
+Actor Roles
+
+Action Intent
+
+Resource Trade-off
+
+Outcome Structure
+
+Story Stage
+
+Relevant Context
+
+แยก Novelty เป็น:
+
+NEW ACTOR
+
+NEW SITUATION
+
+NEW ACTION
+
+NEW CONSEQUENCE
+
+NEW STORY DEVELOPMENT
+
+การเปลี่ยนชื่อ NPC อย่างเดียว
+ไม่ถือเป็น Novelty ที่เพียงพอ
+
+ตัวอย่าง:
+
+เพื่อนชวนฝึกฝน
+
+เพื่อนชวนฝึกสกิล
+
+เพื่อนชวนเพิ่มความแข็งแกร่ง
+
+หากทั้งหมดมี Intent และ Outcome เดียวกัน
+
+ให้ถือเป็น Event Family เดียวกัน
+
+ห้ามวนสุ่มจนกว่าจะพบ Event ใหม่
+โดยไม่มีขอบเขต
+
+เมื่อไม่มีสถานการณ์ที่เหมาะสม:
+
+NO_OPTIONAL_EVENT
+
+ดำเนินชีวิตต่อได้ตามปกติ
+
+==================================================
+34. CONTINUOUS STORY ENGINE
+==================================================
+
+สร้าง Story Threads
+ที่มีความต่อเนื่องหลายเดือนหรือหลายปี
+
+Story Thread ประกอบด้วย:
+
+threadId
+scope
+originRecordIds
+participantIds
+goals
+currentSituation
+activePlans
+completedStages
+unresolvedIssues
+dependencies
+possibleTransitions
+terminationRules
+
+Story Scope:
+
+PERSONAL
+
+RELATIONSHIP
+
+HOUSEHOLD
+
+CAREER
+
+ORGANIZATION
+
+REGIONAL
+
+WORLD
+
+DYNASTY
+
+Story ต้องเดินหน้าจาก:
+
+NPC Actions
+
+Player Decisions
+
+Project Progress
+
+World Changes
+
+Actual Consequences
+
+ไม่จำเป็นต้องรอผู้เล่นทุก Stage
+
+เรื่องราวสามารถ:
+
+ดำเนินต่อ
+
+เปลี่ยนเป้าหมาย
+
+แตกแขนง
+
+หยุดชั่วคราว
+
+จบลง
+
+ล้มเหลว
+
+หรือเปลี่ยนผู้รับผิดชอบตามกฎ
+
+ห้ามวน Stage เดิมไม่สิ้นสุด
+
+ห้ามเปลี่ยน Actor โดยไม่มีเหตุการณ์รองรับ
+
+==================================================
+35. DYNAMIC MAIN STORY FRAMEWORK
+==================================================
+
+รักษา Main Story เดิม:
+
+ISEKAI:
+สงครามแห่งมงกุฎผลึก
+
+HUNTER:
+ยุคแห่งรอยแยก
+
+เปลี่ยนการดำเนินเรื่อง
+ให้ใช้ Story State และ World Conditions
+
+Main Story ประกอบด้วย:
+
+Core Conflict
+
+Participating Factions
+
+Independent Goals
+
+Historical Causes
+
+World Conditions
+
+Major Turning Points
+
+Possible Resolutions
+
+Aftermath
+
+ผู้เล่นสามารถอยู่ในบทบาท:
+
+UNAWARE
+
+OBSERVER
+
+CIVILIAN
+
+CONTRIBUTOR
+
+SUPPORTER
+
+OPPONENT
+
+SPECIALIST
+
+LEADER
+
+ตามสถานะและการกระทำจริง
+
+ห้ามผู้เล่นเป็นตัวเอกของโลกเสมอ
+
+ห้ามบังคับเข้าร่วมวิกฤต
+
+หาก NPC แก้ปัญหาได้เอง
+Main Story สามารถจบโดยไม่มีผู้เล่น
+
+หากวิกฤตเกิดผลต่างจากแผนเดิม
+Story ต้องปรับตามข้อมูลจริง
+
+หลัง Main Story จบ
+โลกยังต้องดำเนินต่อ
+
+==================================================
+36. EMERGENT NARRATIVE REALIZATION
+==================================================
+
+สร้าง Narrative Realizer
+
+หน้าที่คือเปลี่ยน Structured Facts
+ให้เป็นภาษาไทยที่อ่านเป็นธรรมชาติ
+
+Input:
+
+Actual Context
+
+Resolved Actions
+
+Bound Actors
+
+Known Facts
+
+Historical References
+
+Committed State Changes
+
+Output:
+
+Event Title
+
+Narrative Description
+
+Choice Text
+
+Outcome Text
+
+Life Log
+
+Story Summary
+
+ห้าม Narrative Realizer
+แก้ Gameplay State
+
+ห้ามแต่งความสำเร็จที่ยังไม่เกิด
+
+ห้ามระบุอารมณ์หรือการตัดสินใจ
+แทนผู้เล่นโดยไม่มีข้อมูลรองรับ
+
+ข้อความก่อน Choice
+แสดงสถานการณ์ปัจจุบัน
+
+ข้อความหลัง Choice
+อธิบายผลจาก Transaction จริง
+
+รองรับภาษาไทยตาม:
+
+อายุ
+
+บทบาท
+
+ความสัมพันธ์
+
+เพศหากเกี่ยวข้องกับภาษา
+
+ชื่อและวัฒนธรรม
+
+ไม่ให้ Placeholder หลุด
+
+ไม่ให้ข้อความจีนหลุดโดยไม่ตั้งใจ
+
+==================================================
+37. WORLD PACK ARCHITECTURE
+==================================================
+
+ออกแบบ Engine ให้เพิ่มโลกใหม่ได้
+
+โดยใช้ World Pack
+
+WorldPack {
+
+  id
+  version
+  localization
+  worldRules
+  worldGenesis
+  calendarRules
+  lifecycleProfiles
+  regions
+  cultures
+  namingProfiles
+  species
+  careers
+  resources
+  organizations
+  technologies
+  powerSystems
+  milestones
+  storyDefinitions
+  eventPacks
+  presentationTheme
+
+}
+
+ใช้ Isekai และ Hunter
+เป็น World Packs ที่มีอยู่
+
+ย้าย World-Specific Rules
+ออกจาก Core Kernel เท่าที่เหมาะสม
+
+ตัวอย่าง:
+
+Isekai:
+
+Blessing
+Fantasy Races
+Magic
+Kingdoms
+Dungeons
+
+Hunter:
+
+First Gate
+Awakening
+Hunter License
+Modern Technology
+Guilds
+
+ห้ามใช้เงื่อนไข if worldType
+กระจายอยู่ทุก Module โดยไม่มีขอบเขต
+
+ใช้ Rule Providers หรือ Strategies
+สำหรับกฎเฉพาะโลก
+
+ใน Phase 11 ยังไม่ต้องเพิ่มโลกที่สาม
+
+ให้เตรียม Architecture
+และทดสอบ Extensibility เท่านั้น
+
+==================================================
+38. CONTENT PACK FRAMEWORK
+==================================================
+
+สร้าง Versioned Content Packs
+
+รองรับ:
+
+Event Pack
+
+Career Pack
+
+Skill Pack
+
+Power Pack
+
+Item Pack
+
+Region Pack
+
+NPC Archetype Pack
+
+Story Pack
+
+Organization Pack
+
+Culture Pack
+
+Technology Pack
+
+Definition ทุกประเภทต้องมี:
+
+Stable ID
+
+Schema Version
+
+Content Version
+
+Compatibility Requirements
+
+Dependencies
+
+Localization
+
+Validation Rules
+
+ใช้ Data-Driven Content
+
+การเพิ่มเนื้อหาประเภทที่รองรับแล้ว
+ควรทำได้โดยไม่แก้ Core Kernel
+
+หาก Content ใหม่ต้องการ Effect ใหม่:
+
+เพิ่ม Typed Handler
+และ Test ที่เกี่ยวข้อง
+
+ไม่ใช้ Arbitrary Script Execution
+
+ห้าม Content Pack ที่ผิด Schema
+ถูกโหลดเข้า Active Game
+
+==================================================
+39. CONTENT AUTHORING TOOLS
+==================================================
+
+สร้างเครื่องมือสำหรับนักพัฒนาเกม
+
+ใช้เฉพาะ Development Mode
+
+รองรับ:
+
+Content Registry Browser
+
+Event Preview
+
+Scenario Context Builder
+
+Actor Binding Preview
+
+Eligibility Inspector
+
+Choice Validator
+
+Outcome Preview
+
+Story Graph Inspector
+
+Power Effect Validator
+
+Career Progression Inspector
+
+World Pack Validator
+
+เครื่องมือสามารถสร้าง Test Context
+
+ตัวอย่าง:
+
+ผู้เล่นอายุ 6 ปี
+
+อยู่โลก Hunter ก่อน First Gate
+
+มีเพื่อนสองคน
+
+ไม่มีพลัง
+
+กำลังศึกษา
+
+ตรวจว่า Event ใดมีสิทธิ์เกิด
+
+และ Event ใดถูกปฏิเสธเพราะอะไร
+
+ห้าม Test Tools
+แก้ Save จริงโดยไม่ตั้งใจ
+
+ไม่จำเป็นต้องสร้าง Content Editor
+ขนาดใหญ่ใน Phase นี้
+
+เริ่มจาก Schema Validator,
+Command-Line Tools หรือ Debug UI
+ตาม Environment จริง
+
+==================================================
+40. DATA VALIDATION & CONTENT COMPILER
+==================================================
+
+สร้าง Content Validation Pipeline
+
+ตรวจ:
+
+Duplicate IDs
+
+Missing References
+
+Invalid Requirements
+
+Invalid Age Ranges
+
+Invalid World Scope
+
+Missing Effect Handlers
+
+Impossible Choices
+
+Unreachable Story Nodes
+
+Unbounded Follow-up Loops
+
+Invalid Progression Graphs
+
+Missing Localization
+
+Invalid Cultural Naming
+
+Impossible Milestones
+
+หาก Content มีข้อผิดพลาด:
+
+หยุดการเปิดใช้งาน Content นั้น
+
+แสดง Diagnostic ที่ระบุต้นเหตุ
+
+ห้าม Fallback เป็น Event ทั่วไป
+ที่ละเมิดกฎของเกม
+
+Core Milestone ที่ไม่สมบูรณ์
+ถือเป็น Release Blocker
+
+ห้ามลบ Content จำนวนมาก
+เพียงเพื่อให้ Validator ผ่าน
+
+==================================================
+41. HISTORICAL WORLD DATABASE
+==================================================
+
+จัดโครงสร้างประวัติศาสตร์ระยะยาว
+
+แยก:
+
+Current Authoritative State
+
+Recent Transactions
+
+Domain Event History
+
+Character History
+
+World History
+
+Causal History
+
+Archived Entities
+
+Immutable Legacy Records
+
+ใช้ Snapshots และ Durable Journal
+ตามความเหมาะสม
+
+ไม่บังคับเปลี่ยนเป็น Full Event Sourcing
+หากเพิ่มความเสี่ยงต่อ Save
+
+หากต้อง Replay เหตุการณ์ย้อนหลัง:
+
+ต้องรักษา Definition Version
+และผลที่ Commit จริง
+
+ห้ามคำนวณอดีตใหม่
+ด้วย Balance Formula เวอร์ชันล่าสุด
+แล้วทำให้ประวัติเปลี่ยน
+
+ข้อมูลที่ใช้ในการ Audit
+ต้องยังสามารถตรวจสอบได้
+
+ห้ามลบ Historical References
+ของ Active Story หรือ Inheritance
+
+==================================================
+42. SAVE SYSTEM 2.0
+==================================================
+
+รักษา Save Slots 3 ช่อง
+
+แยก Runtime State
+จาก Persistence Representation
+
+รองรับ:
+
+Versioned Snapshots
+
+Historical Archives
+
+Transaction Checkpoints
+
+Pending Decisions
+
+Content Pack Manifest
+
+World Rules Version
+
+Balance Version
+
+RNG State
+
+Session Guards
+
+Migration Records
+
+Save ต้องสามารถ Export
+ข้อมูลที่จำเป็นครบทั้งหมด
+
+หากใช้ IndexedDB หลาย Object Stores:
+
+ตรวจความสอดคล้องของ Transaction
+
+หากใช้ Storage เดิม:
+
+รักษา Single Authoritative Commit
+และ Recovery Protocol
+
+ห้าม Save ที่ Commit ครึ่งเดียว
+ถูกโหลดเป็นชีวิตปกติ
+
+ห้าม Old Worker หรือ Old Callback
+เขียนทับ Save ใหม่
+
+ห้าม Save ที่ผู้เล่นลบ
+ถูก Recovery กลับมาเอง
+
+==================================================
+43. ENGINE 2.0 MIGRATION
+==================================================
+
+สร้าง Versioned Migration
+จาก Save ก่อน Phase 11
+
+รักษา:
+
+World ID
+
+Character IDs
+
+ชื่อ NPC
+
+Family Graph
+
+World Month
+
+AgeMonths
+
+Money
+
+Inventory
+
+Ownership
+
+Career History
+
+Relationships
+
+Skills
+
+Blessing Results
+
+Awakening Results
+
+Custom Powers
+
+Active Missions
+
+Story Threads
+
+Pending Events
+
+Historical Records
+
+Dynasty
+
+Legacy
+
+ห้ามสุ่มข้อมูลใหม่ย้อนหลัง
+
+ห้ามแจกพรใหม่
+
+ห้ามสุ่มชื่อ NPC ใหม่
+
+ห้ามย้อนอายุ
+
+ห้าม First Gate เกิดซ้ำ
+
+ก่อน Migration:
+
+สร้าง Backup
+
+ตรวจ Source Schema
+
+ตรวจความครบถ้วนของข้อมูล
+
+หลัง Migration:
+
+Validate Invariants
+
+ตรวจ Referential Integrity
+
+ตรวจ Ownership
+
+ตรวจ Milestone Records
+
+เปรียบเทียบข้อมูลสำคัญก่อนและหลัง
+
+หาก Migration ล้มเหลว:
+
+รักษา Save ต้นฉบับ
+
+ห้ามเขียนทับ
+
+แสดง Recovery Option
+
+==================================================
+44. DETERMINISM & RNG ARCHITECTURE
+==================================================
+
+ใช้ Seeded Randomness กลาง
+
+กำหนด Random Streams เช่น:
+
+World Genesis
+
+NPC Decisions
+
+Lifecycle
+
+Power
+
+Missions
+
+Economy
+
+Event Selection
+
+Narrative Variants
+
+ใช้ Stable Processing Order
+
+ไม่ให้ลำดับ React Rendering
+เปลี่ยนผล Gameplay
+
+ห้าม Animation
+ใช้ Gameplay RNG Stream
+
+ห้ามการเปิดหน้าจอ
+ทำให้ผลพรสวรรค์เปลี่ยน
+
+สำหรับ Engine และ Content Version เดียวกัน:
+
+Same Initial State
+
+Same Seed
+
+Same Commands
+
+ต้องให้ผล Canonical State เทียบเท่ากัน
+
+เมื่อ Engine Version เปลี่ยน:
+
+บันทึกการเปลี่ยนแปลงของกฎ
+
+รักษาผลลัพธ์ในอดีตที่ Commit แล้ว
+
+ไม่รับประกันว่าทุกอนาคต
+จะเหมือน Engine รุ่นเก่า
+
+==================================================
+45. PERFORMANCE & DATA STRUCTURES
+==================================================
+
+ออกแบบเพื่อรองรับข้อมูลขนาดใหญ่
+
+ใช้ตามผล Profiling:
+
+Normalized Entity Stores
+
+Spatial Indexes
+
+Relationship Adjacency Indexes
+
+Due-Month Scheduler
+
+Event Candidate Indexes
+
+Active Entity Sets
+
+Dirty Flags
+
+Dependency Tracking
+
+Structural Sharing
+
+Bounded Caches
+
+Virtualized Lists
+
+Lazy Historical Retrieval
+
+ห้ามทุกเดือน Scan
+Character Registry ทั้งหมดหลายครั้งโดยไม่จำเป็น
+
+ห้ามใช้ O(N²) Relationship Matrix
+สำหรับประชากรทุกคน
+
+ห้ามคำนวณ Derived Stats ทุกครั้ง
+ที่ React Render
+
+หากใช้ Web Worker:
+
+ให้มี Single Authoritative Kernel
+
+รักษา Request ID
+
+Session ID
+
+Slot Generation
+
+State Revision
+
+ปฏิเสธผลลัพธ์จาก Worker เก่า
+
+ห้ามใช้ Worker หลายตัว
+แก้ Authoritative State พร้อมกันโดยไม่มีการควบคุม
+
+==================================================
+46. SIMULATION BUDGET MANAGER
+==================================================
+
+สร้าง Budget Manager
+สำหรับงานประมวลผล
+
+แยก Budget:
+
+NPC Planning
+
+Event Candidate Evaluation
+
+Story Composition
+
+Background World Simulation
+
+Historical Queries
+
+Presentation
+
+Mandatory Simulation
+ต้องมีสิทธิ์ประมวลผลตามกฎ
+
+Optional Content Search
+สามารถถูกจำกัดขนาดได้
+
+ห้าม Budget ทำให้:
+
+อายุไม่เพิ่ม
+
+มรดกไม่ถูกจัดการ
+
+เงินเดือนสูญหาย
+
+พิธีรับพรหาย
+
+First Gate ไม่เกิด
+
+Scheduled Consequence ถูกทิ้ง
+
+งานหนักสามารถ Yield
+หรือรอ Tick ให้เสร็จได้
+
+หากเครื่องประมวลผล x10 ไม่ทัน:
+
+ลด Effective Throughput
+
+ห้ามข้ามเดือน
+
+ห้ามลด Gameplay Correctness
+
+==================================================
+47. ENGINE OBSERVABILITY
+==================================================
+
+เพิ่มเครื่องมือวิเคราะห์ Engine
+
+Developer Diagnostics ต้องแสดง:
+
+Current World Month
+
+Active Character
+
+Active Session
+
+Tick Duration
+
+Module Processing Duration
+
+NPC Tier Counts
+
+NPC Candidate Actions
+
+Selected NPC Plans
+
+Domain Event Count
+
+Event Bus Queue Size
+
+Player Event Candidate Count
+
+Eligibility Rejections
+
+Semantic Repetition Rate
+
+Active Popup Count
+
+Pending Decision Queue
+
+Scheduled Consequences
+
+Causal Graph Size
+
+Save Size
+
+Memory Usage หากวัดได้
+
+สามารถตรวจ Event ซ้อน
+ย้อนกลับไปยัง Trigger ต้นทางได้
+
+ตัวอย่าง Trace:
+
+NPC Action
+→ Domain Event
+→ Story Candidate
+→ Arbitration Result
+→ Presentation
+
+ห้ามเปิด Debug Actions
+ใน Production โดยไม่ตั้งใจ
+
+==================================================
+48. ENGINE SCALABILITY TARGETS
+==================================================
+
+กำหนด Benchmark Fixtures หลายระดับ
+
+PROFILE A — STANDARD MOBILE
+
+ประมาณ 500 Named NPCs
+
+ประมาณ 50 Detailed NPCs
+
+ประชากรพื้นหลังระดับ Aggregate
+
+PROFILE B — LARGE WORLD
+
+ประมาณ 5,000 Named NPCs
+
+ประมาณ 100 Detailed NPCs
+
+หลายเมืองและหลายองค์กร
+
+PROFILE C — MASSIVE WORLD
+
+ประมาณ 20,000 Named NPCs
+
+ประมาณ 200 Detailed NPCs
+
+ประวัติศาสตร์หลายชั่วอายุคน
+
+PROFILE D — FUTURE STRESS WORLD
+
+ประมาณ 100,000 Named Records
+
+รวม Active และ Archived Records
+
+ใช้ Population Aggregates
+ระดับหลักล้านหรือมากกว่า
+
+ตัวเลขทั้งหมดเป็น Stress Targets
+
+ไม่ใช่จำนวน NPC
+ที่ต้องสร้างในเกมปกติ
+
+ไม่ใช่การรับรองว่าเครื่องมือถือ
+รองรับทุก Profile ได้ทันที
+
+ให้วัด:
+
+Tick Median
+
+Tick P95
+
+Tick P99
+
+Memory Trend
+
+Save Size
+
+Startup Time
+
+Event Selection Time
+
+UI Responsiveness
+
+ใช้ Standard Profile เป็นเป้าหมายหลัก
+
+รายงานขีดจำกัดจริงของแต่ละ Profile
+
+==================================================
+49. LONG-TERM EXPANSION VALIDATION
+==================================================
+
+พิสูจน์ว่า Engine ขยายต่อได้
+
+สร้าง Test Content Pack
+เฉพาะ Development Environment
+
+ทดสอบเพิ่ม:
+
+อาชีพใหม่หนึ่งประเภท
+
+องค์กรใหม่หนึ่งประเภท
+
+Skill Component ใหม่หนึ่งประเภท
+
+ทรัพยากรใหม่
+
+ภูมิภาคใหม่
+
+Storylet ใหม่
+
+Culture Naming Profile ใหม่
+
+World Rule Provider ตัวอย่าง
+
+ตรวจว่าการเพิ่มเนื้อหา
+ที่ใช้กลไกเดิม
+
+ไม่ต้องแก้ Simulation Kernel
+
+ไม่ต้องสร้าง Scheduler ใหม่
+
+ไม่ต้องสร้าง Save Engine ใหม่
+
+ไม่ต้องเพิ่ม Event Generator แยก
+
+หากพบว่าการเพิ่ม Content
+ต้องแก้หลาย Module โดยไม่จำเป็น:
+
+ตรวจ Architecture Coupling
+
+ปรับ Interface ตามหลักฐาน
+
+ห้ามนำ Test Pack
+ที่ไม่ผ่านคุณภาพ
+ไปเพิ่มในเกมจริงโดยอัตโนมัติ
+
+==================================================
+50. REQUIRED ENGINE TEST SUITE
+==================================================
+
+สร้างและรัน Automated Tests
+
+CORE ENGINE:
+
+01. Kernel รันได้โดยไม่มี UI
+
+02. Scheduler มีเพียงหนึ่งชุด
+
+03. Manual และ Auto x10
+    ให้ผลเทียบเท่ากัน
+
+04. ไม่มี Double Tick
+
+05. ไม่มี Skipped Month
+
+06. Command ถูก Commit ครั้งเดียว
+
+07. Transaction Recovery ถูกต้อง
+
+08. Domain Event ไม่เกิด Recursive Loop
+
+09. Subscriber ไม่ประมวลผลซ้ำ
+
+10. Module ไม่แก้ State ผิด Ownership
+
+NPC INTELLIGENCE:
+
+11. NPC วางแผนตามเป้าหมายจริง
+
+12. NPC เปลี่ยนแผนเมื่อทรัพยากรไม่พอ
+
+13. NPC ไม่รู้ข้อมูลที่ไม่เคยได้รับ
+
+14. NPC ไม่ใช้เงินหรือทรัพยากรซ้ำ
+
+15. NPC ที่ย้ายเมืองไม่ปรากฏผิดสถานที่
+
+16. NPC ที่เสียชีวิตไม่ทำกิจกรรมต่อ
+
+17. LOD Transition รักษา Identity
+
+18. ชื่อ NPC สอดคล้องกับวัฒนธรรม
+
+WORLD:
+
+19. โลกดำเนินต่อได้โดยไม่มีผู้เล่น
+
+20. ผลกระทบเศรษฐกิจมีที่มาจริง
+
+21. องค์กรเปลี่ยนผู้นำตามกฎ
+
+22. โครงการวิจัยมี Progress จริง
+
+23. Population ไม่ถูกนับซ้ำ
+
+24. Spatial Constraints ทำงานจริง
+
+25. First Gate เกิดครั้งเดียว
+
+NARRATIVE:
+
+26. Active Blocking Popup ไม่เกินหนึ่ง
+
+27. Optional Event ไม่สะสมใน Queue
+
+28. การปิด Popup ไม่สุ่ม Event ใหม่
+
+29. Event เดิมไม่ข้าม Semantic Cooldown
+
+30. Candidate Pool ว่างแล้วเกมเดินต่อได้
+
+31. ไม่มี Event ผิดช่วงอายุ
+
+32. ไม่มีพรพิเศษก่อนอายุ 12 ปี
+
+33. Mandatory Milestone ไม่สูญหาย
+
+34. Story Threads ไม่วน Stage เดิม
+
+35. NPC Actors คงเดิมระหว่าง Pending
+
+36. Narrative ไม่สร้างประวัติปลอม
+
+37. Main Story เดินต่อเมื่อผู้เล่นไม่เข้าร่วม
+
+38. Outcome Text ตรงกับ Committed Effects
+
+SAVE:
+
+39. Migration รักษา Character IDs
+
+40. Migration รักษา World Month
+
+41. Pending Choices คงเดิมหลัง Load
+
+42. Save ที่ลบไม่กลับมา
+
+43. Old Callback เขียนทับ Save ไม่ได้
+
+44. Save ทั้ง 3 ช่องแยกกัน
+
+45. Generational Transfer ไม่รีเซ็ตโลก
+
+46. Historical Archive ยังเรียกคืนได้
+
+EXTENSIBILITY:
+
+47. เพิ่ม Content Pack โดยไม่แก้ Kernel
+
+48. Invalid Content ถูกปฏิเสธ
+
+49. Custom Skill ไม่มี Infinite Effect
+
+50. World Pack Rules แยกจากกัน
+
+PERFORMANCE:
+
+51. Standard Mobile Benchmark
+
+52. Large World Benchmark
+
+53. Massive World Benchmark
+
+54. Long-Run World Benchmark
+
+55. Memory Growth Validation
+
+56. Historical Reference Validation
+
+57. Life Log Stress Test
+
+58. Mobile UI Regression
+
+59. Production Build Validation
+
+60. Full Gameplay Integration
+
+ห้ามสร้าง Tests ที่ตรวจเพียง Mock
+แทน Engine จริงใน Integration Tests
+
+==================================================
+51. CHILDHOOD PLAYTEST GATE
+==================================================
+
+เนื่องจากปัญหาล่าสุดของผู้เล่น
+เกิดก่อนอายุ 12 ปี
+
+ให้สร้าง Regression Suite เฉพาะวัยเด็ก
+
+จำลองตั้งแต่เกิดถึงอายุครบ 12 ปี
+
+ทั้ง Isekai และ Hunter
+
+ทดสอบเด็กในโลก Hunter
+ทั้งก่อนและหลัง First Gate
+
+เป้าหมาย:
+
+500 ชีวิตต่อโลก
+
+ใช้ Focus ที่แตกต่างกัน
+
+ใช้หลาย Seeds
+
+ตรวจ:
+
+จำนวน Popup ต่อปี
+
+จำนวน Popup ต่อเดือน
+
+จำนวน Semantic Event Families
+
+จำนวน Event ที่เกิดซ้ำ
+
+จำนวน Optional Events ใน Queue
+
+จำนวน Mandatory Events ที่สูญหาย
+
+จำนวน Event ผิดอายุ
+
+จำนวน Story Threads ที่ติดค้าง
+
+จำนวน Trigger ที่ประมวลผลซ้ำ
+
+เปรียบเทียบก่อนและหลัง Engine 2.0
+
+เป้าหมาย Optional Personal Decisions
+สำหรับวัยเด็กปกติประมาณ 15-25 ครั้ง
+ตลอดช่วงก่อนอายุ 12 ปี
+
+ไม่รวม Mandatory และเหตุการณ์สำคัญ
+ที่มีหลักฐานความจำเป็นจริง
+
+ไม่สร้าง Event เพื่อให้ครบเป้าหมาย
+
+หากพบเหตุการณ์เดิมวนทุกเดือน:
+
+ถือว่าไม่ผ่าน Regression Gate
+
+==================================================
+52. CROSS-SYSTEM EMERGENCE TEST
+==================================================
+
+พิสูจน์ความลึกของ Engine
+ผ่านสถานการณ์เชื่อมหลายระบบ
+
+SCENARIO 1:
+
+เพื่อนวัยเด็กสนใจวิทยาศาสตร์
+
+ศึกษา
+
+เข้าสู่อาชีพนักวิจัย
+
+เข้าร่วมโครงการ
+
+พัฒนาเทคโนโลยี
+
+มีผลต่อองค์กรและอุตสาหกรรม
+
+ตรวจว่าทุกขั้นมี Action จริง
+
+SCENARIO 2:
+
+ผู้เล่นเริ่มธุรกิจขนาดเล็ก
+
+จ้าง NPC
+
+ซื้อวัตถุดิบ
+
+ผลิตสินค้า
+
+ขายในตลาด
+
+ตอบสนองต่อการแข่งขัน
+
+เปลี่ยนผู้จัดการ
+
+ส่งต่อกิจการตามกฎมรดก
+
+SCENARIO 3:
+
+ผู้เล่นได้รับพรเมื่ออายุ 12 ปี
+
+ฝึกฝน
+
+พัฒนาความเชี่ยวชาญ
+
+คิดค้นวิชา
+
+ถ่ายทอดให้ลูกศิษย์
+
+ความรู้แพร่ไปยังสถาบันอื่น
+เมื่อมีการเข้าถึงจริง
+
+SCENARIO 4:
+
+โลกเกิดวิกฤต
+
+NPC และองค์กรตอบสนองเอง
+
+ผู้เล่นไม่เข้าร่วม
+
+โลกหาทางแก้ปัญหา
+
+เกิดผลทางเศรษฐกิจและสังคมตามจริง
+
+SCENARIO 5:
+
+ผู้เล่นเสียชีวิต
+
+เลือกเล่นเป็นลูกหลาน
+
+พบโลกที่เปลี่ยนไป
+
+องค์กรเดิมมีประวัติต่อเนื่อง
+
+ความรู้และทรัพย์สินสืบทอดตามสิทธิ์
+
+ไม่บังคับให้ Scenario
+สำเร็จตามบทสรุปเสมอ
+
+ทดสอบความเป็นไปได้และกลไกจริง
+
+ห้าม Hardcode ผลลัพธ์เพื่อให้ Test ผ่าน
+
+==================================================
+53. LONG-RUN CIVILIZATION STRESS TEST
+==================================================
+
+ทดสอบ World Simulation ระยะยาว:
+
+50 ปี
+
+100 ปี
+
+300 ปี
+
+500 ปี
+
+1,000 ปี
+
+หากทรัพยากรรองรับ
+เพิ่ม Extended Stress Test 5,000 ปี
+
+ทดสอบ:
+
+Population Stability
+
+Economic Stability
+
+World History
+
+Political Succession
+
+Organization Lifecycle
+
+Technology Progress
+
+Culture Registry
+
+Family Trees
+
+Character ID Integrity
+
+Historical References
+
+Archive Retrieval
+
+Save Growth
+
+Monthly Performance
+
+ห้ามสร้างผู้สืบทอดปลอม
+เพื่อให้ Dynasty ดำเนินต่อ
+
+ใช้ World-Only Fixture
+เมื่อสายตระกูลสิ้นสุด
+
+รายงานระยะเวลาที่ทดสอบจริง
+
+ห้ามนำเป้าหมาย 5,000 ปี
+ไปประกาศว่าเกมรองรับแล้วโดยไม่มีผล Test
+
+==================================================
+54. FULL INTERNAL IMPLEMENTATION WORKFLOW
+==================================================
+
+ดำเนินงานต่อเนื่องใน Phase 11 เดียว
+
+1. Audit actual architecture.
+
+2. Verify Hotfix 10.5.1.
+
+3. Protect existing saves.
+
+4. Establish baseline tests.
+
+5. Define module contracts.
+
+6. Extract Simulation Kernel.
+
+7. Introduce Command Processor.
+
+8. Integrate transaction boundaries.
+
+9. Consolidate Domain Event Bus.
+
+10. Normalize entity registries.
+
+11. Implement deterministic time pipeline.
+
+12. Upgrade NPC Cognition.
+
+13. Upgrade goals and planning.
+
+14. Integrate knowledge and memory.
+
+15. Integrate Universal Action System.
+
+16. Implement activity allocation.
+
+17. Integrate spatial model.
+
+18. Integrate multi-scale world simulation.
+
+19. Upgrade Simulation LOD.
+
+20. Integrate economic networks.
+
+21. Integrate civilization framework.
+
+22. Integrate organizations.
+
+23. Integrate power and progression.
+
+24. Integrate Causal History.
+
+25. Upgrade Game Director.
+
+26. Centralize Event Arbitration.
+
+27. Protect childhood pacing.
+
+28. Implement Scenario Composer.
+
+29. Upgrade Semantic Novelty.
+
+30. Integrate Continuous Stories.
+
+31. Integrate existing Main Stories.
+
+32. Upgrade narrative realization.
+
+33. Extract World Pack boundaries.
+
+34. Implement Content Pack framework.
+
+35. Add Content Validators.
+
+36. Add Developer Authoring Tools.
+
+37. Upgrade historical storage.
+
+38. Implement safe save migration.
+
+39. Validate determinism.
+
+40. Optimize measured bottlenecks.
+
+41. Run Engine Test Suite.
+
+42. Run Childhood Regression Suite.
+
+43. Run Cross-System Integration Tests.
+
+44. Run scalability benchmarks.
+
+45. Run long-world stress tests.
+
+46. Verify mobile UI.
+
+47. Validate Production Build.
+
+48. Document architecture.
+
+49. Report all actual results.
+
+รายการทั้งหมดเป็น Internal Workflow
+
+ไม่ใช่เฟสย่อยที่ต้องรอคำสั่งใหม่
+
+ทำงานผ่าน Checkpoints ภายใน
+
+รักษา Working Implementation ทุกช่วง
+
+==================================================
+55. DEFINITION OF DONE
+==================================================
+
+ENGINE 2.0 ต้องมี:
+
+Single Authoritative Simulation Kernel
+
+Typed Module Contracts
+
+Single World Clock
+
+Deterministic Commands
+
+Safe Transactions
+
+Stable Entity Identity
+
+NPC Autonomous Planning
+
+Knowledge & Memory
+
+Universal Action Framework
+
+Multi-Scale Simulation
+
+Spatial Consistency
+
+Causal Consequence Tracking
+
+Central Game Director
+
+Single Event Arbitration
+
+Semantic Anti-Repetition
+
+Procedural Scenario Composition
+
+Continuous Story Threads
+
+Versioned World Packs
+
+Versioned Content Packs
+
+Validated Content Pipeline
+
+Safe Save Migration
+
+Performance Diagnostics
+
+Headless Simulation Tests
+
+เกมเดิมต้องยังเล่นได้จริง
+
+ทั้ง Isekai และ Hunter
+
+ก่อนและหลังอายุ 12 ปี
+
+ทั้งผู้มีพลังและไม่มีพลัง
+
+ทั้งชีวิตเดี่ยวและหลายชั่วอายุคน
+
+ห้ามเรียก Phase นี้ว่าเสร็จ
+หากมี Critical Core Module ที่ยังเป็น Placeholder
+
+ห้ามอ้างว่า Engine มีคุณภาพระดับ AAA
+เพียงเพราะใช้ Architecture ใหม่
+
+ต้องรายงานความสามารถ
+ที่มี Implementation และหลักฐานจริง
+
+==================================================
+56. FINAL ENGINE DEVELOPMENT REPORT
+==================================================
+
+สร้างเอกสารภายในโปรเจ็กต์:
+
+ENGINE_2_ARCHITECTURE.md
+
+ENGINE_2_MODULE_CONTRACTS.md
+
+CONTENT_AUTHORING_GUIDE.md
+
+WORLD_PACK_SCHEMA.md
+
+SAVE_MIGRATION_REPORT.md
+
+PHASE_11_IMPLEMENTATION_REPORT.md
+
+ใช้ชื่อเดิมได้หากมีเอกสารที่เกี่ยวข้อง
+
+รายงาน:
+
+1. Original architecture
+
+2. Problems discovered
+
+3. Actual root causes of repetitive events
+
+4. Architecture decisions
+
+5. Modules migrated
+
+6. Modules not migrated
+
+7. Files modified
+
+8. New Kernel capabilities
+
+9. Command and Transaction architecture
+
+10. NPC Cognition improvements
+
+11. World Simulation improvements
+
+12. Causal History implementation
+
+13. Game Director implementation
+
+14. Event Arbitration results
+
+15. Childhood pacing before / after
+
+16. Procedural Narrative capabilities
+
+17. Content Pack implementation
+
+18. World Pack implementation
+
+19. Save Migration results
+
+20. Existing feature compatibility
+
+21. Actual performance measurements
+
+22. Maximum NPC Count tested
+
+23. Longest World Duration tested
+
+24. Actual simulated lives
+
+25. Tests executed
+
+26. Tests passed
+
+27. Tests failed
+
+28. Tests not executed
+
+29. Production Build status
+
+30. Remaining P0 and P1 issues
+
+31. Known limitations
+
+32. Remaining technical debt
+
+33. Recommended future content capacity
+
+34. Overall Phase 11 status
+
+สถานะ:
+
+COMPLETED
+
+INCOMPLETE
+
+BLOCKED
+
+ตามหลักฐานจริงเท่านั้น
+
+==================================================
+FINAL ENGINE PHILOSOPHY
+==================================================
+
+Do not build a game
+that only generates more events.
+
+Build a world
+that generates meaningful situations.
+
+Do not make NPCs
+exist only for the player.
+
+Give every important NPC
+an independent life.
+
+Do not make every story
+follow a predetermined outcome.
+
+Let real decisions,
+relationships, opportunities
+and world conditions
+shape the narrative.
+
+Do not make the world
+wait for the protagonist.
+
+Let civilization develop.
+
+Let organizations change.
+
+Let knowledge spread.
+
+Let families grow.
+
+Let history accumulate.
+
+Every life should be different
+because its circumstances are different.
+
+Every consequence should exist
+because something actually caused it.
+
+Every future expansion should be possible
+without rebuilding the entire game.
+
+==================================================
+FINAL EXECUTION COMMAND
+==================================================
+
+IMPLEMENT THE ENTIRE PHASE 11 NOW.
+
+UPGRADE TO LIVING WORLD ENGINE 2.0.
+
+PERFORM A MAJOR ARCHITECTURAL OVERHAUL.
+
+PRESERVE THE EXISTING GAME.
+
+EXTRACT A SINGLE SIMULATION KERNEL.
+
+IMPLEMENT SAFE COMMANDS AND TRANSACTIONS.
+
+UPGRADE NPC COGNITION.
+
+IMPLEMENT AUTONOMOUS LIFE PLANNING.
+
+IMPLEMENT MULTI-SCALE WORLD SIMULATION.
+
+IMPLEMENT STRUCTURED KNOWLEDGE AND MEMORY.
+
+IMPLEMENT SYSTEMIC CAUSAL CONSEQUENCES.
+
+UPGRADE THE INTELLIGENT GAME DIRECTOR.
+
+FIX EVENT OVERLAP AT THE ARCHITECTURAL LEVEL.
+
+ELIMINATE FORCED REPETITIVE EVENTS.
+
+MAKE NARRATIVES CONTEXTUAL AND CONTINUOUS.
+
+IMPLEMENT DATA-DRIVEN WORLD PACKS.
+
+IMPLEMENT VERSIONED CONTENT PACKS.
+
+PREPARE THE ENGINE FOR FUTURE EXPANSIONS.
+
+PRESERVE CULTURAL NPC NAMING.
+
+PRESERVE AGE 12 BLESSING RULES.
+
+PRESERVE ALL VALID PLAYER SAVES.
+
+PRESERVE MOBILE-FIRST TEXT-BASED GAMEPLAY.
+
+RUN REAL ENGINE TESTS.
+
+RUN REAL SCALABILITY BENCHMARKS.
+
+NO DUPLICATE ENGINES.
+
+NO UNBOUNDED EVENT QUEUES.
+
+NO PLACEHOLDER SYSTEMS.
+
+NO FAKE TEST RESULTS.
+
+NO RUNTIME AI API.
+
+NO UNAUTHORIZED DEPLOYMENT.
+
+START FULL PHASE 11 IMPLEMENTATION NOW.

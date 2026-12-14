@@ -1,0 +1,2750 @@
+
+# PHASE 8.6 — WORLD GENESIS, LIVING NPC & TRUE CONSEQUENCES
+# ONE LIFE, TWO WORLDS
+# PROCEDURAL WORLD GENERATION
+# PERSISTENT NPC POPULATION
+# THAI LOCALIZATION INTEGRITY
+# TRUE CHOICE RESOLUTION
+# CAUSAL WORLD SIMULATION
+# NO RUNTIME AI API
+
+ROLE:
+
+คุณคือทีมพัฒนาเกมระดับ Senior ประกอบด้วย:
+
+- Principal Game Engine Architect
+- Procedural World Generation Engineer
+- NPC Simulation Architect
+- Narrative Systems Engineer
+- Causal Simulation Designer
+- RPG Systems Designer
+- Thai Localization Specialist
+- Senior React/TypeScript Developer
+- Automated QA Engineer
+
+จงพัฒนาเกม ONE LIFE, TWO WORLDS
+ต่อจาก Phase 8.5 ในโปรเจ็กต์ปัจจุบัน
+
+ปัญหาที่ผู้เล่นพบจริง:
+
+1. มีข้อความ <NPC Name> ปรากฏใน Event
+2. บาง Event มีภาษาจีนปะปนอยู่
+3. NPC บางคนไม่มีตัวตนที่ชัดเจน
+4. ตัวเลือกบางรายการเลือกแล้วไม่มีผลจริง
+5. ผลของการตัดสินใจไม่ส่งผลต่อ NPC และโลกอย่างเพียงพอ
+6. เหตุการณ์บางรายการเหมือนเป็นเพียงข้อความสุ่มที่จบแล้วหายไป
+
+ภารกิจของ Phase นี้:
+
+แก้ไขปัญหาที่ต้นเหตุของ Engine
+ไม่ใช่แก้เพียงข้อความบนหน้าจอ
+
+สร้างโลกที่มีชีวิตตั้งแต่เริ่ม New Game
+
+สร้าง NPC ที่มีตัวตนจริง
+
+เชื่อมทุก Event เข้ากับข้อมูลในโลก
+
+ทำให้ทุกการตัดสินใจมีผลที่ตรวจสอบได้
+
+แก้ไขภาษาในเกมให้เป็นภาษาไทยอย่างสมบูรณ์
+
+ห้ามใช้ Gemini API, LLM API
+หรือ AI API ใด ๆ ระหว่างการเล่นเกม
+
+====================================
+1. ROOT CAUSE AUDIT
+====================================
+
+ก่อนแก้ไข ให้ตรวจสอบ Source Code จริง
+
+ค้นหาปัญหาทั้งหมดที่เกี่ยวข้องกับ:
+
+- NPC Generator
+- NPC Registry
+- World Initialization
+- Event Actor Binding
+- Narrative Template Rendering
+- Choice Resolution
+- Consequence Engine
+- Story Memory
+- Butterfly Effect
+- Localization
+- Save Migration
+
+ค้นหาข้อความ Placeholder เช่น:
+
+<NPC Name>
+<NPC>
+<Player Name>
+<Guild Name>
+<City Name>
+<Kingdom Name>
+{npcName}
+{{npc.name}}
+${npc.name}
+undefined
+null
+[object Object]
+
+รวมถึง Placeholder รูปแบบอื่น
+ที่โปรเจ็กต์ใช้งานจริง
+
+แยกสาเหตุให้ชัดเจน:
+
+A. ไม่มี NPC ถูกสร้างขึ้นจริง
+
+B. NPC ถูกสร้างแล้ว
+แต่ไม่ได้เชื่อมกับ Event
+
+C. Event ใช้ NPC ID ที่ไม่มีอยู่
+
+D. NPC ที่อ้างอิงเสียชีวิต
+หรือไม่ผ่านเงื่อนไข
+
+E. Template ใช้ชื่อตัวแปรผิด
+
+F. Narrative Renderer ทำงานไม่ครบ
+
+G. Save เก่ามีข้อมูล NPC ไม่สมบูรณ์
+
+H. Event Content มี Placeholder เขียนค้างไว้
+
+ห้ามสรุปว่าปัญหาทั้งหมด
+เกิดจากการไม่มี NPC เพียงอย่างเดียว
+
+ให้ตรวจและแก้สาเหตุจริงทุกประเภท
+
+====================================
+2. PRESERVE EXISTING GAME SYSTEMS
+====================================
+
+รักษาระบบ Phase 1-8.5 ทั้งหมด
+
+- Monthly Time Engine
+- Month Display 1-12
+- Auto Play x1 x2 x4 x6 x8 x10
+- Focus System
+- Life Path Memory
+- Character Progression
+- RPG System
+- Blessing / Awakening
+- Hunter Rank
+- Adventurer Rank
+- Power Status
+- Career / Education
+- Finance / Business
+- Family / Relationships
+- Living World
+- Main Story
+- Story Chains
+- Contextual Event Engine
+- Dynamic Choices
+- Butterfly Effect
+- Previous Life Prologue
+- Save / Load
+- Death & Legacy
+
+ห้ามสร้าง Engine ใหม่ซ้อนของเดิม
+
+ขยายระบบ NPC และ World Generation
+ที่มีอยู่แล้วให้ทำงานสมบูรณ์
+
+รักษา UI เดิม:
+
+- Colorful Fantasy
+- Neon Gate / Manhwa
+- Mobile Portrait
+- Full-Screen Life Log
+- Character Stats Popup
+- Choice Popup
+- Compact Controls
+
+====================================
+3. WORLD GENESIS SYSTEM
+====================================
+
+สร้างหรือปรับปรุง WorldGenesis System
+
+ระบบนี้ต้องทำงานเมื่อเริ่ม New Game
+เพียงครั้งเดียวต่อชีวิต
+
+World Generation ใช้ Seeded RNG
+
+World Seed ต้องกำหนด:
+
+- โครงสร้างโลก
+- ภูมิภาค
+- เมือง
+- ประชากร
+- NPC
+- ครอบครัว
+- องค์กร
+- เศรษฐกิจเริ่มต้น
+- ความสัมพันธ์ระหว่างฝ่าย
+- บุคคลสำคัญ
+- สถานการณ์ก่อนผู้เล่นเกิด
+
+ใช้ Lore และ Main Story เดิมเป็นกรอบ
+
+ห้ามสร้างโลกแบบสุ่ม
+จนขัดแย้งกับเนื้อเรื่องหลักของเกม
+
+ลำดับ New Game:
+
+1. สร้าง World Seed
+2. โหลด World Rules
+3. สร้าง World Geography
+4. สร้าง Regions
+5. สร้าง Cities / Settlements
+6. สร้าง Organizations
+7. สร้าง NPC Population
+8. สร้าง NPC Family Networks
+9. สร้าง NPC Social Networks
+10. กำหนดตำแหน่งและอาชีพ
+11. สร้าง Initial World History
+12. เลือกครอบครัวของผู้เล่น
+13. สร้าง Player Character
+14. เชื่อมผู้เล่นเข้ากับ NPC Registry
+15. Validate Entire World
+16. บันทึก Initial Save
+17. เริ่มเล่นเกม
+
+สำหรับ Isekai:
+ให้รักษาฉาก Previous Life Prologue
+
+ผู้เล่นต้องเห็นฉากเกิดใหม่
+หลังจากข้อมูลโลกและครอบครัวพร้อมแล้ว
+
+ห้าม Auto Play เริ่มก่อน World Generation เสร็จ
+
+ห้าม New Game สำเร็จเพียงบางส่วน
+แล้วปล่อยให้ผู้เล่นเข้าสู่โลกที่ข้อมูลไม่ครบ
+
+หาก World Validation ไม่ผ่าน:
+แก้ไขหรือสร้างส่วนที่ผิดใหม่อย่างจำกัด
+ก่อน Commit Game State
+
+====================================
+4. WORLD GENERATION — ISEKAI
+====================================
+
+สร้างโลกแฟนตาซีที่มีอยู่ก่อนผู้เล่นเกิด
+
+ใช้ข้อมูลโลกและชื่ออาณาจักรเดิม
+ที่กำหนดไว้ใน Lore
+
+หากข้อมูลยังไม่ครบ
+ให้เพิ่มส่วนที่ขาดอย่างสมเหตุสมผล
+
+โลกต้องมี:
+
+- อาณาจักร
+- เมืองหลวง
+- เมืองการค้า
+- เมืองชายแดน
+- หมู่บ้าน
+- พื้นที่เกษตรกรรม
+- สถาบันเวทมนตร์
+- สมาคมนักผจญภัย
+- สำนักฝึกอัศวิน
+- สมาคมพ่อค้า
+- ตระกูลขุนนาง
+- พื้นที่มอนสเตอร์
+- ดันเจี้ยน
+- ซากอารยธรรม
+
+ทุกภูมิภาคต้องมี:
+
+regionId
+name
+controllingFactionId
+population
+economy
+stability
+security
+availableOccupations
+availableInstitutions
+neighborRegionIds
+
+สร้างประชากรที่สอดคล้องกับพื้นที่
+
+ตัวอย่าง:
+
+หมู่บ้าน:
+ชาวนา ช่างไม้ ช่างตีเหล็ก พ่อค้า
+ผู้รักษา ผู้ใหญ่บ้าน และครอบครัว
+
+เมืองการค้า:
+พ่อค้า เจ้าของร้าน ลูกจ้าง
+นักเดินทาง และสมาคมพาณิชย์
+
+เมืองหลวง:
+ขุนนาง ข้าราชการ อัศวิน
+นักเวท นักวิชาการ และประชาชน
+
+ห้ามทุกเมืองมีประชากร
+หรืออาชีพเหมือนกันทั้งหมด
+
+====================================
+5. WORLD GENERATION — HUNTER
+====================================
+
+สร้างโลกปัจจุบันที่มีสังคมและประชากร
+
+โลกก่อน First Gate ต้องมี:
+
+- เมือง
+- โรงเรียน
+- มหาวิทยาลัย
+- โรงพยาบาล
+- บริษัท
+- หน่วยงานรัฐสมมติ
+- ครอบครัว
+- ธุรกิจ
+- อาชีพทั่วไป
+
+เมื่อผู้เล่นอายุครบ 12 ปี
+ตาม Timeline เดิม:
+
+เกิด First Gate
+
+จากนั้นจึงเปิดเส้นทาง:
+
+- Awakening
+- Hunter Association
+- Hunter Guild
+- Gate Research
+- Raid Support
+- Hunter Equipment Industry
+- Hunter Training Institutions
+
+ห้ามสร้างประวัติว่า NPC
+เคยเป็น Hunter Rank S มาก่อน
+หาก First Gate ยังไม่เปิด
+
+NPC ที่เกิดก่อนผู้เล่น
+สามารถมีอายุและอาชีพเดิมได้
+
+หลัง First Gate:
+NPC เหล่านั้นอาจตื่นพลัง
+หรือเปลี่ยนอาชีพตามสถานการณ์
+
+NPC ที่ไม่ตื่นพลัง
+ต้องยังมีเส้นทางชีวิตตามปกติ
+
+====================================
+6. PERSISTENT NPC POPULATION
+====================================
+
+ทุก New Game ต้องมี NPC อยู่จริงในโลก
+
+ใช้ NPC Simulation Tiers จาก Phase 4
+
+TIER 1 — DETAILED NPC
+
+สร้างเป้าหมาย 20-30 คน
+
+ตัวอย่าง:
+- สมาชิกครอบครัวผู้เล่น
+- ตัวละครร่วมรุ่น
+- เพื่อน
+- คู่แข่ง
+- อาจารย์
+- บุคคลสำคัญในเมือง
+- ผู้นำองค์กร
+- Main Story Actors
+
+TIER 2 — STANDARD NPC
+
+สร้างเป้าหมาย 60-100 คน
+
+ตัวอย่าง:
+- ชาวเมือง
+- ผู้ประกอบอาชีพ
+- พนักงาน
+- นักเรียน
+- นักวิชาการ
+- สมาชิกองค์กร
+- ผู้มีอาชีพเฉพาะทาง
+
+TIER 3 — ABSTRACT POPULATION
+
+จำลองประชากรจำนวนมากแบบข้อมูลรวม
+
+ใช้สำหรับ:
+- เศรษฐกิจ
+- ประชากรเมือง
+- ตลาดแรงงาน
+- จำนวน Hunter
+- จำนวนสมาชิกองค์กร
+- ผลกระทบจากสงครามหรือวิกฤต
+
+ห้ามสร้าง NPC รายบุคคลนับล้าน
+จนเกมทำงานช้า
+
+หากจำนวน NPC ที่กำหนด
+ไม่เพียงพอต่อบทบาทจำเป็น
+
+ให้เพิ่ม NPC เฉพาะส่วนที่ขาด
+
+NPC ที่ยังไม่เกิด
+หรือยังไม่เข้าสู่อาชีพใน Timeline
+
+ต้องไม่ถูกสร้างให้มีตำแหน่งนั้น
+ก่อนถึงเวลาที่เหมาะสม
+
+====================================
+7. COMPLETE NPC DATA MODEL
+====================================
+
+NPC ทุกคนต้องมีข้อมูลจริง
+
+ตัวอย่าง Schema:
+
+NPC {
+  id
+  name
+  gender
+  race
+  birthWorldMonth
+  ageMonths
+  alive
+  origin
+  regionId
+  locationId
+  familyId
+  parentIds
+  siblingIds
+  spouseId
+  childrenIds
+  traits
+  personality
+  stats
+  skills
+  powerStatus
+  awakening
+  blessing
+  mana
+  combatRating
+  certifiedRank
+  potential
+  education
+  career
+  careerHistory
+  factionId
+  factionPosition
+  cash
+  assets
+  health
+  injuries
+  relationships
+  memories
+  knownFacts
+  personalGoals
+  currentActivities
+  lifeHistory
+  simulationTier
+}
+
+ให้ปรับ Schema ตามโปรเจ็กต์จริง
+
+ห้ามสร้างข้อมูลซ้ำ
+หากมีข้อมูลเดียวกันใน Registry เดิม
+
+NPC ID ต้อง:
+
+- Unique
+- Stable
+- Persistent
+- ไม่เปลี่ยนเมื่อ Reload
+- ไม่ถูกนำกลับมาใช้กับ NPC คนอื่น
+
+ชื่อไม่ใช่ Identity
+
+NPC สองคนอาจชื่อเหมือนกันได้
+แต่ต้องเป็นคนละ ID
+
+====================================
+8. NPC NAME GENERATION — THAI
+====================================
+
+สร้าง Name Generator
+ที่รองรับทั้งสองโลก
+
+ISEKAI:
+
+ชื่อแฟนตาซีที่อ่านเป็นภาษาไทยได้
+
+ตัวอย่างชื่อ:
+
+อาเรน
+ลูเซียน
+เอลิน
+เซเรน่า
+เรน่า
+อัลเฟรด
+เวเลน
+ไอริส
+คาเอล
+ลูเมีย
+เอเดรียน
+เฟลิกซ์
+เลโอเนล
+อาเธเรีย
+ซิลเวีย
+
+เพิ่มคลังชื่อและนามสกุล
+ที่เหมาะกับเผ่าพันธุ์และวัฒนธรรม
+
+HUNTER:
+
+รองรับชื่อสมมติหลายวัฒนธรรม
+โดยแสดงชื่อเป็นภาษาไทย
+
+ตัวอย่าง:
+
+คังมินจุน
+อีซอยอน
+พัคจีฮุน
+ฮันยูนา
+อเล็กซ์ มอร์แกน
+เอเลน่า ครอส
+ธันวา วัฒนกุล
+อากิระ ทาคาฮาชิ
+
+หาก NPC เป็นบุคคลเชื้อสายจีน
+สามารถมีชื่อจีนได้
+
+แต่ชื่อที่แสดงต้องถอดเสียงเป็นไทย
+
+ตัวอย่าง:
+
+李明 → หลี่หมิง
+王雪 → หวังเสวี่ย
+张伟 → จางเหว่ย
+
+ห้ามใช้ตัวอักษรจีน
+ในชื่อที่แสดงแก่ผู้เล่น
+
+สร้างคลังชื่อที่มากพอ
+เพื่อลดความซ้ำซาก
+
+เป้าหมายเบื้องต้นต่อโลก:
+
+- ชื่อบุคคลอย่างน้อย 100 รายการ
+- นามสกุลหรือชื่อสกุลอย่างน้อย 60 รายการ
+
+ใช้ Seeded RNG ในการเลือกชื่อ
+
+ห้ามสุ่มชื่อ NPC ใหม่ทุกครั้งที่เกิด Event
+
+====================================
+9. NPC FAMILY GENERATION
+====================================
+
+สร้างครอบครัว NPC ตั้งแต่เริ่มเกม
+
+ผู้เล่นต้องเกิดในครอบครัวจริง
+
+สมาชิกอาจประกอบด้วย:
+
+- พ่อ
+- แม่
+- ผู้ปกครอง
+- พี่ชาย
+- พี่สาว
+- ปู่
+- ย่า
+- ตา
+- ยาย
+- ญาติ
+
+ทุกสมาชิกต้องมี NPC ID
+
+ไม่จำเป็นว่าผู้เล่นทุกชีวิต
+ต้องมีครอบครัวสมบูรณ์เหมือนกัน
+
+รองรับ:
+- ครอบครัวทั่วไป
+- ครอบครัวพ่อค้า
+- ครอบครัวขุนนาง
+- ครอบครัวฐานะยากจน
+- ครอบครัวฐานะร่ำรวย
+- ครอบครัวที่มีผู้ปกครองคนเดียว
+- เด็กกำพร้าหรือเด็กที่มีผู้ดูแล
+ตาม Origin ที่เกมรองรับ
+
+ตรวจสอบความสมเหตุสมผล:
+
+พ่อแม่ต้องมีอายุเหมาะสม
+เมื่อให้กำเนิดบุตร
+
+พี่น้องต้องมีอายุตรงกับสถานะ
+
+NPC ที่เสียชีวิตก่อนผู้เล่นเกิด
+สามารถมีอยู่ใน Family History
+
+แต่ห้ามปรากฏตัวเป็นผู้ปกครอง
+ที่ยังมีชีวิตในปัจจุบัน
+
+ความสัมพันธ์ครอบครัวต้องเชื่อมสองทาง
+
+ห้ามเกิด Circular Family Tree
+
+NPC ห้ามเป็นพ่อแม่ของตัวเอง
+
+====================================
+10. INITIAL NPC LIFE HISTORY
+====================================
+
+NPC ที่มีอายุมากกว่าผู้เล่น
+ต้องมีประวัติชีวิตก่อนผู้เล่นเกิด
+
+ไม่จำเป็นต้องจำลองทุกเดือนย้อนหลัง
+หากทำให้การสร้างโลกช้าเกินไป
+
+ให้สร้างประวัติแบบ Constrained History
+
+ตัวอย่าง:
+
+NPC อายุ 45 ปี
+
+ประวัติ:
+- เริ่มเรียนเมื่ออายุเหมาะสม
+- เริ่มฝึกอาชีพ
+- มีประสบการณ์ทำงาน
+- พบคู่ครอง
+- มีครอบครัว
+- ประกอบอาชีพปัจจุบัน
+
+ประวัติต้องสัมพันธ์กับ:
+
+- อายุ
+- อาชีพ
+- การศึกษา
+- ทรัพย์สิน
+- ครอบครัว
+- ทักษะ
+- ชื่อเสียง
+- World Timeline
+
+ห้าม NPC อายุ 25 ปี
+มีประสบการณ์ทำงาน 40 ปี
+
+ห้าม NPC มีประวัติเป็น Hunter
+ก่อน First Gate
+
+หลังสร้างประวัติเริ่มต้นแล้ว
+ต้องบันทึกไว้เป็น Historical Facts
+
+ห้ามสุ่มอดีตของ NPC ใหม่ทุกครั้ง
+ที่ผู้เล่นเปิด Profile
+
+====================================
+11. NPC SOCIAL NETWORK GENERATION
+====================================
+
+NPC ต้องมีความสัมพันธ์ระหว่างกัน
+
+ไม่ใช่ทุกคนรู้จักเพียงผู้เล่น
+
+สร้าง Social Network:
+
+- Family
+- Friends
+- Colleagues
+- Classmates
+- Mentors
+- Students
+- Rivals
+- Business Partners
+- Guild Members
+- Political Allies
+- Enemies
+
+NPC Relationship ต้องมีที่มา
+
+ตัวอย่าง:
+
+NPC A และ NPC B:
+ทำงานในบริษัทเดียวกัน
+
+NPC C:
+เป็นอาจารย์ของ NPC D
+
+NPC E:
+เป็นคู่ค้าของ NPC F
+
+NPC G และ NPC H:
+เป็นคู่แข่งทางอาชีพ
+
+เมื่อผู้เล่นเข้ามาในเครือข่ายนี้
+สามารถได้รับผลจากความสัมพันธ์เดิม
+
+ตัวอย่าง:
+
+ผู้เล่นช่วยพ่อค้าคนหนึ่ง
+
+พ่อค้าคนนั้นอาจแนะนำผู้เล่น
+ให้รู้จักคู่ค้าของเขา
+
+เกิดโอกาสใหม่จาก Social Network จริง
+
+ห้ามสุ่มว่าทุก NPC เป็นเพื่อนกันทั้งหมด
+
+ความสัมพันธ์ A ต่อ B
+ไม่จำเป็นต้องเท่ากับ B ต่อ A
+
+====================================
+12. NPC ROLE COVERAGE
+====================================
+
+สร้างระบบตรวจสอบว่าโลก
+มี NPC เพียงพอสำหรับบทบาทต่าง ๆ
+
+ตัวอย่างบทบาท:
+
+- Parent
+- Guardian
+- Sibling
+- Classmate
+- Teacher
+- Mentor
+- Friend
+- Rival
+- Employer
+- Colleague
+- Merchant
+- Healer
+- Researcher
+- Guild Leader
+- Guild Member
+- City Leader
+- Political Actor
+- Main Story Actor
+
+แต่ละบทบาทต้องมีเงื่อนไข
+
+Teacher:
+ต้องมีอายุ ความรู้ และอาชีพที่เหมาะสม
+
+Mentor:
+ต้องมีความสามารถสูงพอ
+และสามารถสอนสิ่งที่เกี่ยวข้องได้
+
+Guild Leader:
+ต้องเป็นสมาชิกและมีตำแหน่งจริง
+
+Parent:
+ต้องอยู่ใน Family Registry ของตัวละคร
+
+ห้ามสร้าง NPC ที่เป็น Hunter
+ก่อน First Gate
+
+ห้ามบังคับให้ผู้เล่นมีคู่ครอง
+หรือลูกเพียงเพื่อให้ Event มี Actor ครบ
+
+หากบทบาทยังไม่สามารถเกิดได้:
+ให้ Event ประเภทนั้นยังไม่พร้อมใช้งาน
+
+====================================
+13. NPC SPAWN DURING LIFE
+====================================
+
+โลกไม่จำเป็นต้องใช้เฉพาะ NPC
+ที่สร้างตอน New Game
+
+สามารถสร้าง NPC ใหม่ระหว่างเล่นได้
+
+กรณีที่เหมาะสม:
+
+- เด็กเกิดใหม่
+- ผู้คนย้ายเมือง
+- พบเพื่อนร่วมชั้นคนใหม่
+- เข้าสถาบันใหม่
+- เริ่มงานใหม่
+- พบลูกค้าใหม่
+- พบสมาชิกกิลด์ใหม่
+- เดินทางไปภูมิภาคอื่น
+
+NPC ใหม่ต้องถูก Register
+ก่อนปรากฏใน Event
+
+ขั้นตอน:
+
+1. ตรวจสอบความจำเป็น
+2. ค้นหา NPC เดิมที่เหมาะสมก่อน
+3. หากไม่มี และบริบทรองรับ
+   ให้สร้าง NPC ใหม่
+4. กำหนดข้อมูลและประวัติที่จำเป็น
+5. เพิ่มเข้า NPC Registry
+6. เชื่อมกับโลกและสถานที่
+7. สร้างเหตุการณ์พบกัน
+8. บันทึก NPC ID ถาวร
+
+ห้ามสร้าง NPC ใหม่
+ทุกครั้งที่ต้องการชื่อใน Event
+
+ห้ามสร้าง NPC ใหม่มาแทนพ่อ
+แม่ คู่ครอง หรือเพื่อนคนเดิม
+เพียงเพราะข้อมูลอ้างอิงผิด
+
+ห้ามสร้างประวัติความสัมพันธ์ย้อนหลัง
+หากผู้เล่นเพิ่งพบ NPC ครั้งแรก
+
+====================================
+14. NPC BINDING ENGINE
+====================================
+
+แก้ไขปัญหา <NPC Name> โดยตรง
+
+ทุก Event ที่ต้องใช้ NPC
+ต้องกำหนด Actor Requirements
+
+ตัวอย่าง:
+
+event: mentor_offer
+
+requiredActors:
+- role: mentor
+- alive: true
+- minimumAge: appropriateAdultAge
+- requiredSkill: relatedSkill
+- requiredLocation: reachable
+- requiredRelationship: contextual
+
+ก่อน Event สามารถเข้าสู่ Candidate Pool:
+
+1. ตรวจสอบ Player Context
+2. ค้นหา NPC ที่ตรงตาม Actor Requirements
+3. ตรวจสอบสถานะ NPC
+4. ตรวจสอบความสัมพันธ์และประวัติ
+5. ตรวจสอบสถานที่
+6. ตรวจสอบความพร้อม
+7. Bind NPC ID เข้ากับ Event Instance
+
+ตัวอย่าง:
+
+eventInstance {
+  id
+  templateId
+  worldMonth
+  actorBindings: {
+    mentor: "npc_00125"
+    rival: "npc_00042"
+  }
+  contextSnapshot
+}
+
+เมื่อ Event ถูกเลือก:
+ต้องใช้ NPC ID ที่ Bind แล้ว
+
+ห้ามสุ่ม NPC ใหม่
+ตอนแสดงข้อความหรือกด Choice
+
+ชื่อ NPC ต้องอ่านจาก Registry
+ผ่าน Actor Binding ที่ถูกต้อง
+
+หากไม่มี NPC ที่ตรงเงื่อนไข:
+
+- Event นั้นต้องไม่เกิด
+- หรือใช้ Alternative Event ที่ถูกต้อง
+- หรือสร้างเหตุการณ์พบ NPC ใหม่ก่อน
+  หากมีเหตุผลรองรับ
+
+ห้ามแทนชื่อที่หายด้วยชื่อสุ่ม
+แล้วแสดง Event เดิมทันที
+
+====================================
+15. EVENT TEMPLATE RESOLVER
+====================================
+
+ปรับ Narrative Template Engine
+
+Template ต้องมีตัวแปรชัดเจน
+
+ตัวอย่าง:
+
+"{mentor.name} สังเกตว่าคุณ
+ฝึกฝน {skill.name} มานานหลายเดือน"
+
+ก่อน Render ต้องตรวจ:
+
+mentor.id มีอยู่จริง
+mentor.name มีค่าที่ถูกต้อง
+mentor ยังมีชีวิต
+mentor รู้จักผู้เล่นจริง
+skill.id มีอยู่จริง
+ผู้เล่นเคยฝึก Skill ดังกล่าวจริง
+
+หลัง Resolve:
+
+"อัลเฟรดสังเกตว่าคุณ
+ฝึกฝนเวทมนตร์ธาตุไฟมานานหลายเดือน"
+
+หาก Template ต้องการ Actor
+แต่ไม่มี Actor ที่เหมาะสม:
+
+ห้ามแสดง Template นั้น
+
+สร้าง Typed Template Variables
+หรือระบบ Validation ตามโครงสร้างเดิม
+
+ตรวจ Template ทุกส่วน:
+
+- Event Title
+- Event Description
+- Choice Labels
+- Result Narrative
+- Life Log
+- NPC Dialogue
+- Follow-up Events
+- World News
+- Death Summary
+- Legacy
+
+ข้อมูลที่ผู้เล่นเห็นต้องไม่ปรากฏ:
+
+<NPC Name>
+<Guild Name>
+{{variable}}
+undefined
+null
+NaN
+[object Object]
+
+ห้ามแก้ด้วยการซ่อน Placeholder
+โดยปล่อยให้ข้อมูลภายในยังผิด
+
+====================================
+16. FINAL TEXT OUTPUT VALIDATOR
+====================================
+
+ก่อนส่งข้อความไปแสดงบนหน้าจอ
+
+ให้ตรวจผลลัพธ์ของ Narrative Renderer
+
+ตรวจ:
+
+- Unresolved Placeholder
+- Missing Actor Name
+- Missing Location Name
+- Missing Organization Name
+- Invalid Numeric Value
+- Broken Template Variable
+- Untranslated Text
+- Unexpected Chinese Characters
+
+หากตรวจไม่ผ่าน:
+
+1. ระบุ Template ID
+2. ระบุ Event ID
+3. ระบุข้อมูลที่หาย
+4. บันทึก Developer Diagnostic
+5. Reject ข้อความที่ไม่ถูกต้อง
+6. ใช้ Alternative Template ที่มีข้อมูลครบ
+7. หากไม่มีทางเลือก ให้ยกเลิก Event อย่างปลอดภัย
+
+สำหรับ Event ที่ยังไม่ Resolve:
+ต้องไม่ให้รางวัลหรือผลลัพธ์ใด ๆ
+
+สำหรับ Event ที่ Resolve แล้ว:
+ห้าม Resolve ซ้ำ
+
+ให้แสดงผลที่เกิดขึ้นจริง
+ผ่านข้อความภาษาไทยสำรอง
+
+Final Text Validator
+เป็นด่านป้องกันสุดท้าย
+
+ไม่ใช่ตัวแทนของการตรวจ Logic
+
+====================================
+17. COMPLETE THAI LOCALIZATION
+====================================
+
+ตรวจสอบภาษาในเกมทั้งหมด
+
+ภาษาเริ่มต้น:
+ภาษาไทย
+
+ค้นหาตัวอักษรจีน
+ใน Content Files และ Runtime Text
+
+ตรวจ:
+
+- Event Titles
+- Event Descriptions
+- Event Choices
+- Result Messages
+- NPC Dialogues
+- NPC Names
+- City Names
+- Guild Names
+- Skill Names
+- Equipment Names
+- Career Names
+- Story Nodes
+- Life Logs
+- World News
+- Previous Life Prologue
+- Death Summary
+- Legacy
+- UI Labels
+
+หากพบข้อความภาษาจีน
+ให้แปลเป็นภาษาไทยที่เป็นธรรมชาติ
+
+ตัวอย่าง:
+
+力量提升
+→ ความแข็งแกร่งเพิ่มขึ้น
+
+魔力觉醒
+→ การตื่นขึ้นของพลังเวท
+
+公会会长
+→ หัวหน้ากิลด์
+
+冒险者
+→ นักผจญภัย
+
+任务失败
+→ ภารกิจล้มเหลว
+
+获得新技能
+→ ได้รับทักษะใหม่
+
+修炼魔法
+→ ฝึกฝนเวทมนตร์
+
+ห้ามแปลแบบคำต่อคำจนอ่านไม่รู้เรื่อง
+
+ต้องรักษาความหมาย
+และผลของ Game Logic เดิม
+
+====================================
+18. THAI LOCALIZATION ARCHITECTURE
+====================================
+
+จัดระบบ Localization
+ให้มีแหล่งข้อมูลที่ชัดเจน
+
+ตัวอย่าง:
+
+locales/th/
+- common
+- events
+- npc
+- world
+- skills
+- careers
+- items
+- choices
+- results
+- story
+
+ปรับตามโครงสร้างโปรเจ็กต์จริง
+
+หากระบบมี Translation Registry อยู่แล้ว
+ให้ใช้ระบบเดิม
+
+สร้าง Content Key ที่ Stable
+
+แยก:
+
+Internal ID:
+hunter_rank_e
+
+Thai Display:
+ฮันเตอร์ระดับ E
+
+Internal ID:
+mana_training
+
+Thai Display:
+ฝึกฝนพลังเวท
+
+Internal ID:
+guild_leader
+
+Thai Display:
+หัวหน้ากิลด์
+
+การเปลี่ยนภาษา Display
+ต้องไม่เปลี่ยน Internal ID
+
+ห้ามแปล ID ใน Save
+หรือ Story Graph จน References เสีย
+
+สามารถรักษาคำภาษาอังกฤษ
+ที่เป็นศัพท์เฉพาะของเกมได้
+
+เช่น:
+
+Hunter
+Gate
+Dungeon
+Rank
+MANA
+HP
+STR
+AGI
+Focus
+
+แต่คำบรรยายและประโยคหลัก
+ต้องเป็นภาษาไทย
+
+====================================
+19. CHINESE TEXT PREVENTION
+====================================
+
+สร้าง Static Localization Linter
+
+ตรวจจับอักษร Han / CJK
+ในข้อความที่เกมสร้างขึ้น
+
+สามารถใช้ Unicode Property Escape
+สำหรับตรวจจับอักษร Han
+หรือวิธีเทียบเท่าที่รองรับในโปรเจ็กต์
+
+ต้องตรวจทั้ง:
+
+BUILD TIME:
+Content Registry ทั้งหมด
+
+RUNTIME:
+ข้อความหลังแทน Template Variables
+
+หากพบภาษาจีน:
+
+ห้ามใช้วิธีลบตัวอักษรทิ้งเฉย ๆ
+
+ต้องแก้ Translation Source
+หรือใช้ข้อความไทยที่ถูกต้อง
+
+ห้ามสร้าง Runtime AI Translation
+
+การแปลต้องจัดทำใน Content Files
+ตั้งแต่ขั้นตอนพัฒนา
+
+ชื่อบุคคลที่มีที่มาจากภาษาจีน
+ให้ใช้ชื่อภาษาไทยที่ถอดเสียงแล้ว
+
+ข้อมูลชื่อที่ผู้เล่นกรอกเอง
+ต้องจัดการตามกฎการตั้งชื่อที่ชัดเจน
+
+ห้ามเปลี่ยน Identity ของตัวละคร
+หรือแก้ข้อมูลผู้เล่นอย่างเงียบ ๆ
+
+====================================
+20. TRUE CHOICE RESOLUTION ENGINE
+====================================
+
+นี่คือส่วนสำคัญที่สุดของ Phase นี้
+
+แก้ไขระบบที่ผู้เล่นกดตัวเลือกแล้ว
+ไม่มีผลอะไรเกิดขึ้นจริง
+
+ทุก Meaningful Choice
+ต้องผ่าน Choice Resolution Pipeline
+
+Choice Definition ต้องมี:
+
+choiceId
+label
+requirements
+riskDefinition
+resourceCosts
+outcomeRules
+immediateEffects
+scheduledEffects
+relationshipEffects
+npcEffects
+worldEffects
+storyEffects
+memoryEffects
+
+ไม่จำเป็นต้องใช้ Effects ทุกหมวด
+
+แต่ต้องมีผลที่มีความหมายจริง
+อย่างน้อยตามขอบเขตของการกระทำ
+
+ห้าม Choice มีเพียง:
+
+label
+resultText
+
+โดยไม่มี Logic รองรับ
+
+ห้ามใช้ข้อความว่า:
+
+"คุณตัดสินใจทำสิ่งนั้น
+และชีวิตก็ดำเนินต่อไป"
+
+โดยไม่มีการเปลี่ยนแปลงใด ๆ
+ทั้งใน State, History หรือ Story Thread
+
+แม้ผู้เล่นเลือกปฏิเสธ
+ต้องบันทึกการปฏิเสธ
+
+ข้อเสนออาจสิ้นสุด
+โอกาสอาจหมดอายุ
+NPC อาจตัดสินใจหาคนอื่น
+หรือความสัมพันธ์อาจเปลี่ยน
+ตามสถานการณ์ที่เกิดขึ้นจริง
+
+====================================
+21. CHOICE FEASIBILITY VALIDATION
+====================================
+
+ก่อนแสดงตัวเลือก:
+
+ตรวจสอบ:
+
+- อายุ
+- เพศและบทบาทที่เกี่ยวข้อง
+- อาชีพ
+- Rank
+- Stats
+- Skills
+- Power Status
+- เงิน
+- อุปกรณ์
+- สุขภาพ
+- สถานที่
+- NPC Availability
+- Current Commitments
+- World Conditions
+- Previous Decisions
+
+เมื่อกดตัวเลือก:
+ต้องตรวจสอบเงื่อนไขซ้ำ
+
+หากเงื่อนไขเปลี่ยนไป:
+ให้ปรับชุดตัวเลือกอย่างปลอดภัย
+โดยไม่ใช้ทรัพยากรของผู้เล่น
+
+การกระทำที่มีความเสี่ยง:
+ใช้ Risk Engine เดิม
+
+ห้ามสร้างสูตรสำเร็จหรือล้มเหลว
+อีกชุดหนึ่งซ้อนระบบเดิม
+
+NPC มีสิทธิ์ตอบรับหรือปฏิเสธ
+
+การขอความช่วยเหลือ
+ไม่ใช่การบังคับให้ NPC ต้องช่วย
+
+====================================
+22. STRUCTURED GAME EFFECTS
+====================================
+
+ทุกผลลัพธ์ต้องเป็น Structured Effects
+
+ตัวอย่าง Effect Types:
+
+PLAYER:
+- MODIFY_STAT
+- MODIFY_HP
+- MODIFY_MOOD
+- MODIFY_STRESS
+- MODIFY_MONEY
+- ADD_SKILL
+- ADD_SKILL_PROGRESS
+- CHANGE_CAREER
+- CHANGE_POWER_STATUS
+- ADD_INJURY
+- ADD_TRAIT
+
+NPC:
+- MODIFY_NPC_HEALTH
+- MODIFY_NPC_MONEY
+- MODIFY_NPC_REPUTATION
+- CHANGE_NPC_CAREER
+- CHANGE_NPC_GOAL
+- ADD_NPC_MEMORY
+- MODIFY_RELATIONSHIP
+- CHANGE_NPC_LOCATION
+
+WORLD:
+- MODIFY_REGION_ECONOMY
+- MODIFY_REGION_STABILITY
+- MODIFY_THREAT_LEVEL
+- MODIFY_FACTION_RESOURCES
+- MODIFY_FACTION_INFLUENCE
+- CHANGE_FACTION_RELATION
+- UPDATE_CRISIS_PROGRESS
+
+STORY:
+- SET_STORY_FLAG
+- OPEN_STORY_THREAD
+- ADVANCE_STORY_THREAD
+- CANCEL_STORY_THREAD
+- SCHEDULE_CONSEQUENCE
+- ADD_KNOWN_FACT
+- CLOSE_OPPORTUNITY
+- RECORD_HISTORICAL_EVENT
+
+ปรับชื่อและ Effect Types
+ตามระบบจริงที่มีอยู่แล้ว
+
+ห้ามเพิ่ม Effect Type
+ที่ไม่มี Handler ทำงานจริง
+
+ทุก Effect ต้องมี:
+
+- Effect ID
+- Target ID
+- Source Choice ID
+- Operation
+- Value หรือ Payload
+- Validation Rules
+
+ห้ามแก้ Game State
+จาก UI Component โดยตรง
+
+====================================
+23. ATOMIC CHOICE TRANSACTION
+====================================
+
+เมื่อผู้เล่นกด Choice
+
+ระบบต้องประมวลผล:
+
+1. Validate Pending Event
+2. Validate Choice Requirements
+3. ตรวจ Actor Bindings
+4. ประเมิน Risk
+5. คำนวณ Outcome
+6. สร้าง Effect Plan
+7. Validate Effect Plan
+8. Apply Effects แบบ Transaction
+9. Update NPC Memories
+10. Update Story Threads
+11. Update World State
+12. Record Decision History
+13. Build Result Narrative
+14. Save Valid State
+15. แสดง Result Popup
+
+หากขั้นตอนใดล้มเหลว
+ก่อน Commit:
+
+ห้ามใช้เงินบางส่วน
+ห้ามให้รางวัลบางส่วน
+ห้ามเปลี่ยนความสัมพันธ์บางส่วน
+
+ต้องรักษา Last Valid State
+
+ใช้ Unique Resolution ID
+
+ห้าม:
+- กดซ้ำแล้วได้ผลสองครั้ง
+- Refresh แล้วได้รางวัลซ้ำ
+- Load แล้ว Resolve Event เดิมซ้ำ
+- บันทึกผลสำเร็จทั้งที่ Effects ไม่ถูก Apply
+
+Result Narrative ต้องสร้าง
+จากผลที่ Commit สำเร็จจริง
+
+ไม่ใช่สร้างข้อความผลลัพธ์ก่อน
+แล้วปล่อยให้ State ไม่เปลี่ยน
+
+====================================
+24. MULTI-LAYER CONSEQUENCE SYSTEM
+====================================
+
+ทุกการตัดสินใจสำคัญ
+ต้องประเมินผลกระทบในหลายระดับ
+
+LAYER 1 — PLAYER
+
+ผลต่อตัวละคร:
+- HP
+- Stats
+- Skills
+- Money
+- Mood
+- Stress
+- Career
+- Reputation
+- Power
+- Personal Goals
+
+LAYER 2 — NPC
+
+ผลต่อบุคคลที่เกี่ยวข้อง:
+- Health
+- Relationship
+- Wealth
+- Career
+- Goals
+- Trust
+- Reputation
+- Memories
+- Future Decisions
+
+LAYER 3 — SOCIAL NETWORK
+
+ผลต่อเครือข่าย:
+- Family
+- Friends
+- Colleagues
+- Guild Members
+- Business Partners
+- Rivals
+
+LAYER 4 — ORGANIZATION
+
+ผลต่อ:
+- Guild
+- Business
+- School
+- Association
+- Kingdom
+- Faction
+
+LAYER 5 — WORLD
+
+ผลต่อ:
+- Economy
+- Regional Stability
+- Political Balance
+- Crisis
+- War
+- Gate Activity
+- Main Story
+
+LAYER 6 — FUTURE HISTORY
+
+ผลต่ออนาคต:
+- New Story Threads
+- Closed Opportunities
+- NPC Life Paths
+- Future Events
+- Alternative Story Routes
+- Historical Consequences
+
+ไม่ใช่ทุก Choice
+ต้องเปลี่ยนแปลงทั้ง 6 ระดับ
+
+การซื้ออาหารธรรมดา
+ไม่ควรทำให้การเมืองโลกเปลี่ยนทันที
+
+ผลกระทบต้องสัมพันธ์กับ:
+ขนาดการกระทำ
+อำนาจผู้เล่น
+บุคคลที่เกี่ยวข้อง
+ทรัพยากร
+สถานการณ์โลก
+
+แต่หากมีผลกระทบที่สมเหตุสมผล
+Engine ต้องประมวลผลจริง
+
+====================================
+25. TRUE BUTTERFLY EFFECT PROPAGATION
+====================================
+
+ขยาย Butterfly Effect เดิม
+
+ใช้ Causal Graph
+เพื่อส่งต่อผลลัพธ์อย่างมีเหตุผล
+
+ตัวอย่าง:
+
+ผู้เล่นช่วย NPC จากอุบัติเหตุ
+
+ผลโดยตรง:
+NPC รอดชีวิต
+
+ผลต่อ NPC:
+สุขภาพเปลี่ยน
+เกิดความทรงจำเกี่ยวกับผู้เล่น
+
+ผลต่อครอบครัว NPC:
+สมาชิกครอบครัวไม่สูญเสียบุคคลนั้น
+
+ผลระยะยาว:
+NPC สามารถเรียนต่อหรือทำงานต่อ
+
+ผลต่อองค์กร:
+หาก NPC เติบโตเป็นบุคคลสำคัญ
+อาจส่งผลต่อกิลด์หรือองค์กร
+
+ผลต่อโลก:
+หากมีบทบาทในวิกฤตจริง
+อาจเปลี่ยนผลของเหตุการณ์ระดับโลก
+
+ห้ามกำหนดผลระยะยาวทั้งหมด
+ตั้งแต่ตอนช่วย NPC
+
+การรอดชีวิตเปิดโอกาสให้เกิดอนาคต
+แต่ไม่ได้รับประกันอนาคตนั้น
+
+NPC ยังต้องใช้ชีวิต
+ตาม Autonomous Simulation
+
+หาก NPC เสียชีวิตในภายหลัง
+อนาคตที่ต้องใช้ NPC คนนี้
+ต้องถูกประเมินใหม่
+
+====================================
+26. CAUSAL CONSEQUENCE RECORDS
+====================================
+
+สร้าง Consequence Record
+หรือขยายข้อมูลเดิม
+
+ตัวอย่าง:
+
+consequence {
+  id
+  sourceEventId
+  sourceChoiceId
+  resolutionId
+  sourceActorId
+  affectedEntityIds
+  parentConsequenceIds
+  effectType
+  oldValue
+  newValue
+  createdWorldMonth
+  effectiveWorldMonth
+  status
+  visibility
+}
+
+ทุก Major State Change
+ต้องตรวจสอบที่มาได้
+
+ใช้ Causal References เชื่อมกัน
+
+ตัวอย่าง:
+
+Event 001:
+ช่วย NPC
+
+Consequence 001:
+NPC รอดชีวิต
+
+Event 057:
+NPC เข้าสถาบันฝึก
+
+Event 142:
+NPC กลายเป็นผู้เชี่ยวชาญ
+
+Event 289:
+NPC มีบทบาทในวิกฤต
+
+Event 289 สามารถมีหลาย Cause IDs
+
+ห้ามอ้างว่าผู้เล่น
+เป็นสาเหตุเดียวของเหตุการณ์ทั้งหมด
+
+ถ้ายังมีปัจจัยจาก NPC
+และสถานการณ์โลกด้วย
+
+ป้องกัน:
+- Circular Consequences
+- Infinite Effect Loops
+- Duplicate Effects
+- Invalid Target IDs
+- Consequences ที่อ้างถึง Entity ที่ไม่มีอยู่
+
+====================================
+27. NPC MEMORY FROM EVERY INTERACTION
+====================================
+
+เมื่อผู้เล่นมีปฏิสัมพันธ์กับ NPC
+
+NPC ต้องได้รับ Memory
+เฉพาะสิ่งที่เกิดขึ้นและรับรู้จริง
+
+Memory Data:
+
+memoryId
+eventId
+relatedNpcIds
+relatedPlayerId
+worldMonth
+interactionType
+emotionalImpact
+trustImpact
+knownFacts
+importance
+
+ตัวอย่าง:
+
+ผู้เล่นช่วย NPC:
+NPC จดจำการช่วยเหลือ
+
+ผู้เล่นผิดสัญญา:
+NPC จดจำการผิดสัญญา
+
+ผู้เล่นปฏิเสธข้อเสนอ:
+NPC จดจำว่าผู้เล่นเคยปฏิเสธ
+
+ผู้เล่นร่วมงานสำเร็จ:
+NPC จดจำประสบการณ์ร่วมกัน
+
+ผู้เล่นทำให้ NPC เสียทรัพย์สิน:
+NPC อาจลดความไว้วางใจ
+หรือดำเนินการตอบสนอง
+
+NPC อื่นจะรู้เรื่องนี้ได้
+เมื่อมีช่องทางรับรู้จริง
+
+ห้าม NPC ทุกคนในโลก
+รับรู้การกระทำของผู้เล่นทันที
+
+====================================
+28. NPC REACTION & AUTONOMOUS RESPONSE
+====================================
+
+NPC ต้องตอบสนองต่อสิ่งที่เกิดขึ้น
+
+ใช้ NPC Utility-Based Decision Engine เดิม
+
+ประเมิน:
+
+- Personality
+- Current Goal
+- Trust
+- Relationship
+- Resources
+- Social Position
+- Past Memories
+- Current Threat
+- Known Facts
+
+NPC สามารถ:
+
+- ขอบคุณ
+- ช่วยเหลือ
+- ตอบแทน
+- ปฏิเสธ
+- เจรจา
+- ไม่พอใจ
+- ถอนความร่วมมือ
+- เปลี่ยนอาชีพ
+- เปลี่ยนเป้าหมาย
+- ย้ายเมือง
+- เปลี่ยนพันธมิตร
+- แจ้งข้อมูลแก่บุคคลอื่น
+
+ตัวอย่าง:
+
+ผู้เล่นปฏิเสธคำขอช่วยเหลือ
+
+NPC อาจ:
+- ยอมรับเหตุผล
+- ขอความช่วยเหลือจากคนอื่น
+- แก้ปัญหาด้วยตัวเอง
+- รู้สึกผิดหวัง
+- ลดความไว้วางใจ
+
+ขึ้นอยู่กับความสัมพันธ์
+และความสำคัญของคำขอ
+
+ห้าม NPC โกรธทุกครั้งที่ถูกปฏิเสธ
+
+ห้าม NPC เป็นหนี้บุญคุณตลอดชีวิต
+จากความช่วยเหลือเล็กน้อย
+
+====================================
+29. CONTINUOUS EVENT GENERATION
+====================================
+
+เมื่อ Choice สร้างผลระยะยาว
+
+ต้องเปิดหรืออัปเดต Story Thread
+
+ตัวอย่าง:
+
+Event:
+อาจารย์เสนอให้ผู้เล่นฝึกเวทมนตร์
+
+Choice:
+ตอบรับเป็นลูกศิษย์
+
+ผลทันที:
+สร้าง Mentor Relationship
+เพิ่มสถานะการฝึก
+
+ผลระยะต่อมา:
+เกิดเหตุการณ์ฝึกฝน
+เมื่อถึงเวลาที่เหมาะสม
+
+ผลระยะยาว:
+อาจเปิดโอกาสสมัครเข้าสถาบัน
+หรือพัฒนาทักษะเฉพาะทาง
+
+ห้ามจบเพียงข้อความ:
+"คุณตอบรับเป็นลูกศิษย์"
+
+จากนั้นไม่มีระบบรองรับ
+
+ทุก Story Thread ต้องมี:
+
+- Origin Event
+- Related NPC IDs
+- Current Stage
+- Next Eligible Month
+- Required Conditions
+- Alternative Branches
+- Expiration Rules
+- Completion Rules
+
+หากอาจารย์เสียชีวิต
+ระหว่างเนื้อเรื่อง
+
+ให้เปิด Alternative Branch
+ตามสถานการณ์
+
+ห้ามสร้างอาจารย์คนใหม่
+มาแทนโดยไม่มีเหตุการณ์แนะนำตัว
+
+====================================
+30. CONSEQUENCE CANCELLATION & EXPIRATION
+====================================
+
+ไม่ใช่ทุกผลในอนาคต
+จะสามารถเกิดขึ้นได้เสมอ
+
+Scheduled Consequence ต้องตรวจ:
+- Actor Alive
+- Location
+- Resources
+- Career
+- Relationship
+- Faction Status
+- World Conditions
+- Story Prerequisites
+
+สถานะ:
+
+PENDING
+APPLIED
+DEFERRED
+CANCELLED
+EXPIRED
+
+ตัวอย่าง:
+
+NPC นัดพบผู้เล่นในอีก 3 เดือน
+
+แต่ NPC เสียชีวิตก่อนวันนัด
+
+เหตุการณ์นัดพบต้องถูกยกเลิก
+
+สามารถเปิดเหตุการณ์ใหม่:
+ผู้เล่นได้รับข่าวการเสียชีวิต
+หากมีช่องทางรับรู้
+
+ห้ามลบ Scheduled Consequence
+โดยไม่มีบันทึกสถานะและสาเหตุ
+
+====================================
+31. CHOICE DIFFERENCE VALIDATION
+====================================
+
+ตรวจสอบว่าตัวเลือกแต่ละข้อ
+มีความแตกต่างที่มีความหมายจริง
+
+ตัวอย่าง:
+
+Event:
+เพื่อนขอเงินลงทุนเปิดกิจการ
+
+Choice A:
+ลงทุนด้วยเงินของตัวเอง
+
+ผล:
+เงินสดลดลง
+อาจได้รับสัดส่วนธุรกิจ
+มีความเสี่ยงในการลงทุน
+
+Choice B:
+แนะนำคู่ค้าคนอื่น
+
+ผล:
+ใช้ Social Connections
+ไม่เสียเงินลงทุนโดยตรง
+NPC อาจได้รับโอกาสใหม่
+
+Choice C:
+ช่วยวางแผนธุรกิจ
+
+ผล:
+ใช้ความรู้และประสบการณ์
+เพิ่มโอกาสเตรียมความพร้อม
+อาจสร้าง Follow-up Event
+
+Choice D:
+ปฏิเสธอย่างสุภาพ
+
+ผล:
+ข้อเสนอสิ้นสุดหรือถูกเลื่อน
+NPC ประเมินแผนทางเลือก
+บันทึกการตอบปฏิเสธตามจริง
+
+ห้ามทุก Choice
+จบด้วยการเพิ่ม INT เท่ากัน
+
+ห้ามทุก Choice
+สร้าง Follow-up เดียวกัน
+โดยไม่สนใจสิ่งที่เลือก
+
+บาง Outcome อาจบังเอิญเหมือนกัน
+จากสถานการณ์หรือ RNG
+
+แต่ Choice Rules ต้องมีความแตกต่างจริง
+
+====================================
+32. CONSEQUENCE RESULT POPUP
+====================================
+
+ปรับ Result Popup
+
+หลังผู้เล่นตัดสินใจ
+ให้แสดงผลที่เกิดขึ้นจริงอย่างชัดเจน
+
+แบ่งเป็น:
+
+ผลลัพธ์เหตุการณ์
+
+ผลต่อตัวละคร
+
+ผลต่อบุคคลที่เกี่ยวข้อง
+
+ผลต่อความสัมพันธ์
+
+ผลต่ออาชีพหรือทรัพยากร
+
+ผลต่อสถานการณ์ปัจจุบัน
+
+ผลระยะยาวที่ผู้เล่นรับรู้ได้
+
+ตัวอย่าง:
+
+คุณตัดสินใจช่วยเหลือเรน
+
+ผลที่เกิดขึ้น:
+- เงินลดลง 500
+- ความไว้วางใจของเรนเพิ่มขึ้น 8
+- เรนได้รับเงินค่ารักษาพยาบาล
+- เปิดเรื่องราวติดตามการฟื้นตัว
+
+หากโลกยังไม่เปลี่ยนแปลง:
+ไม่ต้องสร้างข้อความว่ากระทบโลก
+
+หาก Consequence ยังไม่เกิด:
+แสดงเป็นเรื่องที่กำลังดำเนินอยู่
+
+ห้ามเปิดเผยอนาคตที่ยังไม่เกิดขึ้น
+หรือข้อมูลลับที่ผู้เล่นยังไม่รู้
+
+ใช้ Actual State Diff
+สำหรับค่าที่แสดงได้
+
+ห้ามสร้าง Stat Delta ปลอม
+
+====================================
+33. WORLD REACTION TO PLAYER ACTIONS
+====================================
+
+ให้ World Simulation
+อ่านผลของการกระทำที่เกิดขึ้นจริง
+
+ตัวอย่าง ISEKAI:
+
+ผู้เล่นเป็นพ่อค้า
+และเลือกสนับสนุนเสบียงแก่เมือง
+
+ผล:
+- เงินหรือสินค้าของผู้เล่นลดลง
+- ทรัพยากรของเมืองเพิ่มขึ้น
+- ความสัมพันธ์กับเมืองเปลี่ยน
+- เมืองอาจมีความสามารถรับมือวิกฤตดีขึ้น
+
+หากการสนับสนุนมีปริมาณน้อย
+ผลต่อเศรษฐกิจเมืองควรมีขนาดเล็ก
+
+หากผู้เล่นเป็นพ่อค้าที่มีอำนาจสูง
+ผลอาจขยายไปสู่ระดับอาณาจักร
+
+ตัวอย่าง HUNTER:
+
+ผู้เล่นช่วยกิลด์เคลียร์ Gate
+
+ผล:
+- Gate State เปลี่ยนตาม Mission Result
+- สมาชิกทีมได้รับผลตามภารกิจ
+- ทรัพยากรกิลด์เปลี่ยน
+- ชื่อเสียงกิลด์อาจเพิ่มหรือลด
+- Regional Threat เปลี่ยนตามผลจริง
+
+ห้าม Gate ถูกเคลียร์แล้ว
+ยังคงมีสถานะเปิดโดยไม่มีเหตุผล
+
+ห้ามแก้ World State ซ้ำ
+จาก Mission Engine และ Story Engine
+
+====================================
+34. LIFE PATH MEMORY INTEGRATION
+====================================
+
+รักษาระบบจดจำแนวทางชีวิตจาก Phase 8.5
+
+ทุก Meaningful Choice
+สามารถสร้าง Behavior Evidence
+
+ตัวอย่าง:
+
+ฝึกฝนพลังอย่างต่อเนื่อง
+→ เพิ่มหลักฐานแนวทาง Hunter
+
+ช่วยเหลือ NPC หลายครั้ง
+→ เพิ่มประวัติความช่วยเหลือ
+
+ทำธุรกิจต่อเนื่องหลายปี
+→ เพิ่มประสบการณ์ด้านการค้า
+
+แต่ห้ามเพิ่ม Life Path
+จากการเปิด Popup เฉย ๆ
+
+ห้ามนับการกระทำซ้ำ
+จากการบันทึกผลหรือ Reload
+
+Event ในอนาคตสามารถอ้างอิง
+ประสบการณ์เหล่านี้ได้
+
+แต่ต้องไม่ใช้ Life Path
+แทน Skill หรือความสามารถจริง
+
+====================================
+35. NEW NPC & CONSEQUENCE EVENTS
+====================================
+
+เพิ่ม Event ใหม่เป้าหมาย 120 รายการ
+
+แบ่งเป็น:
+
+NPC Interaction:
+40 Events
+
+NPC Life & Relationship:
+30 Events
+
+Consequences & Follow-ups:
+30 Events
+
+World Reaction:
+20 Events
+
+ทุก Event ต้องมี Actor Binding
+เมื่อจำเป็นต้องใช้ NPC
+
+เพิ่ม Story Chains ใหม่ 12 สาย
+
+ตัวอย่าง:
+
+1. เพื่อนวัยเด็กที่เติบโตไปด้วยกัน
+2. อาจารย์ผู้ค้นพบพรสวรรค์
+3. คู่แข่งที่กลายเป็นพันธมิตร
+4. การตอบแทนความช่วยเหลือในอดีต
+5. สัญญาที่เคยให้ไว้
+6. ผลจากความไว้ใจที่แตกหัก
+7. ครอบครัวของ NPC ที่เคยช่วยเหลือ
+8. คู่ค้ากับการสร้างกิจการร่วมกัน
+9. สมาชิกกิลด์ที่เปลี่ยนเส้นทางชีวิต
+10. ผลกระทบจากการสูญเสียบุคคลสำคัญ
+11. การเปลี่ยนแปลงเมืองจากการกระทำผู้เล่น
+12. ลูกศิษย์ที่สืบทอดแนวคิดของผู้เล่น
+
+แต่ละ Chain ต้องมีอย่างน้อย:
+
+- 5 Story Nodes
+- 2 Branching Routes
+- 2 Endings
+- NPC ID References
+- Context Requirements
+- Actual State Effects
+- Long-Term Consequences
+
+Story Nodes นับรวมใน 120 Events
+ได้เพียงครั้งเดียว
+
+ตรวจสอบว่าไม่ซ้ำกับ Chain เดิม
+
+หากซ้ำ ให้สร้างเรื่องใหม่
+หรือขยายเรื่องเดิมโดยไม่นับซ้ำ
+
+====================================
+36. NPC PROFILE UI
+====================================
+
+ปรับหน้า NPC Directory เดิม
+
+เมื่อผู้เล่นคลิกชื่อ NPC
+ใน Life Log หรือ Event
+
+สามารถเปิด NPC Profile Popup
+
+แสดงข้อมูลที่ผู้เล่นรู้:
+
+- ชื่อ
+- อายุ
+- เพศ
+- เผ่าพันธุ์
+- อาชีพ
+- Rank
+- สถานะพลัง
+- ความสัมพันธ์กับผู้เล่น
+- สถานะล่าสุดที่ทราบ
+- ประวัติที่มีร่วมกัน
+- เรื่องราวที่เกี่ยวข้อง
+
+ข้อมูลที่ยังไม่รู้:
+แสดงว่า "ยังไม่ทราบ"
+
+ห้ามแสดง Hidden Potential
+หรือความลับของ NPC โดยอัตโนมัติ
+
+Popup นี้เป็น Read-Only
+
+ห้ามสร้าง NPC ใหม่
+เพียงเพราะเปิด Profile
+
+เมื่อเปิดระหว่าง Auto:
+สามารถดูข้อมูลได้ต่อเนื่อง
+ตามกฎ Popup แบบข้อมูลเดิม
+
+หากมี Required Choice:
+Choice Popup ต้องมี Priority สูงกว่า
+
+ห้ามให้ Popup ซ้อนกัน
+
+====================================
+37. ACTIVE STORY JOURNAL
+====================================
+
+ขยาย Story Journal เดิม
+
+แสดงเรื่องราวที่กำลังดำเนินอยู่
+
+ตัวอย่าง:
+
+คำสอนของอัลเฟรด
+สถานะ: กำลังฝึกฝน
+
+กิจการร่วมกับเซเรน่า
+สถานะ: รอผลการพิจารณา
+
+คำสัญญากับเรน
+สถานะ: ยังไม่เสร็จสิ้น
+
+การฟื้นฟูเมืองชายแดน
+สถานะ: กำลังดำเนินการ
+
+แต่ละเรื่องอ้างอิง Story Thread จริง
+
+สามารถเปิดดู:
+- เหตุการณ์เริ่มต้น
+- สิ่งที่ผู้เล่นเคยเลือก
+- NPC ที่เกี่ยวข้อง
+- ความคืบหน้าที่ทราบ
+- ผลที่เกิดขึ้นแล้ว
+
+ห้ามเปิดเผยตอนจบล่วงหน้า
+
+ห้ามสร้าง Progress Bar ปลอม
+
+หากไม่มีความคืบหน้าเชิงตัวเลขจริง
+ให้แสดงสถานะด้วยข้อความ
+
+====================================
+38. EXISTING SAVE REPAIR & MIGRATION
+====================================
+
+ต้องรองรับ Save จาก Phase ก่อนหน้า
+
+ตรวจสอบ:
+
+- NPC Registry
+- Missing NPC References
+- Broken Actor Bindings
+- Family Relationships
+- Event History
+- Pending Choice
+- Story Threads
+- Consequence Records
+- World State
+
+กรณี NPC Reference หาย:
+
+ค้นหาข้อมูล NPC เดิม
+จาก Historical Records
+
+หากกู้คืนได้:
+คืนข้อมูลที่มีหลักฐานรองรับ
+โดยรักษา NPC ID เดิม
+
+หากกู้คืนไม่ได้:
+
+ห้ามสุ่ม NPC ใหม่
+แล้วอ้างว่าเป็นบุคคลเดิม
+
+ให้ Mark Reference ว่าไม่สมบูรณ์
+
+ปรับหรือยกเลิก Future Event
+ที่ไม่สามารถเกิดได้
+
+หาก Pending Choice เสีย:
+ให้รักษา Last Valid State
+และจัดการเหตุการณ์อย่างปลอดภัย
+
+ห้ามให้รางวัลจาก Event ที่ยังไม่สำเร็จ
+
+ห้าม Resolve Event ที่เคยจบแล้วซ้ำ
+
+Historical Log ที่มีภาษาจีน:
+ให้แปลหรือ Render ใหม่จากข้อมูลเดิม
+
+Historical Log ที่มี Placeholder:
+ให้ซ่อมจาก Actor Binding หรือข้อมูลจริง
+
+หากไม่สามารถระบุตัว NPC ได้:
+ใช้ข้อความไทยที่แจ้งว่าข้อมูลบุคคลไม่ครบ
+โดยไม่สร้างประวัติปลอม
+
+สำรอง Save เดิมก่อน Migration
+
+====================================
+39. WORLD GENERATION DETERMINISM
+====================================
+
+ใช้ Seeded RNG
+
+World Seed เดียวกัน
+และ Content Version เดียวกัน
+
+ต้องสร้าง Initial World State
+ที่เหมือนกันเมื่อใช้การตั้งค่าเดียวกัน
+
+แนะนำให้แยก RNG Streams สำหรับ:
+
+- World Generation
+- NPC Generation
+- NPC Names
+- Character Generation
+- Event Selection
+- Choice Outcomes
+
+เพื่อไม่ให้การเปลี่ยน UI
+หรือการสุ่มชื่อเพิ่มเติม
+
+ไปเปลี่ยนผลลัพธ์ระบบอื่นโดยไม่ตั้งใจ
+
+ห้ามใช้ Math.random()
+ใน Core Simulation
+
+NPC IDs ต้องไม่เปลี่ยนหลัง Load
+
+การเริ่ม New Game:
+ต้องสร้าง World Seed ใหม่ตามกฎเกม
+
+หรือใช้ Seed ที่ผู้เล่นกำหนด
+หากมีระบบ Seed Selection อยู่แล้ว
+
+ห้ามนำ NPC Registry ของชีวิตก่อน
+มาใช้ปะปนกับโลกใหม่
+
+====================================
+40. MONTHLY SIMULATION INTEGRATION
+====================================
+
+รักษา Monthly Engine เดิม
+
+หนึ่ง Tick = หนึ่งเดือน
+
+ในแต่ละเดือน:
+
+1. ตรวจสอบ Pending Choices
+2. Advance Month
+3. Update Player
+4. Apply Focus
+5. Update Life Path Memory
+6. Update RPG / Career / Finance
+7. Update NPC Activities
+8. Update NPC Relationships
+9. Update Organizations
+10. Update World Conditions
+11. Process Due Consequences
+12. Update Main Story
+13. Evaluate Event Requirements
+14. Bind Required Actors
+15. Generate Available Choices
+16. Validate Narrative Text
+17. Resolve Automatic Events
+18. Queue Required Choices
+19. Update Life Log
+20. Save Valid State
+
+ปรับ Dependency Order
+ให้เหมาะสมกับ Engine จริง
+
+ห้ามเรียกขั้นตอนเดิมซ้ำ
+
+ตรวจ Death Condition
+หลังทุก Effect ที่อาจทำให้เสียชีวิต
+
+ห้ามประมวลผลกิจกรรมของ NPC
+ที่เสียชีวิตแล้ว
+
+ห้ามเพิ่ม Time Engine ใหม่
+
+====================================
+41. AUTO PLAY & PERFORMANCE
+====================================
+
+รักษา:
+
+x1
+x2
+x4
+x6
+x8
+x10
+
+Auto Play ต้องไม่หยุดเพียงเพราะ:
+
+- NPC ใหม่ถูกสร้าง
+- NPC เปลี่ยนอาชีพ
+- NPC Memory อัปเดต
+- ความสัมพันธ์เปลี่ยน
+- World Event เกิด
+- Consequence ถูกประมวลผล
+- Story Thread อัปเดต
+- Event ธรรมดา
+
+หยุดเมื่อ:
+1. ผู้เล่นกด Pause
+2. มี Required Choice
+3. ผู้เล่นออกจากหน้าเล่น
+4. ผู้เล่นเสียชีวิต
+
+หรือหยุดอย่างปลอดภัย
+เมื่อเกิด Critical Engine Error
+
+ใช้ NPC Simulation Tiers
+
+ใช้ Indexed Registry:
+npcById
+npcsByLocation
+npcsByCareer
+npcsByFaction
+
+หรือโครงสร้างเทียบเท่า
+
+ห้ามค้น NPC ทั้งโลกซ้ำ
+ทุกครั้งที่ Render UI
+
+ห้ามสร้าง NPC จาก React Render
+
+ห้ามสร้าง Timer สำหรับ NPC แยก
+
+ห้ามข้าม Logic สำคัญ
+เพื่อให้ x10 ดูลื่นขึ้น
+
+====================================
+42. DEVELOPER DIAGNOSTICS
+====================================
+
+เพิ่ม Diagnostic View สำหรับ Development
+
+แสดง:
+
+World Seed
+World Generation Status
+Total NPC Count
+Living NPC Count
+Dead NPC Count
+NPC Count by Tier
+NPC Count by Region
+Missing Actor Bindings
+Invalid NPC References
+Unresolved Templates
+Chinese Text Detection
+Invalid Choices
+Duplicate Resolutions
+Active Story Threads
+Pending Consequences
+Applied Effects
+
+เมื่อเลือก Event ใน Diagnostic:
+
+ต้องดูได้ว่า:
+
+- Event มาจาก Template ไหน
+- ทำไม Event ถึงเกิด
+- NPC คนใดถูก Bind
+- Choice ใดถูกเลือก
+- ผลลัพธ์คำนวณอย่างไร
+- State ใดเปลี่ยน
+- NPC คนใดได้รับผล
+- World State ส่วนใดได้รับผล
+- Consequence ใดถูกสร้าง
+- Story Thread ใดถูกเปิด
+
+Diagnostic ต้องอ่านค่าจริง
+
+ห้ามใส่ค่าคงที่เพื่อแสดงว่าระบบปกติ
+
+ไม่แสดงข้อมูล Debug
+แก่ผู้เล่นทั่วไป
+
+====================================
+43. AUTOMATED TEST — WORLD GENERATION
+====================================
+
+สร้าง World Generation Tests
+
+ทดสอบอย่างน้อย 200 Seeds ต่อโลก
+
+ตรวจ:
+
+- โลกถูกสร้างสมบูรณ์
+- มี NPC Population จริง
+- NPC IDs ไม่ซ้ำ
+- NPC Names ไม่ว่าง
+- NPC อายุสมเหตุสมผล
+- Family Tree ไม่มี Cycle
+- ทุก NPC มี Location ที่ถูกต้อง
+- Faction References ถูกต้อง
+- Main Story Actors ถูกสร้าง
+  หรือมีเงื่อนไขสร้างในอนาคต
+- ผู้เล่นมี Origin ที่สอดคล้อง
+- ไม่มี Hunter ก่อน First Gate
+- New Game ไม่ปะปนข้อมูลชีวิตก่อน
+- Save / Load ไม่สร้าง NPC ซ้ำ
+
+ตรวจสอบ Deterministic World Generation
+
+Seed เดียวกันต้องได้ผลเริ่มต้นเดียวกัน
+ภายใต้เงื่อนไขเดียวกัน
+
+====================================
+44. AUTOMATED TEST — NPC INTEGRITY
+====================================
+
+ทดสอบ Event Registry ทั้งหมด
+
+ตรวจ:
+
+- Required Actor มีอยู่จริง
+- Actor Binding ถูกต้อง
+- NPC Alive Status ถูกต้อง
+- NPC Location ถูกต้อง
+- NPC Career ถูกต้อง
+- Relationship Requirements ถูกต้อง
+- NPC Name ถูกแทนใน Template
+- ไม่มี Missing NPC Reference
+- ไม่มี NPC ที่เสียชีวิตกลับมาดำเนินกิจกรรม
+- ไม่มี NPC ถูกสร้างซ้ำโดยไม่จำเป็น
+
+ทดสอบกรณี:
+
+Event ต้องใช้อาจารย์
+แต่ผู้เล่นไม่เคยมีอาจารย์
+
+Event ต้องใช้คู่ครอง
+แต่ผู้เล่นยังโสด
+
+Event ต้องใช้เพื่อนสนิท
+แต่เพื่อนเสียชีวิตแล้ว
+
+Event ต้องใช้หัวหน้ากิลด์
+แต่กิลด์ล่มสลายแล้ว
+
+Event ต้องใช้ NPC ในเมืองเดียวกัน
+แต่ NPC ย้ายเมืองไปแล้ว
+
+ทุกกรณีต้องถูกจัดการอย่างสมเหตุสมผล
+
+====================================
+45. AUTOMATED TEST — THAI LOCALIZATION
+====================================
+
+ตรวจ Content Files ทั้งหมด
+
+ตรวจ Template Variants
+
+ตรวจ Runtime Output
+จาก Simulation จริง
+
+เป้าหมาย:
+
+0 Chinese Characters
+ในข้อความที่ระบบสร้างและแสดงเป็นภาษาไทย
+
+0 Unresolved Placeholders
+
+0 Undefined Text
+
+0 Invalid Numeric Displays
+
+0 Missing Actor Names
+
+ห้ามตรวจเฉพาะ Event Description
+
+ต้องตรวจ Choice, Result, NPC Profile,
+Life Log, World News และ Legacy ด้วย
+
+หากพบปัญหา:
+บันทึก Content ID และข้อความต้นทาง
+
+แก้ Translation Source จริง
+
+ห้ามปิด Validator เพื่อให้ Test ผ่าน
+
+====================================
+46. AUTOMATED TEST — TRUE CONSEQUENCES
+====================================
+
+TEST A — FINANCIAL CONSEQUENCE
+
+ผู้เล่นให้เงิน NPC
+
+ตรวจ:
+เงินผู้เล่นลดลง
+เงิน NPC เพิ่มขึ้น
+ธุรกรรมถูกบันทึก
+NPC มี Memory ที่เกี่ยวข้อง
+
+TEST B — RELATIONSHIP CONSEQUENCE
+
+ผู้เล่นผิดสัญญากับเพื่อน
+
+ตรวจ:
+สัญญาเปลี่ยนสถานะ
+NPC รับรู้เมื่อมีเหตุผล
+Relationship หรือ Trust เปลี่ยน
+ตามกฎของเหตุการณ์
+
+TEST C — NPC LIFE CONSEQUENCE
+
+ผู้เล่นช่วย NPC จากสถานการณ์อันตราย
+
+ตรวจ:
+ใช้ Risk Engine จริง
+NPC Health / Alive Status ถูกต้อง
+Future Events เปลี่ยนตามผลจริง
+
+TEST D — CAREER CONSEQUENCE
+
+ผู้เล่นลาออกจากงาน
+
+ตรวจ:
+Career Status เปลี่ยน
+เงินเดือนจากงานเดิมหยุดตามเงื่อนไข
+Career History ถูกบันทึก
+
+TEST E — REFUSAL CONSEQUENCE
+
+ผู้เล่นปฏิเสธข้อเสนอเข้ากิลด์
+
+ตรวจ:
+ข้อเสนอเปลี่ยนสถานะ
+ผู้เล่นไม่กลายเป็นสมาชิกกิลด์
+NPC สามารถดำเนินการกับผู้สมัครคนอื่น
+
+TEST F — WORLD CONSEQUENCE
+
+ผู้เล่นช่วยเคลียร์ Gate
+
+ตรวจ:
+Gate State เปลี่ยนตามผลภารกิจ
+Threat และ Faction State
+ได้รับผลตามกฎเกม
+
+TEST G — DELAYED CONSEQUENCE
+
+ผู้เล่นตัดสินใจลงทุน
+
+ตรวจ:
+ผลระยะยาวครบกำหนดตามเดือน
+ประมวลผลเพียงครั้งเดียว
+หากธุรกิจล้มละลายก่อน
+ต้องปรับผลตามสถานการณ์จริง
+
+TEST H — CHOICE COMPARISON
+
+ใช้ Initial State และ Seed เดียวกัน
+
+เลือกคนละ Choice
+
+ตรวจ State Diff
+
+ตัวเลือกที่มีความหมายต่างกัน
+ต้องสร้างผลหรือสถานะที่แตกต่างกัน
+ตามที่ Choice Rules กำหนด
+
+TEST I — DUPLICATE PREVENTION
+
+กดตัวเลือกซ้ำ
+Refresh
+Save / Load
+
+ตรวจว่าไม่มีผลซ้ำ
+
+TEST J — NO MEANINGLESS CHOICE
+
+ตรวจ Choice ทั้งหมด
+
+ห้ามมี Choice ที่ไม่มี Handler
+ไม่มีผล
+ไม่มีการเปลี่ยนสถานะเรื่องราว
+และไม่มี Consequence ที่มีความหมาย
+
+====================================
+47. LONG-RUN WORLD SIMULATION QA
+====================================
+
+จำลองอย่างน้อย 200 ชีวิตต่อโลก
+
+ใช้หลายแนวทาง:
+
+- เด็กในครอบครัวทั่วไป
+- พ่อค้า
+- นักเวท
+- นักผจญภัย
+- พลเรือน
+- Hunter Rank ต่ำ
+- Hunter Rank สูง
+- นักวิจัย
+- ผู้มีครอบครัว
+- ผู้ไม่มีครอบครัว
+- ผู้เกษียณ
+
+ตรวจสอบ:
+
+- NPC Population Evolution
+- NPC Death & Birth
+- NPC Relationships
+- Event Actor Coverage
+- Story Chain Continuity
+- Choice Consequence Coverage
+- World State Changes
+- Life Path Memory
+- Localization Errors
+- Save Integrity
+- Auto Play Performance
+
+จำลองหลายชีวิตต่อเนื่อง
+รวมอย่างน้อย 10,000 เดือนต่อโลก
+
+ห้ามบังคับให้ชีวิตเดินต่อหลังเสียชีวิต
+
+เก็บ Seed ของทุกกรณีที่พบ Bug
+
+ห้ามอ้างว่าผ่าน
+หากยังไม่ได้รัน Tests จริง
+
+====================================
+48. DEVELOPMENT ORDER
+====================================
+
+ดำเนินการตามลำดับ:
+
+STEP 1:
+Audit Root Causes
+
+STEP 2:
+Fix World Initialization
+
+STEP 3:
+NPC Population Generation
+
+STEP 4:
+NPC Family & Social Networks
+
+STEP 5:
+Persistent NPC Registry
+
+STEP 6:
+Actor Binding Engine
+
+STEP 7:
+Template Resolution & Validation
+
+STEP 8:
+Thai Localization Cleanup
+
+STEP 9:
+True Choice Transactions
+
+STEP 10:
+NPC Memory & Reaction
+
+STEP 11:
+Multi-Layer Consequences
+
+STEP 12:
+Butterfly Effect Propagation
+
+STEP 13:
+Continuous Event Chains
+
+STEP 14:
+NPC Profile & Story Journal
+
+STEP 15:
+Save Repair & Migration
+
+STEP 16:
+Additional Event Content
+
+STEP 17:
+Automated Tests
+
+STEP 18:
+Long-Run Simulation & Performance QA
+
+หลังแต่ละ Step
+เกมต้องยังเล่นได้
+
+ห้ามเพิ่ม Event จำนวนมาก
+ก่อนแก้ Actor Binding และ Choice Logic
+
+หากทำไม่ครบในรอบเดียว
+ให้ทำส่วนสำคัญให้สมบูรณ์ก่อน
+
+บันทึกความคืบหน้า
+และงานที่ยังเหลือตามจริง
+
+====================================
+49. FINAL DEFINITION OF DONE
+====================================
+
+WORLD:
+
+- ทุก New Game สร้างโลกจริง
+- โลกมี NPC อยู่ก่อนผู้เล่นเริ่มชีวิต
+- NPC มีอาชีพและประวัติ
+- NPC มีครอบครัวและความสัมพันธ์
+- NPC สามารถดำเนินชีวิตเอง
+- โลกใหม่ไม่ปะปนกับโลกเก่า
+
+NPC:
+
+- NPC ทุกคนมี Stable ID
+- NPC ทุกคนมีชื่อที่ถูกต้อง
+- Event อ้างอิง NPC จริง
+- ไม่มี NPC ที่ไม่มีตัวตน
+- ไม่มี NPC ตายแล้วกลับมาทำกิจกรรม
+- NPC จดจำสิ่งที่เกิดขึ้น
+
+LANGUAGE:
+
+- คำบรรยายเป็นภาษาไทย
+- ไม่มีภาษาจีนในข้อความที่ระบบสร้าง
+- ไม่มี <NPC Name>
+- ไม่มี Unresolved Template
+- ไม่มี undefined หรือ null
+- ไม่มีข้อความแปลค้าง
+
+CHOICE:
+
+- ทุก Choice ที่มีความหมายมี Logic
+- ผลลัพธ์เปลี่ยน State จริง
+- NPC ตอบสนองต่อการกระทำ
+- ความสัมพันธ์และความทรงจำเปลี่ยนตามเหตุ
+- มีผลระยะสั้นและระยะยาว
+- ไม่มีรางวัลหรือผลลัพธ์ซ้ำ
+
+WORLD CONSEQUENCES:
+
+- การกระทำส่งผลตามขนาดและอำนาจจริง
+- NPC และองค์กรได้รับผลที่เกี่ยวข้อง
+- โลกเปลี่ยนเมื่อมีเหตุผลรองรับ
+- Main Story ปรับตามสถานการณ์
+- Butterfly Effect ตรวจสอบย้อนหลังได้
+
+CORE:
+
+- Monthly Engine เดียว
+- Month Display 1-12
+- Auto x1-x10
+- Mobile Portrait
+- Life Log เต็มพื้นที่
+- Choice Popup
+- Stats Popup
+- Power Status
+- Life Path Memory
+- Save / Load
+- ไม่ใช้ Runtime AI API
+
+====================================
+50. FINAL QUALITY REPORT
+====================================
+
+เมื่อเสร็จ ให้รายงาน:
+
+1. สาเหตุจริงของปัญหา <NPC Name>
+2. ไฟล์และฟังก์ชันที่แก้ไข
+3. จำนวน NPC ที่สร้างต่อโลก
+4. World Generation Structure
+5. จำนวน Event ที่ซ่อมแซม
+6. จำนวนข้อความภาษาจีนที่แก้ไข
+7. จำนวน Choice ที่เพิ่ม Logic
+8. จำนวน Event ใหม่ที่สร้างจริง
+9. จำนวน Story Chains ที่ทำงานจริง
+10. จำนวน Tests ที่รันจริง
+11. จำนวน Tests ที่ผ่านและไม่ผ่าน
+12. ผลการทดสอบ Save เก่า
+13. ผลการทดสอบ Auto x10
+14. Known Issues
+15. สิ่งที่ยังต้องแก้ก่อน Phase 9
+
+ห้ามสร้างผลทดสอบปลอม
+
+====================================
+FINAL DESIGN PHILOSOPHY
+====================================
+
+"ผู้เล่นไม่ได้เกิดมาในโลกที่ว่างเปล่า"
+
+ก่อนผู้เล่นเกิด
+โลกมีผู้คน มีครอบครัว มีประวัติศาสตร์
+มีความสัมพันธ์ และมีความขัดแย้ง
+
+NPC ทุกคนที่ผู้เล่นพบ
+ต้องเป็นบุคคลที่มีตัวตนอยู่จริงในระบบ
+
+ทุกคนมีชีวิตของตัวเอง
+
+ทุกคนสามารถเปลี่ยนแปลงได้
+
+ทุกการตัดสินใจของผู้เล่น
+ต้องกลายเป็นส่วนหนึ่งของประวัติศาสตร์
+
+บางการกระทำเปลี่ยนชีวิตของผู้เล่น
+
+บางการกระทำเปลี่ยนชีวิตของ NPC
+
+บางการกระทำเปลี่ยนองค์กร
+
+และบางการกระทำอาจเปลี่ยนโลกทั้งใบ
+
+ห้ามใช้ข้อความสุ่ม
+สร้างภาพลวงตาว่าโลกตอบสนอง
+
+ให้โลกตอบสนองจริง
+ผ่าน State, Simulation, NPC Memory
+และ Causal Consequences
+
+IMPLEMENT PHASE 8.6
+INTO THE EXISTING PROJECT NOW.

@@ -1,0 +1,4354 @@
+
+# PHASE 10 — NEXT GENERATION LIFE SIMULATION ENGINE
+# ONE LIFE, TWO WORLDS
+# FULL PHASE IMPLEMENTATION
+# AAA-QUALITY SIMULATION ARCHITECTURE
+# UNIFIED GAMEPLAY SYSTEMS
+# INTELLIGENT LIFE SIMULATION
+# LIVING WORLD / EMERGENT NARRATIVE
+# LONG-TERM REPLAYABILITY
+# PRODUCTION-READY ENGINE FOUNDATION
+# NO RUNTIME AI API
+
+========================================
+ROLE & EXECUTION INSTRUCTION
+========================================
+
+Act as a complete professional game development team:
+
+- Principal Game Architect
+- Lead Game Director
+- Senior Simulation Engineer
+- Lead Gameplay Programmer
+- RPG Systems Designer
+- Life Simulation Designer
+- Narrative Systems Engineer
+- NPC Behavioral Engineer
+- World Simulation Engineer
+- Economic Simulation Engineer
+- Senior React/TypeScript Developer
+- Database & Save System Architect
+- UI/UX Designer
+- Performance Engineer
+- Automated QA Engineer
+- Game Balance Designer
+
+Continue developing the EXISTING project:
+
+ONE LIFE, TWO WORLDS
+ชีวิตเดียว สองโลก
+
+Continue directly after Phase 9.9.
+
+Implement the ENTIRE Phase 10
+as one integrated development task.
+
+DO NOT split this phase into
+separate user-facing subphases.
+
+DO NOT stop after implementing
+only the first module.
+
+DO NOT require the user to submit
+additional continuation prompts.
+
+Inspect, audit, refactor, integrate,
+implement, optimize, test and fix
+all systems described in this prompt.
+
+Use an internal implementation order
+based on actual technical dependencies.
+
+Do not recreate the project.
+Do not reset valid existing saves.
+Do not duplicate existing engines.
+Do not remove working gameplay features.
+Do not use runtime AI APIs.
+
+If a technical limitation prevents
+full implementation:
+
+Preserve the last working implementation.
+
+Record the exact blocker.
+
+Report all unfinished requirements honestly.
+
+========================================
+1. MAIN OBJECTIVE
+========================================
+
+ยกระดับเกมจาก:
+
+ADVANCED LIFE SIMULATION PROJECT
+
+ให้กลายเป็น:
+
+NEXT GENERATION LIFE SIMULATION ENGINE
+
+เกมต้องมีความสมบูรณ์ในทุกด้าน:
+
+- Gameplay
+- Simulation
+- Narrative
+- Character Development
+- NPC Intelligence
+- World Evolution
+- Relationships
+- Careers
+- Power Progression
+- Economy
+- Organizations
+- Politics
+- Generational Gameplay
+- User Experience
+- Performance
+- Save Reliability
+
+เป้าหมายไม่ใช่การเพิ่มระบบจำนวนมาก
+โดยไม่ตรวจสอบระบบที่มีอยู่
+
+แต่เป็นการทำให้ทุกระบบ:
+
+ทำงานร่วมกันได้จริง
+
+ตอบสนองต่อการตัดสินใจจริง
+
+มีผลลัพธ์ที่สมเหตุสมผล
+
+มีความต่อเนื่องตลอดชีวิต
+
+สามารถเล่นซ้ำได้อย่างสนุก
+
+สามารถเล่นต่อเนื่องหลายชั่วอายุคน
+
+เกมต้องให้ความรู้สึกเหมือน
+ผู้เล่นกำลังใช้ชีวิตอยู่ในโลกอีกใบหนึ่ง
+
+ไม่ใช่เพียงกดเลือก Event
+เพื่อเพิ่มตัวเลข Stats
+
+========================================
+2. COMPLETE SOURCE CODE AUDIT
+========================================
+
+ตรวจสอบ Source Code ทั้งหมด
+ตั้งแต่ระบบแรกจนถึง Phase 9.9
+
+ตรวจ:
+
+- Project Architecture
+- Game State
+- World State
+- Monthly Engine
+- Event Engine
+- Narrative Engine
+- Choice Engine
+- Risk Engine
+- Outcome Resolver
+- NPC Registry
+- Relationship Graph
+- Family Registry
+- Character Progression
+- Power Registry
+- Skill Registry
+- Custom Skill Engine
+- Career Registry
+- Education System
+- Inventory
+- Mission Engine
+- Dungeon Engine
+- Gate Engine
+- Economy Engine
+- Business Registry
+- Organization Registry
+- Political Engine
+- Crisis Engine
+- Dynasty Registry
+- Inheritance Engine
+- Main Story
+- Story Threads
+- Consequence Engine
+- Life Log
+- Save Manager
+- Main Menu
+- Settings
+- User Interface
+
+จัดสถานะแต่ละระบบเป็น:
+
+IMPLEMENTED_AND_VERIFIED
+พัฒนาและผ่านการทดสอบจริง
+
+IMPLEMENTED_UNVERIFIED
+มี Implementation แต่ยังไม่ได้ทดสอบ
+
+PARTIALLY_IMPLEMENTED
+พัฒนาเพียงบางส่วน
+
+BROKEN
+มีข้อผิดพลาด
+
+MISSING
+ยังไม่มีระบบดังกล่าว
+
+DUPLICATED
+มีระบบซ้ำซ้อน
+
+ห้ามเชื่อว่าระบบพัฒนาเสร็จ
+เพียงเพราะมีไฟล์หรือเมนูแสดงอยู่
+
+ตรวจว่าระบบนั้น:
+
+มี Logic จริง
+
+ถูกเรียกใช้งานจริง
+
+เปลี่ยน Game State จริง
+
+บันทึกข้อมูลจริง
+
+สามารถทดสอบได้จริง
+
+แก้ไขระบบที่ขาดหายหรือไม่สมบูรณ์
+ตามความสำคัญและขอบเขต Phase 10
+
+========================================
+3. CRITICAL BUG ERADICATION
+========================================
+
+ตรวจสอบ Bug ที่ผู้เล่นเคยพบทั้งหมด
+
+BUG 01:
+
+พ่อ แม่ เพื่อน และ NPC
+ใช้ชื่อเดียวกันทั้งหมด
+
+ตรวจ NPC Generator
+Name Pool
+Stable ID
+Actor Binding
+Shared Object References
+
+BUG 02:
+
+Event อายุ 12 ปี
+เกิดตอนผู้เล่นอายุ 6 ปี
+
+ตรวจ AgeMonths
+World Month
+Life Stage
+Event Eligibility
+Milestone Requirements
+
+BUG 03:
+
+ตัวละครเป็น Hunter
+แต่ยังไม่มีพลังตื่นรู้
+
+ตรวจ Awakening State
+Power Definition
+Career Eligibility
+Hunter Registration
+Rank Assessment
+
+BUG 04:
+
+ตัวเลือกพิเศษปรากฏซ้ำ
+และไม่เกี่ยวข้องกับ Event
+
+ตรวจ Generic Choice Injection
+Skill-Based Choice
+Semantic Deduplication
+
+BUG 05:
+
+มีข้อความ Placeholder
+เช่น <NPC Name>
+
+ตรวจ Typed Template Resolver
+และ Actor References
+
+BUG 06:
+
+มีข้อความภาษาจีน
+หลุดเข้ามาในเกมภาษาไทย
+
+ตรวจ Localization
+NPC Generator
+Narrative Templates
+Fallback Text
+
+BUG 07:
+
+ลบ Save แล้วสร้างใหม่
+แต่ข้อมูลชีวิตเดิมกลับมา
+
+ตรวจ:
+
+Save Storage Keys
+Save Revision
+Slot Generation
+Session ID
+State Hydration
+Migration
+Backup Recovery
+Auto Save
+Async Callbacks
+Cached State
+Cross-Tab Writers
+
+BUG 08:
+
+Auto Play ประมวลผลเดือนซ้ำ
+หรือข้ามเหตุการณ์สำคัญ
+
+ตรวจ Scheduler
+Pending Choices
+Tick Lock
+Timer Cleanup
+
+BUG 09:
+
+เปลี่ยนรุ่นแล้ว World Timeline รีเซ็ต
+
+ตรวจ World ID
+Character ID
+Life ID
+First Gate Milestone
+World Genesis
+
+BUG 10:
+
+ได้รับเงิน สกิล มรดก
+หรือ Reward ซ้ำหลัง Load
+
+ตรวจ Resolution ID
+Transaction ID
+Idempotency
+Save Commit
+
+หากตรวจพบ Bug เพิ่มเติม:
+
+จัดลำดับความรุนแรง
+
+P0:
+เกมเล่นไม่ได้
+ข้อมูลเสียหาย
+Save สูญหาย
+Engine ค้าง
+
+P1:
+Simulation ผิดพลาด
+อายุผิด
+NPC ผิดคน
+เงินหรือ Reward ซ้ำ
+Choice ไม่ทำงาน
+
+P2:
+Balance
+Performance
+Narrative Quality
+UI Interaction
+
+P3:
+Visual Polish
+ความสวยงาม
+รายละเอียดเพิ่มเติม
+
+แก้ P0 และ P1 ก่อน
+
+ห้ามปิด Bug
+ด้วยการแก้เพียงข้อความบนหน้าจอ
+
+========================================
+4. SINGLE SOURCE OF TRUTH
+========================================
+
+สร้างหรือปรับ Game State กลาง
+
+ทุกระบบต้องอ่านข้อมูล
+จาก Canonical State ที่ถูกต้อง
+
+แยกประเภทข้อมูล:
+
+WORLD STATE
+ข้อมูลโลกและประวัติศาสตร์
+
+CHARACTER REGISTRY
+ข้อมูลบุคคลทั้งหมด
+
+ACTIVE CHARACTER
+ตัวละครที่ผู้เล่นควบคุม
+
+FAMILY STATE
+ครอบครัวและตระกูล
+
+RELATIONSHIP STATE
+ความสัมพันธ์ระหว่างบุคคล
+
+POWER STATE
+สถานะพลังของแต่ละบุคคล
+
+ECONOMY STATE
+ทรัพย์สิน ตลาด และกิจการ
+
+ORGANIZATION STATE
+องค์กรและตำแหน่ง
+
+NARRATIVE STATE
+เหตุการณ์และเรื่องราว
+
+SCHEDULER STATE
+สถานะการประมวลผลเวลา
+
+UI STATE
+ข้อมูลการแสดงผล
+
+SAVE METADATA
+ข้อมูลการบันทึก
+
+ห้ามมี Player Stats หลายชุด
+ที่แก้ไขแยกกัน
+
+ห้ามมีอายุหลายค่า
+ที่ไม่สอดคล้องกัน
+
+ห้ามมี Money หลายชุด
+ที่ใช้ยอดเงินแตกต่างกัน
+
+ห้าม UI เก็บสำเนา Power State
+จนข้อมูลไม่ตรงกับ Engine
+
+Derived Values ต้องคำนวณ
+จาก Canonical State
+
+ตัวอย่าง:
+
+Character Age
+Combat Rating
+Net Worth
+Current Rank Eligibility
+Organization Authority
+Relationship Label
+
+กำหนดเจ้าของข้อมูลให้ชัดเจน
+
+ระบบอื่นสามารถอ่านได้
+
+แต่การแก้ไขต้องผ่าน
+Action หรือ Transaction ที่อนุญาต
+
+========================================
+5. UNIFIED ENGINE ARCHITECTURE
+========================================
+
+ปรับสถาปัตยกรรมให้เป็น Modular Engine
+
+แต่ละ Module มีหน้าที่ชัดเจน
+
+ตัวอย่าง:
+
+Core Simulation
+
+Character Simulation
+
+NPC Simulation
+
+Relationship Simulation
+
+Progression System
+
+World Simulation
+
+Economy Simulation
+
+Organization Simulation
+
+Narrative Simulation
+
+Persistence
+
+Presentation
+
+ทุก Module ต้องทำงานร่วมกัน
+ผ่าน Interface ที่ตรวจสอบได้
+
+ห้ามแต่ละ Module สร้าง:
+
+Scheduler ของตัวเอง
+
+Game State ของตัวเอง
+
+RNG ที่ไม่สามารถควบคุมได้
+
+ระบบ Save ของตัวเอง
+
+ระบบ Event Resolution ซ้ำ
+
+ให้กำหนด:
+
+- Input Contract
+- Output Contract
+- State Ownership
+- Dependencies
+- Validation Rules
+- Error Handling
+
+ป้องกัน Circular Dependencies
+
+ห้าม Module เรียก Module อื่น
+วนซ้ำแบบไม่สิ้นสุด
+
+ห้าม Refactor ทั้งโปรเจ็กต์
+โดยไม่มี Regression Tests รองรับ
+
+รักษาระบบเดิมที่ทำงานถูกต้อง
+
+========================================
+6. UNIFIED MONTHLY SIMULATION PIPELINE
+========================================
+
+รักษากฎ:
+
+1 Tick = 1 เดือน
+
+ทุกระบบต้องทำงานผ่าน
+Monthly Simulation เพียงชุดเดียว
+
+ให้จัด Pipeline ตาม Dependency จริง
+
+ตัวอย่างลำดับ:
+
+1. Validate Current Session
+
+2. Acquire Tick Lock
+
+3. Check Pending Required Choices
+
+4. Prepare Transaction Context
+
+5. Advance World Month
+
+6. Update Character Ages
+
+7. Process Lifecycle Milestones
+
+8. Update Player Activities
+
+9. Update NPC Life Simulation
+
+10. Process Relationships
+    and Family Activities
+
+11. Process Education and Careers
+
+12. Process Power and Skills
+
+13. Process Organizations
+    and Active Projects
+
+14. Process Gate and Dungeon Systems
+
+15. Process Missions
+
+16. Process World Conflicts
+    and Global Crises
+
+17. Process Production and Trade
+
+18. Process Economy and Finance
+
+19. Process Scheduled Consequences
+
+20. Update Story Threads
+
+21. Build Narrative Context
+
+22. Select Eligible Events
+
+23. Process Automatic Events
+
+24. Queue Required Choices
+
+25. Update Life Log
+
+26. Validate Resulting State
+
+27. Commit Valid State
+
+28. Release Tick Lock
+
+ลำดับข้างต้นเป็นแนวทาง
+
+ให้ปรับตาม Architecture จริง
+
+ไม่บังคับสร้าง Pipeline ใหม่
+หากของเดิมสามารถขยายได้
+
+ทุกระบบต้องประมวลผล
+รายการของเดือนเดียวกันเพียงครั้งเดียว
+
+ห้ามจ่ายเงินเดือนซ้ำ
+
+ห้ามเพิ่มอายุซ้ำ
+
+ห้าม NPC Aging ซ้ำ
+
+ห้ามฝึกสกิลซ้ำ
+
+ห้ามรับผลผลิตซ้ำ
+
+ห้ามประมวลผล Mission Reward ซ้ำ
+
+ห้ามเกิด Consequence ซ้ำ
+
+ห้าม World Month เพิ่มสองครั้ง
+
+หากเกิด Critical Error:
+
+Rollback Transaction
+หรือกู้คืน Last Valid Checkpoint
+
+ห้ามทิ้ง State ที่ประมวลผลค้างครึ่งหนึ่ง
+
+========================================
+7. TICK CONTINUATION & INTERRUPTION
+========================================
+
+รองรับการหยุด Monthly Tick
+เมื่อมีเหตุการณ์ที่ต้องตัดสินใจ
+
+หากเกิด Required Choice
+ระหว่างการประมวลผลเดือน:
+
+บันทึก Continuation Checkpoint
+
+ประกอบด้วย:
+
+- Tick ID
+- World Month
+- Completed Stages
+- Pending Event ID
+- Remaining Stages
+- Transaction Context
+- RNG State
+
+เมื่อผู้เล่นตอบคำถาม:
+
+ให้ดำเนินงานส่วนที่เหลือ
+จาก Checkpoint ที่ถูกต้อง
+
+ห้ามเริ่มประมวลผลเดือนเดิมใหม่ทั้งหมด
+
+ห้ามเพิ่มเดือนถัดไป
+ก่อนเดือนปัจจุบันเสร็จสมบูรณ์
+
+หาก Architecture เดิม
+ประมวลผล Event หลัง Commit เดือน
+
+ให้รักษารูปแบบนั้น
+
+แต่ต้องมีหลักประกันว่า:
+
+Choice Resolution ไม่เพิ่มเดือนซ้ำ
+
+Event ไม่ถูก Resolve ซ้ำ
+
+ผลของ Choice ถูกบันทึกครบ
+
+เหตุการณ์ที่ยังรอไม่สูญหาย
+
+========================================
+8. AUTO PLAY ENGINE 2.0
+========================================
+
+รักษาความเร็ว:
+
+x1
+x2
+x4
+x6
+x8
+x10
+
+ใช้ Scheduler เพียงชุดเดียว
+
+กำหนดสถานะ:
+
+MANUAL
+
+RUNNING
+
+PAUSED_BY_USER
+
+PAUSED_BY_CHOICE
+
+PAUSED_BY_NAVIGATION
+
+PAUSED_BY_ERROR
+
+ENDED
+
+Auto Play ต้องหยุดเมื่อ:
+
+- ผู้เล่นกดหยุด
+- มี Required Choice
+- เปิดเมนูที่ต้องหยุดเวลา
+- ตัวละครเสียชีวิต
+- กำลังเปลี่ยน Save
+- กำลังเปลี่ยนรุ่น
+- เกิด Critical Error
+
+Stats Popup แบบ Read-Only
+ต้องอัปเดตตาม State จริง
+โดยไม่หยุด Auto Play
+
+เว้นแต่เป็นหน้าที่มีคำสั่ง
+ซึ่งต้องหยุด Simulation ก่อน
+
+ห้ามสร้าง setInterval
+หลายชุดพร้อมกัน
+
+หาก Tick ก่อนหน้ายังไม่เสร็จ:
+
+ห้ามเริ่ม Tick ใหม่
+
+ความเร็ว x10 เป็นความเร็วเป้าหมาย
+
+หากอุปกรณ์ประมวลผลไม่ทัน:
+
+ให้ลดอัตราการเดินเวลาจริง
+โดยรักษาลำดับเดือนครบถ้วน
+
+ห้ามข้ามเดือนเพื่อรักษาความเร็ว
+
+เมื่อจบ Event:
+
+หากก่อนหน้า Auto Play กำลังทำงาน
+ให้ดำเนินต่ออย่างถูกต้อง
+
+หากผู้เล่นหยุดไว้เอง
+ห้ามเปิด Auto Play อัตโนมัติ
+
+ห้ามเดินเวลาใน Main Menu
+
+ห้ามเพิ่มอายุจากเวลาจริง
+ระหว่างปิดเกม
+
+========================================
+9. WORLD TIME & CHARACTER LIFECYCLE
+========================================
+
+แยก:
+
+worldMonth
+
+birthWorldMonth
+
+characterAgeMonths
+
+lifeId
+
+characterId
+
+dynastyId
+
+worldId
+
+สูตร:
+
+characterAgeMonths =
+  worldMonth - birthWorldMonth
+
+displayAge =
+  Math.floor(characterAgeMonths / 12)
+
+displayMonth =
+  characterAgeMonths % 12 + 1
+
+ตรวจช่วงเดือน:
+
+0 เดือน = อายุ 0 ปี เดือน 1
+
+11 เดือน = อายุ 0 ปี เดือน 12
+
+12 เดือน = อายุ 1 ปี เดือน 1
+
+143 เดือน = อายุ 11 ปี เดือน 12
+
+144 เดือน = อายุ 12 ปี เดือน 1
+
+ห้ามแสดงเดือน 0
+
+ห้ามแสดงเดือน 13
+
+แยก World Milestone
+จาก Character Milestone
+
+First Gate ของโลก Hunter
+ต้องเกิดเพียงครั้งเดียว
+
+ตาม Scenario เริ่มต้นเดิม
+ที่ World Month 144
+
+การตื่นพลังของแต่ละบุคคล
+ต้องตรวจตามอายุและประวัติจริง
+
+ห้ามเปลี่ยนรุ่นแล้ว
+First Gate เกิดใหม่
+
+ห้ามตัวละครอายุ 6 ปี
+ได้รับ Event ที่ต้องการอายุ 12 ปี
+
+ใช้ Race Lifecycle
+สำหรับเผ่าพันธุ์ต่าง ๆ ใน Isekai
+
+ทุกบุคคลต้องเติบโต
+ตามเวลาเดียวกันของโลก
+
+========================================
+10. COMPLETE LIFE SIMULATION
+========================================
+
+ตรวจเส้นทางชีวิตทั้งหมด
+
+ตั้งแต่:
+
+การเกิด
+
+วัยทารก
+
+วัยเด็ก
+
+การศึกษา
+
+วัยรุ่น
+
+การค้นพบพรสวรรค์
+
+การเข้าสู่อาชีพ
+
+การสร้างความสัมพันธ์
+
+การสร้างครอบครัว
+
+การพัฒนาความสามารถ
+
+การเปลี่ยนเป้าหมายชีวิต
+
+การเกษียณ
+
+การถ่ายทอดประสบการณ์
+
+การเสียชีวิต
+
+การสืบทอดมรดก
+
+แต่ละช่วงวัยต้องมี:
+
+กิจกรรมที่เหมาะสม
+
+เหตุการณ์ที่มีความหมาย
+
+เป้าหมายที่เป็นไปได้
+
+ข้อจำกัดตามวัย
+
+ความก้าวหน้าที่ตรวจสอบได้
+
+ตัวเลือกที่มีผลจริง
+
+วัยเด็กต้องไม่เป็นเพียง
+การรออายุเพิ่มขึ้น
+
+วัยผู้ใหญ่ต้องไม่เป็นเพียง
+การฝึก Stats และรับเงิน
+
+วัยสูงอายุต้องยังมีเรื่องราว
+และเป้าหมายที่เหมาะสม
+
+ผู้เล่นสามารถมีชีวิตที่แตกต่างกัน
+
+ไม่จำเป็นต้องสำเร็จทุกเป้าหมาย
+
+ไม่จำเป็นต้องมีคู่ชีวิต
+
+ไม่จำเป็นต้องมีลูกหลาน
+
+ไม่จำเป็นต้องเป็น Hunter
+
+ไม่จำเป็นต้องเป็นนักผจญภัย
+
+========================================
+11. PLAYER AGENCY & LIFE DIRECTION
+========================================
+
+ผู้เล่นต้องสามารถเลือก
+ทิศทางชีวิตได้อย่างมีความหมาย
+
+ใช้ Focus System เดิม
+
+ขยายการควบคุมให้ครอบคลุม:
+
+PRIMARY FOCUS
+เป้าหมายหลักในช่วงชีวิต
+
+PERSONAL GOALS
+เป้าหมายที่ผู้เล่นต้องการทำ
+
+TRAINING PRIORITY
+ทักษะที่ต้องการพัฒนา
+
+CAREER DIRECTION
+แนวทางความก้าวหน้าในอาชีพ
+
+RELATIONSHIP PRIORITY
+ความสัมพันธ์ที่ต้องการดูแล
+
+FINANCIAL STRATEGY
+แนวทางบริหารทรัพยากร
+
+LIFESTYLE DIRECTION
+รูปแบบการดำรงชีวิต
+
+ใช้เฉพาะกลไกที่มีอยู่จริง
+หรือขยายผ่าน Activity Engine เดิม
+
+ห้ามเพิ่มระบบ Focus ซ้ำ
+
+Focus ต้องส่งผลต่อ:
+
+กิจกรรมในแต่ละเดือน
+
+Training Progress
+
+Event Relevance
+
+Career Opportunities
+
+NPC Interactions
+
+Story Threads
+
+ห้าม Focus เป็นเพียงป้ายชื่อบน UI
+
+ห้ามผู้เล่นเลือก Focus
+ที่ไม่เหมาะสมกับอายุหรือสถานะ
+
+ห้าม Focus ลบภาระผูกพันเดิม
+
+ผู้เล่นสามารถเปลี่ยนทิศทางชีวิตได้
+
+แต่ผลจากการตัดสินใจครั้งก่อน
+ต้องยังคงอยู่ตามเหตุผล
+
+========================================
+12. MEANINGFUL GAMEPLAY LOOPS
+========================================
+
+ออกแบบ Core Gameplay Loop:
+
+กำหนดเป้าหมาย
+
+→ เลือก Focus
+
+→ ดำเนินชีวิต
+
+→ พบเหตุการณ์
+
+→ ตัดสินใจ
+
+→ ได้รับผลลัพธ์
+
+→ เกิดโอกาสหรือข้อจำกัดใหม่
+
+→ ปรับเป้าหมายชีวิต
+
+ตรวจให้ทุกเส้นทาง
+มี Gameplay Loop ของตัวเอง
+
+สายฝึกฝน:
+
+เรียนรู้
+ฝึกฝน
+ประเมินความสามารถ
+พัฒนาสกิล
+นำไปใช้จริง
+
+สายอาชีพ:
+
+ศึกษา
+สมัครงาน
+พัฒนาทักษะ
+รับผิดชอบงาน
+สร้างผลงาน
+เปลี่ยนตำแหน่ง
+
+สายธุรกิจ:
+
+ค้นหาโอกาส
+จัดหาเงินทุน
+ผลิตหรือให้บริการ
+ตอบสนองต่อตลาด
+ขยายหรือปรับกิจการ
+
+สายความสัมพันธ์:
+
+พบผู้คน
+ทำกิจกรรมร่วมกัน
+สร้างความไว้วางใจ
+พัฒนาความสัมพันธ์
+รับมือความเปลี่ยนแปลง
+
+สายวิจัย:
+
+ค้นพบปัญหา
+ศึกษาข้อมูล
+ทดลอง
+ประเมินผล
+พัฒนาองค์ความรู้
+นำไปประยุกต์ใช้
+
+สายบริหาร:
+
+กำหนดเป้าหมาย
+มอบหมายงาน
+จัดสรรทรัพยากร
+ประเมินผล
+แก้ไขปัญหา
+
+ทุก Loop ต้องมี:
+
+ความก้าวหน้า
+
+ความเสี่ยงที่เหมาะสม
+
+ความสำเร็จที่มีที่มา
+
+ทางเลือกเมื่อเกิดความล้มเหลว
+
+ห้ามทุกเส้นทาง
+ลงท้ายด้วยการเพิ่ม Stats เพียงอย่างเดียว
+
+========================================
+13. ADVANCED NPC INTELLIGENCE
+========================================
+
+ยกระดับ NPC Utility Engine เดิม
+
+NPC ต้องประเมินการกระทำจาก:
+
+Needs
+
+Personality
+
+Personal Values
+
+Goals
+
+Age
+
+Health
+
+Family
+
+Career
+
+Relationships
+
+Resources
+
+Location
+
+Knowledge
+
+Commitments
+
+World Conditions
+
+ใช้ Utility-Based Decision Making
+
+ตัวอย่าง:
+
+candidateActionUtility =
+  goalRelevance
+  + needRelevance
+  + relationshipInfluence
+  + opportunityValue
+  - resourceCost
+  - perceivedRisk
+  - commitmentConflict
+
+สูตรนี้เป็นแนวทาง
+
+ให้ใช้ระบบเดิมและปรับตาม Balance จริง
+
+ทุก Action ต้องผ่าน Hard Requirements
+
+ห้าม NPC มีคะแนน Utility สูง
+แล้วทำสิ่งที่เป็นไปไม่ได้
+
+NPC สามารถ:
+
+ตัดสินใจเอง
+
+เปลี่ยนเป้าหมาย
+
+ปฏิเสธผู้เล่น
+
+ร่วมมือกับผู้อื่น
+
+ก่อตั้งกิจการ
+
+สร้างครอบครัว
+
+ฝึกฝน
+
+ย้ายเมือง
+
+ฟื้นตัวจากความล้มเหลว
+
+ประสบความสำเร็จ
+
+เสียชีวิตตาม Lifecycle
+
+NPC ไม่จำเป็นต้องเลือก
+การกระทำที่ดีที่สุดทุกครั้ง
+
+แต่ต้องมีเหตุผล
+จากข้อมูลและบุคลิกของตัวเอง
+
+ห้าม NPC ทุกคน
+มีพฤติกรรมเหมือนกัน
+
+ห้าม NPC เก่งขึ้นตามผู้เล่น
+เพียงเพื่อรักษาความท้าทาย
+
+========================================
+14. NPC POPULATION & IDENTITY INTEGRITY
+========================================
+
+ตรวจ World Genesis เดิม
+
+NPC ทุกคนต้องมี:
+
+Stable Character ID
+
+ชื่อที่เหมาะสมกับโลก
+
+วันเกิดหรือ Birth World Month
+
+อายุจริง
+
+บุคลิก
+
+เผ่าพันธุ์
+
+ครอบครัว
+
+สถานที่
+
+อาชีพ
+
+ความสัมพันธ์
+
+เป้าหมาย
+
+ข้อมูลพลังตามเงื่อนไข
+
+ชื่อ NPC ไม่ใช่ Identity Key
+
+ห้าม Shared Object Reference
+ระหว่าง NPC หลายคน
+
+ห้าม NPC Generator
+ใช้ชื่อ Default เดียวกับทุกคน
+
+ชื่อที่บังเอิญซ้ำกัน
+สามารถเกิดขึ้นได้ตามธรรมชาติ
+
+แต่ต้องไม่ทำให้
+ตัวละครกลายเป็นบุคคลเดียวกัน
+
+พ่อ แม่ เพื่อน และสมาชิกครอบครัว
+
+ต้องมี ID และข้อมูลแยกกันจริง
+
+ใช้ Name Pools ที่เพียงพอ
+
+รองรับชื่อภาษาไทย
+หรือชื่อถอดเสียงภาษาไทยตามโลก
+
+ห้ามอักขระภาษาจีน
+หลุดจาก Template โดยไม่ตั้งใจ
+
+NPC ใหม่ต้องลงทะเบียนก่อนใช้งาน
+
+ห้ามสร้าง NPC ใหม่ทุกครั้ง
+ที่ Event ต้องการบุคคลเดิม
+
+========================================
+15. POWER & CHARACTER PROGRESSION
+========================================
+
+ตรวจระบบพลังทั้งหมด
+
+รักษาความแตกต่างระหว่าง:
+
+Base Attributes
+
+Current Health
+
+Innate Potential
+
+Power Affinity
+
+Awakened Power
+
+Blessing
+
+Learned Skills
+
+Skill Mastery
+
+Power Evolution
+
+Custom Skills
+
+Combat Rating
+
+Effective Combat Capability
+
+Certified Hunter Rank
+
+Power Rarity
+
+ห้ามใช้ค่าพลังเพียงตัวเดียว
+แทนข้อมูลทุกประเภท
+
+การฝึกฝนต้องใช้เวลา
+
+ความก้าวหน้าต้องมีที่มา
+
+ตรวจ Diminishing Returns
+และข้อจำกัดตามศักยภาพ
+
+ป้องกัน Stats เพิ่มไม่จำกัด
+
+หากตัวละครไม่มีพลังเหนือธรรมชาติ:
+
+ต้องแสดงสถานะตามจริง
+
+แต่ยังมีความสามารถทางร่างกาย
+ความรู้ และทักษะทั่วไป
+
+ห้ามตีความว่า
+ไม่มีพลังเท่ากับไม่มีความสามารถ
+
+ผู้เล่นที่ยังไม่ตื่นพลัง
+ห้ามประกอบอาชีพ Hunter ที่ต้องใช้พลัง
+
+ใช้เงื่อนไขใบอนุญาตและ Rank จริง
+
+ห้าม Rank เพิ่มอัตโนมัติ
+จากการเพิ่ม Combat Rating เพียงอย่างเดียว
+
+========================================
+16. POWER SYSTEM GAMEPLAY INTEGRATION
+========================================
+
+พลังและสกิลทั้งหมดต้องใช้งานได้จริง
+
+ตรวจ Skill Registry ทุก Definition
+
+ทุกสกิลต้องมี:
+
+Effect Handler
+
+Activation Requirements
+
+Valid Target
+
+Resource Cost
+
+Scaling
+
+Limitations
+
+World Compatibility
+
+Skill Category
+
+Mastery Rules
+
+สกิลต้องส่งผลต่อระบบที่เกี่ยวข้อง
+
+ตัวอย่าง:
+
+สกิลตรวจจับ
+ช่วยประเมินข้อมูลใน Mission
+
+สกิลป้องกัน
+ลดความเสียหายตามสูตร
+
+สกิลรักษา
+ช่วยฟื้นฟูตามข้อจำกัด
+
+สกิลเจรจา
+ช่วยการต่อรองที่เหมาะสม
+
+สกิลผลิตสินค้า
+ปรับประสิทธิภาพการผลิต
+
+สกิลสอน
+ช่วยการเรียนรู้ของลูกศิษย์
+
+Custom Skills จาก Phase 9.8
+ต้องเรียก Handler ที่มีอยู่จริง
+
+ห้ามสกิลมีเพียงชื่อ
+คำอธิบาย หรือ Icon
+
+ห้ามมี Effect ที่ไม่ถูกนำไปประมวลผล
+
+ห้ามชื่อสกิลที่ผู้เล่นตั้งเอง
+เปลี่ยน Logic ของสกิล
+
+========================================
+17. MISSION & ADVENTURE EXPERIENCE
+========================================
+
+ตรวจและปรับระบบ:
+
+Dungeon
+
+Gate
+
+Adventurer Missions
+
+Hunter Missions
+
+Research Missions
+
+Support Missions
+
+Organization Projects
+
+ภารกิจต้องมี Lifecycle:
+
+AVAILABLE
+
+ACCEPTED
+
+PREPARING
+
+IN_PROGRESS
+
+COMPLETED
+
+PARTIALLY_COMPLETED
+
+FAILED
+
+WITHDRAWN
+
+CANCELLED
+
+ใช้สถานะที่เข้ากับ Engine เดิม
+
+ทุกภารกิจต้องมี:
+
+วัตถุประสงค์
+
+ผู้รับผิดชอบ
+
+ผู้ร่วมภารกิจจริง
+
+เงื่อนไขเข้าร่วม
+
+ข้อจำกัดด้านเวลา
+
+ทรัพยากรที่ต้องใช้
+
+ความเสี่ยง
+
+ผลตอบแทน
+
+ผลกระทบต่อโลกตามความเหมาะสม
+
+ห้ามภารกิจทั้งหมด
+ตัดสินจาก Combat Rating เพียงค่าเดียว
+
+ตรวจ:
+
+Role Compatibility
+
+Team Composition
+
+Equipment
+
+Skills
+
+Preparation
+
+Information
+
+Health
+
+Environment
+
+Mission Objectives
+
+ภารกิจสามารถสำเร็จบางส่วนได้
+
+ผู้เล่นสามารถถอนตัวได้
+เมื่อระบบและสถานการณ์รองรับ
+
+ความล้มเหลวไม่จำเป็นต้องเสียชีวิตเสมอ
+
+ให้เกิดผลที่สัมพันธ์กับความเสี่ยงจริง
+
+ห้ามแจก Loot จากภารกิจที่ยังไม่สำเร็จ
+
+========================================
+18. COMPLETE CIVILIAN GAMEPLAY
+========================================
+
+เส้นทางผู้ไม่มีพลัง
+ต้องมีเนื้อหาอย่างสมบูรณ์
+
+รองรับ:
+
+นักเรียน
+
+พนักงาน
+
+เกษตรกร
+
+ช่างฝีมือ
+
+พ่อค้า
+
+แพทย์
+
+วิศวกร
+
+นักวิจัย
+
+ครู
+
+นักการทูต
+
+ผู้ประกอบการ
+
+ผู้บริหารองค์กร
+
+ผู้เกษียณ
+
+และอาชีพอื่นที่มีอยู่ใน Registry
+
+ทุกอาชีพหลักต้องมี:
+
+Entry Requirements
+
+Progression
+
+Career Events
+
+Challenges
+
+Opportunities
+
+Career-Related Skills
+
+Relationships
+
+Long-Term Goals
+
+Retirement หรือ Career Transition
+
+ห้ามอาชีพทั่วไป
+มีเพียงข้อความรับเงินเดือนซ้ำทุกเดือน
+
+ตัวอย่างนักวิจัย:
+
+เริ่มจากการศึกษา
+
+เข้าร่วมโครงการ
+
+พบปัญหาในการทดลอง
+
+สร้างความร่วมมือ
+
+พัฒนาผลงาน
+
+มีโอกาสเป็นผู้เชี่ยวชาญ
+
+ถ่ายทอดความรู้
+
+ผู้ไม่มีพลังสามารถส่งผลต่อโลก
+ผ่านความรู้และการกระทำจริงได้
+
+========================================
+19. CROSS-SYSTEM RELATIONSHIPS
+========================================
+
+เชื่อมระบบความสัมพันธ์
+เข้ากับ Gameplay ทุกด้าน
+
+NPC ที่เป็นเพื่อนจริง
+อาจเปิดโอกาสในการร่วมงาน
+
+อาจารย์สามารถถ่ายทอดความรู้
+
+หุ้นส่วนสามารถเสนอธุรกิจ
+
+ครอบครัวสามารถสนับสนุนการศึกษา
+
+เพื่อนร่วมทีมสามารถร่วมภารกิจ
+
+คู่แข่งสามารถสร้างแรงผลักดัน
+
+แต่ทุกโอกาสต้องตรวจ:
+
+ความสัมพันธ์
+
+ความพร้อม
+
+สถานที่
+
+ทรัพยากร
+
+อำนาจหน้าที่
+
+ความสามารถ
+
+ความยินยอม
+
+ห้ามใช้ Relationship Score สูง
+ข้าม Hard Requirements
+
+ห้าม NPC ยอมรับทุกข้อเสนอ
+เพียงเพราะสนิทกับผู้เล่น
+
+ความสัมพันธ์ของผู้ใหญ่
+ต้องเกิดจากความสมัครใจทั้งสองฝ่าย
+
+ห้าม Event ความรักของผู้ใหญ่
+เกิดกับตัวละครที่ยังไม่ผ่านเกณฑ์อายุ
+
+ห้ามคัดลอกความสัมพันธ์ของบรรพบุรุษ
+มาเป็นของลูกหลานโดยตรง
+
+========================================
+20. COMPLETE ECONOMY INTEGRATION
+========================================
+
+ตรวจเศรษฐกิจจาก Phase 9.5
+
+เชื่อม:
+
+Career Income
+
+Household Expenses
+
+Business Revenue
+
+Production
+
+Trade
+
+Inventory
+
+Market Prices
+
+Loans
+
+Debt
+
+Investment
+
+Tax
+
+Organization Treasury
+
+World Events
+
+ทุก Transaction ต้องตรวจสอบได้
+
+กำหนด:
+
+transactionId
+
+sourceAccount
+
+destinationAccount
+
+amount
+
+transactionType
+
+worldMonth
+
+sourceActionId
+
+ห้ามเงินเพิ่มโดยไม่มีแหล่งที่มา
+
+ห้ามจ่ายเงินเดือนซ้ำ
+
+ห้ามนับเงินกู้เป็นกำไร
+
+ห้ามขายสินค้าแล้ว Inventory ไม่ลด
+
+ห้ามใช้วัตถุดิบซ้ำ
+
+ห้ามทรัพย์สินองค์กร
+กลายเป็นเงินส่วนตัวโดยอัตโนมัติ
+
+ราคาสินค้าต้องตอบสนองต่อ
+อุปสงค์ อุปทาน และสถานการณ์จริง
+
+ห้าม Economy Engine
+ได้รับผลกระทบจากสงครามซ้ำหลายครั้ง
+
+ตรวจให้ทุกอาชีพ
+สามารถดำรงชีวิตอย่างสมเหตุสมผล
+
+ห้ามรายได้เติบโตแบบไร้ขีดจำกัด
+จากข้อผิดพลาดของสูตร
+
+========================================
+21. ORGANIZATION INTELLIGENCE
+========================================
+
+ตรวจองค์กรทั้งหมด
+
+- Guilds
+- Companies
+- Academies
+- Magic Schools
+- Research Institutes
+- Merchant Associations
+- Governments
+- Kingdoms
+- Other World Organizations
+
+ทุกองค์กรต้องมี:
+
+Stable ID
+
+Goals
+
+Members
+
+Leadership
+
+Authority
+
+Resources
+
+Treasury
+
+Projects
+
+Rules
+
+Relationships
+
+Lifecycle
+
+NPC สามารถบริหารองค์กรเองได้
+
+หากผู้เล่นเป็นผู้นำ:
+
+ให้กำหนดนโยบายและเป้าหมาย
+
+ให้ NPC จัดการงานประจำ
+
+ห้ามผู้เล่นต้องอนุมัติ
+ทุกค่าใช้จ่ายในทุกเดือน
+
+หากผู้เล่นลาออกหรือเสียชีวิต:
+
+องค์กรต้องดำเนินต่อ
+ตาม Governance Rules
+
+ห้ามองค์กรล่มสลายทันที
+เพียงเพราะผู้เล่นไม่ได้ควบคุม
+
+ห้ามองค์กรคงอยู่ตลอดไป
+โดยไม่มีทรัพยากรหรือสมาชิก
+
+========================================
+22. LIVING WORLD INTEGRATION
+========================================
+
+ตรวจและเชื่อม World Engine
+
+โลกต้องสามารถ:
+
+พัฒนาเศรษฐกิจ
+
+สร้างเทคโนโลยี
+
+เปลี่ยนผู้นำ
+
+เกิดองค์กรใหม่
+
+ปิดกิจการ
+
+สร้างพันธมิตร
+
+เกิดข้อพิพาท
+
+แก้ไขวิกฤต
+
+ฟื้นฟูภูมิภาค
+
+เปลี่ยนแปลงประชากร
+
+เปลี่ยนยุคสมัย
+
+โดยไม่ต้องรอผู้เล่น
+
+World Events ต้องเกิดจาก
+สถานะจริงของโลก
+
+ห้ามสงครามเกิดจากข้อความสุ่ม
+โดยไม่มี Conflict Record
+
+ห้าม Gate Crisis เกิดก่อน First Gate
+
+ห้ามสร้างองค์กร Hunter ก่อนเวลา
+
+ห้าม World News
+ประกาศเหตุการณ์ที่ยังไม่เกิดขึ้น
+
+โลกไม่จำเป็นต้องมีวิกฤตตลอดเวลา
+
+สามารถเข้าสู่ช่วงสงบ
+การเติบโต และการฟื้นฟูได้
+
+========================================
+23. WORLD MAIN STORY INTEGRATION
+========================================
+
+รักษา Main Story เดิม
+
+ISEKAI:
+สงครามแห่งมงกุฎผลึก
+
+HUNTER:
+ยุคแห่งรอยแยก
+
+Main Story ต้องอ่านข้อมูลจาก:
+
+World Timeline
+
+Political State
+
+NPC State
+
+Organizations
+
+Economy
+
+Technology
+
+Active Conflicts
+
+Global Crises
+
+Player Decisions
+
+Historical Records
+
+หากตัวละครสำคัญเสียชีวิต:
+
+Story ต้องสามารถเปลี่ยนเส้นทาง
+
+ใช้ผู้รับผิดชอบใหม่ที่มีตัวตนจริง
+
+หรือยุติ Story Branch ตามสถานการณ์
+
+หากวิกฤตถูกแก้ก่อนเวลา:
+
+ห้ามบังคับสร้างวิกฤตเดิมซ้ำ
+
+หากผู้เล่นไม่เข้าร่วม Main Story:
+
+NPC และองค์กรต้องดำเนินเรื่องต่อได้
+
+Main Story สามารถมีบทสรุป
+ที่แตกต่างกันตาม State จริง
+
+หลังจบ Main Story:
+
+โลกต้องยังดำเนินต่อ
+
+ผู้เล่นสามารถใช้ชีวิตต่อได้
+
+ห้ามจบ Main Story
+แล้วบังคับจบชีวิตผู้เล่น
+
+========================================
+24. PERSONAL MAIN STORY INTEGRATION
+========================================
+
+ใช้ Narrative Engine จาก Phase 9.9
+
+Personal Main Story
+ต้องเกิดจากเส้นทางชีวิตจริง
+
+ตัวอย่าง:
+
+เด็กที่มีพรสวรรค์ธรรมดา
+อาจเติบโตเป็นนักเวทผู้เชี่ยวชาญ
+
+Hunter ที่ได้รับบาดเจ็บ
+อาจเปลี่ยนไปเป็นอาจารย์
+
+พนักงานทั่วไป
+อาจสร้างกิจการของตัวเอง
+
+นักวิจัย
+อาจสร้างผลงานสำคัญต่อโลก
+
+ผู้เล่นที่ต้องการครอบครัว
+อาจเลือกชีวิตที่สงบและมั่นคง
+
+Personal Story ต้องเปลี่ยนได้
+เมื่อเป้าหมายและสถานการณ์เปลี่ยน
+
+ห้ามล็อกเส้นเรื่องตั้งแต่เกิด
+
+ห้ามบังคับทุกชีวิต
+ไปสู่การเป็นผู้มีพลังสูงสุด
+
+ห้ามลบประวัติชีวิตเดิม
+เมื่อเปลี่ยน Career หรือ Focus
+
+========================================
+25. COMPLETE EVENT QUALITY CONTROL
+========================================
+
+ตรวจ Event Registry ทั้งหมด
+
+ตรวจทุก Event Definition ว่า:
+
+มี ID ไม่ซ้ำ
+
+มี World Requirement
+
+มี Age Requirement
+
+มี Actor Requirement
+
+มี Context Requirement
+
+มี Valid Choices
+
+มี Outcome Handler
+
+มี Cooldown หรือ Unique Scope
+
+มีข้อความที่สอดคล้องกับผลจริง
+
+มี Follow-up ที่ไม่ขัดแย้ง
+
+ห้ามเปิดใช้งาน Event ที่ไม่ผ่าน
+
+สร้าง Development Content Validator
+
+หาก Event ไม่สมบูรณ์:
+
+แก้ไข
+
+หรือแยกไว้ใน Quarantine Registry
+จนกว่าจะแก้เสร็จ
+
+ห้ามเพียงลบ Event จำนวนมาก
+เพื่อทำให้ Validator ผ่าน
+
+ต้องรายงานรายการที่ถูกปิดใช้งาน
+และเหตุผลที่ชัดเจน
+
+ตรวจทุก Content Pack
+จาก Phase ก่อนหน้า
+
+รักษาความหลากหลายของเหตุการณ์
+
+แต่ให้ความสำคัญกับคุณภาพ
+มากกว่าจำนวน Event
+
+========================================
+26. CONTEXTUAL CHOICE INTEGRITY
+========================================
+
+กำจัด Generic Special Choices
+
+ห้ามข้อความลักษณะ:
+
+ใช้ความสามารถพิเศษของคุณ
+
+ใช้สติปัญญาที่เหนือกว่า
+
+ใช้พลังที่ซ่อนอยู่
+
+ใช้ประสบการณ์ของคุณ
+
+หากไม่ได้ระบุการกระทำที่ชัดเจน
+
+ทุก Choice ต้องมี:
+
+Action Intent
+
+Valid Target
+
+Requirements
+
+Resource Cost
+
+Risk Model
+
+Effect Handler
+
+Actual Outcome
+
+Potential Follow-up
+
+ตรวจ Semantic Duplicate
+
+ห้ามมี 4 ตัวเลือก
+ที่แตกต่างกันเพียงข้อความ
+
+ห้ามเพิ่มตัวเลือก
+เพื่อให้ครบจำนวนที่กำหนด
+
+หากมี 2 ตัวเลือกที่เหมาะสม
+
+ให้แสดงเพียง 2 ตัวเลือก
+
+ทุก Choice ต้องตรวจ Hard Requirements
+ทั้งก่อนแสดงและก่อน Resolve
+
+ห้ามใช้พลังที่ไม่มีอยู่จริง
+
+ห้ามทำสัญญาเกินอำนาจ
+
+ห้ามใช้เงินที่ไม่มี
+
+ห้ามพบ NPC ที่เสียชีวิตแล้ว
+ในฐานะผู้กระทำปัจจุบัน
+
+========================================
+27. UNIFIED RISK SYSTEM
+========================================
+
+รักษาระดับความเสี่ยง 6 ระดับ
+จากระบบเดิม
+
+แน่นอน
+
+น่าจะสำเร็จ
+
+เสี่ยง
+
+เสี่ยงสูง
+
+แทบเป็นไปไม่ได้
+
+เป็นไปไม่ได้
+
+หากชื่อในโปรเจ็กต์แตกต่างกัน
+ให้ใช้ชุดคำแปลเดียวอย่างสอดคล้อง
+
+ทุกระบบต้องใช้ Risk Engine กลาง
+
+แยก:
+
+FEASIBILITY
+กระทำได้หรือไม่
+
+SUCCESS PROBABILITY
+โอกาสสำเร็จ
+
+OUTCOME SEVERITY
+ผลกระทบเมื่อสำเร็จหรือล้มเหลว
+
+HIDDEN INFORMATION
+ข้อมูลที่ตัวละครยังไม่ทราบ
+
+หาก Hard Requirement ไม่ผ่าน:
+
+โอกาสสำเร็จต้องเป็น 0
+และไม่สามารถดำเนินการได้
+
+ห้ามทำให้สิ่งที่เป็นไปไม่ได้
+กลายเป็นสำเร็จจากค่า LUCK
+
+หากเป็นการกระทำที่แน่นอนจริง:
+
+สามารถ Resolve แบบ Deterministic
+
+หากมีความไม่แน่นอน:
+
+ต้องแสดงระดับความเสี่ยงตามจริง
+
+ห้าม UI แสดงความเสี่ยงต่ำ
+แต่ Engine ใช้ความเสี่ยงสูงโดยไม่มีเหตุผล
+
+========================================
+28. TRUE CONSEQUENCE INTEGRATION
+========================================
+
+ทุกการตัดสินใจต้องมีผลตามบริบท
+
+ผลอาจเกิดกับ:
+
+ตัวผู้เล่น
+
+NPC
+
+ครอบครัว
+
+อาชีพ
+
+องค์กร
+
+เศรษฐกิจ
+
+ภูมิภาค
+
+โลก
+
+ประวัติศาสตร์
+
+ไม่จำเป็นต้องกระทบทุกระดับทุกครั้ง
+
+ตัวอย่าง:
+
+ช่วยเพื่อนทำการบ้าน
+
+อาจส่งผลต่อความเข้าใจ
+และความสัมพันธ์ของทั้งสอง
+
+แต่ไม่จำเป็นต้องเปลี่ยนเศรษฐกิจโลก
+
+ลงทุนในโครงการวิจัยขนาดใหญ่
+
+อาจส่งผลต่อองค์กรและตลาด
+
+หากโครงการพัฒนาและสำเร็จจริง
+
+ใช้ Causal Graph เดิม
+
+แยก Direct Cause
+ออกจาก Indirect Influence
+
+ห้ามผู้เล่นได้รับเครดิต
+จากเหตุการณ์ที่ไม่ได้เกี่ยวข้อง
+
+ผลระยะยาวต้องมี Trigger จริง
+
+ห้ามบังคับผลลัพธ์ล่วงหน้า
+
+========================================
+29. LONG-TERM STORY CONTINUITY
+========================================
+
+Story Threads ต้องรักษา:
+
+Origin Event
+
+Bound Actors
+
+Current Stage
+
+Past Decisions
+
+Next Eligible Month
+
+Required Conditions
+
+Actual Progress
+
+Status
+
+ห้ามเรื่องราวรีเซ็ตหลัง Load
+
+ห้าม Actor เปลี่ยนคน
+โดยไม่มีเหตุการณ์รองรับ
+
+ห้าม Story Thread
+บังคับ NPC ที่เสียชีวิตให้กลับมา
+
+หากเรื่องราวไม่สามารถดำเนินต่อ:
+
+ยุติ
+
+เปลี่ยนผู้รับผิดชอบตามกฎ
+
+เปลี่ยนเส้นทาง
+
+หรือบันทึกเป็นเรื่องราวที่ไม่สำเร็จ
+
+ห้ามปล่อย Active Story ค้างตลอดไป
+โดยไม่มีสถานะที่ชัดเจน
+
+ห้ามทุกเรื่องราว
+ต้องรอผู้เล่นตัดสินใจเสมอ
+
+========================================
+30. GENERATIONAL GAMEPLAY INTEGRATION
+========================================
+
+ตรวจ Phase 9.7 ให้สมบูรณ์
+
+เมื่อผู้เล่นเสียชีวิต:
+
+แสดง Death Summary
+
+สร้าง Legacy Record เพียงครั้งเดียว
+
+จัดการทรัพย์สินตามกฎ
+
+ค้นหาผู้สืบทอดที่มีชีวิตจริง
+
+ให้ผู้เล่นเลือกตัวละคร
+
+เปลี่ยน Active Character ID
+
+รักษา World ID
+
+รักษา Dynasty ID
+
+รักษา World Month
+
+สร้าง Life ID ใหม่
+
+สร้าง Session ID ใหม่
+
+ยกเลิก Callback ของชีวิตเดิม
+
+บันทึก Save อย่างปลอดภัย
+
+ห้ามผู้สืบทอดเริ่มอายุ 0 ปี
+หากตัวละครมีอายุจริงอยู่แล้ว
+
+ห้ามสุ่มพลังใหม่
+
+ห้ามแจก Mastery ของบรรพบุรุษ
+
+ห้ามคัดลอกทรัพย์สินทั้งหมด
+
+ห้ามสืบทอดตำแหน่งโดยข้ามกฎองค์กร
+
+ห้ามสร้างลูกหลานปลอม
+หากไม่มีผู้สืบทอด
+
+ผู้เล่นต้องสามารถจบเรื่องราวได้
+โดยไม่จำเป็นต้องเล่นต่อ
+
+========================================
+31. GAMEPLAY RECOVERY & FAILURE PATHS
+========================================
+
+ความล้มเหลวต้องเป็นส่วนหนึ่งของชีวิต
+
+ไม่ใช่จุดที่ทำให้เกมหมดความสนุก
+
+รองรับ:
+
+เรียนไม่สำเร็จ
+
+สอบใบอนุญาตไม่ผ่าน
+
+สูญเสียงาน
+
+ธุรกิจขาดทุน
+
+ภารกิจล้มเหลว
+
+ได้รับบาดเจ็บ
+
+ความสัมพันธ์เปลี่ยนแปลง
+
+โครงการวิจัยล้มเหลว
+
+ไม่ได้รับตำแหน่ง
+
+สูญเสียทรัพย์สิน
+
+ผู้เล่นควรมีทางเลือกตามสถานการณ์:
+
+เรียนรู้ใหม่
+
+เปลี่ยนอาชีพ
+
+พักฟื้น
+
+ขอคำแนะนำ
+
+ปรับเป้าหมาย
+
+หาทรัพยากร
+
+จัดการภาระหนี้
+
+เริ่มต้นใหม่
+
+ห้ามสร้างทางออกฟรี
+โดยไม่มีต้นทุนหรือเหตุผล
+
+แต่ห้าม Game Design
+ทำให้ความล้มเหลวครั้งเดียว
+ปิดทุกเส้นทางชีวิตโดยไม่จำเป็น
+
+ตรวจ Dead-End States
+
+แยก:
+
+ชีวิตที่สิ้นสุดจริง
+
+ภารกิจที่ล้มเหลว
+
+สถานะที่ยังฟื้นตัวได้
+
+สถานะค้างจากข้อผิดพลาดของ Engine
+
+========================================
+32. GAME BALANCE FOUNDATION
+========================================
+
+ตรวจสมดุลของ:
+
+Stats Growth
+
+Skill Mastery
+
+Power Rarity
+
+Awakening Rate
+
+Blessing Distribution
+
+Combat Rating
+
+Rank Progression
+
+Mission Risk
+
+Rewards
+
+Income
+
+Expenses
+
+Business Growth
+
+Relationship Growth
+
+NPC Progression
+
+Life Expectancy
+
+Event Frequency
+
+ตรวจทั้งผู้เล่นและ NPC
+
+ห้ามผู้เล่นได้รับโบนัสลับ
+เพียงเพราะเป็น Active Character
+
+ห้าม NPC ถูกลดความสามารถทั้งหมด
+เพื่อให้ผู้เล่นโดดเด่นเสมอ
+
+ผู้เล่นสามารถเกิดมามีพรสวรรค์สูง
+หรือต่ำได้ตามกฎของเกม
+
+แต่ทุกเส้นทางต้องมี Gameplay
+
+ห้ามความหายากสูง
+รับประกันความสำเร็จตลอดชีวิต
+
+ห้าม Rank SSS
+ได้ง่ายจนไม่มีความหมาย
+
+ห้ามสายพลเรือน
+ด้อยกว่าสาย Hunter ทุกด้าน
+
+ห้ามความมั่งคั่ง
+เพิ่มขึ้นเพียงเพราะเวลาผ่านไป
+
+ปรับค่าจากผล Simulation จริง
+
+เก็บ Balance Constants
+ไว้ในระบบกลางที่ตรวจสอบได้
+
+ห้าม Hardcode ตัวเลขเดียวกัน
+กระจายอยู่หลายไฟล์
+
+========================================
+33. CONTENT GAP ANALYSIS
+========================================
+
+ไม่จำเป็นต้องเพิ่ม Event จำนวนมาก
+โดยไม่มีเหตุผล
+
+ให้ตรวจ Content Coverage จริง
+
+สร้าง Coverage Matrix ตาม:
+
+WORLD
+
+- Isekai
+- Hunter ก่อน First Gate
+- Hunter หลัง First Gate
+
+LIFE STAGE
+
+- วัยทารก
+- วัยเด็ก
+- วัยรุ่น
+- วัยผู้ใหญ่
+- วัยสูงอายุ
+
+CAREER CATEGORY
+
+- การศึกษา
+- อาชีพทั่วไป
+- นักผจญภัย
+- Hunter
+- นักเวท
+- นักวิจัย
+- ธุรกิจ
+- การบริหาร
+- การเมือง
+- ครอบครัว
+- การเกษียณ
+
+POWER STATUS
+
+- ไม่มีพลัง
+- ยังไม่ตื่นพลัง
+- ตื่นพลังแล้ว
+- พลังถูกจำกัด
+- พลังวิวัฒนาการ
+
+LIFE CONDITIONS
+
+- ประสบความสำเร็จ
+- ล้มเหลว
+- มีข้อจำกัดทางทรัพยากร
+- มีครอบครัว
+- ไม่มีครอบครัว
+- เปลี่ยนอาชีพ
+- เปลี่ยนภูมิภาค
+- อยู่ในภาวะวิกฤต
+- เล่นต่อจากบรรพบุรุษ
+
+ค้นหาสถานการณ์ที่:
+
+ไม่มี Event รองรับ
+
+มีตัวเลือกน้อยเกินไป
+
+เกิด Event ซ้ำบ่อย
+
+ไม่มีความก้าวหน้า
+
+Story Thread ไม่สามารถเดินต่อ
+
+มีความล้มเหลวแต่ไม่มีทางฟื้นตัว
+
+ให้เพิ่มเนื้อหาเฉพาะจุดที่ขาด
+
+เป้าหมายเบื้องต้น:
+
+เพิ่ม Contextual Events
+ใหม่ไม่เกิน 150 รายการในรอบแรก
+
+ให้เน้นช่องว่างที่พบจริง
+
+เพิ่ม Recovery Story Chains
+ประมาณ 12 สายตามความจำเป็น
+
+หากระบบเดิมมีเนื้อหาเพียงพอ
+ไม่ต้องสร้างซ้ำเพื่อให้ครบจำนวน
+
+ทุกเนื้อหาต้องผ่าน Validator
+
+========================================
+34. REPLAYABILITY & ANTI-REPETITION
+========================================
+
+ปรับ Story Director จาก Phase 9.9
+
+ตรวจความซ้ำของ:
+
+Event Definitions
+
+Semantic Signatures
+
+Actor Combinations
+
+Choice Intents
+
+Outcome Patterns
+
+Story Arcs
+
+Life Chapters
+
+ใช้ข้อมูลประวัติชีวิตจริง
+
+เหตุการณ์กิจวัตรสามารถเกิดซ้ำ
+
+แต่ต้องไม่รบกวนผู้เล่น
+ด้วย Popup ที่ไม่จำเป็น
+
+เหตุการณ์สำคัญต้องมีความหลากหลาย
+
+หากผู้เล่นเลือก Focus เดิม
+ติดต่อกันหลายปี
+
+ต้องไม่พบ Event เดิมทุกเดือน
+
+ให้คำนึงถึง:
+
+ระดับความสามารถที่เปลี่ยนไป
+
+อาชีพปัจจุบัน
+
+ความสัมพันธ์ที่เปลี่ยนไป
+
+เป้าหมายที่สำเร็จแล้ว
+
+สถานการณ์โลก
+
+ประสบการณ์ที่ผ่านมา
+
+ห้ามแก้ความซ้ำ
+ด้วยการสุ่มข้อความเพียงอย่างเดียว
+
+ความหลากหลายต้องเกิดจาก
+สถานการณ์และผลลัพธ์ที่แตกต่างจริง
+
+========================================
+35. GAME DIFFICULTY ARCHITECTURE
+========================================
+
+หากยังไม่มีระบบ Difficulty
+ที่ทำงานได้จริง
+
+ให้รองรับแนวทางเบื้องต้น:
+
+RELAXED
+เน้นการใช้ชีวิตและเรื่องราว
+
+NORMAL
+ความสมดุลมาตรฐาน
+
+CHALLENGING
+ข้อจำกัดและความเสี่ยงสูงขึ้น
+
+ใช้ Balance Profiles กลาง
+
+ปรับเฉพาะค่าที่เหมาะสม เช่น:
+
+Resource Availability
+
+Living Expenses
+
+Recovery Speed
+
+Economic Opportunities
+
+Risk Pressure
+
+NPC Competition
+
+ห้าม Difficulty เปลี่ยนกฎพื้นฐาน
+
+ห้าม Easy Mode
+ทำให้ Event ผิดอายุ
+
+ห้าม Hard Mode
+สร้าง NPC ที่ไม่มีตัวตน
+
+ห้าม Difficulty ทำให้
+First Gate เกิดผิด Timeline
+
+ห้ามเพิ่มโหมดที่มีเพียงชื่อบน UI
+
+ทุก Difficulty ต้องมีผลจริง
+และสามารถทดสอบได้
+
+ค่าเริ่มต้นใช้ NORMAL
+
+รักษา Save เดิมและ Balance เดิม
+หากไม่สามารถ Migration ได้อย่างปลอดภัย
+
+========================================
+36. FIRST-TIME PLAYER EXPERIENCE
+========================================
+
+ตรวจ Flow ตั้งแต่ผู้เล่นเปิดเกมครั้งแรก
+
+MAIN MENU
+
+→ NEW GAME
+
+→ SELECT SAVE SLOT
+
+→ SELECT WORLD
+
+→ CHARACTER ORIGIN
+
+→ PROLOGUE
+
+→ WORLD GENERATION
+
+→ GAMEPLAY
+
+สำหรับ Isekai:
+
+รักษา Previous Life Prologue
+
+แสดงเหตุการณ์ชีวิตก่อน
+ตามข้อมูลที่สร้างจริง
+
+เกิดใหม่ในโลกแฟนตาซี
+
+สำหรับ Hunter:
+
+เริ่มต้นชีวิตในโลกปกติ
+
+โลกเปลี่ยนแปลงเมื่อถึง First Gate
+
+เพิ่ม Tutorial แบบสั้น
+
+อธิบาย:
+
+Life Log
+
+Focus
+
+Auto Play
+
+Stats
+
+Event Choices
+
+Risk Levels
+
+Save System
+
+Story Journal
+
+Tutorial ต้องสามารถข้ามได้
+
+สามารถเปิดอ่านย้อนหลังได้
+
+ห้าม Tutorial เพิ่มเวลาเกมเอง
+
+ห้าม Tutorial บังคับผู้เล่น
+เลือกเส้นทางชีวิตเดียว
+
+ห้าม Tutorial ให้ข้อมูลพลังหรืออาชีพ
+ที่ยังไม่ปลดล็อกในโลก
+
+========================================
+37. COMPLETE MAIN MENU
+========================================
+
+ตรวจหน้าแรกให้ทุกเมนูใช้งานได้จริง
+
+ชื่อเกม:
+
+ONE LIFE, TWO WORLDS
+ชีวิตเดียว สองโลก
+
+เมนู:
+
+เล่นต่อ
+
+เริ่มชีวิตใหม่
+
+โหลดเกม
+
+บันทึกชีวิตที่ผ่านมา
+
+ตั้งค่า
+
+วิธีเล่น
+
+แจ้งปัญหาและเสนอแนะ
+
+เกี่ยวกับเกม
+
+ปุ่มเล่นต่อ:
+
+โหลด Save ล่าสุดที่ถูกต้อง
+
+หากเป็น Death Summary
+ที่ยังเลือกผู้สืบทอดได้
+
+ให้กลับเข้าสู่สถานะนั้นอย่างถูกต้อง
+
+ห้ามโหลดชีวิตที่สิ้นสุด
+เข้าสู่ Gameplay แบบยังมีชีวิต
+
+หากไม่มี Save ที่ใช้งานได้:
+
+แสดงสถานะอย่างชัดเจน
+
+ห้ามปุ่มทำงานโดยไม่มีข้อมูล
+
+แสดง Version จาก Build Metadata จริง
+
+ห้ามแสดงว่าเกม Release แล้ว
+หากยังอยู่ระหว่างการพัฒนา
+
+========================================
+38. GAMEPLAY UI INTEGRATION
+========================================
+
+รักษารูปแบบที่ผู้เล่นต้องการ:
+
+Text-Based
+
+Mobile Portrait
+
+Full-Screen Life Log
+
+Focus แถวเดียวเลื่อนซ้ายขวา
+
+Auto Play Controls
+
+Stats Popup
+
+Choice Popup
+
+ใช้หน้าหลักสำหรับการใช้ชีวิต
+
+ข้อมูลหลักที่ควรมองเห็น:
+
+ชื่อ
+
+อายุ
+
+เดือน
+
+โลก
+
+อาชีพ
+
+สถานะพลัง
+
+Rank หากเกี่ยวข้อง
+
+Health
+
+Focus ปัจจุบัน
+
+สถานะ Auto Play
+
+ใช้ข้อมูลอื่นผ่าน Popup
+หรือเมนูรอง
+
+ห้ามเพิ่ม Dashboard ขนาดใหญ่
+จน Life Log เหลือพื้นที่น้อย
+
+ห้ามแสดงข้อมูลทั้งหมด
+พร้อมกันบนหน้าจอมือถือ
+
+รักษาเอกลักษณ์สี:
+
+Isekai:
+แฟนตาซี เวทมนตร์
+ม่วง ทอง ฟ้า
+
+Hunter:
+สไตล์ Manhwa
+น้ำเงิน ม่วง ไซเบอร์
+
+ใช้ Theme เดิมเป็นหลัก
+
+ไม่จำเป็นต้องสร้าง UI ใหม่ทั้งหมด
+
+========================================
+39. INTELLIGENT NOTIFICATION SYSTEM
+========================================
+
+จัดประเภทการแจ้งเตือน:
+
+ROUTINE
+แสดงใน Life Log
+
+IMPORTANT
+เหตุการณ์สำคัญที่ควรรับรู้
+
+ACTION_REQUIRED
+ต้องตัดสินใจ
+
+MILESTONE
+จุดเปลี่ยนสำคัญ
+
+CRITICAL
+วิกฤตหรือข้อผิดพลาด
+
+ไม่เปิด Popup ทุกเดือน
+
+ไม่เปิด Popup ซ้อนกัน
+
+ไม่หยุด Auto Play
+เพียงเพราะมี Stat เพิ่มขึ้น
+
+เหตุการณ์สำคัญต้องไม่หายไป
+
+หากมีหลายเหตุการณ์พร้อมกัน:
+
+ใช้ Event Queue เดิม
+
+รักษาลำดับเหตุการณ์
+
+แสดงเฉพาะข้อมูลที่เกี่ยวข้อง
+
+ห้ามสร้าง Notification
+ที่ไม่อ้างอิง State จริง
+
+========================================
+40. LIFE LOG & STORY JOURNAL
+========================================
+
+Life Log ต้องเป็นส่วนสำคัญที่สุด
+ของประสบการณ์เกม
+
+ข้อความต้อง:
+
+อ่านง่าย
+
+เป็นภาษาไทยธรรมชาติ
+
+มีรายละเอียดตามความสำคัญ
+
+อ้างอิงเหตุการณ์ก่อนหน้าได้
+
+ไม่ใช้ข้อความซ้ำโดยไม่จำเป็น
+
+ไม่อ้างผลลัพธ์ที่ยังไม่เกิด
+
+รองรับการจัดกลุ่ม:
+
+กิจวัตร
+
+การฝึกฝน
+
+อาชีพ
+
+ความสัมพันธ์
+
+พลัง
+
+เศรษฐกิจ
+
+ข่าวสารโลก
+
+เหตุการณ์สำคัญ
+
+Story Journal ต้องแสดง:
+
+Active Stories
+
+Personal Goals
+
+Commitments
+
+Life Chapters
+
+Past Decisions
+
+Actual Consequences
+
+Family History
+
+World History
+
+แสดงเฉพาะข้อมูลที่ตัวละครรับรู้ได้
+
+ห้ามเปิดเผย Ending ล่วงหน้า
+
+ห้ามแสดง Progress Bar
+ที่ไม่มีข้อมูลคำนวณจริง
+
+ผู้เล่นต้องสามารถย้อนอ่าน
+เหตุการณ์สำคัญในชีวิตได้
+
+========================================
+41. SAVE SYSTEM HARDENING
+========================================
+
+ระบบ Save ต้องเป็น Priority สูงสุด
+
+รักษา Save Slots จำนวน 3 ช่อง
+
+ทุก Slot ต้องแยกข้อมูลอย่างสมบูรณ์
+
+ประกอบด้วย:
+
+worldId
+
+dynastyId
+
+activeCharacterId
+
+lifeId
+
+sessionId
+
+slotGeneration
+
+saveRevision
+
+schemaVersion
+
+contentVersion
+
+lastSavedAt
+
+rngState
+
+Game State ที่จำเป็นทั้งหมด
+
+ใช้ Storage Architecture เดิม
+หรือ Migration ที่ปลอดภัย
+
+ห้ามสร้าง Storage Engine ซ้ำ
+
+ทุก Save Write ต้องตรวจ:
+
+Slot ถูกต้อง
+
+Session ถูกต้อง
+
+Generation ถูกต้อง
+
+Revision ยังใช้งานได้
+
+State ผ่าน Validation
+
+ไม่มี Stale Writer
+
+ใช้ Serialized Write Queue
+หรือกลไกที่เทียบเท่า
+
+ป้องกัน:
+
+Concurrent Save Writes
+
+Old Auto Save Callbacks
+
+Outdated Browser Tabs
+
+Interrupted Writes
+
+Partial Save Data
+
+Quota Errors
+
+Corrupted JSON
+
+แสดง Save Success
+เมื่อเขียนข้อมูลสำเร็จจริงเท่านั้น
+
+========================================
+42. DELETE SAVE & NEW GAME PROTECTION
+========================================
+
+แก้และป้องกัน Bug เดิมอย่างถาวร
+
+เมื่อผู้เล่นยืนยัน Delete Save:
+
+1. หยุด Scheduler ของ Slot นั้น
+
+2. Invalidate Session เดิม
+
+3. Invalidate Slot Generation เดิม
+
+4. Cancel หรือ Drain งานเขียนที่ค้างอยู่
+
+5. บันทึก Deletion Tombstone
+   หรือกลไกป้องกันการคืนชีพที่เทียบเท่า
+
+6. ลบ Active Save ของ Slot
+
+7. ลบ Backup ที่มีสิทธิ์คืน Save เดิม
+   ตามขอบเขตการลบที่ผู้เล่นยืนยัน
+
+8. ลบ Metadata และ Cached State
+   ที่อ้างถึงชีวิตเดิม
+
+9. อ่าน Storage ใหม่เพื่อตรวจผล
+
+10. อัปเดต Save Slot UI
+
+ห้ามใช้คำสั่งลบ Storage ทั้งหมด
+หากผู้เล่นลบเพียง Slot เดียว
+
+ห้ามกระทบ Settings
+หรือ Save Slot อื่น
+
+ห้าม Backup Recovery
+คืน Save ที่ผู้เล่นตั้งใจลบ
+
+ห้าม Migration
+นำ Save ที่ถูกลบกลับมา
+
+เมื่อเริ่ม New Game:
+
+สร้าง World ID ใหม่
+
+สร้าง Life ID ใหม่
+
+สร้าง Session ID ใหม่
+
+สร้าง World Seed ใหม่
+
+สร้าง NPC Registry ใหม่
+
+สร้าง Family Registry ใหม่
+
+สร้าง Economy State ใหม่
+
+สร้าง Story State ใหม่
+
+ห้ามนำข้อมูลจากชีวิตเดิม
+กลับมาใช้โดยไม่ได้ตั้งใจ
+
+หากเป็นการ Overwrite Save:
+
+เก็บ Save เดิมไว้
+จนกว่าโลกใหม่สร้างและ Validate สำเร็จ
+
+ห้ามลบข้อมูลเดิมก่อน
+แล้วปล่อยให้ World Generation ล้มเหลว
+
+========================================
+43. SAFE SAVE MIGRATION
+========================================
+
+รองรับ Save จาก Phase ก่อนหน้า
+
+ใช้ Migration ตาม Schema Version
+
+Migration ต้อง:
+
+ทำเพียงครั้งเดียวต่อ Version
+
+ตรวจข้อมูลต้นทาง
+
+สำรอง Last Valid State
+
+แปลงเฉพาะข้อมูลที่จำเป็น
+
+Validate ข้อมูลหลัง Migration
+
+Commit อย่างปลอดภัย
+
+ห้ามสุ่มพลังใหม่เพื่อเติมข้อมูล
+
+ห้ามสร้างประวัติชีวิตย้อนหลัง
+
+ห้ามสร้าง NPC ความสัมพันธ์
+หรือทรัพย์สินที่ไม่มีหลักฐาน
+
+หากข้อมูลสำคัญไม่สามารถกู้คืนได้:
+
+ระบุข้อมูลที่เสียหาย
+
+ให้ผู้เล่น Export ข้อมูลเดิมได้
+
+ไม่เขียนทับต้นฉบับโดยอัตโนมัติ
+
+ห้าม Migration
+ทำให้ Save ที่ถูกลบกลับมา
+
+========================================
+44. ATOMIC TRANSACTIONS & IDEMPOTENCY
+========================================
+
+ทุกการกระทำที่เปลี่ยน State
+ต้องผ่าน Transaction ที่ตรวจสอบได้
+
+ตัวอย่าง:
+
+Event Resolution
+
+Salary Payment
+
+Mission Reward
+
+Skill Unlock
+
+Power Awakening
+
+Business Purchase
+
+Inheritance
+
+Character Transfer
+
+Organization Appointment
+
+World Milestone
+
+ใช้ Stable Transaction ID
+หรือ Resolution ID
+
+ตรวจว่ารายการเคยดำเนินการหรือไม่
+
+หากเคย Commit แล้ว:
+
+ห้ามดำเนินการซ้ำ
+
+เมื่อผู้เล่น Double Click:
+
+ต้องไม่เกิด Reward สองครั้ง
+
+เมื่อ Refresh:
+
+ต้องไม่เกิด Awakening ซ้ำ
+
+เมื่อ Load:
+
+ต้องไม่รับมรดกซ้ำ
+
+เมื่อเกิด Error:
+
+ห้าม Transaction ค้าง
+ในสถานะที่เงินถูกหักแล้ว
+แต่ผลลัพธ์ยังไม่ถูกบันทึก
+
+Prepare
+
+Validate
+
+Commit
+
+Persist
+
+Recover
+
+กำหนดขั้นตอนที่ชัดเจน
+และสอดคล้องกับ Storage จริง
+
+========================================
+45. DETERMINISTIC ENGINE
+========================================
+
+ใช้ Seeded RNG
+
+แยก Random Streams ตามความเหมาะสม:
+
+World RNG
+
+NPC RNG
+
+Character RNG
+
+Event Selection RNG
+
+Outcome RNG
+
+Combat RNG
+
+Narrative Variant RNG
+
+ห้าม Math.random()
+ใน Logic ที่ต้อง Reproduce
+
+Same Initial State
+
+Same Seed
+
+Same Content Version
+
+Same Decisions
+
+ต้องให้ Simulation State ที่เทียบเท่ากัน
+
+ห้ามการเปิด Stats Popup
+เปลี่ยนผลลัพธ์ RNG
+
+ห้ามการเปลี่ยน Theme
+เปลี่ยนผลลัพธ์ของภารกิจ
+
+ห้าม Refresh เพื่อ Reroll Event เดิม
+
+Pending Event ต้องรักษา:
+
+Actor IDs
+
+Available Choices
+
+Event Snapshot
+
+Outcome Roll ที่จำเป็น
+
+Resolution Status
+
+ห้ามเปิดเผย Random Roll ล่วงหน้า
+หากเป็นข้อมูลที่ผู้เล่นไม่ควรรู้
+
+========================================
+46. PERFORMANCE ENGINEERING
+========================================
+
+ตรวจ Performance จากการวัดจริง
+
+ค้นหา Bottlenecks ใน:
+
+Monthly Tick
+
+NPC Simulation
+
+Event Candidate Selection
+
+Relationship Graph
+
+Economy
+
+World Simulation
+
+Story Threads
+
+Save Serialization
+
+Life Log Rendering
+
+UI Re-Rendering
+
+ใช้ Optimization ที่เหมาะสม:
+
+Indexed Registries
+
+Memoized Selectors
+
+Sparse Graphs
+
+Active Entity Lists
+
+Scheduled Event Indexes
+
+Incremental State Updates
+
+Bounded Candidate Pools
+
+Historical Archiving
+
+Lazy Loading
+
+Virtualized Lists
+
+ลดการประมวลผลที่ไม่จำเป็น
+
+ห้ามลดความถูกต้องของ Simulation
+เพื่อให้เกมเร็วขึ้น
+
+ห้ามข้าม NPC สำคัญ
+
+ห้ามข้าม Monthly Tick
+
+ห้ามข้าม Milestones
+
+ห้ามทิ้ง Transaction ที่ยังไม่ประมวลผล
+
+ห้าม Cache State เก่า
+หลัง Character หรือ World เปลี่ยน
+
+วัดก่อนและหลัง Optimization
+
+รายงานค่าที่วัดได้จริง
+
+========================================
+47. SIMULATION LEVEL OF DETAIL
+========================================
+
+ใช้ Simulation Tiers เดิม
+
+TIER 1 — ACTIVE CHARACTERS
+
+ผู้เล่น
+
+ครอบครัว
+
+เพื่อนสำคัญ
+
+NPC ที่มี Active Story
+
+ผู้นำองค์กรที่เกี่ยวข้อง
+
+ใช้ Detailed Simulation
+
+TIER 2 — IMPORTANT WORLD NPCS
+
+ผู้นำ
+
+สมาชิกองค์กร
+
+ผู้เชี่ยวชาญ
+
+บุคคลสำคัญในประวัติศาสตร์
+
+ใช้ Simplified Simulation
+ที่ยังรักษาข้อมูลสำคัญ
+
+TIER 3 — BACKGROUND POPULATION
+
+ใช้ Aggregate Simulation
+
+สามารถ Promote NPC
+เข้าสู่ Tier ที่ละเอียดกว่าได้
+
+เมื่อ NPC มีบทบาทสำคัญจริง
+
+ห้ามสร้างประวัติย้อนหลังปลอม
+
+สามารถ Archive NPC ที่เสียชีวิต
+เมื่อไม่จำเป็นต้องประมวลผลรายเดือน
+
+แต่ต้องรักษา ID และข้อมูล
+ที่ Family Tree และ History ต้องใช้
+
+ห้าม ID ถูกนำกลับมาใช้ใหม่
+
+========================================
+48. LONG-TERM MEMORY MANAGEMENT
+========================================
+
+ควบคุมการเติบโตของข้อมูล
+
+เมื่อเกมดำเนินไป:
+
+10 ปี
+
+50 ปี
+
+100 ปี
+
+300 ปี
+
+500 ปี
+
+1,000 ปี
+
+ใช้การ Archive และ Summary
+ตามข้อมูลที่เกิดขึ้นจริง
+
+แยก:
+
+Active State
+
+Recent History
+
+Important Memories
+
+Archived Historical Records
+
+Immutable Legacy
+
+ห้ามลบประวัติที่ยังถูกอ้างอิง
+
+ห้ามลบ Origin Event
+ของ Active Story Thread
+
+ห้ามลบ Ownership History
+ที่เกี่ยวข้องกับมรดก
+
+ห้ามลบ Family Relationships
+
+ไม่ใช้ AI API
+สำหรับสรุปข้อมูลระหว่างเล่น
+
+ใช้ Structured Summaries
+
+ทดสอบการค้นคืนประวัติ
+หลัง Archive แล้ว
+
+========================================
+49. MOBILE PERFORMANCE & RESPONSIVE UI
+========================================
+
+ทดสอบ Mobile Portrait ที่ความกว้าง:
+
+320px
+
+360px
+
+375px
+
+390px
+
+430px
+
+ตรวจ:
+
+Safe Area
+
+100dvh
+
+Touch Targets
+
+Text Readability
+
+Popup Height
+
+Scroll Behavior
+
+Focus Horizontal Scroll
+
+Auto Play Controls
+
+Keyboard Interaction
+
+Long Event Text
+
+Large Family Tree
+
+Long Life Log
+
+ห้าม Horizontal Overflow
+บนหน้าหลัก
+
+ห้ามปุ่มสำคัญอยู่นอกหน้าจอ
+
+ห้าม Choice Popup สูงเกินจอ
+จนไม่สามารถเลือกคำตอบได้
+
+ห้ามเปิด Popup แล้ว
+Life Log กระโดดผิดตำแหน่ง
+
+รองรับ Reduced Motion
+
+ห้าม Animation
+ขัดขวางการกดคำสั่ง
+
+รักษาการตอบสนองของ UI
+ระหว่าง Auto Play
+
+========================================
+50. ENGINE ERROR HANDLING
+========================================
+
+สร้าง Error Handling ที่ใช้งานจริง
+
+หาก Event ไม่ผ่าน Validation:
+
+ยกเลิกอย่างปลอดภัย
+
+เลือกเหตุการณ์อื่นที่เหมาะสม
+
+บันทึก Diagnostic Record
+
+ห้าม Crash ทั้งเกม
+
+หาก NPC Reference ไม่ถูกต้อง:
+
+ตรวจ Registry
+
+ไม่สุ่มบุคคลใหม่มาแทนโดยเงียบ ๆ
+
+หาก Save Write ล้มเหลว:
+
+แสดงข้อความภาษาไทย
+
+รักษาข้อมูลล่าสุดในหน่วยความจำ
+
+ให้ Retry หรือ Export Save
+
+ห้ามแจ้งว่าบันทึกสำเร็จ
+
+หาก Monthly Tick เกิด Critical Error:
+
+หยุด Auto Play
+
+รักษา Last Valid State
+
+แสดงทางเลือกกู้คืนที่เหมาะสม
+
+ห้ามเข้าสู่ Infinite Retry Loop
+
+ห้ามใช้ catch แบบกลืน Error ทั้งหมด
+
+บันทึกข้อมูลที่จำเป็น
+สำหรับการตรวจหาต้นเหตุ
+
+========================================
+51. DEVELOPMENT DIAGNOSTICS
+========================================
+
+เพิ่มหรือปรับ Developer Tools
+
+ใช้เฉพาะ Development Mode
+
+รองรับ:
+
+Current World Month
+
+Current Character Age
+
+Active Character ID
+
+NPC Count
+
+Event Candidate Count
+
+Rejected Event Reasons
+
+Actor Binding Results
+
+Pending Event Queue
+
+Active Story Threads
+
+Scheduled Consequences
+
+Transaction Records
+
+RNG State
+
+Save Revision
+
+Monthly Tick Duration
+
+Memory Usage หากวัดได้
+
+Save Size
+
+Diagnostic Tools ต้องอ่าน
+ข้อมูลจากระบบจริง
+
+ห้ามสร้างตัวเลขปลอม
+
+สามารถ Export Diagnostic Report ได้
+
+ไม่แสดงข้อมูลลับของเกม
+ใน Gameplay ปกติ
+
+ห้าม Debug Actions
+เปลี่ยน Save จริงโดยไม่ตั้งใจ
+
+Test Fixtures ต้องแยก Storage
+ออกจาก Save ของผู้เล่น
+
+========================================
+52. FULL GAMEPLAY INTEGRATION SCENARIOS
+========================================
+
+ทดสอบเส้นทางชีวิตที่แตกต่างกัน
+
+SCENARIO 01:
+Isekai เกิดในครอบครัวธรรมดา
+ได้รับพรและเติบโตเป็นนักเวท
+
+SCENARIO 02:
+Isekai เลือกเป็นพ่อค้า
+ก่อตั้งกิจการและสร้างเครือข่ายการค้า
+
+SCENARIO 03:
+Isekai เป็นนักผจญภัย
+พัฒนาสกิลและถ่ายทอดวิชา
+
+SCENARIO 04:
+Isekai ใช้ชีวิตทั่วไป
+โดยไม่เข้าร่วม Main Story
+
+SCENARIO 05:
+Hunter เกิดก่อน First Gate
+ตื่นพลังตามเงื่อนไข
+ผ่านการขึ้นทะเบียนอย่างถูกต้อง
+
+SCENARIO 06:
+Hunter ไม่ตื่นพลัง
+เลือกประกอบอาชีพทั่วไป
+
+SCENARIO 07:
+Hunter ไม่ตื่นพลัง
+เติบโตเป็นนักวิจัยหรือผู้ประกอบการ
+
+SCENARIO 08:
+Hunter พัฒนาพลังและคิดค้นสกิล
+
+SCENARIO 09:
+ผู้เล่นประสบความล้มเหลว
+และเปลี่ยนเส้นทางอาชีพ
+
+SCENARIO 10:
+ผู้เล่นสร้างครอบครัว
+และลูกหลานเติบโตตามเวลา
+
+SCENARIO 11:
+ผู้เล่นเสียชีวิต
+และเลือกเล่นต่อเป็นลูกหลาน
+
+SCENARIO 12:
+ผู้เล่นเสียชีวิต
+โดยไม่มีผู้สืบทอด
+
+SCENARIO 13:
+โลกเกิดวิกฤต
+โดยผู้เล่นไม่ได้เข้าร่วม
+
+SCENARIO 14:
+Main Story จบลง
+แต่ชีวิตและโลกดำเนินต่อ
+
+SCENARIO 15:
+ผู้เล่นบริหารองค์กร
+แล้วลาออกหรือเกษียณ
+
+SCENARIO 16:
+ผู้เล่นเปลี่ยน Focus หลายครั้ง
+โดยไม่สูญเสียประวัติเดิม
+
+ทุก Scenario ต้องตรวจ:
+
+Gameplay State
+
+Age Validation
+
+NPC Identity
+
+Choice Relevance
+
+Resource Integrity
+
+World Continuity
+
+Story Continuity
+
+Save / Load
+
+Auto Play
+
+Death & Legacy
+
+ห้ามใช้ผลลัพธ์ Hardcoded
+เพื่อทำให้ Scenario ผ่าน
+
+========================================
+53. CRITICAL AUTOMATED REGRESSION TESTS
+========================================
+
+Run actual tests for:
+
+01. World Genesis ของทั้งสองโลก
+
+02. NPC มี Stable ID
+
+03. พ่อ แม่ และเพื่อน
+    เป็นบุคคลที่ถูกต้อง
+
+04. ไม่มี Shared NPC State
+
+05. AgeMonths คำนวณถูกต้อง
+
+06. Month Display อยู่ระหว่าง 1-12
+
+07. Event อายุ 12 ปีไม่เกิดตอน 6 ปี
+
+08. First Gate เกิดครั้งเดียว
+
+09. Awakening ไม่เกิดก่อนเงื่อนไข
+
+10. Hunter ต้องมีคุณสมบัติจริง
+
+11. Skill Effects ทำงานจริง
+
+12. Custom Skill ไม่สร้าง Infinite Bonus
+
+13. ไม่มี Generic Special Choices
+
+14. ไม่มี Semantic Duplicate Choices
+
+15. ไม่มี Placeholder
+
+16. ไม่มีข้อความจีนที่เกิดโดยผิดพลาด
+
+17. NPC ที่เสียชีวิตไม่ทำกิจกรรมปัจจุบัน
+
+18. เงินเดือนจ่ายครั้งเดียวต่อเดือน
+
+19. Mission Reward ไม่ซ้ำ
+
+20. Inventory ไม่ติดลบโดยผิดกฎ
+
+21. Business Ledger ถูกต้อง
+
+22. Ownership ไม่เกินสิทธิ์จริง
+
+23. Relationship Graph ถูกต้อง
+
+24. Family Tree ไม่มี Circular Reference
+
+25. NPC Autonomy ทำงานจริง
+
+26. World Simulation ไม่รอผู้เล่น
+
+27. Main Story ตอบสนองต่อ State
+
+28. Pending Choice คงเดิมหลัง Load
+
+29. Choice Resolution ไม่เพิ่มเดือนซ้ำ
+
+30. Auto x1-x10 ไม่เกิด Double Tick
+
+31. Pause และ Resume ถูกต้อง
+
+32. Save Slot ทั้ง 3 ช่องแยกกัน
+
+33. Delete Save ไม่กระทบ Slot อื่น
+
+34. Save ที่ถูกลบไม่กลับมา
+
+35. New Game ไม่มีข้อมูลชีวิตเก่า
+
+36. Old Auto Save ถูกปฏิเสธ
+
+37. Migration ไม่เกิดซ้ำ
+
+38. Inheritance ไม่ถูกแจกซ้ำ
+
+39. เปลี่ยนรุ่นแล้วโลกไม่รีเซ็ต
+
+40. Deterministic Replay
+
+41. Main Menu ทุกปุ่มทำงานจริง
+
+42. Settings ทุกตัวที่เปิดใช้มีผลจริง
+
+43. Export / Import ทำงานถูกต้อง
+
+44. Corrupted Save Recovery
+
+45. Interrupted Transaction Recovery
+
+46. Browser Refresh ระหว่าง Event
+
+47. Browser Refresh ระหว่าง Save
+
+48. Multiple Browser Tabs
+
+49. Long-Run NPC Simulation
+
+50. Long-Run World Simulation
+
+ทดสอบทั้ง Unit Tests
+
+Integration Tests
+
+End-to-End Tests
+
+Property-Based Tests
+
+และ Manual Gameplay Checks
+เท่าที่ Environment รองรับจริง
+
+========================================
+54. COUNTERFACTUAL SIMULATION TESTS
+========================================
+
+ทดสอบผลของการตัดสินใจ
+
+ใช้ Initial State เดียวกัน
+
+ใช้ Seed เดียวกัน
+
+เปลี่ยนเฉพาะการตัดสินใจ
+ที่ต้องการศึกษา
+
+ตัวอย่าง:
+
+เส้นทางที่หนึ่ง:
+เน้นการฝึกพลัง
+
+เส้นทางที่สอง:
+เน้นการศึกษา
+
+เส้นทางที่สาม:
+เน้นสร้างกิจการ
+
+เส้นทางที่สี่:
+เน้นครอบครัวและอาชีพทั่วไป
+
+จำลองผลใน:
+
+1 ปี
+
+5 ปี
+
+10 ปี
+
+20 ปี
+
+50 ปี หากชีวิตยังดำเนินอยู่
+
+เปรียบเทียบ:
+
+Stats
+
+Skills
+
+Career
+
+Money
+
+Relationships
+
+Family
+
+NPC Outcomes
+
+Story Threads
+
+World Impact
+
+Achievements
+
+ความแตกต่างต้องเกิดจาก
+Simulation จริง
+
+ไม่ใช่การกำหนดบทสรุปล่วงหน้า
+
+ไม่จำเป็นต้องทุกเส้นทาง
+มีผลลัพธ์แตกต่างทุกด้าน
+
+แต่การกระทำที่ต่างกัน
+ต้องถูกประมวลผลตาม Logic จริง
+
+========================================
+55. MASSIVE SIMULATION VALIDATION
+========================================
+
+สร้าง Test Harness
+ที่เรียก Engine เดียวกับเกมจริง
+
+ห้ามสร้าง Simulation Engine ปลอม
+เพื่อใช้ทดสอบ
+
+เป้าหมายการทดสอบ:
+
+500 ชีวิตในโลก Isekai
+
+500 ชีวิตในโลก Hunter
+
+รวม 1,000 ชีวิต
+
+ใช้หลาย World Seeds
+
+ใช้ Playstyle ที่แตกต่างกัน
+
+ทดสอบ Dynasty Runs
+อย่างน้อย 100 สายต่อโลก
+ตามทรัพยากรที่รองรับ
+
+ทดสอบโลกระยะยาว:
+
+100 ปี
+
+300 ปี
+
+500 ปี
+
+1,000 ปี
+
+หากสายตระกูลสิ้นสุดก่อน:
+
+บันทึกการสิ้นสุดตามจริง
+
+ห้ามสร้างผู้สืบทอดปลอม
+
+ใช้ World-Only Test Fixture
+สำหรับทดสอบความเสถียรระยะยาวได้
+
+วัด:
+
+Average Lifespan
+
+Career Diversity
+
+Power Distribution
+
+Rank Distribution
+
+Event Diversity
+
+Semantic Repetition
+
+NPC Identity Errors
+
+Age Validation Errors
+
+Invalid Choices
+
+Invalid Transactions
+
+Story Continuity
+
+World Evolution
+
+Save Integrity
+
+Monthly Tick Duration
+
+Save Size Growth
+
+Memory Usage
+
+รายงานจำนวนที่รันจริง
+
+ห้ามนำจำนวนเป้าหมาย
+มาแสดงเป็นผลทดสอบสำเร็จ
+
+========================================
+56. REAL PLAYABILITY ACCEPTANCE TEST
+========================================
+
+หลัง Automated Tests ผ่าน
+
+ให้ตรวจประสบการณ์การเล่นจริง
+ผ่าน UI หาก Environment รองรับ
+
+ทดสอบตั้งแต่:
+
+เปิดเกม
+
+สร้างชีวิตใหม่
+
+เลือกโลก
+
+อ่าน Prologue
+
+สร้าง World
+
+เลือก Focus
+
+เปิด Auto Play
+
+พบ Event
+
+ตอบคำถาม
+
+ตรวจผลลัพธ์
+
+เปิด Stats Popup
+
+เปลี่ยน Focus
+
+พัฒนาความสามารถ
+
+เข้าสู่อาชีพ
+
+บันทึกเกม
+
+กลับหน้าแรก
+
+โหลดเกม
+
+ดำเนินชีวิตต่อ
+
+เสียชีวิต
+
+ดู Legacy
+
+เลือกผู้สืบทอด
+
+ดำเนินชีวิตรุ่นใหม่
+
+ลบ Save ที่ทดสอบ
+
+สร้างชีวิตใหม่อีกครั้ง
+
+ต้องตรวจว่า:
+
+ผู้เล่นเข้าใจสิ่งที่เกิดขึ้น
+
+ตัวเลือกมีความหมาย
+
+ความก้าวหน้ารู้สึกได้
+
+ชีวิตไม่ติดอยู่ใน Routine เดิม
+
+เหตุการณ์เหมาะสมกับสถานการณ์
+
+ไม่มีเมนูที่กดแล้วไม่ทำงาน
+
+ไม่มีระบบสำคัญที่เป็น Placeholder
+
+ไม่มีการบังคับผู้เล่นทำกิจกรรม
+ที่ไม่ต้องการโดยไม่มีเหตุผล
+
+ห้ามสรุปว่าเกมสนุกสมบูรณ์
+จาก Unit Tests เพียงอย่างเดียว
+
+========================================
+57. PRESERVE GAME DESIGN REQUIREMENTS
+========================================
+
+รักษาข้อกำหนดทั้งหมด:
+
+- Text-Based Life Simulation
+- Android-Friendly Portrait Layout
+- โลก Isekai และ Hunter
+- Previous Life Prologue
+- Monthly Simulation
+- Month Display 1-12
+- Auto x1 x2 x4 x6 x8 x10
+- Focus System
+- Full-Screen Life Log
+- Stats Popup
+- Choice Popup
+- Shared Risk Levels
+- HP-Based Physical Condition
+- ไม่เพิ่ม Fatigue Meter ของผู้เล่น
+- Living NPC
+- Stable NPC Identity
+- Contextual Events
+- Career Progression
+- Power Awakening
+- Blessing
+- Custom Skills
+- Relationships
+- Family
+- Economy
+- Organizations
+- Politics
+- Main Story
+- Butterfly Effect
+- Dynasty
+- Inheritance
+- Death & Legacy
+- Save Slots 3 ช่อง
+- Thai Localization
+- No Runtime AI API
+
+ห้ามตัด Feature เดิม
+เพื่อให้ Test ผ่านง่ายขึ้น
+
+ห้ามเปลี่ยนเกมให้เป็น
+เกมต่อสู้แบบ Real-Time
+
+ห้ามเปลี่ยนเกมให้เป็น
+เกมบริหารองค์กรที่ต้อง Micromanage
+
+เกมต้องยังคงเป็น Life Simulation
+ที่สามารถเปิด Auto และอ่านชีวิตได้
+
+========================================
+58. FULL PHASE 10 EXECUTION ORDER
+========================================
+
+ดำเนินงานทั้งหมดภายใน Phase 10
+
+1. Complete Source Code Audit
+
+2. Critical Bug Fixes
+
+3. Canonical Game State Validation
+
+4. Engine Architecture Consolidation
+
+5. Monthly Simulation Integration
+
+6. Scheduler & Auto Play
+
+7. World Time & Character Lifecycle
+
+8. Gameplay Loop Integration
+
+9. NPC Intelligence
+
+10. Power and Skill Integration
+
+11. Career and Civilian Gameplay
+
+12. Mission Integration
+
+13. Relationship and Family Integration
+
+14. Economy and Organization Integration
+
+15. Living World Integration
+
+16. Main Story Integration
+
+17. Personal Narrative Integration
+
+18. Event and Choice Validation
+
+19. Consequence Integration
+
+20. Generational Gameplay
+
+21. Failure and Recovery Paths
+
+22. Balance Foundation
+
+23. Content Gap Improvements
+
+24. Main Menu and Tutorial
+
+25. Gameplay UI Integration
+
+26. Save System Hardening
+
+27. Safe Migration
+
+28. Transaction Integrity
+
+29. Deterministic Simulation
+
+30. Performance Optimization
+
+31. Mobile Optimization
+
+32. Automated Regression Tests
+
+33. Long-Run Simulation Tests
+
+34. Actual Gameplay Acceptance Tests
+
+35. Fix Newly Discovered Bugs
+
+36. Final Integration Validation
+
+37. Final Development Report
+
+รายการทั้งหมดเป็น Internal Workflow
+
+ไม่ใช่ Subphase ที่ต้องรอคำสั่งใหม่
+
+ให้ดำเนินการต่อเนื่อง
+ภายในงาน Phase 10 เดียว
+
+ห้ามหยุดเพียงเพราะ
+ตรวจ Source Code เสร็จแล้ว
+
+ห้ามส่งเพียงแผนพัฒนา
+
+ต้องแก้ไข Source Code จริง
+และทดสอบ Implementation จริง
+
+========================================
+59. DEFINITION OF DONE
+========================================
+
+CORE ENGINE:
+
+- มี Canonical Game State
+- มี Monthly Engine เดียว
+- ไม่มี Double Tick
+- ไม่มี State ที่ขัดแย้งกัน
+- มี Transaction Validation
+- มี Deterministic Simulation
+
+GAMEPLAY:
+
+- เล่นได้ตั้งแต่เกิดจนเสียชีวิต
+- ทุกช่วงวัยมีเนื้อหาที่เหมาะสม
+- ทุกอาชีพหลักมีความก้าวหน้า
+- ผู้ไม่มีพลังมีเส้นทางชีวิต
+- ความล้มเหลวมีทางฟื้นตัวตามบริบท
+- การเปลี่ยน Focus มีผลจริง
+
+NPC:
+
+- มี Stable Identity
+- มีเป้าหมาย
+- มีความสัมพันธ์
+- มีความทรงจำ
+- ตัดสินใจเองได้
+- ไม่มี NPC Reference ผิดพลาด
+
+WORLD:
+
+- โลกดำเนินต่อได้เอง
+- First Gate เกิดครั้งเดียว
+- เศรษฐกิจตอบสนองต่อสถานการณ์จริง
+- องค์กรมี Lifecycle
+- Main Story ปรับตาม State
+- โลกดำเนินต่อหลัง Main Story จบ
+
+NARRATIVE:
+
+- ไม่มี Event ผิดวัย
+- ไม่มี Event ผิดยุค
+- ไม่มี Generic Special Choices
+- ไม่มีตัวเลือกซ้ำความหมาย
+- ไม่มี Placeholder
+- ไม่มีข้อความจีนที่ผิดพลาด
+- เรื่องราวต่อเนื่อง
+- ผลจากการตัดสินใจมีที่มา
+
+GENERATIONAL GAMEPLAY:
+
+- เล่นต่อเป็นลูกหลานได้
+- โลกไม่รีเซ็ต
+- ผู้สืบทอดรักษาข้อมูลเดิม
+- ไม่มีมรดกหรือทรัพย์สินซ้ำ
+- ประวัติบรรพบุรุษถูกต้อง
+
+SAVE:
+
+- Save Slots 3 ช่อง
+- ลบ Save ได้จริง
+- Save ที่ลบไม่กลับมา
+- New Game ไม่มีข้อมูลเก่าปะปน
+- ป้องกัน Stale Auto Save
+- Migration ปลอดภัย
+- มี Recovery ที่ใช้งานได้
+
+UI:
+
+- Mobile Portrait
+- Full-Screen Life Log
+- Stats Popup ทำงานจริง
+- Choice Popup ทำงานจริง
+- Focus ใช้งานง่าย
+- Auto Play มีเสถียรภาพ
+- Main Menu ใช้งานได้ครบ
+
+QUALITY:
+
+- ไม่มี P0 Bug ที่ยังเปิดอยู่
+- ไม่มี P1 Bug ที่ยังเปิดอยู่
+- Automated Tests สำคัญผ่าน
+- Full Gameplay Scenarios ผ่าน
+- มีผล Performance ที่วัดจริง
+- ไม่มี Runtime AI API
+
+หากข้อกำหนดสำคัญยังไม่ผ่าน:
+
+Phase 10 ยังไม่ถือว่าเสร็จสมบูรณ์
+
+========================================
+60. FINAL DEVELOPMENT REPORT
+========================================
+
+หลังดำเนินงานทั้งหมด
+
+ให้สร้างรายงานภายในโปรเจ็กต์
+และแสดงสรุปแก่ผู้ใช้
+
+รายงาน:
+
+1. Existing Project Architecture
+
+2. Systems Audited
+
+3. Systems Fully Implemented
+
+4. Systems Partially Implemented
+
+5. Critical Bugs Discovered
+
+6. Root Causes
+
+7. Bugs Actually Fixed
+
+8. Files Modified
+
+9. Unified Engine Architecture
+
+10. Monthly Simulation Improvements
+
+11. NPC Intelligence Improvements
+
+12. Power and Skill Integration
+
+13. Career Gameplay Improvements
+
+14. Narrative Improvements
+
+15. Content Gaps Discovered
+
+16. Actual New Events
+
+17. Actual New Story Chains
+
+18. World Simulation Improvements
+
+19. Generational Gameplay Validation
+
+20. Save System Improvements
+
+21. Delete / New Game Results
+
+22. Migration Results
+
+23. Automated Tests Executed
+
+24. Tests Passed
+
+25. Tests Failed
+
+26. Tests Not Executed
+
+27. Simulation Runs Completed
+
+28. Longest World Simulation Tested
+
+29. Performance Before Optimization
+
+30. Performance After Optimization
+
+31. Mobile UI Results
+
+32. Known Issues
+
+33. Remaining Technical Debt
+
+34. Unfinished Requirements
+
+35. Overall Phase 10 Status
+
+กำหนดสถานะ:
+
+COMPLETED
+
+INCOMPLETE
+
+หรือ
+
+BLOCKED
+
+ตามหลักฐานจริง
+
+ห้ามสร้างผล Test ปลอม
+
+ห้ามรายงานจำนวนเป้าหมาย
+แทนจำนวนที่ทดสอบจริง
+
+ห้ามประกาศ Version 1.0
+หากยังไม่ผ่าน Release Validation
+
+Phase 10 เป็นรากฐาน Engine
+สำหรับการเตรียม Release
+
+========================================
+FINAL GAME DESIGN PHILOSOPHY
+========================================
+
+"นี่ไม่ใช่เพียงเกมที่ผู้เล่น
+เลือกคำตอบแล้วดูตัวเลขเพิ่มขึ้น
+
+แต่มันคือโลกอีกใบหนึ่ง
+ที่ผู้เล่นสามารถใช้ชีวิตได้จริง"
+
+ทุกชีวิตควรมีความเป็นไปได้
+
+ทุกตัวละครควรมีเหตุผล
+
+ทุกความสัมพันธ์ควรมีประวัติ
+
+ทุกความสำเร็จควรมีที่มา
+
+ทุกความล้มเหลวควรมีผล
+
+ทุกการตัดสินใจควรมีความหมาย
+
+ทุกอาชีพควรมีเส้นทางของตัวเอง
+
+ผู้เล่นอาจเกิดมาอ่อนแอ
+
+อาจไม่มีพลังเหนือธรรมชาติ
+
+อาจไม่เคยเข้าสู่ Dungeon
+
+อาจเป็นเพียงพนักงานธรรมดา
+
+อาจสร้างครอบครัว
+
+อาจค้นพบความฝันใหม่เมื่ออายุมากขึ้น
+
+อาจเป็นนักวิจัยที่เปลี่ยนโลก
+
+อาจเป็น Hunter ระดับตำนาน
+
+อาจสร้างอาณาจักรธุรกิจ
+
+อาจก่อตั้งสำนักเวท
+
+อาจส่งต่อความรู้ให้ลูกหลาน
+
+หรืออาจเลือกใช้ชีวิตอย่างสงบ
+
+โลกต้องไม่หยุดนิ่ง
+
+NPC ต้องไม่หยุดมีชีวิต
+
+เรื่องราวต้องไม่หยุดพัฒนา
+
+ประวัติศาสตร์ต้องเกิดจาก
+การกระทำจริงของทุกฝ่าย
+
+เมื่อชีวิตหนึ่งสิ้นสุด
+
+โลกยังสามารถดำเนินต่อ
+
+========================================
+FINAL EXECUTION COMMAND
+========================================
+
+IMPLEMENT THE ENTIRE PHASE 10 NOW.
+
+DO NOT SPLIT INTO
+USER-FACING SUBPHASES.
+
+DO NOT STOP AFTER AUDITING.
+
+DO NOT DELIVER ONLY A PLAN.
+
+DO NOT WAIT FOR ANOTHER PROMPT.
+
+INSPECT THE ACTUAL SOURCE CODE.
+
+FIX ALL DISCOVERED CRITICAL BUGS.
+
+UNIFY ALL EXISTING GAMEPLAY SYSTEMS.
+
+COMPLETE MISSING CORE FUNCTIONALITY.
+
+MAKE EVERY SYSTEM FUNCTIONAL.
+
+MAKE EVERY LIFE MEANINGFUL.
+
+MAKE EVERY NPC AUTONOMOUS.
+
+MAKE EVERY EVENT CONTEXTUAL.
+
+MAKE EVERY CHOICE MATTER.
+
+MAKE EVERY CONSEQUENCE REAL.
+
+MAKE THE WORLD CONTINUE.
+
+PROTECT EVERY VALID SAVE.
+
+RUN REAL AUTOMATED TESTS.
+
+VALIDATE ACTUAL GAMEPLAY.
+
+OPTIMIZE ENGINE PERFORMANCE.
+
+PRESERVE THE ORIGINAL GAME VISION.
+
+NO PLACEHOLDER SYSTEMS.
+
+NO FAKE TEST RESULTS.
+
+NO RUNTIME AI API.
+
+START FULL PHASE 10 IMPLEMENTATION NOW.

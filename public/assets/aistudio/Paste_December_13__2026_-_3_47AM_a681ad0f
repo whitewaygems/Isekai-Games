@@ -1,0 +1,4648 @@
+
+# PHASE 11.6 — DYNAMIC CIVILIZATION & ERA EVOLUTION
+# ONE LIFE, TWO WORLDS
+# LIVING WORLD ENGINE 2.0
+# ADVANCED CIVILIZATION SIMULATION
+# DYNAMIC ERA TRANSITIONS
+# TECHNOLOGICAL EVOLUTION
+# MAGICAL CIVILIZATION
+# DIMENSIONAL TECHNOLOGY
+# KNOWLEDGE DIFFUSION
+# POLITICAL AND INSTITUTIONAL EVOLUTION
+# LIVING INFRASTRUCTURE
+# ENVIRONMENTAL SIMULATION
+# HISTORICAL WORLD CHRONICLE
+# MULTI-GENERATIONAL WORLD EVOLUTION
+# NO RUNTIME AI API
+
+==================================================
+ROLE & EXECUTION INSTRUCTION
+==================================================
+
+Act as a professional AAA game development team:
+
+- Executive Game Director
+- Principal Game Architect
+- Lead World Simulation Engineer
+- Civilization Systems Designer
+- Technology Progression Architect
+- Political Simulation Designer
+- Economic Simulation Engineer
+- Environmental Simulation Designer
+- NPC Cognitive Systems Engineer
+- Historical Narrative Designer
+- RPG Systems Designer
+- Senior TypeScript Developer
+- Database Architect
+- Mobile Performance Engineer
+- Automated QA Engineer
+
+Continue developing the EXISTING project:
+
+ONE LIFE, TWO WORLDS
+ชีวิตเดียว สองโลก
+
+Continue directly after:
+
+Phase 11.5 — Ultimate Power System
+
+Use Living World Engine 2.0.
+
+Implement the ENTIRE Phase 11.6
+as one integrated development task.
+
+DO NOT split into user-facing subphases.
+
+DO NOT require another continuation prompt.
+
+DO NOT deliver only a civilization design document.
+
+Inspect the actual source code.
+
+Extend existing World Simulation.
+
+Implement functional Civilization Evolution.
+
+Integrate all relevant existing gameplay systems.
+
+Preserve all valid existing saves.
+
+Run actual automated tests.
+
+ห้ามสร้างโปรเจ็กต์ใหม่
+ห้ามสร้าง Civilization Engine ซ้ำ
+ห้ามสร้าง Simulation Kernel ซ้ำ
+ห้ามสร้าง Economy Engine ซ้ำ
+ห้ามสร้าง NPC Engine ซ้ำ
+ห้ามสร้าง Scheduler ซ้ำ
+ห้ามรีเซ็ตโลกเดิม
+ห้ามลบ Feature ที่ใช้งานได้
+ห้ามใช้ Runtime AI API
+
+==================================================
+1. CIVILIZATION DESIGN VISION
+==================================================
+
+เปลี่ยนโลกจาก:
+
+STATIC WORLD WITH DYNAMIC EVENTS
+
+เป็น:
+
+CONTINUOUSLY EVOLVING CIVILIZATION
+
+โลกต้องสามารถ:
+
+พัฒนาองค์ความรู้
+
+ค้นพบศาสตร์ใหม่
+
+คิดค้นเทคโนโลยี
+
+สร้างสิ่งประดิษฐ์
+
+พัฒนาอุตสาหกรรม
+
+สร้างและปรับปรุงเมือง
+
+เปลี่ยนแปลงการศึกษา
+
+เกิดอาชีพใหม่
+
+เปลี่ยนแปลงการปกครอง
+
+สร้างสถาบันใหม่
+
+เปลี่ยนแปลงวัฒนธรรม
+
+ผ่านช่วงรุ่งเรือง
+
+เผชิญภาวะถดถอย
+
+ฟื้นฟูหลังวิกฤต
+
+เปลี่ยนผ่านยุคสมัย
+
+สร้างประวัติศาสตร์
+
+ทุกความเปลี่ยนแปลงต้องเกิดจาก:
+
+Actual Knowledge
+
+Actual Research
+
+Actual Projects
+
+Available Resources
+
+NPC and Organization Actions
+
+Population
+
+Infrastructure
+
+Political Conditions
+
+Environmental Conditions
+
+Historical Consequences
+
+ห้ามโลกพัฒนาเพียงเพราะ
+ตัวเลข World Year เพิ่มขึ้น
+
+ห้ามโลกหยุดพัฒนา
+เพียงเพราะผู้เล่นไม่เข้าร่วม
+
+==================================================
+2. VERIFY EXISTING ENGINE
+==================================================
+
+ตรวจ Implementation จาก:
+
+Phase 9.5 — Economy
+
+Phase 9.6 — Politics and World Simulation
+
+Phase 9.7 — Dynasty
+
+Phase 11 — Living World Engine 2.0
+
+Phase 11.1 — NPC Intelligence
+
+Phase 11.2 — Infinite Narrative Framework
+
+Phase 11.3 — Living Society
+
+Hotfix 11.3.1 — Milestone Popup and Time Pause
+
+Phase 11.4 — Advanced Career Simulation
+
+Phase 11.5 — Ultimate Power System
+
+ตรวจระบบจริง:
+
+Simulation Kernel
+
+World Registry
+
+Region Registry
+
+Settlement Registry
+
+Population Cohorts
+
+Organization Registry
+
+Political Entities
+
+Economy Ledger
+
+Resource Networks
+
+Research Projects
+
+Technology Definitions
+
+Power and Skill Registries
+
+Knowledge and Memory
+
+NPC Goals and Planning
+
+Project Framework
+
+Causal History
+
+Story Threads
+
+Game Director
+
+Modal Manager
+
+Pause Locks
+
+Save Manager
+
+จัดทำ Baseline Report
+
+แยกสถานะ:
+
+IMPLEMENTED_AND_VERIFIED
+
+IMPLEMENTED_UNVERIFIED
+
+PARTIAL
+
+BROKEN
+
+MISSING
+
+DUPLICATED
+
+หาก Dependency ยังไม่สมบูรณ์:
+
+แก้เฉพาะส่วนที่จำเป็น
+
+ใช้ Canonical State เดิม
+
+เพิ่ม Regression Tests
+
+ห้ามสร้างระบบใหม่ทับของเดิม
+เพื่อหลีกเลี่ยงการตรวจ Architecture
+
+==================================================
+3. CIVILIZATION DOMAIN ARCHITECTURE
+==================================================
+
+สร้างหรือขยาย Civilization Domain
+
+Entity Types:
+
+CivilizationProfile
+
+RegionalDevelopmentProfile
+
+EraDefinition
+
+EraTransitionRecord
+
+TechnologyDefinition
+
+TechnologyKnowledge
+
+TechnologyAdoption
+
+InfrastructureAsset
+
+CivilizationProject
+
+HistoricalInstitution
+
+PoliticalTransition
+
+EnvironmentalProfile
+
+ResourceReserve
+
+HistoricalPeriod
+
+HistoricalRecord
+
+CivilizationMilestone
+
+ทุก Entity ต้องมี Stable ID
+
+แยก:
+
+Immutable Definitions
+
+Runtime Instances
+
+Historical Records
+
+Derived Read Models
+
+กำหนด State Ownership:
+
+Civilization Domain:
+ดูแลการพัฒนาและการเปลี่ยนยุค
+
+Economy Domain:
+ดูแลทรัพยากร การผลิต และธุรกรรม
+
+Society Domain:
+ดูแลประชากร วัฒนธรรม และชุมชน
+
+Political Domain:
+ดูแลประเทศ อำนาจ และการปกครอง
+
+Research Domain:
+ดูแลความรู้และการค้นพบ
+
+Organization Domain:
+ดูแลสถาบันและผู้ดำเนินโครงการ
+
+NPC Domain:
+ดูแลการตัดสินใจของแต่ละบุคคล
+
+ห้าม Civilization Domain
+คัดลอกข้อมูลจาก Domain อื่น
+มาเป็น Authoritative State ชุดที่สอง
+
+ทุกการเปลี่ยนแปลงผ่าน:
+
+Command Processor
+
+Transaction Engine
+
+Domain Events
+
+Causal History
+
+==================================================
+4. MULTIDIMENSIONAL CIVILIZATION PROFILE
+==================================================
+
+ไม่ใช้ Civilization Level เดียว
+แทนความเจริญทุกด้าน
+
+ให้แยก Development Dimensions:
+
+01. Knowledge Development
+องค์ความรู้
+
+02. Education Development
+การศึกษา
+
+03. Scientific Development
+วิทยาศาสตร์
+
+04. Magical Development
+ศาสตร์เวท
+
+05. Technological Development
+เทคโนโลยี
+
+06. Industrial Development
+อุตสาหกรรม
+
+07. Infrastructure Development
+โครงสร้างพื้นฐาน
+
+08. Healthcare Development
+การรักษาและสาธารณสุข
+
+09. Economic Development
+เศรษฐกิจ
+
+10. Institutional Development
+สถาบัน
+
+11. Communication Development
+การสื่อสาร
+
+12. Environmental Sustainability
+ความยั่งยืนของทรัพยากร
+
+ใช้เฉพาะมิติที่เกี่ยวข้องกับ World Pack
+
+ทุก Indicator ต้องเป็น Derived Value
+จากข้อมูลจริงในโลก
+
+ตัวอย่าง:
+
+Education Development
+
+คำนวณจาก:
+
+จำนวนสถานศึกษา
+
+ความจุ
+
+บุคลากร
+
+หลักสูตร
+
+การเข้าถึง
+
+ผลการเรียนรู้
+
+ไม่เพิ่มคะแนนการศึกษา
+เพียงเพราะมีชื่อโรงเรียนใหม่
+
+ห้ามคะแนน Civilization
+ถูกใช้เป็นตัวตัดสินคุณค่าของประชากร
+
+ห้ามใช้เชื้อชาติหรือวัฒนธรรม
+กำหนดความก้าวหน้าตายตัว
+
+==================================================
+5. REGIONAL DEVELOPMENT & ASYMMETRY
+==================================================
+
+ทุกภูมิภาคต้องสามารถพัฒนา
+ในทิศทางที่แตกต่างกัน
+
+ตัวอย่าง Isekai:
+
+ภูมิภาค A:
+เชี่ยวชาญศาสตร์เวท
+
+ภูมิภาค B:
+เชี่ยวชาญเกษตรกรรมและการผลิตอาหาร
+
+ภูมิภาค C:
+เป็นศูนย์กลางการค้า
+
+ภูมิภาค D:
+พัฒนาศาสตร์การรักษา
+
+ตัวอย่าง Hunter:
+
+ภูมิภาค A:
+เชี่ยวชาญวิจัยพลังต่างมิติ
+
+ภูมิภาค B:
+พัฒนาอุปกรณ์ Hunter
+
+ภูมิภาค C:
+เชี่ยวชาญด้านโลจิสติกส์
+
+ภูมิภาค D:
+มีเศรษฐกิจพลเรือนและบริการ
+
+ใช้:
+
+Available Resources
+
+Geography
+
+Institutions
+
+Human Capital
+
+Knowledge Access
+
+Trade Connections
+
+Investment
+
+Policy
+
+Historical Conditions
+
+ห้ามทุกภูมิภาค
+มีเทคโนโลยีเหมือนกันทั้งหมด
+
+ห้ามทุกเมืองพัฒนาเป็นมหานคร
+
+ภูมิภาคขนาดเล็กสามารถ:
+
+เชี่ยวชาญเฉพาะด้าน
+
+นำเข้าเทคโนโลยี
+
+ร่วมมือกับภูมิภาคอื่น
+
+หรือรักษาวิถีชีวิตเดิม
+
+ห้ามบังคับทุกภูมิภาค
+เข้าสู่ยุคใหม่พร้อมกัน
+
+==================================================
+6. DYNAMIC ERA FRAMEWORK
+==================================================
+
+สร้างหรือขยาย Era Definitions
+
+EraDefinition {
+  eraId
+  worldScope
+  nameTh
+  descriptionTh
+  requiredMilestones
+  requiredTechnologies
+  requiredAdoptionConditions
+  requiredInstitutionalConditions
+  requiredInfrastructure
+  developmentThresholds
+  sustainConditions
+  transitionRules
+  regressionRules
+  availableContentTags
+}
+
+Era State ต้องแยก:
+
+World Historical Era
+
+Regional Development Era
+
+Technology Availability
+
+Institutional Capacity
+
+Local Adoption State
+
+ยุคสมัยไม่ใช่ Level ของโลก
+
+สามารถมีหลาย Technology Eras
+อยู่พร้อมกันในภูมิภาคต่าง ๆ
+
+Era Transition ต้องเกิดจาก
+เงื่อนไขที่ตรวจสอบได้จริง
+
+ใช้ Sustain Period
+หรือ Hysteresis ตามความเหมาะสม
+
+เพื่อป้องกัน Era
+สลับไปมาทุกเดือน
+เมื่อค่าพัฒนาขึ้นลงเล็กน้อย
+
+ห้าม Era Label
+ปลดล็อกเทคโนโลยีทั้งหมดทันที
+
+ทุก Technology และ Career
+ยังต้องตรวจ Requirements ของตนเอง
+
+==================================================
+7. ISEKAI CIVILIZATION ERAS
+==================================================
+
+เสนอ Era Profiles สำหรับโลก Isekai
+
+ERA 01 — TRADITIONAL KINGDOMS
+ยุคอาณาจักรและเวทมนตร์ดั้งเดิม
+
+ลักษณะ:
+
+การเกษตร
+
+ช่างฝีมือ
+
+สถาบันเวทแบบดั้งเดิม
+
+การค้า
+
+อาณาจักรและเมือง
+
+ERA 02 — ARCANE SCHOLARSHIP
+ยุคการศึกษาศาสตร์เวท
+
+เงื่อนไขตัวอย่าง:
+
+มีสถาบันศึกษาเวทจริง
+
+มีการบันทึกองค์ความรู้
+
+มีผู้เชี่ยวชาญ
+
+มีการวิจัยต่อเนื่อง
+
+ERA 03 — MAGICAL INNOVATION
+ยุคสิ่งประดิษฐ์เวทมนตร์
+
+เงื่อนไขตัวอย่าง:
+
+มีแบบแปลนอุปกรณ์เวท
+
+มีเทคนิคการผลิต
+
+มีการทดสอบ
+
+มีการนำไปใช้จริง
+
+ERA 04 — MAGICAL INDUSTRIALIZATION
+ยุคอุตสาหกรรมพลังเวท
+
+เงื่อนไขตัวอย่าง:
+
+มีระบบผลิตอุปกรณ์เวท
+
+มีวัตถุดิบและแหล่งพลังงาน
+
+มีแรงงานที่มีคุณสมบัติ
+
+มีตลาดและโครงสร้างพื้นฐาน
+
+มีการใช้งานในหลายสถาบัน
+
+ERA 05 — ADVANCED ARCANE CIVILIZATION
+ยุคอารยธรรมเวทขั้นสูง
+
+เงื่อนไขตัวอย่าง:
+
+ศาสตร์เวทหลายแขนงถูกประยุกต์ใช้
+
+มีสถาบันวิจัยขั้นสูง
+
+มีบริการที่ใช้เทคโนโลยีเวท
+
+มีความสามารถบำรุงรักษาระบบ
+
+ERA 06 — FUTURE ARCANE CIVILIZATION
+ยุคศาสตร์เวทแห่งอนาคต
+
+เป็น Framework สำหรับเนื้อหา
+ที่ Lore และระบบจริงรองรับ
+
+ไม่บังคับเปิด Era นี้
+หากยังไม่มีเนื้อหาที่ทำงานได้
+
+ตรวจ Lore เดิมก่อนปรับ Era
+
+ห้ามเปลี่ยนชื่อยุค
+หรือลบประวัติศาสตร์เดิมโดยพลการ
+
+==================================================
+8. HUNTER CIVILIZATION ERAS
+==================================================
+
+เสนอ Era Profiles สำหรับโลก Hunter
+
+ERA 01 — MODERN WORLD
+ยุคโลกสมัยใหม่
+
+ยังไม่มี Gate
+
+ยังไม่มีพลัง Awakening ที่ต้องอาศัย Gate
+
+ยังไม่มี Hunter Industry
+
+ERA 02 — FIRST GATE ERA
+ยุค First Gate
+
+เริ่มเมื่อ First Gate เกิดขึ้นจริง
+
+รักษา World Month 144
+ของ Scenario เริ่มต้นเดิม
+
+เกิดเพียงครั้งเดียวต่อโลก
+
+ERA 03 — HUMAN ADAPTATION
+ยุคการปรับตัวของมนุษยชาติ
+
+เกิดจาก:
+
+การศึกษา Gate
+
+การจัดตั้งสถาบันที่เกี่ยวข้อง
+
+ระบบรับรอง Hunter
+
+การพัฒนาความรู้และนโยบาย
+
+ERA 04 — DIMENSIONAL INDUSTRIALIZATION
+ยุคอุตสาหกรรมพลังต่างมิติ
+
+เกิดจาก:
+
+การเข้าถึงวัสดุจริง
+
+งานวิจัยที่สำเร็จ
+
+เทคโนโลยีที่ผ่านการทดสอบ
+
+กำลังการผลิต
+
+ห่วงโซ่อุปทาน
+
+ตลาดที่รองรับ
+
+ERA 05 — POWER-TECH INTEGRATION
+ยุคบูรณาการเทคโนโลยีและพลัง
+
+เกิดจาก:
+
+การทำงานร่วมกันของผู้ตื่นพลัง
+
+นักวิจัย
+
+วิศวกร
+
+สถาบัน
+
+และอุตสาหกรรม
+
+ERA 06 — ADVANCED DIMENSIONAL CIVILIZATION
+ยุคอารยธรรมต่างมิติขั้นสูง
+
+ปลดล็อกเฉพาะความสามารถ
+ที่ Lore และ Research รองรับจริง
+
+ไม่เพิ่มโลกต่างมิติที่สามารถเล่นได้ใหม่
+ใน Phase นี้โดยพลการ
+
+เตรียม Compatibility
+สำหรับ Phase 12 เท่านั้น
+
+ห้าม First Gate ปลดล็อก
+เทคโนโลยีขั้นสูงทั้งหมดทันที
+
+ห้ามเกิด Gate Industry
+ก่อนมีวัสดุและความรู้รองรับ
+
+==================================================
+9. TECHNOLOGY GRAPH 2.0
+==================================================
+
+สร้างหรือขยาย Technology Registry
+
+TechnologyDefinition {
+  technologyId
+  version
+  nameTh
+  descriptionTh
+  worldScope
+  eraRequirements
+  domainTags
+  prerequisiteTechnologyIds
+  alternativePrerequisiteGroups
+  requiredKnowledgeIds
+  requiredSkills
+  researchTemplateId
+  requiredResources
+  requiredFacilities
+  requiredCapabilities
+  outputDefinitions
+  adoptionRequirements
+  maintenanceRequirements
+  limitations
+  affectedSystems
+  discoverabilityRules
+}
+
+รองรับ:
+
+LINEAR DEVELOPMENT
+
+BRANCHING DEVELOPMENT
+
+CONVERGENT DEVELOPMENT
+
+CROSS-DISCIPLINARY DEVELOPMENT
+
+REGIONAL SPECIALIZATION
+
+ALTERNATIVE DEVELOPMENT PATHS
+
+เทคโนโลยีหนึ่งสามารถมี
+หลายเส้นทางในการค้นพบ
+
+ตัวอย่าง:
+
+เทคโนโลยีการขนส่ง
+
+อาจพัฒนาจาก:
+
+ศาสตร์เวทเคลื่อนที่
+
+วิศวกรรมเครื่องมือ
+
+ความรู้ด้านวัสดุ
+
+ระบบโครงสร้างพื้นฐาน
+
+หรือการประยุกต์หลายศาสตร์ร่วมกัน
+
+ใช้เฉพาะเส้นทางที่ World Pack รองรับ
+
+ห้าม Technology Graph
+มี Dependency Cycle ที่แก้ไม่ได้
+
+ห้ามเทคโนโลยีปลดล็อก
+เพียงเพราะเวลาผ่านไป
+
+==================================================
+10. TECHNOLOGY LIFECYCLE
+==================================================
+
+แยกการค้นพบ
+ออกจากการใช้งานในโลกจริง
+
+สถานะที่เกี่ยวข้อง:
+
+CONCEPT
+
+แนวคิด
+
+RESEARCHING
+
+อยู่ระหว่างค้นคว้า
+
+PROTOTYPE
+
+ต้นแบบ
+
+VALIDATED
+
+ผ่านการทดสอบ
+
+AVAILABLE_FOR_PRODUCTION
+
+พร้อมผลิตตามเงื่อนไข
+
+EARLY_ADOPTION
+
+เริ่มมีการนำไปใช้
+
+ESTABLISHED
+
+มีการใช้งานอย่างแพร่หลาย
+ในขอบเขตที่กำหนด
+
+OBSOLETE
+
+มีทางเลือกที่เหมาะสมกว่า
+ในบางบริบท
+
+DORMANT
+
+ยังมีความรู้
+แต่ไม่สามารถดำเนินการได้ในปัจจุบัน
+
+LOST_KNOWLEDGE
+
+ความรู้ไม่สามารถเข้าถึงได้จริง
+ตามเหตุการณ์ที่มีหลักฐานรองรับ
+
+อย่าเก็บ Technology State
+เป็นสถานะ Global เพียงค่าเดียว
+
+ตัวอย่าง:
+
+เทคโนโลยีถูกค้นพบแล้วในประเทศ A
+
+แต่ประเทศ B ยังไม่เข้าถึงความรู้
+
+ประเทศ C อาจมีความรู้
+แต่ขาดกำลังการผลิต
+
+ประเทศ D อาจผลิตได้
+แต่มีผู้ใช้งานน้อย
+
+ต้องแยก Discovery State
+จาก Regional Adoption State
+
+==================================================
+11. CIVILIZATION RESEARCH ENGINE
+==================================================
+
+ใช้ Research Project Framework เดิม
+
+ไม่สร้าง Research Engine ซ้ำ
+
+Research Project ต้องมี:
+
+Research Question
+
+Required Knowledge
+
+Qualified Researchers
+
+Research Facilities
+
+Available Budget
+
+Materials
+
+Time Allocation
+
+Experiment Method
+
+Validation Criteria
+
+Actual Research Results
+
+NPC และองค์กร
+สามารถเริ่ม Research ได้เอง
+
+ผลการวิจัยอาจเป็น:
+
+New Knowledge
+
+Improved Method
+
+Verified Limitation
+
+Prototype
+
+New Technology
+
+New Skill Component
+
+Failed Experiment
+
+Inconclusive Result
+
+ห้ามทุก Research Project
+สร้างสิ่งประดิษฐ์สำเร็จ
+
+ห้ามเพิ่ม Research Progress
+โดยไม่มี Action และทรัพยากรจริง
+
+ห้ามองค์กรวิจัยทุกแห่ง
+ค้นพบเทคโนโลยีเดียวกันซ้ำ
+แล้วได้รับ Reward ซ้ำ
+
+หากค้นพบโดยอิสระจริง:
+
+บันทึกผู้ค้นพบและหลักฐานแต่ละชุด
+
+รักษา Technology Identity
+และประวัติการค้นพบที่เกี่ยวข้อง
+
+==================================================
+12. KNOWLEDGE DIFFUSION & ACCESS
+==================================================
+
+ใช้ Knowledge Framework
+จาก Phase 11.1
+
+ความรู้สามารถแพร่ผ่าน:
+
+Books
+
+Academic Publications
+
+Teaching
+
+Apprenticeship
+
+Professional Collaboration
+
+Trade
+
+Research Institutions
+
+Migration
+
+Communication Networks
+
+Technology Licensing
+
+Knowledge Transfer Record:
+
+transferId
+knowledgeId
+sourceOwnerId
+recipientId
+channelId
+accessRights
+startWorldMonth
+completionWorldMonth
+status
+originRecordIds
+
+แยก:
+
+การรู้ว่าความรู้มีอยู่
+
+การเข้าถึงเอกสาร
+
+ความเข้าใจทฤษฎี
+
+ความสามารถในการประยุกต์
+
+ความสามารถในการผลิตซ้ำ
+
+ห้ามการเผยแพร่ตำรา
+ทำให้ NPC ทุกคนได้รับ Mastery
+
+ห้ามความรู้แพร่ทั่วโลกทันที
+
+รองรับความรู้ที่เปิดเผยต่อสาธารณะ
+
+ความรู้เฉพาะองค์กร
+
+ความรู้ที่มีเจ้าของ
+
+ความรู้ที่ต้องผ่านการอนุญาต
+
+ตาม Lore และกฎที่มีอยู่
+
+ป้องกัน Duplicate Knowledge Records
+
+ใช้ Reference และ Access Index
+แทนการคัดลอกความรู้ทั้งหมด
+เข้าไปใน NPC ทุกคน
+
+==================================================
+13. TECHNOLOGY ADOPTION ENGINE
+==================================================
+
+เมื่อเทคโนโลยีผ่านการทดสอบแล้ว
+
+ต้องเข้าสู่ Adoption Process
+
+ตรวจ:
+
+Technology Access
+
+Production Capacity
+
+Available Workforce
+
+Required Skills
+
+Infrastructure
+
+Affordability
+
+Resource Supply
+
+Institutional Support
+
+Maintenance Capacity
+
+Actual Demand
+
+สร้าง Adoption Record:
+
+technologyId
+regionId
+organizationId หากเกี่ยวข้อง
+eligibleCapacity
+installedCapacity
+operationalCapacity
+activeUsage
+maintenanceState
+adoptionHistory
+
+ตัวอย่าง:
+
+มีเครื่องมือเวทสำหรับเกษตรกรรม
+
+หากผลิตได้เพียง 10 เครื่อง
+
+ห้ามเกษตรกรทั้งประเทศ
+ได้รับผลประโยชน์พร้อมกัน
+
+ต้องพิจารณา:
+
+จำนวนเครื่องที่ผลิตจริง
+
+ผู้ถือครอง
+
+จำนวนที่ใช้งานได้จริง
+
+การเข้าถึงวัตถุดิบ
+
+การบำรุงรักษา
+
+ความสามารถของผู้ใช้งาน
+
+Adoption Rate ต้องสัมพันธ์
+กับขอบเขตและตัวหารที่ชัดเจน
+
+ห้ามหารด้วยศูนย์
+
+ห้าม Adoption เกิน Capacity
+
+ห้ามการค้นพบเทคโนโลยี
+เพิ่มผลผลิตทั่วโลกโดยอัตโนมัติ
+
+==================================================
+14. TECHNOLOGY OBSOLESCENCE & MAINTENANCE
+==================================================
+
+เทคโนโลยีสามารถ:
+
+ได้รับการปรับปรุง
+
+มีรุ่นใหม่
+
+ถูกแทนที่ในบางตลาด
+
+ยังคงใช้งานในบางภูมิภาค
+
+หยุดใช้งาน
+
+กลับมาได้รับความนิยม
+
+ตรวจ:
+
+Operating Cost
+
+Reliability
+
+Resource Availability
+
+Skill Availability
+
+Infrastructure Compatibility
+
+Market Demand
+
+Maintenance
+
+ห้าม Technology รุ่นเก่า
+หายไปจากโลกทันที
+เมื่อค้นพบรุ่นใหม่
+
+ห้าม Item Instance เดิม
+ถูกเปลี่ยนเป็นรุ่นใหม่อัตโนมัติ
+
+การอัปเกรดอุปกรณ์
+ต้องมี Transaction และ Action จริง
+
+รักษา Definition Version
+
+รักษาผลงานและผู้คิดค้นเดิม
+
+เทคโนโลยีอาจยังเป็นที่รู้จัก
+
+แต่ไม่สามารถผลิตได้
+
+หากโรงงานหรือทรัพยากร
+ที่จำเป็นหายไป
+
+ไม่ถือว่าความรู้ถูกลบ
+เพียงเพราะการผลิตหยุดชั่วคราว
+
+==================================================
+15. MAGICAL CIVILIZATION FRAMEWORK
+==================================================
+
+โลก Isekai
+
+เชื่อม Power System
+จาก Phase 11.5
+
+รองรับการพัฒนา:
+
+Magical Agriculture
+
+Magical Transportation
+
+Magical Communication
+
+Enchanted Tools
+
+Magical Architecture
+
+Healing Institutions
+
+Magical Education
+
+Mana Infrastructure
+
+Magical Manufacturing
+
+Magical Materials
+
+Magical Research Facilities
+
+ตัวอย่าง Development Chain:
+
+นักเวทและช่างฝีมือ
+ร่วมวิจัยเครื่องมือเวท
+
+→ สร้าง Prototype
+
+→ ทดสอบประสิทธิภาพ
+
+→ Validate Blueprint
+
+→ จัดหาวัตถุดิบ
+
+→ สร้าง Production Project
+
+→ ผลิตสินค้า
+
+→ ผู้ซื้อสามารถนำไปใช้งาน
+
+→ เกิดผลต่ออุตสาหกรรมจริง
+
+เวทมนตร์ต้องมีข้อจำกัด
+ตาม Power Effect Contracts
+
+ห้ามอุปกรณ์เวท
+ผลิตพลังหรือทรัพยากรไม่จำกัด
+
+ห้ามทุกคนใช้เวทได้
+เพียงเพราะมีเทคโนโลยีเวท
+
+อุปกรณ์ที่คนทั่วไปใช้ได้
+ต้องมี Definition รองรับจริง
+
+==================================================
+16. DIMENSIONAL CIVILIZATION FRAMEWORK
+==================================================
+
+โลก Hunter
+
+รองรับการประยุกต์:
+
+Dimensional Energy Research
+
+Gate Detection
+
+Gate Environment Analysis
+
+Dimensional Materials
+
+Hunter Equipment
+
+Energy Storage ตาม Lore
+
+Industrial Applications
+
+Public Safety Technology
+
+Medical Support Technology
+
+Dimensional Communication ตาม Lore
+
+Gate Infrastructure
+
+ทุกเทคโนโลยีต้องพิจารณา:
+
+First Gate Status
+
+Available Knowledge
+
+Available Materials
+
+Research Requirements
+
+Power Compatibility
+
+Professional Qualifications
+
+Production Capacity
+
+Safety and Maintenance
+
+ตัวอย่าง:
+
+นักวิจัยที่ไม่ตื่นพลัง
+
+ร่วมมือกับ Hunter
+
+ศึกษาคุณสมบัติวัสดุจาก Gate
+
+พัฒนาต้นแบบอุปกรณ์ตรวจวัด
+
+ทดสอบ
+
+ผลิตตามทรัพยากรจริง
+
+หน่วยงานและกิลด์
+สามารถนำไปใช้ในการประเมินภารกิจ
+
+ห้ามผลวิจัยเพิ่มความปลอดภัย
+ให้ทุก Gate ทั่วโลกทันที
+
+ต้องมีอุปกรณ์หรือวิธีการ
+ที่ถูกนำไปใช้จริง
+
+==================================================
+17. INFRASTRUCTURE FRAMEWORK
+==================================================
+
+สร้างหรือขยาย Infrastructure Registry
+
+Infrastructure Types:
+
+Transportation Routes
+
+Roads
+
+Bridges
+
+Ports
+
+Public Transportation
+
+Water Systems
+
+Energy Systems
+
+Communication Systems
+
+Warehouses
+
+Research Facilities
+
+Educational Facilities
+
+Healthcare Facilities
+
+Production Facilities
+
+Magical Infrastructure
+
+Gate Monitoring Facilities
+
+ใช้เฉพาะประเภท
+ที่ World Pack รองรับ
+
+Infrastructure Asset:
+
+infrastructureId
+definitionId
+locationId
+ownerId
+operatorId
+constructionProjectId
+capacity
+operationalStatus
+condition
+maintenanceRequirements
+serviceArea
+connectedAssetIds
+
+สถานะ:
+
+PLANNED
+
+APPROVED
+
+UNDER_CONSTRUCTION
+
+OPERATIONAL
+
+DEGRADED
+
+SUSPENDED
+
+RETIRED
+
+DESTROYED
+
+ห้าม Infrastructure
+ให้บริการเต็มประสิทธิภาพ
+ก่อนสร้างเสร็จและเปิดใช้งาน
+
+ห้ามทรัพย์สินโครงสร้างพื้นฐาน
+ถูกนับซ้ำใน Economy Ledger
+
+==================================================
+18. MEGAPROJECTS & LONG-TERM DEVELOPMENT
+==================================================
+
+ใช้ Project Framework เดิม
+
+รองรับโครงการขนาดใหญ่:
+
+สร้างเมืองใหม่
+
+สร้างมหาวิทยาลัย
+
+สร้างศูนย์วิจัย
+
+พัฒนาเส้นทางการค้า
+
+พัฒนาระบบคมนาคม
+
+สร้างศูนย์พลังงาน
+
+สร้างสถาบันเวทมนตร์
+
+สร้างเครือข่ายการสื่อสาร
+
+ฟื้นฟูภูมิภาค
+
+พัฒนาอุตสาหกรรมใหม่
+
+โครงการต้องมี:
+
+Project Owner
+
+Legal Authority
+
+Planning
+
+Funding
+
+Land or Location Access
+
+Materials
+
+Labor
+
+Qualified Specialists
+
+Construction Progress
+
+Testing
+
+Operational Readiness
+
+Maintenance Plan
+
+รองรับโครงการหลายปี
+หรือหลายสิบปี
+
+ผู้รับผิดชอบสามารถเปลี่ยนได้
+
+เมื่อบุคคลเสียชีวิต:
+
+ประเมินการส่งต่อโครงการ
+ตามอำนาจและสัญญาจริง
+
+ห้ามโครงการหยุดถาวร
+เพียงเพราะผู้เล่นเสียชีวิต
+
+ห้ามโครงการสำเร็จ
+เพียงเพราะครบจำนวนเดือน
+
+หากขาดทรัพยากร:
+
+สามารถชะลอ
+
+ลดขอบเขต
+
+เปลี่ยนผู้ดำเนินงาน
+
+หรือยุติโครงการ
+
+==================================================
+19. DYNAMIC SETTLEMENT EVOLUTION
+==================================================
+
+ขยาย Settlement Model จาก Phase 11.3
+
+เมืองสามารถ:
+
+เติบโต
+
+ขยายพื้นที่
+
+เปลี่ยนบทบาททางเศรษฐกิจ
+
+กลายเป็นศูนย์กลางการศึกษา
+
+กลายเป็นศูนย์กลางอุตสาหกรรม
+
+กลายเป็นศูนย์กลางการค้า
+
+สูญเสียประชากร
+
+เผชิญความถดถอย
+
+ฟื้นฟู
+
+ตามข้อมูลจริง
+
+ตรวจ:
+
+Population
+
+Housing Capacity
+
+Employment
+
+Food Supply
+
+Water Supply
+
+Transport Capacity
+
+Public Services
+
+Economic Activity
+
+Environmental Conditions
+
+Political Conditions
+
+ห้ามเมืองเพิ่ม Population
+โดยไม่มี Birth หรือ Migration Record
+
+ห้ามเมืองสร้างทรัพยากร
+เพียงเพราะ Development Level เพิ่ม
+
+Settlement ที่ไม่มีศักยภาพขยายตัว
+สามารถรักษาขนาดเดิมได้
+
+รองรับการเปลี่ยนชื่อเมือง
+หากมี Historical Record จริง
+
+รักษา Stable Settlement ID
+
+==================================================
+20. DYNAMIC NATIONS & POLITICAL EVOLUTION
+==================================================
+
+ขยาย Political Domain จาก Phase 9.6
+
+ประเทศและอาณาจักรสามารถ:
+
+เปลี่ยนผู้นำ
+
+เปลี่ยนนโยบาย
+
+ปฏิรูปสถาบัน
+
+ปรับรูปแบบการปกครอง
+
+สร้างความร่วมมือ
+
+เข้าร่วมพันธมิตร
+
+รวมกิจการทางการปกครอง
+
+แบ่งแยกตามเหตุการณ์ที่รองรับ
+
+สูญเสียหรือเปลี่ยนการควบคุมพื้นที่
+
+สิ้นสุดสถานะทางการเมือง
+
+ทุก Transition ต้องมี:
+
+Origin Records
+
+Actual Participants
+
+Authority Rules
+
+Institutional Conditions
+
+Public or Political Support
+
+Relevant Agreements
+
+Resource Conditions
+
+Territorial Changes
+
+Historical Outcome
+
+ห้ามประเทศล่มสลาย
+เพียงเพราะ RNG รายปี
+
+ห้ามประเทศใหม่เกิดขึ้น
+โดยไม่มีภูมิหลังและพื้นที่รองรับ
+
+ห้ามชื่อเสียงหรือพลังของผู้เล่น
+ทำให้ได้รับอำนาจปกครองทันที
+
+หากเกิด Political Transition:
+
+จัดการทรัพย์สิน
+
+สนธิสัญญา
+
+ตำแหน่ง
+
+ประชากร
+
+สถาบัน
+
+สิทธิและภาระผูกพัน
+
+ตามกลไกเดิม
+
+ใช้ Political Entity IDs เดิม
+สำหรับความต่อเนื่องของตัวตน
+
+หากเกิดประเทศใหม่จริง:
+
+สร้าง Entity ID ใหม่
+
+รักษา Historical References
+ของประเทศเดิม
+
+==================================================
+21. LONG-TERM DIPLOMACY & COOPERATION
+==================================================
+
+ใช้ Diplomacy Framework เดิม
+
+เพิ่มความลึกของความร่วมมือด้าน:
+
+Research
+
+Education
+
+Trade
+
+Infrastructure
+
+Healthcare
+
+Resource Management
+
+Technology Transfer
+
+Professional Certification
+
+Gate Safety
+
+Magical Knowledge Exchange
+
+ข้อตกลงต้องมี:
+
+Participants
+
+Authority
+
+Terms
+
+Obligations
+
+Duration
+
+Resource Commitments
+
+Review Conditions
+
+Termination Rules
+
+ความร่วมมือสามารถสร้าง:
+
+โครงการร่วม
+
+สถาบันร่วม
+
+เส้นทางค้าใหม่
+
+การแลกเปลี่ยนผู้เชี่ยวชาญ
+
+โอกาสทางการศึกษา
+
+การเข้าถึงเทคโนโลยี
+
+แต่ทุกผลต้องเกิดจาก Action จริง
+
+ห้าม Treaty เพิ่ม Technology Level
+ให้ทั้งสองประเทศทันที
+
+ห้ามทุกความขัดแย้ง
+จำเป็นต้องจบด้วยสงคราม
+
+รองรับการเจรจาและประนีประนอม
+
+==================================================
+22. CIVILIZATION CRISIS & RECOVERY
+==================================================
+
+อารยธรรมสามารถเผชิญวิกฤต
+
+ตัวอย่าง:
+
+Supply Shortage
+
+Economic Downturn
+
+Infrastructure Failure
+
+Institutional Instability
+
+Natural Disasters
+
+Resource Depletion
+
+Research Setbacks
+
+Gate-Related Crisis ตาม Lore
+
+Political Conflict
+
+ใช้ Crisis Framework เดิม
+
+Crisis ต้องมี:
+
+Actual Causes
+
+Affected Regions
+
+Affected Resources
+
+Affected Population
+
+Severity
+
+Existing Response Capacity
+
+Responsible Organizations
+
+Resolution Options
+
+Recovery Conditions
+
+ห้ามสร้างวิกฤตเพียงเพราะ
+อารยธรรมพัฒนาเร็วเกินไป
+
+ห้ามเกิดวิกฤตใหม่
+ทุกครั้งที่วิกฤตเดิมจบ
+
+NPC และองค์กรสามารถ:
+
+ร่วมมือ
+
+ปรับแผน
+
+จัดสรรทรัพยากร
+
+ดำเนินโครงการฟื้นฟู
+
+เจรจา
+
+เปลี่ยนนโยบาย
+
+ตามอำนาจและความสามารถ
+
+การฟื้นฟูต้องใช้เวลา
+และทรัพยากรจริง
+
+ห้ามกด Choice เดียว
+แล้วเมืองทั้งเมืองฟื้นตัวทันที
+
+รองรับ Aftermath ระยะยาว
+
+==================================================
+23. CIVILIZATION DECLINE & KNOWLEDGE PRESERVATION
+==================================================
+
+อารยธรรมไม่จำเป็นต้อง
+ก้าวหน้าขึ้นตลอดเวลา
+
+รองรับ:
+
+Economic Decline
+
+Institutional Closure
+
+Infrastructure Degradation
+
+Population Decline
+
+Reduced Technology Adoption
+
+Interrupted Supply Chains
+
+Temporary Research Suspension
+
+Knowledge Access Loss
+
+แต่ต้องแยก:
+
+มีความรู้
+
+สามารถเข้าถึงความรู้
+
+มีความสามารถผลิต
+
+มีทรัพยากรผลิต
+
+มีผู้ใช้งานจริง
+
+ตัวอย่าง:
+
+สถาบันเวทปิดตัว
+
+ตำราของสถาบันอาจยังอยู่
+
+ผู้เชี่ยวชาญอาจยังมีชีวิต
+
+ความรู้จึงไม่ได้หายไปทั้งหมด
+
+หากตำราถูกทำลายจริง
+
+และไม่มีผู้ถือความรู้อื่น
+
+จึงประเมิน Knowledge Loss
+ตามกฎที่รองรับ
+
+สามารถฟื้นฟูศาสตร์เดิม
+จากเอกสารหรือการค้นคว้าใหม่
+
+ห้ามระบบสุ่มลบ Skill ของผู้เล่น
+เพียงเพราะ Era ถดถอย
+
+==================================================
+24. ENVIRONMENTAL SIMULATION
+==================================================
+
+สร้างหรือขยาย Environmental Domain
+เท่าที่ Engine รองรับ
+
+Regional Environment:
+
+Climate Profile
+
+Seasonal Conditions
+
+Water Availability
+
+Soil Productivity
+
+Natural Resource Reserves
+
+Ecosystem Conditions
+
+Environmental Pressure
+
+Hazard Exposure
+
+ใช้ World Clock เดียวกัน
+
+ฤดูกาลต้องอ้าง Calendar Rules
+
+สภาพแวดล้อมสามารถส่งผลต่อ:
+
+เกษตรกรรม
+
+การผลิต
+
+การขนส่ง
+
+ที่อยู่อาศัย
+
+การใช้ทรัพยากร
+
+โครงสร้างพื้นฐาน
+
+สุขภาพตาม Health Framework
+
+และโอกาสทางอาชีพ
+
+ทุก Modifier ต้องมีที่มา
+
+ห้าม Climate เปลี่ยนแบบไร้เหตุผล
+ทุกเดือน
+
+ห้ามสิ่งแวดล้อมสร้างภัยพิบัติ
+เพียงเพื่อขัดขวางผู้เล่น
+
+ใช้ Abstract Regional Simulation
+
+ไม่ต้องสร้างระบบฟิสิกส์
+หรือแผนที่ 3D
+
+==================================================
+25. NATURAL RESOURCE & SUSTAINABILITY
+==================================================
+
+เชื่อม Resource Network
+กับ Environment
+
+แยกทรัพยากร:
+
+RENEWABLE
+
+ทรัพยากรที่ฟื้นตัวได้ตามกฎ
+
+NON_RENEWABLE
+
+ทรัพยากรที่มีปริมาณจำกัด
+
+RECOVERABLE
+
+ทรัพยากรที่สามารถนำกลับมาใช้ได้
+
+GENERATED_BY_WORLD_RULE
+
+ทรัพยากรที่เกิดจากกฎเฉพาะโลก
+
+เช่น Gate Materials
+ตาม Mission และ Gate Resolver
+
+Resource Reserve ต้องตรวจ:
+
+Initial Quantity
+
+Extraction
+
+Consumption
+
+Regeneration
+
+Recycling
+
+Transfers
+
+Losses
+
+Remaining Quantity
+
+ห้ามทรัพยากรเกิดจากความว่างเปล่า
+
+ห้ามนับทรัพยากร
+ทั้งในแหล่งธรรมชาติและ Inventory
+หลังขุดหรือเก็บมาแล้ว
+
+ห้ามแหล่งทรัพยากรฟื้นตัว
+เกินขอบเขตของกฎ
+
+เมื่อขาดแคลนทรัพยากร:
+
+NPC และองค์กรสามารถ
+
+หาแหล่งใหม่
+
+นำเข้า
+
+ปรับเทคนิคการผลิต
+
+ใช้วัสดุทดแทน
+
+ลงทุนด้านประสิทธิภาพ
+
+ลดกำลังการผลิต
+
+ตามเงื่อนไขจริง
+
+ไม่สร้างสินค้าทดแทนฟรี
+โดยไม่มี Definition หรือ Research
+
+==================================================
+26. CIVILIZATION ECONOMY INTEGRATION
+==================================================
+
+ใช้ Economy Engine เดิม
+
+Phase นี้เน้นการเชื่อม
+เทคโนโลยีกับการพัฒนาอารยธรรม
+
+ไม่สร้าง Global Economy Engine ใหม่
+
+เมื่อเทคโนโลยีถูกนำไปใช้จริง
+สามารถเปลี่ยน:
+
+Production Recipes
+
+Production Efficiency
+
+Product Quality
+
+Resource Demand
+
+Transportation Costs
+
+Service Capacity
+
+Labor Demand
+
+Required Qualifications
+
+Market Opportunities
+
+ทุกผลต้องมี:
+
+Technology Instance
+
+Operational Capacity
+
+Actual Usage
+
+Valid Production Handler
+
+Resource Accounting
+
+ห้ามเพิ่มรายได้ทั่วโลก
+ด้วย Global Civilization Bonus
+
+ห้ามให้ Technology Modifier
+ลดต้นทุนซ้ำหลาย Domain
+
+ห้ามนับผลผลิตใหม่
+ก่อน Production Transaction Commit
+
+เตรียม Extension Points สำหรับ:
+
+Phase 11.7 — Global Economy & Industry
+
+โดยไม่เปิดระบบเศรษฐกิจซ้ำ
+หรือเปลี่ยน Balance เดิมทั้งหมด
+โดยไม่จำเป็น
+
+==================================================
+27. DYNAMIC CAREER & PROFESSION EVOLUTION
+==================================================
+
+เชื่อม Phase 11.4
+
+เทคโนโลยีและอารยธรรม
+สามารถสร้างเส้นทางอาชีพใหม่
+
+ตัวอย่าง Isekai:
+
+วิศวกรอุปกรณ์เวท
+
+ผู้ดูแลโครงสร้างพื้นฐานเวท
+
+นักวิจัยวัสดุเวท
+
+ผู้เชี่ยวชาญระบบขนส่งเวท
+
+นักพัฒนาหลักสูตรศาสตร์ใหม่
+
+ตัวอย่าง Hunter:
+
+วิศวกรพลังต่างมิติ
+
+ผู้เชี่ยวชาญระบบตรวจจับ Gate
+
+นักพัฒนาวัสดุขั้นสูง
+
+ผู้เชี่ยวชาญเทคโนโลยีสนับสนุน Hunter
+
+นักวิจัยระบบพลังงานใหม่
+
+อาชีพใหม่ต้องมี:
+
+Valid Career Definition
+
+Functional Gameplay Loop
+
+Required Knowledge
+
+Required Qualifications
+
+Available Institutions
+
+Actual Job Demand
+
+Employer หรือ Independent Practice
+
+ห้ามทุกอาชีพปลดล็อก
+จาก Era Label เพียงอย่างเดียว
+
+อาชีพเดิมสามารถ:
+
+ปรับตัว
+
+เปลี่ยนวิธีทำงาน
+
+ลดความต้องการแรงงาน
+
+พัฒนาความเชี่ยวชาญใหม่
+
+หรือคงอยู่ในบางภูมิภาค
+
+รองรับ Reskilling
+
+ห้าม NPC ทุกคน
+เปลี่ยนอาชีพทันทีเมื่อเกิดเทคโนโลยีใหม่
+
+==================================================
+28. EDUCATION & HUMAN CAPITAL EVOLUTION
+==================================================
+
+สถาบันการศึกษาสามารถ
+ปรับหลักสูตรตามความรู้ใหม่
+
+ตรวจ:
+
+Known Technology
+
+Teacher Qualifications
+
+Curriculum
+
+Training Materials
+
+Facilities
+
+Student Demand
+
+Funding
+
+เมื่อมีเทคโนโลยีใหม่
+
+ไม่จำเป็นต้องมีผู้เชี่ยวชาญ
+จำนวนมากทันที
+
+ต้องมีการฝึกอบรมจริง
+
+Human Capital ต้องเกิดจาก:
+
+Education
+
+Experience
+
+Skill Development
+
+Knowledge Transfer
+
+Professional Practice
+
+ห้าม Population Cohort
+ได้รับ Qualification ใหม่พร้อมกัน
+เพียงเพราะเทคโนโลยีถูกค้นพบ
+
+NPC สามารถ:
+
+เรียนรู้ทักษะใหม่
+
+เข้าร่วมหลักสูตร
+
+เปลี่ยนสายอาชีพ
+
+เป็นอาจารย์
+
+ฝึกคนรุ่นต่อไป
+
+รักษาประวัติการศึกษาเดิม
+
+==================================================
+29. INSTITUTIONAL EVOLUTION
+==================================================
+
+สถาบันสามารถเปลี่ยนตามยุคสมัย
+
+ตัวอย่าง:
+
+โรงเรียนขนาดเล็ก
+
+→ สถาบันเฉพาะทาง
+
+→ สถาบันวิจัย
+
+→ เครือข่ายสถานศึกษา
+
+แต่ไม่บังคับทุกสถาบัน
+ต้องพัฒนาไปตามเส้นทางนี้
+
+Institutional Lifecycle:
+
+FOUNDING
+
+OPERATING
+
+GROWING
+
+RESTRUCTURING
+
+STABLE
+
+DISTRESSED
+
+SUSPENDED
+
+CLOSED
+
+MERGED
+
+ใช้ Organization Framework เดิม
+
+การขยายสถาบันต้องมี:
+
+Funding
+
+Qualified Staff
+
+Facilities
+
+Students or Clients
+
+Legal Authority
+
+Actual Demand
+
+ห้าม Institution Tier
+เพิ่มขึ้นเพียงเพราะก่อตั้งมานาน
+
+ห้ามสถาบันที่ปิดแล้ว
+มีรายได้หรือบริการต่อโดยผิดกฎ
+
+รักษาประวัติผู้ก่อตั้ง
+
+รักษาประวัติผลงาน
+
+รักษาตำแหน่งและสิทธิ์ที่ยังมีผล
+
+==================================================
+30. AUTONOMOUS CIVILIZATION AGENTS
+==================================================
+
+NPC และ Organizations
+ต้องสามารถริเริ่มการพัฒนาเอง
+
+ใช้ NPC Cognition จาก Phase 11.1
+
+Institutional Goals ตัวอย่าง:
+
+Improve Education Access
+
+Develop New Technology
+
+Expand Production Capacity
+
+Improve Healthcare
+
+Develop Transportation
+
+Preserve Knowledge
+
+Reduce Resource Shortage
+
+Build Research Collaboration
+
+Improve Regional Services
+
+องค์กรต้องมี:
+
+Authority
+
+Available Budget
+
+Qualified Personnel
+
+Resource Access
+
+Strategic Goals
+
+Existing Commitments
+
+ใช้ Bounded Planning
+
+ไม่สร้างแผนโครงการใหม่ทุกเดือน
+หากแผนเดิมยังดำเนินอยู่
+
+ใช้ Replanning Triggers
+
+หลายองค์กรสามารถ:
+
+ร่วมมือ
+
+แข่งขัน
+
+แบ่งหน้าที่
+
+แบ่งงบประมาณตามข้อตกลง
+
+เลือกแนวทางที่แตกต่างกัน
+
+ผู้เล่นไม่จำเป็นต้องอนุมัติ
+ทุกโครงการของโลก
+
+โลกต้องพัฒนาได้เอง
+หากผู้เล่นไม่ทำอะไรเกี่ยวกับอารยธรรม
+
+==================================================
+31. PLAYER INFLUENCE ON CIVILIZATION
+==================================================
+
+ผู้เล่นสามารถมีบทบาทหลายระดับ
+
+CIVILIAN
+
+CONSUMER
+
+STUDENT
+
+PROFESSIONAL
+
+RESEARCHER
+
+INVENTOR
+
+INVESTOR
+
+MENTOR
+
+ENTREPRENEUR
+
+COMMUNITY CONTRIBUTOR
+
+ORGANIZATION LEADER
+
+POLITICAL OFFICIAL
+
+AUTHORIZED DECISION MAKER
+
+ตามคุณสมบัติจริง
+
+ผู้เล่นสามารถ:
+
+สนับสนุนการศึกษา
+
+วิจัยเทคโนโลยี
+
+สร้างกิจการ
+
+สอนคนรุ่นใหม่
+
+สนับสนุนโครงการ
+
+คิดค้นศาสตร์เวท
+
+พัฒนาอุปกรณ์
+
+เสนอความร่วมมือ
+
+บริหารองค์กร
+
+ดำเนินนโยบายตามอำนาจ
+
+ไม่บังคับให้ผู้เล่น
+มีบทบาทต่อโลกเสมอ
+
+การใช้ชีวิตส่วนตัวตามปกติ
+ถือเป็นเส้นทางที่สมบูรณ์
+
+ห้ามโลกมอบเครดิต
+ให้ผู้เล่นสำหรับผลงานของ NPC
+
+บันทึก Contribution ตามจริง
+
+แยก:
+
+ผู้ริเริ่ม
+
+ผู้วิจัย
+
+ผู้ร่วมวิจัย
+
+ผู้ให้เงินทุน
+
+ผู้ดำเนินงาน
+
+ผู้เผยแพร่
+
+ผู้สร้างการประยุกต์ใช้
+
+==================================================
+32. HISTORICAL WORLD CHRONICLE
+==================================================
+
+สร้างหรือขยาย Historical Chronicle
+จาก Causal History เดิม
+
+Historical Event Record:
+
+recordId
+worldId
+worldMonth
+historicalPeriodId
+eventType
+regionIds
+participantIds
+organizationIds
+originRecordIds
+actualStateChanges
+contributionRecords
+knownInformation
+visibilityScope
+
+ประเภทประวัติศาสตร์:
+
+Technology Discovery
+
+Major Invention
+
+Institution Founding
+
+Infrastructure Completion
+
+Era Transition
+
+Political Transition
+
+Major Cultural Change
+
+Economic Transformation
+
+World Crisis
+
+Recovery
+
+Important Professional Achievement
+
+Historical Legacy
+
+แบ่ง History Scope:
+
+PERSONAL
+
+FAMILY
+
+DYNASTY
+
+COMMUNITY
+
+REGIONAL
+
+NATIONAL
+
+WORLD
+
+ไม่ใช่ทุก Domain Event
+ต้องกลายเป็นเหตุการณ์ประวัติศาสตร์
+
+เลือกความสำคัญตาม:
+
+Actual Scale
+
+Long-Term Consequences
+
+Historical Relevance
+
+Institutional Impact
+
+Knowledge Visibility
+
+ห้ามสร้างประวัติศาสตร์ปลอม
+เพื่อเติมช่องว่าง
+
+==================================================
+33. HISTORICAL FIGURES & CIVILIZATION LEGACY
+==================================================
+
+ผู้เล่นและ NPC
+สามารถกลายเป็นบุคคลสำคัญในประวัติศาสตร์
+
+หากมีผลงานจริง
+
+ตัวอย่าง:
+
+ผู้คิดค้นศาสตร์เวท
+
+นักวิจัยผู้พัฒนาเทคโนโลยี
+
+ผู้ก่อตั้งสถาบัน
+
+นักการศึกษาผู้ถ่ายทอดความรู้
+
+ผู้บริหารโครงการสำคัญ
+
+ผู้พัฒนาชุมชน
+
+ผู้ประกอบการผู้สร้างอุตสาหกรรม
+
+Historical Recognition ต้องเกิดจาก:
+
+Verified Achievements
+
+Actual Contribution
+
+Knowledge Preservation
+
+Publication
+
+Institutional Records
+
+Public Recognition
+
+ห้าม Fame สูง
+เท่ากับ Historical Significance โดยตรง
+
+บุคคลที่มีผลงานสำคัญ
+อาจไม่ได้รับการยอมรับทันที
+
+อาจได้รับการศึกษาภายหลัง
+หากมีหลักฐานที่ยังเข้าถึงได้
+
+ห้ามแต่งรางวัลหรือชื่อเสียงย้อนหลัง
+
+Legacy Record
+ต้องคงอยู่หลังเจ้าของเสียชีวิต
+
+==================================================
+34. MULTI-GENERATIONAL CIVILIZATION
+==================================================
+
+เมื่อผู้เล่นเสียชีวิต
+และเลือกเล่นต่อเป็นลูกหลาน
+
+รักษา:
+
+World ID
+
+World Month
+
+Regional Development
+
+Technology Discoveries
+
+Technology Adoption
+
+Infrastructure
+
+Population
+
+Political Entities
+
+Organizations
+
+Institutions
+
+Resource Reserves
+
+Historical Records
+
+Knowledge Access
+
+Active Projects
+
+World Main Story
+
+NPC Identities
+
+First Gate Status
+
+ตัวอย่าง:
+
+รุ่นที่ 1
+
+คิดค้นอุปกรณ์เวทต้นแบบ
+
+รุ่นที่ 2
+
+กิจการนำไปผลิต
+
+รุ่นที่ 3
+
+เทคโนโลยีแพร่สู่ภูมิภาคอื่น
+
+รุ่นที่ 4
+
+ผู้เชี่ยวชาญนำไปปรับปรุง
+
+รุ่นที่ 5
+
+อุปกรณ์รุ่นเดิมอาจกลายเป็น
+ส่วนหนึ่งของประวัติศาสตร์
+
+ทุกขั้นต้องเกิดขึ้นจริง
+
+ห้ามกำหนดผลลัพธ์ล่วงหน้า
+
+ห้ามผู้สืบทอดได้รับ:
+
+ความทรงจำส่วนตัวของบรรพบุรุษ
+
+Mastery ฟรี
+
+ตำแหน่งฟรี
+
+พลังหรือพรฟรี
+
+Hunter Rank ฟรี
+
+สิทธิ์ที่ไม่ได้รับตามกฎมรดก
+
+==================================================
+35. WORLD MAIN STORY & ERA AFTERMATH
+==================================================
+
+รักษา Main Story เดิม:
+
+ISEKAI:
+สงครามแห่งมงกุฎผลึก
+
+HUNTER:
+ยุคแห่งรอยแยก
+
+เชื่อม Main Story กับ:
+
+Civilization State
+
+Technology Availability
+
+Political Conditions
+
+Research Progress
+
+Infrastructure
+
+Population
+
+Institutional Readiness
+
+Resource Supply
+
+Main Story สามารถเปลี่ยน
+ตามการพัฒนาของโลกจริง
+
+หากเทคโนโลยีใหม่
+ถูกนำไปใช้ในสถานการณ์ที่เกี่ยวข้อง
+
+สามารถเปลี่ยนทางเลือก
+หรือผลลัพธ์ตามกลไกจริง
+
+ห้ามข้าม Story Requirements
+
+ห้าม Technology Level
+รับประกันชัยชนะ
+
+หากวิกฤตจบ:
+
+สร้าง Aftermath ตามผลจริง
+
+โลกต้องยังดำเนินต่อ
+
+Main Story ที่จบแล้ว
+ไม่ควรเริ่มใหม่โดยไม่มีสาเหตุ
+
+รองรับ Era-Level Story Threads
+ที่เกิดจากปัญหาและโอกาสใหม่จริง
+
+ไม่บังคับสร้างวิกฤตระดับโลก
+ทุกยุคสมัย
+
+==================================================
+36. CIVILIZATION NARRATIVE FRAMEWORK
+==================================================
+
+ใช้ Infinite Narrative Framework
+จาก Phase 11.2
+
+สร้าง Storylets จาก:
+
+Technology Discovery
+
+Research Collaboration
+
+Institution Development
+
+Regional Opportunity
+
+Infrastructure Projects
+
+Knowledge Preservation
+
+Career Transformation
+
+Political Change
+
+Environmental Change
+
+Civilization Milestone
+
+Historical Legacy
+
+ตัวอย่าง:
+
+ผู้เล่นพบว่าผลงานของอาจารย์
+ถูกนำไปประยุกต์ในสถาบันใหม่
+
+องค์กรต้องการผู้เชี่ยวชาญ
+เพื่อพัฒนาเทคโนโลยีต้นแบบ
+
+ชุมชนเริ่มใช้เครื่องมือใหม่
+ที่เปลี่ยนรูปแบบการผลิต
+
+ลูกหลานพบตำรา
+ที่บรรพบุรุษเคยเขียน
+
+ทุก Storylet ต้องมี:
+
+Actual Origin Record
+
+Valid Actors
+
+Known Information
+
+Feasible Choices
+
+Meaningful Stakes
+
+Actual Outcome Contract
+
+Semantic Signature
+
+ห้ามเรื่องราวกล่าวว่า
+อารยธรรมเข้าสู่ยุคใหม่
+ทั้งที่ Era Conditions ยังไม่ครบ
+
+ห้ามทุก Technology Discovery
+กลายเป็น Popup ให้ผู้เล่น
+
+==================================================
+37. CIVILIZATION CONTENT PACK TARGETS
+==================================================
+
+ตรวจ Content Registry เดิมทั้งหมด
+
+เพิ่มเฉพาะช่องว่างจริง
+
+เสนอเป้าหมายคลังเนื้อหารวม:
+
+12 Era Profiles
+
+160 Technology Definitions
+
+80 Research Project Templates
+
+60 Infrastructure Definitions
+
+40 Civilization Megaproject Templates
+
+40 Institutional Evolution Paths
+
+60 Technology Adoption Patterns
+
+30 Environmental and Resource Profiles
+
+200 Civilization Storylet Archetypes
+
+30 Long-Term Civilization Story Arcs
+
+Technology Distribution:
+
+COMMON:
+40 Definitions
+
+ISEKAI:
+60 Definitions
+
+HUNTER:
+60 Definitions
+
+ทุก Definition ต้องมี Handler จริง
+
+ทุก Technology ต้องมี:
+
+Requirements
+
+Discovery Path
+
+Application
+
+Adoption Conditions
+
+Limitations
+
+Affected Systems
+
+ห้ามนับชื่อที่เปลี่ยน
+เป็นเทคโนโลยีใหม่
+
+ห้ามสร้าง Definition
+ที่ไม่สามารถเข้าถึงได้จริง
+แล้วนับเป็น Implemented Content
+
+หากระบบยังไม่รองรับ:
+
+ระบุเป็น Deferred Content
+
+ให้ความสำคัญกับ Functional Coverage
+และ Vertical Slices ก่อนจำนวน
+
+==================================================
+38. LONG-TERM CIVILIZATION STORY ARCS
+==================================================
+
+COMMON — 10 ARCS
+
+01. การก่อตั้งสถาบันแห่งใหม่
+
+02. การสร้างองค์ความรู้ข้ามรุ่น
+
+03. การพัฒนาเมืองบ้านเกิด
+
+04. การสร้างเส้นทางการค้า
+
+05. การฟื้นฟูภูมิภาค
+
+06. การเปลี่ยนแปลงอาชีพตามยุคสมัย
+
+07. การรักษาทรัพยากรระยะยาว
+
+08. การร่วมมือระหว่างประเทศ
+
+09. การรักษาความรู้ที่กำลังสูญหาย
+
+10. มรดกของผู้สร้างความเปลี่ยนแปลง
+
+ISEKAI — 10 ARCS
+
+01. จุดกำเนิดศาสตร์เวทใหม่
+
+02. จากตำราสู่สถาบันเวท
+
+03. การสร้างอุปกรณ์เวทเพื่อชีวิตประจำวัน
+
+04. การเกิดอุตสาหกรรมพลังเวท
+
+05. เมืองที่พัฒนาด้วยศาสตร์เวท
+
+06. การเชื่อมอาณาจักรด้วยเทคโนโลยี
+
+07. การฟื้นฟูศาสตร์โบราณ
+
+08. การเปลี่ยนแปลงของสถาบันเวท
+
+09. ความร่วมมือของนักเวทและช่างฝีมือ
+
+10. การเข้าสู่ยุคอารยธรรมเวทขั้นสูง
+
+HUNTER — 10 ARCS
+
+01. มนุษยชาติหลัง First Gate
+
+02. การสร้างสถาบันวิจัย Gate
+
+03. การค้นพบวัสดุต่างมิติ
+
+04. การสร้างเทคโนโลยีสนับสนุน Hunter
+
+05. การกำเนิดอุตสาหกรรมใหม่
+
+06. ผู้ไม่ตื่นพลังกับนวัตกรรมเปลี่ยนโลก
+
+07. การร่วมมือระหว่างนักวิจัยและ Hunter
+
+08. การพัฒนาโครงสร้างพื้นฐานยุค Gate
+
+09. การฟื้นฟูสังคมหลังวิกฤต
+
+10. การพัฒนาของมนุษยชาติข้ามรุ่น
+
+ทุก Arc ต้องมี:
+
+Actual Entry Conditions
+
+Real Participants
+
+Causal Progression
+
+Alternative Paths
+
+Actual Outcomes
+
+Termination Conditions
+
+ห้ามบังคับให้ทุก Arc
+สำเร็จหรือเปลี่ยนโลกเสมอไป
+
+==================================================
+39. CIVILIZATION UI & WORLD CHRONICLE
+==================================================
+
+รักษาหน้าหลักเดิม:
+
+Full-Screen Life Log
+
+Focus Bar แถวเดียว
+
+Auto x1 x2 x4 x6 x8 x10
+
+Read-Only Stats Popup
+
+Exclusive Choice Popup
+
+เพิ่มหรือขยายเมนูรอง:
+
+"โลกและอารยธรรม"
+
+หมวดข้อมูล:
+
+WORLD OVERVIEW
+ภาพรวมโลก
+
+CURRENT ERA
+ยุคสมัยปัจจุบัน
+
+REGIONAL DEVELOPMENT
+การพัฒนาภูมิภาค
+
+KNOWN TECHNOLOGIES
+เทคโนโลยีที่รับรู้
+
+CIVILIZATION PROJECTS
+โครงการสำคัญ
+
+NATIONS AND INSTITUTIONS
+ประเทศและสถาบัน
+
+INFRASTRUCTURE
+โครงสร้างพื้นฐาน
+
+WORLD CHRONICLE
+ประวัติศาสตร์โลก
+
+LEGACY
+มรดกทางประวัติศาสตร์
+
+Technology UI แสดงเฉพาะ:
+
+เทคโนโลยีที่ตัวละครรู้จัก
+
+ข้อมูลที่สามารถเข้าถึงได้
+
+Requirements ที่ทราบ
+
+การประยุกต์ใช้จริง
+
+สถานะการนำไปใช้
+
+ห้ามเปิดเผย Hidden Research
+
+ห้ามเปิดเผยผลลัพธ์ในอนาคต
+
+ห้าม Progress Bar แสดงค่าปลอม
+
+ไม่บังคับผู้เล่น
+ควบคุมประเทศหรือเมืองด้วยตนเอง
+
+==================================================
+40. MILESTONE POPUP & TIME LOCK PROTECTION
+==================================================
+
+CRITICAL REQUIREMENT
+
+รักษา Hotfix 11.3.1 อย่างเคร่งครัด
+
+Milestones สำคัญของผู้เล่น:
+
+Blessing Ceremony
+
+Blessing Result
+
+Talent Discovery
+
+First Gate
+
+Awakening Result
+
+Non-Awakening Result
+
+Second Awakening
+
+Major Power Evolution
+
+Major Breakthrough
+
+Major Custom Skill Creation
+
+ต้องใช้ Blocking Presentation
+ตาม Policy เดิม
+
+Era Transition และ Civilization Events
+โดยทั่วไปใช้:
+
+Life Log
+
+World News
+
+Historical Chronicle
+
+Passive Notification
+
+ไม่จำเป็นต้องหยุดเวลา
+สำหรับทุกเทคโนโลยีหรือยุคใหม่
+
+หากเป็น Important Result Screen
+ที่ผู้เล่นต้องอ่านหรือรับทราบ:
+
+ใช้ BLOCKING_ACKNOWLEDGEMENT
+
+ใช้ Modal Manager กลาง
+
+ใช้ Simulation Pause Lock
+
+Acquire Lock ก่อนเปิด Popup
+
+Invalidate Stale Timer Callbacks
+
+ห้ามเริ่ม Monthly Tick ใหม่
+
+ห้าม Event Popup แทรก
+
+ห้าม Civilization Popup
+ขึ้นทับหน้าต่างรับพร
+
+ห้าม Technology Discovery Popup
+ขึ้นทับ Awakening Result
+
+ห้าม World Month เพิ่ม
+ระหว่างผู้เล่นอ่าน
+
+ห้าม NPC Age เพิ่ม
+
+ห้าม Research Progress เพิ่ม
+
+ห้าม Salary เพิ่ม
+
+ห้าม Population Simulation เดินต่อ
+
+ห้าม Auto Dismiss
+
+ห้าม Tick Catch-Up
+
+แสดง Required Presentations ทีละรายการ
+
+รักษา Pause Lock ต่อเนื่อง
+ระหว่างเปลี่ยน Required Popup
+
+เมื่อรับทราบ:
+
+กลับสู่ Playback เดิม
+เฉพาะเมื่อไม่มี Blocking Reason อื่น
+
+หากเดิม Auto x10:
+
+กลับ Auto x10
+
+หากเดิม Manual:
+
+รักษา Manual
+
+หากมี User Pause:
+
+รักษา User Pause
+
+==================================================
+41. AGE 12 & CHILDHOOD REGRESSION PROTECTION
+==================================================
+
+รักษา Character Age Rule:
+
+12 YEARS = 144 MONTHS
+
+ISEKAI:
+
+พิธีรับพรตามอายุของตัวละคร
+
+ห้ามพรพิเศษเปิดเผยก่อนกำหนด
+
+HUNTER:
+
+First Gate เกิดครั้งเดียวต่อโลก
+
+World Month 144
+ใน Scenario เริ่มต้นเดิม
+
+Awakening Evaluation
+ตรวจ Character Age และ World Era
+
+ห้าม Civilization Evolution
+ทำให้เด็กอายุไม่ถึง 12 ปี
+ตื่นพลังหรือได้รับพรพิเศษ
+
+ก่อน First Gate:
+
+ห้าม Gate-Specific Technology
+
+ห้าม Hunter Industry
+
+ห้าม Hunter License
+
+รักษา Childhood Pacing:
+
+AGE 0-2:
+Automatic Development
+
+AGE 3-5:
+Optional Decision ประมาณทุก 6-12 เดือน
+
+AGE 6-8:
+Optional Decision ประมาณทุก 4-8 เดือน
+
+AGE 9-11:
+Optional Decision ประมาณทุก 3-6 เดือน
+
+ความถี่เป็น Soft Targets
+
+ไม่สร้าง Event ให้ครบโควตา
+
+เป้าหมายเดิม:
+
+15-25 Optional Personal Decisions
+ตลอดวัยเด็กปกติก่อนอายุ 12 ปี
+
+ทุก Domain ใช้ Decision Budget ร่วมกัน
+
+Optional Personal Decision:
+
+สูงสุด 1 รายการต่อเดือน
+
+ห้าม Civilization Domain
+มี Budget แยกของตัวเอง
+
+ห้าม Optional Event Queue สะสม
+
+ห้ามใช้ Required Classification
+เพื่อหลีกเลี่ยง Budget
+
+ตรวจ Semantic Anti-Repetition
+
+หากไม่มี Event เหมาะสม:
+
+NO_OPTIONAL_EVENT
+
+==================================================
+42. MULTI-SCALE CIVILIZATION PERFORMANCE
+==================================================
+
+ใช้ Simulation LOD เดิม
+
+MONTHLY PROCESSING:
+
+กิจกรรมที่กำลังดำเนินอยู่
+
+ทรัพยากร
+
+โครงการ
+
+ธุรกรรม
+
+เหตุการณ์ถึงกำหนด
+
+QUARTERLY PROCESSING:
+
+แนวโน้มอุตสาหกรรม
+
+การประเมินโครงการ
+
+การนำเทคโนโลยีไปใช้
+
+YEARLY PROCESSING:
+
+สถิติประชากร
+
+ตัวชี้วัดการพัฒนา
+
+สรุปประวัติศาสตร์
+
+ประเมินนโยบายตามกำหนด
+
+LONG-TERM PROCESSING:
+
+Era Conditions
+
+Institutional Evolution
+
+Historical Archiving
+
+ทุกระบบใช้ World Clock เดียว
+
+ไม่สร้าง Timer เพิ่ม
+
+Quarterly และ Yearly Processing
+ต้องเกิดผ่าน Monthly Kernel
+
+Mandatory Milestones
+และ Due Consequences
+
+ต้องไม่ถูกเลื่อนหรือทิ้ง
+เพียงเพราะอยู่คนละรอบประมวลผล
+
+ใช้:
+
+Technology Dependency Index
+
+Regional Adoption Index
+
+Active Project Index
+
+Infrastructure Service Index
+
+Institution Registry Index
+
+Population Cohort Index
+
+Resource Reserve Index
+
+Historical Archive Index
+
+Dirty Derived Metrics
+
+Bounded Civilization Planning
+
+ไม่ให้ NPC ทุกคน
+ประเมิน Technology Tree ทั้งหมด
+ทุกเดือน
+
+ห้ามข้ามเดือนเพื่อเพิ่มความเร็ว
+
+หากเครื่องประมวลผล x10 ไม่ทัน:
+
+ใช้ Backpressure
+
+รายงาน Effective Throughput จริง
+
+==================================================
+43. SAVE MIGRATION & HISTORICAL INTEGRITY
+==================================================
+
+รักษา Save Slots จำนวน 3 ช่อง
+
+สำรอง Last Valid Save
+
+รักษา:
+
+World ID
+
+World Month
+
+Character IDs
+
+NPC Names
+
+Family Graph
+
+Population
+
+Locations
+
+Organizations
+
+Political Entities
+
+Assets
+
+Money
+
+Resource Records
+
+Research Projects
+
+Knowledge Records
+
+Power and Skill Records
+
+Custom Skills
+
+Technology History
+
+Story Threads
+
+Pending Choices
+
+Pending Milestone Presentations
+
+Acknowledgement Status
+
+RNG State
+
+หาก Save เดิมไม่มี Era Profile:
+
+ประเมินจาก State ปัจจุบัน
+ที่มีหลักฐานรองรับ
+
+ห้ามสร้าง Era History ย้อนหลัง
+
+หากไม่ทราบประวัติการค้นพบเทคโนโลยี:
+
+ใช้ Unknown Origin
+ตามข้อมูลเดิม
+
+ห้ามสุ่มผู้คิดค้น
+
+ห้ามสร้างผลงานย้อนหลังปลอม
+
+ห้ามเปลี่ยน First Gate Month
+
+ห้ามรีเซ็ต Blessing หรือ Awakening
+
+ห้ามเติมทรัพยากรฟรี
+เพื่อให้ Migration ผ่าน
+
+หาก Migration ไม่สำเร็จ:
+
+รักษา Save ต้นฉบับ
+
+แสดง Recovery Options
+
+ห้าม Save ที่ถูกลบกลับมา
+
+==================================================
+44. CIVILIZATION INVARIANTS
+==================================================
+
+สร้าง Validation Rules
+
+ตรวจ:
+
+Stable Entity IDs
+
+Valid Technology References
+
+Valid Research Origins
+
+Valid Adoption Capacity
+
+Valid Resource Accounting
+
+Valid Population Accounting
+
+Valid Infrastructure Ownership
+
+Valid Institutional Authority
+
+Valid Political Transitions
+
+Valid Era Conditions
+
+Valid Historical References
+
+ห้าม:
+
+Technology Unlock โดยไม่มี Requirements
+
+Technology Adoption เกิน Capacity
+
+Population Duplication
+
+Resource Duplication
+
+Negative Resource Reserves
+
+Duplicate Project Rewards
+
+Infrastructure ให้บริการก่อนเปิดใช้งาน
+
+เมืองเติบโตโดยไม่มีประชากรและทรัพยากร
+
+ประเทศเปลี่ยนสถานะโดยไม่มี Transition Record
+
+History ถูกเขียนใหม่จาก Balance Patch
+
+NPC ที่เสียชีวิตดำเนินโครงการต่อเอง
+
+First Gate เกิดซ้ำ
+
+Premature Blessing
+
+Premature Awakening
+
+Popup Overlap
+
+Double Tick
+
+หาก Validation ไม่ผ่าน:
+
+Reject Transaction
+
+Rollback ตาม Engine Contract
+
+รักษา Last Valid State
+
+บันทึก Diagnostic
+
+ห้ามแก้ปัญหาด้วยการลบข้อมูล
+โดยไม่มีหลักฐาน
+
+==================================================
+45. CIVILIZATION DEVELOPER TOOLS
+==================================================
+
+ขยาย Developer Tools เดิม
+
+รองรับ:
+
+Civilization State Inspector
+
+Regional Development Inspector
+
+Technology Graph Viewer
+
+Research Trace
+
+Technology Adoption Inspector
+
+Infrastructure Inspector
+
+Population Inspector
+
+Resource Reserve Inspector
+
+Political Transition Trace
+
+Era Eligibility Inspector
+
+Historical Chronicle Viewer
+
+Civilization Causal Graph
+
+Milestone Pause Inspector
+
+ตัวอย่าง Trace:
+
+Technology Discovered
+
+→ Prototype Validated
+
+→ Production Project Started
+
+→ Materials Allocated
+
+→ Product Manufactured
+
+→ Product Acquired
+
+→ Product Operational
+
+→ Regional Service Capacity Changed
+
+→ Career Opportunity Created
+
+→ Era Conditions Recalculated
+
+ต้องแสดง Record ID จริง
+
+แสดงเหตุผลของ Requirements
+ที่ผ่านและไม่ผ่าน
+
+ห้ามสร้าง Diagnostic Mock
+เพื่อประกาศว่าระบบทำงานแล้ว
+
+ใช้ Test Snapshot
+
+ห้ามแก้ Save จริงโดยไม่ตั้งใจ
+
+==================================================
+46. REQUIRED CIVILIZATION REGRESSION TESTS
+==================================================
+
+CORE TECHNOLOGY:
+
+01. Technology Definition ผ่าน Validation
+
+02. Technology Dependencies ไม่มี Invalid Cycle
+
+03. Research Progress เกิดจากกิจกรรมจริง
+
+04. Research Failure ไม่สร้าง Technology ฟรี
+
+05. Discovery ไม่เท่ากับ Adoption
+
+06. Technology Adoption ตรวจ Production Capacity
+
+07. Technology Adoption ไม่เกินจำนวนที่ใช้งานได้
+
+08. Knowledge Transfer ตรวจ Access Rights
+
+09. ผู้เรียนไม่ได้ Mastery ฟรีจาก Publication
+
+10. Technology Version รักษาประวัติเดิม
+
+11. Item รุ่นเก่าไม่เปลี่ยนเป็นรุ่นใหม่อัตโนมัติ
+
+ERA SYSTEM:
+
+12. Era Transition ตรวจ Requirements จริง
+
+13. Era Label ไม่ปลดล็อกทุก Technology
+
+14. ภูมิภาคเข้าสู่ยุคใหม่ต่างเวลากันได้
+
+15. Era ไม่สลับไปมาทุกเดือนโดยไร้เหตุผล
+
+16. Civilization สามารถหยุดพัฒนาได้
+
+17. Civilization สามารถฟื้นฟูได้
+
+18. ไม่มี Gate Technology ก่อน First Gate
+
+19. First Gate เกิดครั้งเดียวต่อโลก
+
+20. เด็กไม่ตื่นพลังก่อนอายุ 12 ปี
+
+INFRASTRUCTURE AND RESOURCES:
+
+21. Infrastructure มีเจ้าของจริง
+
+22. Construction ใช้ทรัพยากรจริง
+
+23. Infrastructure ไม่ให้บริการก่อนสร้างเสร็จ
+
+24. Maintenance มีผลต่อ Operational Capacity
+
+25. Resource Extraction ไม่สร้าง Inventory ซ้ำ
+
+26. Renewable Resources ไม่เกิน Regeneration Rules
+
+27. Non-Renewable Reserves ไม่ติดลบ
+
+28. เมืองมี Population Accounting ถูกต้อง
+
+29. Migration ไม่เพิ่มประชากรซ้ำ
+
+30. Megaproject ไม่ได้รับงบประมาณฟรี
+
+SOCIETY AND POLITICS:
+
+31. Career ใหม่ตรวจ Technology และ Job Demand
+
+32. ผู้ไม่มีพลังสามารถร่วมพัฒนาเทคโนโลยี
+
+33. NPC และองค์กรริเริ่มโครงการเองได้
+
+34. Political Transition มี Authority และ Origin
+
+35. ประเทศใหม่รักษาประวัติของประเทศเดิม
+
+36. Diplomacy ไม่แจก Technology ฟรี
+
+37. Crisis มีสาเหตุจริง
+
+38. Recovery มี Project และ Resources จริง
+
+39. Institution Closure ไม่แจกบริการต่อผิดกฎ
+
+40. Technology เปลี่ยน Production จริง
+
+HISTORY AND DYNASTY:
+
+41. Historical Records อ้างถึง Entity ที่ถูกต้อง
+
+42. เครดิตผลงานแยกตาม Contribution จริง
+
+43. ผู้เล่นไม่ได้รับเครดิตของ NPC ฟรี
+
+44. ผู้สืบทอดรักษา World Timeline
+
+45. ผู้สืบทอดพบเทคโนโลยีที่พัฒนาขึ้นจริง
+
+46. ผู้สืบทอดไม่ได้รับ Mastery ฟรี
+
+47. World Main Story เดินต่อโดยไม่มีผู้เล่น
+
+48. Main Story จบแล้วโลกดำเนินต่อได้
+
+POPUP AND SAVE:
+
+49. Civilization Event ไม่เปิด Popup โดยตรง
+
+50. Active Blocking Popup ไม่เกินหนึ่ง
+
+51. Blessing Popup หยุดเวลาที่ Auto x10
+
+52. Civilization Event ไม่แทรก Blessing Popup
+
+53. ค้าง Popup 60 วินาที ไม่มี Monthly Tick ใหม่
+
+54. รับทราบแล้ว Resume ความเร็วเดิม
+
+55. Save / Load รักษา Pending Presentation
+
+56. Save Migration รักษา Technology History
+
+57. Delete Save ไม่ทำให้ข้อมูลเดิมกลับมา
+
+58. Manual และ Auto x10 ให้ผลเทียบเท่ากัน
+
+59. Childhood Pacing ไม่มี Regression
+
+60. Production Build และ Integration ผ่าน
+
+ใช้ Engine จริงในการทดสอบ
+
+ห้ามใช้ Mock เป็นหลักฐาน
+แทนการทำงานของ Core Systems
+
+==================================================
+47. FUNCTIONAL CIVILIZATION VERTICAL SLICES
+==================================================
+
+SLICE 01 — MAGICAL AGRICULTURE
+
+นักเวทและนักวิจัย
+
+ค้นคว้าเทคนิคใหม่
+
+สร้างเครื่องมือเวท
+
+ผลิตจากวัตถุดิบจริง
+
+เกษตรกรนำไปใช้
+
+ผลผลิตเปลี่ยนตาม Operational Capacity
+
+ตรวจ:
+
+Power Effects
+
+Research
+
+Production
+
+Economy
+
+Adoption
+
+Environmental Impact
+
+SLICE 02 — HUNTER TECHNOLOGY
+
+โลกก่อน First Gate
+
+First Gate เกิดตามกำหนด
+
+นักวิจัยศึกษาวัสดุ
+
+สร้างต้นแบบ
+
+ทดสอบ
+
+ผลิตอุปกรณ์
+
+กิลด์นำไปใช้
+
+ตรวจ Mission Outcome
+และข้อจำกัดของอุปกรณ์จริง
+
+SLICE 03 — REGIONAL INFRASTRUCTURE
+
+ชุมชนมีข้อจำกัดในการเดินทาง
+
+องค์กรเริ่มโครงการขนส่ง
+
+จัดหาเงินทุน
+
+จัดหาวัสดุ
+
+ก่อสร้าง
+
+เปิดให้บริการ
+
+ตรวจผลต่อ:
+
+Migration
+
+Education Access
+
+Employment
+
+Transport Costs
+
+SLICE 04 — AUTONOMOUS NPC INNOVATION
+
+NPC มีเป้าหมายด้านการวิจัย
+
+ศึกษาความรู้
+
+เริ่มโครงการ
+
+คิดค้นเทคโนโลยี
+
+เผยแพร่หรือให้สิทธิ์ใช้งาน
+
+องค์กรอื่นนำไปประยุกต์ใช้
+
+ผู้เล่นไม่เข้าร่วมเลย
+
+SLICE 05 — POLITICAL EVOLUTION
+
+เกิดการเปลี่ยนแปลงทางการเมืองจริง
+
+ตรวจ Authority
+
+ตรวจ Institution Continuity
+
+ตรวจ Treaty Obligations
+
+ตรวจ Territory และ Population
+
+รักษาประวัติศาสตร์
+
+SLICE 06 — CIVILIZATION RECOVERY
+
+ภูมิภาคเผชิญวิกฤตจากสาเหตุจริง
+
+โครงสร้างพื้นฐานเสียหาย
+
+องค์กรจัดสรรทรัพยากร
+
+ดำเนินโครงการฟื้นฟู
+
+เปิดบริการอีกครั้งเมื่อพร้อม
+
+ตรวจว่าไม่มีการฟื้นตัวฟรี
+
+SLICE 07 — REGIONAL ERA TRANSITION
+
+ภูมิภาคหนึ่งมีเทคโนโลยี
+
+มีการนำไปใช้
+
+มี Infrastructure
+
+มี Institutions
+
+เข้าสู่ยุคใหม่ตาม Requirements
+
+ภูมิภาคอื่นที่ยังไม่พร้อม
+ต้องไม่ถูกเปลี่ยนตามทันที
+
+SLICE 08 — GENERATIONAL CIVILIZATION
+
+ผู้เล่นรุ่นแรกคิดค้นเทคโนโลยี
+
+เทคโนโลยีถูกนำไปใช้ภายหลัง
+
+ผู้เล่นเสียชีวิต
+
+เลือกผู้สืบทอดจริง
+
+โลกดำเนินต่อ
+
+ลูกหลานพบสังคมที่เปลี่ยนไป
+
+ตรวจทุก Historical Link
+
+ห้าม Hardcode ให้ Slice สำเร็จ
+
+ใช้ Fixture ที่ผ่าน Validation
+เมื่อจำเป็น
+
+แยกผล Fixture
+จากการเล่นที่สุ่มตามปกติ
+
+==================================================
+48. COUNTERFACTUAL CIVILIZATION TESTS
+==================================================
+
+ใช้ Initial State และ Seed
+ที่เทียบเคียงได้
+
+CASE A:
+
+มีการค้นพบเทคโนโลยี
+
+เทียบกับ
+
+ยังไม่ได้ค้นพบ
+
+ตรวจผลต่อ Knowledge และ Opportunities
+
+CASE B:
+
+ค้นพบเทคโนโลยี
+แต่ไม่มีโรงงานผลิต
+
+เทียบกับ
+
+มีการลงทุนและผลิตจริง
+
+ตรวจ Adoption และ Economic Impact
+
+CASE C:
+
+ภูมิภาคได้รับ Infrastructure ใหม่
+
+เทียบกับ
+
+Infrastructure ยังสร้างไม่เสร็จ
+
+ตรวจ Transportation
+
+Migration
+
+Service Access
+
+CASE D:
+
+สถาบันเผยแพร่ความรู้
+
+เทียบกับ
+
+ความรู้ถูกจำกัดการเข้าถึง
+
+ตรวจ Knowledge Diffusion
+
+Research Opportunities
+
+CASE E:
+
+ผู้เล่นสนับสนุนโครงการสาธารณะ
+
+เทียบกับ
+
+ผู้เล่นไม่เข้าร่วม
+
+ตรวจ Actual Player Contribution
+
+NPC Alternative Plans
+
+CASE F:
+
+อารยธรรมใช้ทรัพยากร
+ภายใต้การฟื้นตัวที่เพียงพอ
+
+เทียบกับ
+
+การใช้ทรัพยากรเกินความสามารถฟื้นตัว
+
+ตรวจ Production
+
+Availability
+
+Long-Term Resource State
+
+CASE G:
+
+ผู้เล่นเสียชีวิตก่อนโครงการเสร็จ
+
+เทียบกับ
+
+ยังดำเนินโครงการต่อได้
+
+ตรวจ Succession
+
+Commitments
+
+Project Continuity
+
+ติดตามผลหลัง:
+
+1 ปี
+
+5 ปี
+
+10 ปี
+
+25 ปี
+
+50 ปี
+
+ตามบริบทของแต่ละ Scenario
+
+ผลไม่จำเป็นต้องแตกต่างทุกค่า
+
+แต่ต้องมี Causal Records
+อธิบายผลที่เกิดขึ้นจริง
+
+==================================================
+49. LONG-RUN CIVILIZATION SIMULATION
+==================================================
+
+ใช้ Headless Simulation Harness เดิม
+
+ไม่สร้าง Simulator ที่ใช้กฎต่างจากเกมจริง
+
+กำหนด Benchmark Profiles
+
+STANDARD TEST:
+
+10 ปี
+
+50 ปี
+
+100 ปี
+
+LONG WORLD TEST:
+
+300 ปี
+
+500 ปี
+
+1,000 ปี
+
+FUTURE STRESS TEST:
+
+5,000 ปี
+
+10,000 ปี
+
+Extended Stress Targets
+ใช้เมื่อ Environment รองรับเท่านั้น
+
+ไม่รับประกันว่า Engine
+สามารถรองรับระยะเวลาดังกล่าวแล้ว
+
+ทดสอบหลาย Seeds ทั้งสองโลก
+
+เป้าหมาย:
+
+100 World Seeds ต่อโลก
+สำหรับ Standard Test
+
+อย่างน้อย 10 Seeds ต่อโลก
+สำหรับ Long World Test
+
+Extended Stress Test
+ใช้ Seed ที่ระบุและตรวจซ้ำได้
+
+วัด:
+
+Population Conservation
+
+Resource Conservation
+
+Technology Diversity
+
+Research Progress
+
+Technology Adoption
+
+Regional Development Differences
+
+Era Transition Frequency
+
+Institutional Stability
+
+Infrastructure Lifecycle
+
+Political Succession
+
+Knowledge Preservation
+
+Historical Reference Integrity
+
+Save Size Growth
+
+Monthly Tick Performance
+
+NPC and Archive Counts
+
+ตรวจว่าหลังผ่านไปหลายร้อยปี:
+
+โลกไม่หยุดนิ่งโดยไม่มีเหตุผล
+
+โลกไม่พัฒนาแบบไร้ขีดจำกัด
+
+ประชากรไม่เพิ่มแบบผิด Accounting
+
+ทรัพยากรไม่ถูกสร้างฟรี
+
+เทคโนโลยีไม่ถูกปลดล็อกทั้งหมด
+ด้วยเวลาเพียงอย่างเดียว
+
+ห้ามบังคับสร้างผู้สืบทอดปลอม
+เพื่อให้จำลองได้ครบระยะเวลา
+
+ใช้ World-Only Simulation Fixture
+เมื่อสายตระกูลสิ้นสุด
+
+รายงานจำนวนปีและ Seed
+ที่รันได้จริง
+
+==================================================
+50. CHILDHOOD & MILESTONE UI TEST GATE
+==================================================
+
+ทดสอบทั้งสองโลก
+
+เป้าหมาย:
+
+200 Childhood Runs ต่อโลก
+
+ใช้หลาย Seeds และ Focus
+
+ตรวจ:
+
+Total Popup Count
+
+Optional Popup Count
+
+Required Popup Count
+
+Continuation Popup Count
+
+Acknowledgement Popup Count
+
+Semantic Repetition Rate
+
+Invalid Age Event Count
+
+Premature Power Unlocks
+
+Missing Milestones
+
+ทดสอบ UI จริงหาก Environment รองรับ
+
+SCENARIO:
+
+เปิด Auto x10
+
+ดำเนินชีวิตจนได้รับพร
+
+เปิด Blessing Result Popup
+
+ระหว่างอ่าน
+ให้ Test Harness ส่ง Civilization Event
+และ Required Presentation ที่ถูกต้อง
+ผ่านระบบ Arbitration เดิม
+
+ค้างหน้าต่าง 60 วินาที
+
+EXPECTED:
+
+World Month Delta = 0
+
+Character AgeMonths Delta = 0
+
+New Monthly Tick Count = 0
+
+Popup Interruption Count = 0
+
+Duplicate Reward Count = 0
+
+Presentation ID ไม่เปลี่ยน
+
+พรที่ได้รับไม่เปลี่ยน
+
+เมื่อกดรับทราบ:
+
+ตรวจ Required Presentations
+
+ส่งต่อ Pause Lock หากจำเป็น
+
+Resume ตาม Playback Policy เดิม
+
+ทดสอบ:
+
+Refresh
+
+Save / Load
+
+Main Menu
+
+Save Slot Transition
+
+Old Timer Callback
+
+Double Acknowledgement
+
+หาก Critical Test ไม่ผ่าน:
+
+ห้ามประกาศ Phase 11.6 COMPLETED
+
+==================================================
+51. FULL PHASE EXECUTION WORKFLOW
+==================================================
+
+ดำเนินงานทั้งหมดใน Phase 11.6 เดียว
+
+1. Audit existing architecture.
+
+2. Verify previous phase dependencies.
+
+3. Verify Hotfix 11.3.1.
+
+4. Protect all valid saves.
+
+5. Establish civilization baseline.
+
+6. Consolidate Civilization Domain contracts.
+
+7. Implement multidimensional development profiles.
+
+8. Integrate regional development.
+
+9. Implement Era Framework.
+
+10. Integrate Isekai Era Profiles.
+
+11. Integrate Hunter Era Profiles.
+
+12. Upgrade Technology Graph.
+
+13. Implement technology lifecycle.
+
+14. Integrate Research Projects.
+
+15. Improve knowledge diffusion.
+
+16. Implement technology adoption.
+
+17. Integrate maintenance and obsolescence.
+
+18. Integrate magical civilization.
+
+19. Integrate dimensional civilization.
+
+20. Implement infrastructure lifecycle.
+
+21. Integrate civilization megaprojects.
+
+22. Improve settlement evolution.
+
+23. Integrate political evolution.
+
+24. Improve long-term cooperation.
+
+25. Integrate crisis and recovery.
+
+26. Implement knowledge preservation.
+
+27. Integrate environmental simulation.
+
+28. Integrate resource sustainability.
+
+29. Connect Economy Domain.
+
+30. Connect Career Domain.
+
+31. Integrate education evolution.
+
+32. Integrate institutional evolution.
+
+33. Connect autonomous NPC planning.
+
+34. Integrate player influence.
+
+35. Improve Historical World Chronicle.
+
+36. Integrate historical recognition.
+
+37. Integrate generational civilization.
+
+38. Connect World Main Stories.
+
+39. Connect Narrative Framework.
+
+40. Expand validated Content Packs.
+
+41. Improve civilization read models and UI.
+
+42. Protect milestone time locks.
+
+43. Protect childhood pacing.
+
+44. Add civilization diagnostics.
+
+45. Optimize measured bottlenecks.
+
+46. Migrate valid saves safely.
+
+47. Run civilization regression tests.
+
+48. Run functional vertical slices.
+
+49. Run counterfactual tests.
+
+50. Run long-world simulations.
+
+51. Run milestone popup regression tests.
+
+52. Validate production build.
+
+53. Fix discovered regressions.
+
+54. Deliver final development report.
+
+ทั้งหมดเป็น Internal Workflow
+
+ไม่ใช่ Subphases
+
+ไม่ต้องรอคำสั่งใหม่
+ระหว่างแต่ละระบบ
+
+รักษา Working Implementation
+ทุกช่วงการพัฒนา
+
+หาก Environment มีข้อจำกัด:
+
+รักษา Last Verified Checkpoint
+
+รายงานงานที่ทำสำเร็จจริง
+
+รายงานงานที่ยังไม่สมบูรณ์
+
+ระบุ Technical Blockers
+
+ห้ามสร้าง Placeholder
+เพื่อประกาศว่า Phase เสร็จแล้ว
+
+==================================================
+52. DEFINITION OF DONE
+==================================================
+
+CIVILIZATION DEPTH:
+
+- ภูมิภาคพัฒนาต่างกันได้
+- เทคโนโลยีมีการค้นพบจริง
+- การค้นพบแยกจากการนำไปใช้
+- ยุคสมัยเปลี่ยนจากเงื่อนไขจริง
+- อารยธรรมสามารถถดถอยและฟื้นฟูได้
+
+LIVING WORLD:
+
+- NPC และองค์กรพัฒนาโลกเองได้
+- เมืองและสถาบันเปลี่ยนตามเวลา
+- โครงสร้างพื้นฐานมีผลจริง
+- อาชีพเปลี่ยนตามเทคโนโลยี
+- ทรัพยากรมี Accounting ถูกต้อง
+
+HISTORICAL DEPTH:
+
+- โลกมีประวัติศาสตร์ที่ตรวจสอบได้
+- ผลงานมีผู้สร้างและผู้ร่วมสร้างจริง
+- ความรู้สามารถถ่ายทอดได้
+- ลูกหลานใช้ชีวิตในโลกที่เปลี่ยนไป
+- Main Story จบแล้วโลกยังดำเนินต่อ
+
+PLAYER EXPERIENCE:
+
+- ไม่บังคับผู้เล่นบริหารอารยธรรม
+- ผู้เล่นเลือกสร้างผลกระทบได้
+- อาชีพพลเรือนยังเล่นได้อย่างสมบูรณ์
+- ไม่มี Event Spam
+- ไม่มี Popup ซ้อน
+
+TECHNICAL:
+
+- ใช้ Single Simulation Kernel
+- ใช้ Single World Clock
+- ใช้ Economy Engine เดิม
+- ใช้ NPC Cognition เดิม
+- ใช้ Narrative Framework เดิม
+- ใช้ Modal Manager เดิม
+- Save Migration ปลอดภัย
+- Critical Regression Tests ผ่านจริง
+- Production Build ผ่านจริง
+
+ห้ามประกาศ COMPLETED
+หาก Core Requirements ยังเป็น Placeholder
+
+หาก Critical Test ไม่ได้รัน:
+
+รายงาน NOT_EXECUTED
+
+ห้ามนับเป็นผลทดสอบผ่าน
+
+==================================================
+53. FINAL DEVELOPMENT REPORT
+==================================================
+
+สร้างรายงานภายในโปรเจ็กต์:
+
+PHASE_11_6_CIVILIZATION_REPORT.md
+
+CIVILIZATION_DOMAIN_ARCHITECTURE.md
+
+TECHNOLOGY_AND_ERA_GUIDE.md
+
+LONG_WORLD_SIMULATION_REPORT.md
+
+รายงาน:
+
+1. Previous Phase Verification
+
+2. Hotfix 11.3.1 Verification
+
+3. Original Civilization Architecture
+
+4. Problems Discovered
+
+5. Actual Architecture Changes
+
+6. Regional Development Implementation
+
+7. Era Framework Implementation
+
+8. Isekai Civilization Progression
+
+9. Hunter Civilization Progression
+
+10. Technology Graph Implementation
+
+11. Research Integration
+
+12. Technology Adoption Implementation
+
+13. Knowledge Diffusion
+
+14. Infrastructure Lifecycle
+
+15. Settlement Evolution
+
+16. Megaproject Implementation
+
+17. Political Evolution
+
+18. Institutional Evolution
+
+19. Environmental Simulation
+
+20. Resource Accounting
+
+21. Economy Integration
+
+22. Career Evolution
+
+23. Autonomous NPC Development
+
+24. Player Influence
+
+25. Historical World Chronicle
+
+26. Generational Civilization
+
+27. Actual Era Definition Count
+
+28. Actual Technology Definition Count
+
+29. Actual Infrastructure Definition Count
+
+30. Actual Research Template Count
+
+31. Actual Civilization Project Count
+
+32. Actual Storylet Count
+
+33. Actual Story Arc Count
+
+34. Functional Vertical Slice Results
+
+35. Counterfactual Test Results
+
+36. Population Integrity Results
+
+37. Resource Integrity Results
+
+38. Actual Simulated World Seeds
+
+39. Actual Simulated World Years
+
+40. Longest World Duration Tested
+
+41. Performance Measurements
+
+42. Historical Archive Growth
+
+43. Save Migration Results
+
+44. Childhood Regression Results
+
+45. Blessing Popup Pause Result
+
+46. Monthly Tick Count During Popup
+
+47. Popup Interruption Count
+
+48. Files Modified
+
+49. Tests Executed
+
+50. Tests Passed
+
+51. Tests Failed
+
+52. Tests Not Executed
+
+53. Production Build Result
+
+54. Remaining P0 and P1 Issues
+
+55. Known Limitations
+
+56. Deferred Content
+
+57. Remaining Technical Debt
+
+58. Overall Phase 11.6 Status
+
+สถานะ:
+
+COMPLETED
+
+INCOMPLETE
+
+BLOCKED
+
+รายงานตามหลักฐานจริงเท่านั้น
+
+ห้ามนำ Content Targets
+มาแทนจำนวนที่ Implement แล้ว
+
+ห้ามสร้างผล Benchmark ปลอม
+
+ห้ามแต่งประวัติศาสตร์ตัวอย่าง
+แล้วอ้างว่าเกิดจาก Engine จริง
+
+==================================================
+54. PRESERVE ORIGINAL GAME VISION
+==================================================
+
+รักษาข้อกำหนดทั้งหมด:
+
+ONE LIFE, TWO WORLDS
+
+Living World Engine 2.0
+
+Text-Based Life Simulation RPG
+
+Mobile Portrait
+
+Isekai and Hunter
+
+Single Simulation Kernel
+
+Single World Clock
+
+One Month Per Tick
+
+Month Display 1-12
+
+Auto x1 x2 x4 x6 x8 x10
+
+Full-Screen Life Log
+
+Single-Row Focus Bar
+
+Read-Only Stats Popup
+
+Single Active Blocking Popup
+
+Centralized Pause Locks
+
+HP-Based Health
+
+No Fatigue Meter
+
+Six Risk Levels
+
+Cultural NPC Naming
+
+Stable NPC Identity
+
+Age 12 Blessing
+
+Age 12 Talent Discovery
+
+First Gate Once Per World
+
+Hunter Awakening
+
+Unique Power Evolution
+
+Custom Skills
+
+Autonomous NPC Intelligence
+
+Infinite Narrative Framework
+
+Living Society
+
+Advanced Career Simulation
+
+Living Economy
+
+Organizations
+
+Politics
+
+Relationships
+
+Family
+
+Personal Main Story
+
+World Main Story
+
+Butterfly Effect
+
+Generational Gameplay
+
+Inheritance
+
+Death and Legacy
+
+Three Save Slots
+
+Thai Localization
+
+No Runtime AI API
+
+ห้ามเปลี่ยนเกมเป็น:
+
+Civilization Strategy Game
+
+City Building Simulator
+
+Real-Time Strategy Game
+
+Nation Management Simulator
+
+ให้ผู้เล่นดำเนินชีวิตของตนเอง
+
+ขณะที่โลกและอารยธรรม
+ดำเนินชีวิตของโลกไปพร้อมกัน
+
+==================================================
+FINAL CIVILIZATION DESIGN PHILOSOPHY
+==================================================
+
+A living world must have a future.
+
+A meaningful future must have a history.
+
+โลกไม่ควรหยุดนิ่ง
+เพียงเพราะไม่มีผู้เล่นเข้าไปเกี่ยวข้อง
+
+ความรู้ต้องสามารถเดินทาง
+
+เทคโนโลยีต้องสามารถพัฒนา
+
+สถาบันต้องสามารถเปลี่ยนแปลง
+
+เมืองต้องสามารถเติบโตหรือถดถอย
+
+อาณาจักรต้องมีประวัติศาสตร์
+
+ทุกยุคสมัยควรเกิดจาก
+การกระทำของผู้คนจำนวนมาก
+
+นักวิจัยคนหนึ่ง
+อาจสร้างความรู้ที่มีประโยชน์
+
+ช่างฝีมือคนหนึ่ง
+อาจนำความรู้นั้นมาสร้างผลงาน
+
+ผู้ประกอบการคนหนึ่ง
+อาจทำให้ผลงานแพร่หลาย
+
+อาจารย์คนหนึ่ง
+อาจส่งต่อศาสตร์นั้นให้คนรุ่นใหม่
+
+บุคคลเหล่านี้ไม่จำเป็นต้องมีชื่อเสียงที่สุด
+
+ไม่จำเป็นต้องมีพลังสูงที่สุด
+
+และไม่จำเป็นต้องเป็นผู้เล่น
+
+แต่การกระทำของพวกเขา
+
+สามารถกลายเป็นส่วนหนึ่ง
+ของอนาคตของอารยธรรมได้
+
+ให้ทุกยุคมีเหตุผลในการเกิดขึ้น
+
+ให้ทุกความก้าวหน้ามีที่มา
+
+ให้ทุกผลงานมีประวัติ
+
+ให้ทุกชั่วอายุคนได้พบโลก
+
+ที่เปลี่ยนแปลงไปอย่างแท้จริง
+
+==================================================
+FINAL EXECUTION COMMAND
+==================================================
+
+IMPLEMENT THE ENTIRE PHASE 11.6 NOW.
+
+EXTEND LIVING WORLD ENGINE 2.0.
+
+IMPLEMENT DYNAMIC CIVILIZATION EVOLUTION.
+
+IMPLEMENT MULTIDIMENSIONAL DEVELOPMENT.
+
+IMPLEMENT REGIONAL ERA TRANSITIONS.
+
+IMPLEMENT ADVANCED TECHNOLOGY GRAPHS.
+
+IMPLEMENT TECHNOLOGY LIFECYCLES.
+
+IMPLEMENT KNOWLEDGE DIFFUSION.
+
+IMPLEMENT REAL TECHNOLOGY ADOPTION.
+
+IMPLEMENT MAGICAL CIVILIZATION.
+
+IMPLEMENT DIMENSIONAL CIVILIZATION.
+
+IMPLEMENT INFRASTRUCTURE LIFECYCLES.
+
+IMPLEMENT CIVILIZATION MEGAPROJECTS.
+
+IMPLEMENT DYNAMIC SETTLEMENT EVOLUTION.
+
+IMPLEMENT POLITICAL EVOLUTION.
+
+IMPLEMENT CIVILIZATION CRISIS AND RECOVERY.
+
+IMPLEMENT ENVIRONMENTAL SIMULATION.
+
+IMPLEMENT RESOURCE SUSTAINABILITY.
+
+IMPLEMENT AUTONOMOUS CIVILIZATION AGENTS.
+
+IMPLEMENT HISTORICAL WORLD CHRONICLES.
+
+IMPLEMENT MULTI-GENERATIONAL WORLD EVOLUTION.
+
+CONNECT ADVANCED CAREERS.
+
+CONNECT THE ULTIMATE POWER SYSTEM.
+
+CONNECT NPC INTELLIGENCE.
+
+CONNECT LIVING SOCIETY.
+
+CONNECT THE INFINITE NARRATIVE FRAMEWORK.
+
+MAKE CIVILIZATION EVOLVE INDEPENDENTLY.
+
+MAKE TECHNOLOGY DISCOVERY TRACEABLE.
+
+MAKE TECHNOLOGY ADOPTION MEANINGFUL.
+
+MAKE EVERY ERA CONDITION-DRIVEN.
+
+MAKE HISTORY PERSIST ACROSS GENERATIONS.
+
+PRESERVE ALL VALID PLAYER SAVES.
+
+PRESERVE CULTURAL NPC NAMING.
+
+PRESERVE AGE 12 MILESTONES.
+
+PRESERVE FIRST GATE WORLD RULES.
+
+PRESERVE CHILDHOOD EVENT PACING.
+
+PRESERVE HOTFIX 11.3.1.
+
+NEVER INTERRUPT BLOCKING MILESTONE POPUPS.
+
+NEVER ADVANCE TIME WHILE READING
+BLESSING OR AWAKENING RESULTS.
+
+DO NOT CREATE DUPLICATE ENGINES.
+
+DO NOT CREATE DUPLICATE SCHEDULERS.
+
+DO NOT FORCE CIVILIZATION PROGRESSION.
+
+DO NOT CREATE FAKE TECHNOLOGY DISCOVERIES.
+
+DO NOT CREATE FAKE HISTORIES.
+
+DO NOT CREATE INFINITE RESOURCES.
+
+DO NOT CREATE PLACEHOLDER SYSTEMS.
+
+DO NOT USE RUNTIME AI APIS.
+
+RUN REAL CIVILIZATION REGRESSION TESTS.
+
+RUN REAL LONG-WORLD SIMULATIONS.
+
+RUN REAL MILESTONE PAUSE TESTS.
+
+REPORT ACTUAL IMPLEMENTATION RESULTS.
+
+START FULL PHASE 11.6 IMPLEMENTATION NOW.
