@@ -2595,7 +2595,10 @@ export class SimulationKernel2 {
     );
 
     // Stage 14: Procedural Storylet Composition & NPC Initiative Arbitration (only if no event was already selected and Age >= 12)
-    if (state.pendingEvent === null && state.character.ageMonths >= 144) {
+    if (state.pendingEvent === null && state.character.ageMonths >= 144 &&
+        state.character.alive && !state.lastOutcomeBanner && !state.phase104?.activeMilestonePresentation &&
+        !state.phase104?.pendingMilestoneQueue?.length &&
+        Phase1051ChildhoodEventDirector.evaluateChildhoodBudgetAndPacing(state).allowedForOptional) {
       if (this.multiRng.getStream('eventSelection').chance(0.16)) {
         const composed = GameDirector2.tryComposeContextualStorylet(
           state,

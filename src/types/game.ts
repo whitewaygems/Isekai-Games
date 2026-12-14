@@ -2150,6 +2150,7 @@ export interface GameState {
   phase104?: Phase104ReleaseCandidateState;
 
   // Hotfix 10.5.1: Central Childhood Event Director, Pacing Budget, Semantic Anti-Repetition & Childhood Memory
+  narrative3?: import('../engine/narrative3/director').NarrativeMemory;
   phase1051EventDirector?: Phase1051ChildhoodDirectorState;
 
   // Phase 11: Living World Engine 2.0 authoritative runtime state
