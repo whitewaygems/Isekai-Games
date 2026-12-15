@@ -10,6 +10,7 @@
     "clean": "rm -rf dist server.js",
     "lint": "tsc --noEmit",
     "typecheck": "tsc --noEmit",
+    "test:engine3": "tsx src/tests/phase1210Engine3Tests.ts",
     "test:phase12": "tsx src/tests/phase12NarrativeTests.ts",
     "test": "npx tsx src/tests/phase105OfficialReleaseTests.ts"
   },

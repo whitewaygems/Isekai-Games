@@ -26,7 +26,7 @@ export class MultiStreamRng {
       const salt = STREAM_SALTS[name];
       const streamSeed = ((baseSeed >>> 0) ^ salt) >>> 0 || salt;
       const rng = new SeededRNG(streamSeed);
-      if (existingState && typeof existingState[name] === 'number' && existingState[name]! > 0) {
+      if (existingState && typeof existingState[name] === 'number' && Number.isFinite(existingState[name])) {
         rng.setState(existingState[name]!);
       }
       this.streams[name] = rng;
@@ -47,7 +47,7 @@ export class MultiStreamRng {
 
   public restore(state: Partial<MultiStreamRngState>): void {
     for (const name of Object.keys(STREAM_SALTS) as RngStreamName[]) {
-      if (typeof state[name] === 'number' && state[name]! > 0) {
+      if (typeof state[name] === 'number' && Number.isFinite(state[name])) {
         this.streams[name].setState(state[name]!);
       }
     }

@@ -1,3 +1,5 @@
+import { ENGINE_VERSION, ENGINE_SCHEMA_VERSION, NARRATIVE_VERSION, assertReadableRuntime,
+  staleCommand, verifyMonthCommit } from './Engine3';
 import {
   GameState,
   MonthlyFocusType,
@@ -10,8 +12,6 @@ import {
   CareerProfileReadModel2,
   CommandResult,
   DynamicStoryJournalReadModel,
-  ENGINE_2_SAVE_SCHEMA_VERSION,
-  ENGINE_2_VERSION,
   Engine2DiagnosticsSnapshot,
   Engine2MigrationRecord,
   Engine2RuntimeState,
@@ -24,7 +24,6 @@ import {
   NpcObservableProfileView,
   OccupationFamilyId2,
   PHASE_11_1_COGNITION_VERSION,
-  PHASE_11_2_NARRATIVE_VERSION,
   PHASE_11_3_SOCIETY_VERSION,
   PHASE_11_4_CAREER_VERSION,
   PHASE_11_5_POWER_VERSION,
@@ -69,9 +68,11 @@ import { NpcCognitionEngine2 } from '../cognition/NpcCognitionEngine2';
 import { NpcSocialAndInitiativeEngine } from '../cognition/NpcSocialAndInitiativeEngine';
 import { MultiScaleWorldEngine2 } from '../world/MultiScaleWorldEngine2';
 import { CausalHistoryEngine } from '../narrative/CausalHistoryEngine';
-import { GameDirector2 } from '../narrative/GameDirector2';
+import { GameDirector3 } from '../narrative/GameDirector2';
 import {
   ensureInfiniteNarrativeState,
+  registerCallbackCandidate,
+  recordNarrativeFact,
   handleGenerationalNarrativeTransfer,
   respondToOpportunity
 } from '../narrative/InfiniteNarrativeSystems';
@@ -157,6 +158,7 @@ import {
 import { validateDynastyContent3 } from '../packs/DynastyContentPack';
 import { ensurePhase119DynastyNarrativePackRegistered } from '../packs/DynastyNarrativePack';
 import { LifeSimulationEngine } from '../../engine/LifeSimulationEngine';
+import { MonthlyDirector3 } from '../../engine/MonthlyDirector3';
 import { Phase1051ChildhoodEventDirector } from '../../engine/Phase1051ChildhoodEventDirector';
 import { TimeEngine } from '../../engine/TimeEngine';
 import { Phase104ReleaseCandidateEngine } from '../../engine/Phase104ReleaseCandidateEngine';
@@ -229,11 +231,11 @@ export interface KernelHostAdapter {
 }
 
 /**
- * Single Authoritative Simulation Kernel 2.0 (Phase 11 Sections 5, 8, 11, 43, 47).
+ * Simulation Kernel 3.0. The historical module path is retained for existing consumers.
  * Decoupled from React lifecycle — runs identically under Gameplay UI, Headless Tests,
  * Scalability Benchmarks, and Developer Scenario Runners.
  */
-export class SimulationKernel2 {
+export class SimulationKernel3 {
   private host: KernelHostAdapter;
   private budgetManager: SimulationBudgetManager;
   private multiRng: MultiStreamRng;
@@ -246,7 +248,7 @@ export class SimulationKernel2 {
     this.host = host;
     this.budgetManager = budgetManager || new SimulationBudgetManager();
     const st = this.host.getState();
-    const e2 = SimulationKernel2.ensureEngine2State(st);
+    const e2 = SimulationKernel3.ensureEngine2State(st);
     this.multiRng = new MultiStreamRng(st.seed || 100001, e2.rngStreams);
     this.boundRngStreamsRef = e2.rngStreams;
   }
@@ -265,8 +267,8 @@ export class SimulationKernel2 {
     const multiScaleWorld = MultiScaleWorldEngine2.createInitialMultiScaleWorld(state);
 
     const e2: Engine2RuntimeState = {
-      engineVersion: ENGINE_2_VERSION,
-      schemaVersion: ENGINE_2_SAVE_SCHEMA_VERSION,
+      engineVersion: ENGINE_VERSION,
+      schemaVersion: ENGINE_SCHEMA_VERSION,
       stateRevision: 1,
       worldPackId: worldPack.id,
       loadedContentPackIds: WorldAndContentPackRegistry.getLoadedContentPackIds(),
@@ -316,13 +318,18 @@ export class SimulationKernel2 {
   }
 
   /**
-   * Safe Idempotent Migration from Pre-Phase-11 & Phase 11.0.0..11.3.0 Saves to Phase 11.4.0 (Section 43).
+   * Upgrade an existing 2.x world in place. Only initialize all domains for pre-kernel saves.
    * Preserves World ID, Character IDs, NPC Names, Family Graph, World Month, AgeMonths,
    * Money, Inventory, Skills, Blessing/Awakening results, First Gate status, and Pending Events.
    * Never re-rolls history or names; never fabricates retroactive NPC memories or portfolios; rolls back on error.
    */
   public static ensureEngine2State(state: GameState): Engine2RuntimeState {
-    if (state.engine2 && state.engine2.engineVersion === ENGINE_2_VERSION) {
+    assertReadableRuntime(state);
+    if (state.engine2) {
+      const legacy = state.engine2;
+      if (!legacy.rngStreams) legacy.rngStreams = MultiStreamRng.createInitialState(state.seed || 100001);
+      if (!legacy.storyletLastTriggeredMonth) legacy.storyletLastTriggeredMonth = {};
+      if (!Number.isSafeInteger(legacy.stateRevision)) legacy.stateRevision = 1;
       // Ensure required sub-structures exist after partial deserialization
       if (!state.engine2.eventBus) state.engine2.eventBus = DomainEventBus.createInitialState();
       if (!state.engine2.entityRegistry) state.engine2.entityRegistry = EntityRegistry2.createInitialState();
@@ -362,15 +369,16 @@ export class SimulationKernel2 {
       RelationshipEngine3.ensureRelationshipState3(state, state.engine2);
       DynastyEngine3.ensureDynastyState3(state, state.engine2);
 
-      // Safe schema upgrade (11.0.0..11.8.0 -> 11.9.0) without fabricating retroactive history
-      if (state.engine2.schemaVersion !== ENGINE_2_SAVE_SCHEMA_VERSION) {
+      // Preserve the 11.9 dynasty migration record and the Phase 12 journal.
+      if (legacy.schemaVersion !== ENGINE_SCHEMA_VERSION || legacy.engineVersion !== ENGINE_VERSION) {
         const prevSchema = state.engine2.schemaVersion || '11.8.0';
-        DynastyEngine3.migrateLegacySaveToDynasty3(state, state.engine2, prevSchema);
-        state.engine2.schemaVersion = ENGINE_2_SAVE_SCHEMA_VERSION;
-        state.engine2.cognitionVersion = PHASE_11_1_COGNITION_VERSION;
-        if (state.engine2.infiniteNarrative) {
-          state.engine2.infiniteNarrative.narrativeVersion = PHASE_11_2_NARRATIVE_VERSION;
+        const [major, minor] = prevSchema.split('.').map(Number);
+        if (major < 11 || (major === 11 && minor < 9)) {
+          DynastyEngine3.migrateLegacySaveToDynasty3(state, state.engine2, prevSchema);
         }
+        legacy.engineVersion = ENGINE_VERSION;
+        state.engine2.schemaVersion = ENGINE_SCHEMA_VERSION;
+        state.engine2.cognitionVersion = PHASE_11_1_COGNITION_VERSION;
         if (state.engine2.livingSociety) {
           state.engine2.livingSociety.societyVersion = PHASE_11_3_SOCIETY_VERSION;
         }
@@ -394,7 +402,7 @@ export class SimulationKernel2 {
         }
         state.engine2.migrationRecords.push({
           fromSchemaVersion: prevSchema,
-          toSchemaVersion: ENGINE_2_SAVE_SCHEMA_VERSION,
+          toSchemaVersion: ENGINE_SCHEMA_VERSION,
           migratedAtIso: new Date().toISOString(),
           worldId: state.worldId || state.world?.worldId || 'world_migrated',
           worldMonth: state.tick,
@@ -402,12 +410,15 @@ export class SimulationKernel2 {
           preservedNpcCount: (state.npcs || []).length,
           invariantsPassed: true,
           notes: [
-            `Migrated safely from ${prevSchema} to ${ENGINE_2_SAVE_SCHEMA_VERSION} Historical Dynasty & Legacy Engine 3.0`,
+            `Migrated safely from ${prevSchema} to ${ENGINE_SCHEMA_VERSION} (Ultimate Game Engine 3.0)`,
             'Preserved NPC IDs, cultural names, family graph, pending choices, First Gate state, canonical money, and RNG without re-rolling or fabricating history'
           ]
         });
       }
-      return state.engine2;
+      if (legacy.infiniteNarrative && legacy.infiniteNarrative.narrativeVersion !== NARRATIVE_VERSION) {
+        legacy.infiniteNarrative.narrativeVersion = NARRATIVE_VERSION;
+      }
+      return legacy;
     }
 
     const fromSchema = state.version || 'pre-11';
@@ -415,7 +426,7 @@ export class SimulationKernel2 {
 
     const migRec: Engine2MigrationRecord = {
       fromSchemaVersion: fromSchema,
-      toSchemaVersion: ENGINE_2_SAVE_SCHEMA_VERSION,
+      toSchemaVersion: ENGINE_SCHEMA_VERSION,
       migratedAtIso: new Date().toISOString(),
       worldId: state.worldId || state.world?.worldId || 'world_migrated',
       worldMonth: state.tick,
@@ -423,7 +434,7 @@ export class SimulationKernel2 {
       preservedNpcCount: (state.npcs || []).length,
       invariantsPassed: true,
       notes: [
-        'Migrated safely to Living World Engine 2.0',
+        'Initialized Ultimate Game Engine 3.0',
         'Preserved Character ID, NPC cultural names, World Month, Blessing/Awakening & First Gate state'
       ]
     };
@@ -444,17 +455,23 @@ export class SimulationKernel2 {
   } {
     const backupSnapshot = structuredClone(sourceState);
     try {
-      const working = structuredClone(sourceState);
+      const working: GameState = structuredClone(sourceState);
       const beforeCharId = working.character.characterId || working.activeCharacterId;
       const beforeWorldMonth = working.tick;
       const beforeAgeMonths = working.character.ageMonths;
       const beforeMoney = working.character.stats.money;
       const beforeFirstGate = Boolean(working.world.firstGateOpened);
       const beforeNpcNames = working.npcs.map((n) => `${n.id}:${n.name}`);
-      const beforePendingId = working.pendingEvent?.eventId || null;
+      const beforePendingId = sourceState.pendingEvent?.eventId || null;
+      const pendingInstance = working.pendingEvent?.instanceId;
+      const rng = working.rngState;
+      const streams = working.engine2?.rngStreams;
+      const beforeStreams = streams && JSON.stringify(streams);
+      const journal = JSON.stringify(working.narrative3);
 
       const e2 = this.ensureEngine2State(working);
       Phase1051ChildhoodEventDirector.repairExistingSaveChildhoodState(working);
+      MonthlyDirector3.checkpointPending(working);
 
       // Post-migration invariant verification
       const afterNpcNames = working.npcs.map((n) => `${n.id}:${n.name}`);
@@ -466,7 +483,10 @@ export class SimulationKernel2 {
         Boolean(working.world.firstGateOpened) === beforeFirstGate &&
         beforeNpcNames.length === afterNpcNames.length &&
         beforeNpcNames.every((v, i) => v === afterNpcNames[i]) &&
-        (working.pendingEvent?.eventId || null) === beforePendingId;
+        (working.pendingEvent?.eventId || null) === beforePendingId &&
+        working.pendingEvent?.instanceId === pendingInstance &&
+        working.rngState === rng && (!streams || JSON.stringify(e2.rngStreams) === beforeStreams) &&
+        JSON.stringify(working.narrative3) === journal;
 
       if (!invariantsOk) {
         return {
@@ -491,30 +511,33 @@ export class SimulationKernel2 {
 
   public initializeWorld(params: NewWorldInitParams): GameState {
     const state = this.host.createNewLifeState(params);
-    const e2 = SimulationKernel2.ensureEngine2State(state);
+    const e2 = SimulationKernel3.ensureEngine2State(state);
     this.multiRng = new MultiStreamRng(state.seed, e2.rngStreams);
     e2.rngStreams = this.multiRng.snapshot();
     return state;
   }
 
   public loadSnapshot(snapshot: GameState): GameState {
-    const res = SimulationKernel2.migrateSaveWithVerification(snapshot);
+    const res = SimulationKernel3.migrateSaveWithVerification(snapshot);
+    if (!res.success) throw new Error(res.error || 'MIGRATION_FAILED');
     this.host.setState(res.migratedState);
-    const e2 = SimulationKernel2.ensureEngine2State(this.host.getState());
+    const e2 = SimulationKernel3.ensureEngine2State(this.host.getState());
     this.multiRng = new MultiStreamRng(this.host.getState().seed, e2.rngStreams);
     return this.host.getState();
   }
 
   public createSnapshot(): GameState {
     const st = this.host.getState();
-    const e2 = SimulationKernel2.ensureEngine2State(st);
+    const e2 = SimulationKernel3.ensureEngine2State(st);
+    this.syncMultiRngWithState(st, e2);
     e2.rngStreams = this.multiRng.snapshot();
+    this.boundRngStreamsRef = e2.rngStreams;
     return structuredClone(st);
   }
 
   public static makeCommandId(prefix: string): string {
-    SimulationKernel2.commandSeq += 1;
-    return `cmd_${prefix}_${Date.now()}_${SimulationKernel2.commandSeq}`;
+    SimulationKernel3.commandSeq += 1;
+    return `cmd_${prefix}_${Date.now()}_${SimulationKernel3.commandSeq}`;
   }
 
   /**
@@ -525,7 +548,7 @@ export class SimulationKernel2 {
     command: EngineCommand<TPayload>
   ): CommandResult<TData> {
     const state = this.host.getState();
-    const e2 = SimulationKernel2.ensureEngine2State(state);
+    const e2 = SimulationKernel3.ensureEngine2State(state);
 
     // Idempotency guard: duplicate commandId NEVER executes twice!
     if (e2.processedCommandIds.includes(command.commandId)) {
@@ -561,6 +584,13 @@ export class SimulationKernel2 {
       };
     }
 
+    if (staleCommand(state, command)) {
+      return {
+        success: false, commandId: command.commandId, stateRevision: e2.stateRevision,
+        message: 'คำสั่งนี้มาจากเดือนหรือตัวละครก่อนหน้า', emittedDomainEventIds: []
+      };
+    }
+
     // Optimistic concurrency revision check if caller supplied expectedStateRevision
     if (
       command.expectedStateRevision !== undefined &&
@@ -587,19 +617,26 @@ export class SimulationKernel2 {
       };
     }
 
+    if (command.commandType === 'ResolveChoice' && (!state.pendingEvent ||
+        state.lastOutcomeBanner || state.status !== 'PLAYING' || !state.character.alive)) {
+      return {
+        success: false, commandId: command.commandId, stateRevision: e2.stateRevision,
+        message: 'ไม่มีเหตุการณ์ที่รอการตัดสินใจ', emittedDomainEventIds: []
+      };
+    }
+
     this.syncMultiRngWithState(state, e2);
-    this.isProcessingCommand = true;
     const revBefore = e2.stateRevision;
     const busPublishedBefore = e2.eventBus.totalPublished;
 
-    // Atomic rollback checkpoint for multi-domain commands (lightweight on routine AdvanceMonth / ResolveChoice / ChangeFocus)
+    // A choice can mutate many domains before the final journal entry. Back it up once.
     const needsAtomicBackup =
       command.commandType !== 'AdvanceMonth' &&
-      command.commandType !== 'ResolveChoice' &&
       command.commandType !== 'ChangeFocus';
     const rollbackSnapshot = needsAtomicBackup ? structuredClone(state) : null;
     const rollbackRngState = this.host.getRng().getState();
     const rollbackStreams = this.multiRng.snapshot();
+    this.isProcessingCommand = true;
 
     try {
       let success = true;
@@ -626,7 +663,10 @@ export class SimulationKernel2 {
         }
         case 'ResolveChoice': {
           const choiceId = (command.payload as { choiceId: string }).choiceId;
-          const evId = state.pendingEvent?.eventId || 'unknown';
+          const active = state.pendingEvent!;
+          const evId = active.eventId;
+          const actorId = active.targetNpcId;
+          const affected = actorId && actorId !== command.actorId ? [command.actorId, actorId] : [command.actorId];
           const r = this.host.selectEventChoice(choiceId);
           success = r.success;
           message = r.message;
@@ -635,20 +675,34 @@ export class SimulationKernel2 {
               worldId: state.worldId || state.world.worldId || 'world_main',
               worldMonth: state.tick,
               actorIds: [command.actorId],
-              affectedEntityIds: [command.actorId],
+              affectedEntityIds: affected,
               sourceActionId: command.commandId,
               effectType: 'PLAYER_CHOICE_RESOLVED',
               beforeValues: { eventId: evId },
               afterValues: { choiceId, resolved: true },
               causalRelationship: 'DIRECT_CAUSE',
-              summaryTh: `ผู้เล่นตัดสินใจในเหตุการณ์ ${evId} (${choiceId})`
+              summaryTh: active.title + ' — ' + (state.lastOutcomeBanner?.choiceText || choiceId)
             });
+            if (evId.startsWith('p12_')) {
+              recordNarrativeFact(state, e2, {
+                factType: 'CHRONICLE_' + evId, layer: 'OBSERVED_FACT', subjectIds: affected,
+                sourceRecordIds: [cRec.recordId], knownValue: choiceId, summaryTh: cRec.summaryTh,
+                visibilityScope: 'PRIVATE', verificationStatus: 'VERIFIED'
+              });
+              const actor = actorId && state.npcs.find(n => n.id === actorId && n.alive);
+              if (actor) registerCallbackCandidate(state, e2, {
+                originRecordId: cRec.recordId, actorId: actor.id, actorNameTh: actor.name,
+                callbackType: 'chronicle', memoryRelevanceScore: 75,
+                summaryTh: 'เมื่ออายุ ' + Math.floor(state.character.ageMonths / 12) +
+                  ' ปี คุณกับ' + actor.name + ' เคยผ่านเหตุการณ์ “' + active.title + '” มาด้วยกัน'
+              });
+            }
             DomainEventBus.publish(e2.eventBus, {
               eventType: 'PlayerDecisionCommitted',
               causalOriginId: cRec.recordId,
               worldMonth: state.tick,
-              affectedEntityIds: [command.actorId],
-              payload: { eventId: evId, choiceId }
+              affectedEntityIds: affected,
+              payload: { eventId: evId, choiceId, actorId }
             });
           }
           affectedDomains.push('narrative', 'character');
@@ -811,7 +865,7 @@ export class SimulationKernel2 {
           data = r as unknown as Record<string, unknown>;
           if (r.success) {
             const nextState = this.host.getState();
-            const nextE2 = SimulationKernel2.ensureEngine2State(nextState);
+            const nextE2 = SimulationKernel3.ensureEngine2State(nextState);
             const nextCharId = nextState.character.characterId || nextState.activeCharacterId || successorNpcId;
             // Transfer business ownership to the new active character according to inheritance rules
             for (const biz of Object.values(nextE2.multiScaleWorld.businessesById)) {
@@ -821,6 +875,8 @@ export class SimulationKernel2 {
             }
             // Phase 11.2: Multi-Generational Narrative Continuity (archive character arcs, keep world/dynasty arcs, zero free mastery copy)
             handleGenerationalNarrativeTransfer(nextState, nextE2, prevCharId, prevCharName, nextCharId);
+            Phase1051ChildhoodEventDirector.ensureDirectorState(nextState);
+            // Character-private memories are retired by handleGenerationalNarrativeTransfer.
             // Phase 11.3: Multi-Generational Living Society Continuity (preserve regions, institutions, cohorts, First Gate, cultural history)
             LivingSocietyEngine2.handleGenerationalSocietyTransfer(nextState, nextE2, prevCharId, nextCharId);
             // Phase 11.4: Multi-Generational Career Legacy Continuity (transfer manuals & business ownership without granting free mastery or Hunter Rank)
@@ -2396,7 +2452,7 @@ export class SimulationKernel2 {
 
       // Verify state invariants before commit
       const latestState = this.host.getState();
-      const latestE2 = SimulationKernel2.ensureEngine2State(latestState);
+      const latestE2 = SimulationKernel3.ensureEngine2State(latestState);
       const inv = this.validateState(latestState);
       if (!inv.valid && rollbackSnapshot) {
         throw new Error(`INVARIANT_FAILED:${inv.errors.join(',')}`);
@@ -2404,7 +2460,9 @@ export class SimulationKernel2 {
 
       // Flush Domain Event Bus deterministically
       DomainEventBus.flush(latestE2.eventBus, latestState);
+      this.syncMultiRngWithState(latestState, latestE2);
       latestE2.rngStreams = this.multiRng.snapshot();
+      this.boundRngStreamsRef = latestE2.rngStreams;
 
       if (success) {
         latestE2.stateRevision += 1;
@@ -2448,7 +2506,8 @@ export class SimulationKernel2 {
         this.host.setState(rollbackSnapshot);
         this.host.getRng().setState(rollbackRngState);
         this.multiRng.restore(rollbackStreams);
-        const restoredE2 = SimulationKernel2.ensureEngine2State(this.host.getState());
+        this.boundRngStreamsRef = null;
+        const restoredE2 = SimulationKernel3.ensureEngine2State(this.host.getState());
         this.recordTransaction(restoredE2, {
           transactionId: `tx_rb_${command.commandId}`,
           commandId: command.commandId,
@@ -2477,7 +2536,7 @@ export class SimulationKernel2 {
 
   /**
    * Deterministic Monthly Simulation Pipeline (Section 11):
-   * Coordinates the existing authoritative LifeSimulationEngine tick with Engine 2.0
+   * Coordinates the existing authoritative LifeSimulationEngine tick with Engine 3.0
    * Multi-Scale World, NPC Cognition 2.0, Continuous Story Autonomy, Storylet Composer,
    * Entity Registry Sync, and Durable Domain Event Bus — strictly ONE World Clock!
    */
@@ -2488,7 +2547,7 @@ export class SimulationKernel2 {
     reason?: string;
   } {
     const state = this.host.getState();
-    const e2 = SimulationKernel2.ensureEngine2State(state);
+    const e2 = SimulationKernel3.ensureEngine2State(state);
     this.syncMultiRngWithState(state, e2);
     const nowMs = () => (typeof performance !== 'undefined' ? performance.now() : Date.now());
     const t0 = nowMs();
@@ -2496,8 +2555,16 @@ export class SimulationKernel2 {
     const preFirstGate = Boolean(state.world.firstGateOpened);
     const preAwakened = Boolean(state.character.awakened);
 
-    // Stages 1-10: Core authoritative monthly tick via LifeSimulationEngine (Single World Clock)
-    const coreRes = LifeSimulationEngine.processOneMonthTick(state, this.host.getRng(), () => {});
+    // Stages 1-10: Single clock and decision slot. Narrative draws do not consume the lifecycle RNG.
+    const beforeTick = state.tick;
+    const beforeAge = state.character.ageMonths;
+    const coreRes = LifeSimulationEngine.processOneMonthTick(state, this.host.getRng(), undefined, {
+      rng: this.multiRng.getStream('eventSelection'),
+      contextual: () => GameDirector3.tryComposeContextualStorylet(
+        state, e2, this.multiRng.getStream('narrativeVariants'), this.budgetManager.getConfig().maxStoryletCandidatesPerTick
+      ),
+      initiative: () => GameDirector3.arbitrateNpcInitiatives(state, e2)
+    });
     const tCore = nowMs();
 
     if (!coreRes.advanced) {
@@ -2587,36 +2654,15 @@ export class SimulationKernel2 {
     const tCognition1 = nowMs();
 
     // Stage 13: Continuous Story Engine, Dynamic Main Story Autonomy & Phase 11.2 Infinite Narrative Tick
-    GameDirector2.advanceContinuousStoriesAndMainStoryAutonomy(state, e2);
-    GameDirector2.tickInfiniteNarrativeMonthly(
+    GameDirector3.advanceContinuousStoriesAndMainStoryAutonomy(state, e2);
+    GameDirector3.tickInfiniteNarrativeMonthly(
       state,
       e2,
       this.multiRng.getStream('narrativeVariants')
     );
 
-    // Stage 14: Procedural Storylet Composition & NPC Initiative Arbitration (only if no event was already selected and Age >= 12)
-    if (state.pendingEvent === null && state.character.ageMonths >= 144 &&
-        state.character.alive && !state.lastOutcomeBanner && !state.phase104?.activeMilestonePresentation &&
-        !state.phase104?.pendingMilestoneQueue?.length &&
-        Phase1051ChildhoodEventDirector.evaluateChildhoodBudgetAndPacing(state).allowedForOptional) {
-      if (this.multiRng.getStream('eventSelection').chance(0.16)) {
-        const composed = GameDirector2.tryComposeContextualStorylet(
-          state,
-          e2,
-          this.multiRng.getStream('eventSelection')
-        );
-        if (composed) {
-          state.pendingEvent = composed;
-          state.lastTriggeredEventId = composed.eventId;
-        }
-      } else if (this.multiRng.getStream('eventSelection').chance(0.18)) {
-        const initEvent = GameDirector2.arbitrateNpcInitiatives(state, e2);
-        if (initEvent) {
-          state.pendingEvent = initEvent;
-          state.lastTriggeredEventId = initEvent.eventId;
-        }
-      }
-    }
+    // Stage 14: all decision sources now share the core presentation checkpoint.
+    verifyMonthCommit(state, beforeTick, beforeAge);
     const tNarrative1 = nowMs();
 
     // Stage 15: Sync Normalized Entity Registry & Publish MonthAdvanced
@@ -2655,7 +2701,7 @@ export class SimulationKernel2 {
   }> {
     const st = this.host.getState();
     return this.dispatchCommand({
-      commandId: SimulationKernel2.makeCommandId('adv'),
+      commandId: SimulationKernel3.makeCommandId('adv'),
       worldId: st.worldId || st.world.worldId || 'world_main',
       actorId: st.character.characterId || st.activeCharacterId || 'player_gen_1',
       sessionId: st.sessionId || 'sess_headless',
@@ -2668,7 +2714,7 @@ export class SimulationKernel2 {
   public resumePendingDecision(): CommandResult<{ resumedAuto: boolean }> {
     const st = this.host.getState();
     return this.dispatchCommand({
-      commandId: SimulationKernel2.makeCommandId('resume'),
+      commandId: SimulationKernel3.makeCommandId('resume'),
       worldId: st.worldId || st.world.worldId || 'world_main',
       actorId: st.character.characterId || st.activeCharacterId || 'player_gen_1',
       sessionId: st.sessionId || 'sess_headless',
@@ -2736,7 +2782,7 @@ export class SimulationKernel2 {
 
   public getDiagnostics(): Engine2DiagnosticsSnapshot {
     const state = this.host.getState();
-    const e2 = SimulationKernel2.ensureEngine2State(state);
+    const e2 = SimulationKernel3.ensureEngine2State(state);
 
     let detailed = 0;
     let standard = 0;
@@ -2756,6 +2802,8 @@ export class SimulationKernel2 {
 
     return {
       engineVersion: e2.engineVersion,
+      schemaVersion: e2.schemaVersion,
+      narrativeVersion: e2.infiniteNarrative!.narrativeVersion,
       worldId: state.worldId || state.world.worldId || 'world_main',
       worldMonth: state.tick,
       activeCharacterId: state.character.characterId || state.activeCharacterId || 'player_gen_1',
@@ -2787,7 +2835,7 @@ export class SimulationKernel2 {
 
   public getReadModel(): SimulationReadModel {
     const state = this.host.getState();
-    const e2 = SimulationKernel2.ensureEngine2State(state);
+    const e2 = SimulationKernel3.ensureEngine2State(state);
     return {
       worldId: state.worldId || state.world.worldId || 'world_main',
       worldType: state.character.world,
@@ -2823,7 +2871,7 @@ export class SimulationKernel2 {
    */
   public getNpcCognitionDebugSnapshot(npcId: string): NpcCognitionDebugSnapshot | null {
     const state = this.host.getState();
-    SimulationKernel2.ensureEngine2State(state);
+    SimulationKernel3.ensureEngine2State(state);
     return NpcCognitionEngine2.buildNpcCognitionDebugSnapshot(state, npcId);
   }
 
@@ -2835,7 +2883,7 @@ export class SimulationKernel2 {
     decision: 'ACCEPT' | 'REJECT'
   ): { resolved: boolean; summaryTh: string; replanned?: boolean } {
     const state = this.host.getState();
-    const e2 = SimulationKernel2.ensureEngine2State(state);
+    const e2 = SimulationKernel3.ensureEngine2State(state);
     return NpcSocialAndInitiativeEngine.resolveNpcInitiativeResponse(state, e2, initiativeId, decision);
   }
 
@@ -2852,7 +2900,7 @@ export class SimulationKernel2 {
     resourceKey?: string;
   }): { proposal: MultiActorProposalRecord; accepted: boolean; reasonTh: string } {
     const state = this.host.getState();
-    const e2 = SimulationKernel2.ensureEngine2State(state);
+    const e2 = SimulationKernel3.ensureEngine2State(state);
     return NpcSocialAndInitiativeEngine.proposeMultiActorCollaboration(state, e2, params);
   }
 
@@ -2897,7 +2945,7 @@ export class SimulationKernel2 {
     decision: 'ACCEPT' | 'DECLINE'
   ): { success: boolean; reasonTh: string; opportunity?: unknown } {
     const state = this.host.getState();
-    const e2 = SimulationKernel2.ensureEngine2State(state);
+    const e2 = SimulationKernel3.ensureEngine2State(state);
     return respondToOpportunity(state, e2, opportunityId, decision);
   }
 
@@ -3041,7 +3089,7 @@ export class SimulationKernel2 {
     if (!e2) {
       return RelationshipReadModelsAndTools3.buildRelationshipHubReadModel3(
         state,
-        SimulationKernel2.ensureEngine2State(state)
+        SimulationKernel3.ensureEngine2State(state)
       );
     }
     return RelationshipReadModelsAndTools3.buildRelationshipHubReadModel3(state, e2);
@@ -3052,7 +3100,7 @@ export class SimulationKernel2 {
    */
   public getRelationshipDiagnosticsReport3(): RelationshipDiagnosticsReport3 {
     const state = this.host.getState();
-    const e2 = state.engine2 || SimulationKernel2.ensureEngine2State(state);
+    const e2 = state.engine2 || SimulationKernel3.ensureEngine2State(state);
     return RelationshipReadModelsAndTools3.buildDiagnosticsReport3(state, e2);
   }
 
@@ -3069,7 +3117,7 @@ export class SimulationKernel2 {
    */
   public getDynastyHubReadModel3(treeQuery?: DynastyFamilyTreeQueryOptions3): DynastyHubReadModel3 {
     const state = this.host.getState();
-    const e2 = state.engine2 || SimulationKernel2.ensureEngine2State(state);
+    const e2 = state.engine2 || SimulationKernel3.ensureEngine2State(state);
     return buildDynastyHubReadModel3(state, e2, treeQuery);
   }
 
@@ -3078,7 +3126,7 @@ export class SimulationKernel2 {
    */
   public getDynastyDiagnosticsReport3(): DynastyDiagnosticsReport3 {
     const state = this.host.getState();
-    const e2 = state.engine2 || SimulationKernel2.ensureEngine2State(state);
+    const e2 = state.engine2 || SimulationKernel3.ensureEngine2State(state);
     return buildDynastyDiagnosticsReport3(state, e2);
   }
 
@@ -3088,7 +3136,7 @@ export class SimulationKernel2 {
    */
   public getSuccessorPreviews3(deceasedCharacterId?: string): SuccessorPreview3[] {
     const state = this.host.getState();
-    const e2 = state.engine2 || SimulationKernel2.ensureEngine2State(state);
+    const e2 = state.engine2 || SimulationKernel3.ensureEngine2State(state);
     return buildSuccessorPreviews3(state, e2, deceasedCharacterId);
   }
 
@@ -3105,7 +3153,7 @@ export class SimulationKernel2 {
    */
   public getPhase12ExtensionContract3(): Phase12ExtensionContract3 {
     const state = this.host.getState();
-    const e2 = state.engine2 || SimulationKernel2.ensureEngine2State(state);
+    const e2 = state.engine2 || SimulationKernel3.ensureEngine2State(state);
     return DynastyEngine3.buildPhase12ExtensionContract3(state, e2);
   }
 
@@ -3116,3 +3164,6 @@ export class SimulationKernel2 {
     }
   }
 }
+
+// Compatibility for integrations importing the original class name.
+export { SimulationKernel3 as SimulationKernel2 };

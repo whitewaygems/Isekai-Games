@@ -132,17 +132,74 @@ export interface CustomNarrativePackPayload {
 export class NarrativeContentRegistry2 {
   private static customPacks: Map<string, CustomNarrativePackPayload> = new Map();
 
+  // Derived indexes are local to the content registry, never serialized in a save.
+  private static lookup?: {
+    blueprints: Map<string, NarrativeActionBlueprint>;
+    stories: Map<string, NarrativeStoryletArchetype2>;
+    followUps: Map<string, CausalFollowUpRule>;
+    arcs: Map<string, StoryArcTemplate2>;
+  };
+  private static windows = new Map<string, {
+    required: NarrativeStoryletArchetype2[];
+    optional: NarrativeStoryletArchetype2[];
+  }>();
+
+  private static invalidate() {
+    this.lookup = undefined;
+    this.windows.clear();
+  }
+
+  private static indexes() {
+    return this.lookup ??= {
+      blueprints: new Map(this.getAllActionBlueprints().map(x => [x.blueprintId, x])),
+      stories: new Map(this.getAllStorylets().map(x => [x.storyletId, x])),
+      followUps: new Map(this.getAllFollowUpRules().map(x => [x.ruleId, x])),
+      arcs: new Map(this.getAllStoryArcTemplates().map(x => [x.arcTemplateId, x]))
+    };
+  }
+
+  // Cache one age year at a time. Exact month, facts, NPCs and resources are still
+  // checked against the live world. Rotate only the optional pool on each attempt.
+  public static getPopupWindow(world: 'isekai' | 'hunter', age: number, gate: boolean,
+    cursor: number, limit: number) {
+    const start = Math.floor(age / 12) * 12;
+    const key = [world, start, gate].join('/');
+    let pool = this.windows.get(key);
+    if (!pool) {
+      pool = { required: [], optional: [] };
+      for (const item of this.indexes().stories.values()) {
+        if (item.presentationPolicy.channel !== 'CHOICE_POPUP' ||
+            (item.worldScope !== 'common' && item.worldScope !== world) ||
+            (item.eraScope === 'pre_first_gate' && gate) ||
+            (item.eraScope === 'post_first_gate' && !gate) ||
+            item.ageScope.maxAgeMonths < start || item.ageScope.minAgeMonths > start + 11) continue;
+        const policy = item.presentationPolicy;
+        const urgent = policy.mandatory || ['P0_PENDING_REQUIRED', 'P1_MANDATORY_MILESTONE',
+          'P2_DUE_CONSEQUENCE', 'P3_URGENT_PERSONAL'].includes(policy.priorityTier);
+        (urgent ? pool.required : pool.optional).push(item);
+      }
+      if (this.windows.size >= 12) this.windows.clear();
+      this.windows.set(key, pool);
+    }
+    const result = pool.required.slice();
+    const size = pool.optional.length;
+    const take = Math.min(size, Math.max(0, Math.floor(limit)));
+    for (let i = 0; i < take; i++) result.push(pool.optional[(cursor + i) % size]);
+    return { items: result, next: size ? (cursor + take) % size : 0 };
+  }
+
   public static registerCustomNarrativePack(pack: CustomNarrativePackPayload): NarrativeCompilerReport {
     const merged = this.buildCandidateBundle(pack);
     const report = compileAndValidateNarrativeContent(merged);
     if (report.valid) {
       this.customPacks.set(pack.packId, pack);
+      this.invalidate();
     }
     return report;
   }
 
   public static unregisterCustomNarrativePack(packId: string): void {
-    this.customPacks.delete(packId);
+    if (this.customPacks.delete(packId)) this.invalidate();
   }
 
   public static getRegisteredCustomPackIds(): string[] {
@@ -190,19 +247,19 @@ export class NarrativeContentRegistry2 {
   }
 
   public static getBlueprintById(id: string): NarrativeActionBlueprint | undefined {
-    return this.getAllActionBlueprints().find((b) => b.blueprintId === id);
+    return this.indexes().blueprints.get(id);
   }
 
   public static getStoryletById(id: string): NarrativeStoryletArchetype2 | undefined {
-    return this.getAllStorylets().find((s) => s.storyletId === id);
+    return this.indexes().stories.get(id);
   }
 
   public static getFollowUpRuleById(id: string): CausalFollowUpRule | undefined {
-    return this.getAllFollowUpRules().find((r) => r.ruleId === id);
+    return this.indexes().followUps.get(id);
   }
 
   public static getStoryArcTemplateById(id: string): StoryArcTemplate2 | undefined {
-    return this.getAllStoryArcTemplates().find((a) => a.arcTemplateId === id);
+    return this.indexes().arcs.get(id);
   }
 
   private static buildCandidateBundle(pack: CustomNarrativePackPayload): NarrativeContentBundle {

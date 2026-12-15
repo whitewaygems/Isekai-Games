@@ -10,6 +10,9 @@ export class TimeEngine {
     if (state.status !== 'PLAYING' || !state.character.alive) {
       return { allowed: false, reason: 'ชีวิตนี้สิ้นสุดลงแล้ว' };
     }
+    if (state.lastOutcomeBanner) {
+      return { allowed: false, reason: 'กรุณาอ่านผลการตัดสินใจให้จบก่อนเดินเวลาต่อ' };
+    }
     if (state.pendingEvent !== null) {
       return { allowed: false, reason: 'กรุณาตัดสินใจเลือกทางเลือกในเหตุการณ์ปัจจุบันก่อนเดินเวลาต่อ' };
     }

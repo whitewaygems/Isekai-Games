@@ -11,10 +11,10 @@ import {
   WorldType
 } from '../types/game';
 
-export const ENGINE_2_VERSION = '2.0.0';
-export const ENGINE_2_SAVE_SCHEMA_VERSION = '11.9.0';
+// Public aliases for existing content packs and save readers.
+export { ENGINE_VERSION as ENGINE_2_VERSION, ENGINE_SCHEMA_VERSION as ENGINE_2_SAVE_SCHEMA_VERSION,
+  NARRATIVE_VERSION as PHASE_11_2_NARRATIVE_VERSION } from './core/Engine3';
 export const PHASE_11_1_COGNITION_VERSION = '2.1.0';
-export const PHASE_11_2_NARRATIVE_VERSION = '2.2.0';
 export const PHASE_11_3_SOCIETY_VERSION = '2.3.0';
 export const PHASE_11_4_CAREER_VERSION = '2.4.0';
 export const PHASE_11_5_POWER_VERSION = '2.5.0';
@@ -1372,6 +1372,8 @@ export interface SimulationBudgetConfig {
 }
 
 export interface Engine2DiagnosticsSnapshot {
+  schemaVersion: string;
+  narrativeVersion: string;
   engineVersion: string;
   worldId: string;
   worldMonth: number;
@@ -1603,6 +1605,8 @@ export interface DeepNarrativeContext {
     sharedMemoryCount: number;
     activeGoalCategories: string[];
     occupation: string;
+    archetype?: string;
+    careerId?: string;
     wealth: number;
     locationId: string;
     available: boolean;
@@ -2203,6 +2207,7 @@ export interface StoryAuthoringPreviewResult {
 }
 
 export interface InfiniteNarrativeRuntimeState {
+  popupCursor?: number;
   narrativeVersion: string;
   facts: NarrativeFactRecord[];
   opportunities: NarrativeOpportunityRecord[];

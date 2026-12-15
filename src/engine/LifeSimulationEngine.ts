@@ -9,7 +9,7 @@ import { RPGProgressionEngine } from './RPGProgressionEngine';
 import { NPCSimulationEngine } from './NPCSimulationEngine';
 import { WorldSimulationEngine } from './WorldSimulationEngine';
 import { ButterflyEffectEngine } from './ButterflyEffectEngine';
-import { EventEngine } from './EventEngine';
+import { MonthlyDirector3, type MonthlySources } from './MonthlyDirector3';
 import { DeathEngine } from './DeathEngine';
 import { MainStoryDirector } from './MainStoryDirector';
 import { Phase6LifeEngine } from './Phase6LifeEngine';
@@ -54,7 +54,8 @@ export class LifeSimulationEngine {
   public static processOneMonthTick(
     state: GameState,
     rng: SeededRNG,
-    onAutoSave?: (state: GameState) => void
+    onAutoSave?: (state: GameState) => void,
+    sources?: MonthlySources
   ): {
     advanced: boolean;
     hasNewPendingEvent: boolean;
@@ -400,85 +401,14 @@ export class LifeSimulationEngine {
         rng
       );
 
-      // Step 9 & Step 10: เลือกเหตุการณ์ที่เกิดขึ้นได้ (Priority: Mandatory Age 12/15 -> Scheduled Butterfly -> Recovery Chain -> Interactive Main Story Node -> General Life Event -> Rank Exam)
-      let selectedEvent = EventEngine.selectMonthlyEvent(
-        state,
-        rng,
-        butterflyRes.forcedEventId || recoveryChainEventId || storyDirectorRes.interactiveStoryNodeId,
-        butterflyRes.forcedActorBindings,
-        butterflyRes.forcedTargetNpcId
-      );
+      // All optional providers share the same slot and checkpoint.
+      const selectedEvent = MonthlyDirector3.present(state, rng, {
+        forcedEventId: butterflyRes.forcedEventId || recoveryChainEventId || undefined,
+        forcedActorBindings: butterflyRes.forcedActorBindings,
+        forcedTargetNpcId: butterflyRes.forcedTargetNpcId,
+        mainNodeId: storyDirectorRes.interactiveStoryNodeId
+      }, sources);
       const narrativeAndEventMs = nowMs() - tNarrativeStart;
-
-      if (
-        !selectedEvent &&
-        storyDirectorRes.interactiveStoryNodeId &&
-        state.character.ageMonths >= 144 &&
-        !(ageYears === 12 && ageMonths === 0) &&
-        !(ageYears === 15 && ageMonths === 0)
-      ) {
-        selectedEvent = MainStoryDirector.instantiateStoryNodeEvent(
-          state,
-          storyDirectorRes.interactiveStoryNodeId
-        );
-      }
-
-      // Phase 9.7E: Multi-Generation Story Chains & Ancestor Consequence Echo Popup Events
-      if (!selectedEvent && state.character.ageMonths >= 180) {
-        selectedEvent = Phase97EGenerationalStoryEngine.tryBuildMonthlyGenerationalEvent(state);
-      }
-
-      // Phase 3 Section 5.4: Trigger Rank Evaluation Popup Event if player is eligible for Rank Promotion Exam
-      if (!selectedEvent && state.character.ageMonths >= 180 && state.tick % 3 === 0) {
-        const rankPopup = RPGProgressionEngine.buildRankEvaluationPopupEvent(state, rng);
-        if (rankPopup) {
-          selectedEvent = rankPopup;
-        }
-      }
-
-      if (selectedEvent && state.lastTriggeredEventId === selectedEvent.eventId) {
-        selectedEvent = null;
-      }
-
-      state.pendingEvent = selectedEvent;
-      // Phase 9.2.1 Section 24: Revalidate Pending Event before display
-      if (state.pendingEvent) {
-        const reval = ContextualRealismEngine.revalidatePendingEvent(state);
-        if (!reval.valid) {
-          selectedEvent = null;
-          state.pendingEvent = null;
-        } else {
-          state.lastTriggeredEventId = state.pendingEvent.eventId;
-          Phase92AdventureEngine.syncPendingEventMissionContext(state);
-        }
-      }
-
-      // Authoritative Playback State Transition & Tick Continuation Checkpoint if Choice Event appeared
-      if (state.pendingEvent !== null) {
-        const wasRunning = state.playbackMode === 'RUNNING' || state.wasAutoRunning;
-        Phase10NextGenEngine.transitionAutoPlayStatus(state, 'PAUSED_BY_CHOICE');
-        Phase10NextGenEngine.createTickContinuationCheckpoint(
-          state,
-          state.pendingEvent.eventId,
-          [
-            'VALIDATE_SESSION_AND_LOCK',
-            'INCREMENT_WORLD_MONTH',
-            'UPDATE_CHARACTER_AGE',
-            'PROCESS_HEALTH_AND_INJURY',
-            'EXECUTE_MONTHLY_FOCUS',
-            'PROCESS_EDUCATION_CAREER_INCOME',
-            'PROCESS_HOUSEHOLD_AND_LIVING_COSTS',
-            'PROCESS_BUSINESS_ORG_ECONOMY',
-            'SIMULATE_NPC_AND_RELATIONSHIPS',
-            'SIMULATE_WORLD_POLITICS_AND_GATES',
-            'EVALUATE_SCHEDULED_CONSEQUENCES',
-            'EVALUATE_RECOVERY_CHAINS',
-            'SELECT_OR_RESUME_MONTHLY_EVENT'
-          ],
-          ['APPEND_LIFE_LOG_AND_SYNC_CANONICAL', 'COMPACT_AND_COMMIT_TICK'],
-          wasRunning
-        );
-      }
 
       // Step 11: บันทึก Life Log ทุกเดือน (กระชับสำหรับเดือนทั่วไป และโดดเด่นสำหรับเหตุการณ์สำคัญ)
       const focusNarrative =
@@ -756,6 +686,7 @@ export class LifeSimulationEngine {
           isMajor: true
         });
         Phase97GenerationalEngine.resolveDeathOnce(state);
+        Phase10NextGenEngine.ensurePhase10State(state).tickCheckpoint = null;
         Phase10NextGenEngine.transitionAutoPlayStatus(state, 'ENDED');
       } else {
         state.lastTickCompletion = {
