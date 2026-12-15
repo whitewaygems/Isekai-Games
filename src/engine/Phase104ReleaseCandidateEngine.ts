@@ -1281,8 +1281,8 @@ export class Phase104ReleaseCandidateEngine {
       return state.playbackMode;
     }
 
-    // Keep REQUIRED_CHOICE synchronized with state.pendingEvent
-    if (state.pendingEvent !== null) {
+    // A choice and its unread result share the same pause until Continue.
+    if (state.pendingEvent || state.lastOutcomeBanner) {
       if (!lock.activePauseReasons.includes('REQUIRED_CHOICE')) {
         lock.activePauseReasons.push('REQUIRED_CHOICE');
       }
@@ -2749,18 +2749,13 @@ export class Phase104ReleaseCandidateEngine {
     }
 
     if (params?.milestoneId && active.milestoneId !== params.milestoneId) {
-      const alreadyDone =
-        p104.dismissedMilestoneIds.includes(params.milestoneId) ||
-        p104.acknowledgedMilestoneIds?.includes(params.milestoneId);
-      if (alreadyDone) {
-        return {
-          acknowledged: false,
-          idempotentReplay: true,
-          acknowledgedMilestoneId: params.milestoneId,
-          promotedNextMilestone: active,
-          resumedPlaybackMode: state.playbackMode,
-        };
-      }
+      return {
+        acknowledged: false,
+        idempotentReplay: true,
+        acknowledgedMilestoneId: null,
+        promotedNextMilestone: active,
+        resumedPlaybackMode: state.playbackMode,
+      };
     }
 
     if (

@@ -10,12 +10,16 @@
 | :--- | :--- | :--- |
 | `PHASE_88_GAME_VERSION` | `1.0.0` | เลขรุ่นของตัวเกมที่แสดงต่อผู้เล่น |
 | `PHASE_88_BUILD_VERSION` | `1.0.0-build.105` | เลขรุ่นของ Build สำหรับการตรวจสอบการอัปเดต |
-| `PHASE_88_SAVE_SCHEMA_VERSION` | `10.5.0` | เลขรุ่นของโครงสร้างข้อมูลเซฟ (`SaveMetadata.saveVersion`) |
+| `PHASE_88_SAVE_SCHEMA_VERSION` | `10.5.0` | โครงสร้างของช่องเซฟ (`SaveMetadata.saveVersion`) |
+| `ENGINE_SCHEMA_VERSION` | `12.10.0` | ข้อมูลจำลองใน `gameState.engine2.schemaVersion` |
+| `ENGINE_VERSION` และ `NARRATIVE_VERSION` | `3.0.0` | เอนจินเกมและเอนจินเล่าเรื่อง |
 | `PHASE_88_CONTENT_VERSION` | `1.0.0-offline-thai` | เลขรุ่นของฐานข้อมูลเหตุการณ์ ทักษะ และเนื้อหาภาษาไทย |
 | `BALANCE_CONFIG_VERSION` | `10.2.1` | เลขรุ่นของตารางสมดุลเกม |
 | `PHASE_88_ASSET_CACHE_VERSION` | `1.0.0-pwa-cache-v1` | เลขรุ่นของ Service Worker / PWA Cache |
 
 ---
+
+Engine 3 ยังคงใช้คีย์ `engine2` เพื่อเปิดเซฟรุ่นเดิมได้ การเปลี่ยนเลขรุ่นเอนจินจึงไม่ต้องเปลี่ยนชื่อคีย์ของช่องเซฟ เมื่อโหลดช่องเซฟ เกมจะเริ่มเซสชันใหม่และปิดเมนูที่เปิดค้างไว้ โดยเก็บคำถาม ผลการเลือก และหน้าต่างสำคัญที่ยังไม่ได้อ่าน ดู [กรณีทดสอบ](./docs/testing/playback.md)
 
 ## 2. คีย์การจัดเก็บข้อมูลใน `localStorage` (Storage Keys)
 

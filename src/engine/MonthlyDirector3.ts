@@ -87,6 +87,9 @@ export class MonthlyDirector3 {
     state.lastTickCompletion = { worldMonth: state.tick, fullyCompleted: false };
     if (existing?.pendingEventId === event.eventId && existing.worldMonth === state.tick &&
         existing.activeCharacterId === (state.activeCharacterId || state.character.characterId || 'char_gen1')) return;
+    // A callback scheduled before this choice must stay invalid after dismissal.
+    const lock = state.phase104?.schedulerLockState;
+    if (lock) lock.schedulerGeneration++;
     Phase10NextGenEngine.createTickContinuationCheckpoint(
       state,
       event.eventId,

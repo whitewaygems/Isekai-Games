@@ -372,6 +372,28 @@ export class GameEngine {
     return this.state;
   }
 
+  // A slot reopens on the life log. Menus from the previous session no longer
+  // exist, but an unread choice, result or milestone must still block the clock.
+  public loadSlotState(snapshot: GameState): GameState {
+    const state = this.loadState(snapshot);
+    const phase = Phase104ReleaseCandidateEngine.ensurePhase104State(state);
+    const lock = phase.schedulerLockState!;
+    lock.activePauseReasons = lock.activePauseReasons.filter(reason =>
+      reason !== 'NAVIGATION' && reason !== 'SETTINGS' && reason !== 'SAVE_MANAGEMENT');
+    lock.schedulerGeneration++;
+    if (state.sessionId) lock.sessionId = state.sessionId;
+    const interrupted = state.pendingEvent || state.lastOutcomeBanner || phase.activeMilestonePresentation;
+    const checkpoint = state.phase10?.tickCheckpoint;
+    const auto = interrupted && !state.isekaiPrologueActive &&
+      (state.wasAutoRunning || (checkpoint?.worldMonth === state.tick && checkpoint.wasAutoRunningAtInterrupt));
+    lock.previousPlaybackMode = lock.activePauseReasons.includes('USER_PAUSE')
+      ? 'PAUSED_BY_USER' : auto ? 'RUNNING' : 'MANUAL';
+    lock.previousAutoSpeed = state.speedMultiplier;
+    state.wasAutoRunning = lock.previousPlaybackMode === 'RUNNING';
+    Phase104ReleaseCandidateEngine.syncPlaybackModeWithPauseReasons(state);
+    return state;
+  }
+
   public loadState(nextState: GameState): GameState {
     const cloned = structuredClone(nextState);
     this.isResolvingChoice = false;
@@ -1060,12 +1082,13 @@ export class GameEngine {
   /**
    * Phase 7.5: Completes the Isekai Reincarnation Prologue and transitions to normal infant gameplay (0 ปี เดือนที่ 1)
    */
-  public completeIsekaiPrologue(): void {
+  public completeIsekaiPrologue(autoStart = false): void {
     this.state.isekaiPrologueActive = false;
     if (this.state.previousLife) {
       this.state.previousLife.prologueCompleted = true;
     }
-    this.autoSave();
+    if (autoStart && !this.state.pendingEvent) this.setPlaybackMode('RUNNING');
+    else this.autoSave();
   }
 
   private recordDeveloperErrorAndRecover(
@@ -1200,7 +1223,7 @@ export class GameEngine {
       this.autoSave();
       return;
     }
-    if (this.state.pendingEvent !== null && mode === 'RUNNING') {
+    if ((this.state.pendingEvent || this.state.lastOutcomeBanner) && mode === 'RUNNING') {
       if (typeof wasAutoRunning === 'boolean') {
         this.state.wasAutoRunning = wasAutoRunning;
         lock.previousPlaybackMode = wasAutoRunning ? 'RUNNING' : 'MANUAL';
@@ -1275,7 +1298,7 @@ export class GameEngine {
       this.state.wasAutoRunning = false;
       return this.state.playbackMode;
     }
-    if (this.state.pendingEvent !== null) {
+    if (this.state.pendingEvent || this.state.lastOutcomeBanner) {
       this.state.playbackMode = 'PAUSED_BY_CHOICE';
       return this.state.playbackMode;
     }
@@ -1323,6 +1346,7 @@ export class GameEngine {
    * was running before and zero blocking pause reasons remain.
    */
   public continueAfterChoiceOutcome(): { resumedAuto: boolean } {
+    if (!this.state.lastOutcomeBanner || this.state.pendingEvent) return { resumedAuto: false };
     this.state.lastOutcomeBanner = null;
     if (!this.state.character.alive || this.state.status === 'DEAD') {
       Phase10NextGenEngine.transitionAutoPlayStatus(this.state, 'ENDED');
@@ -1379,6 +1403,12 @@ export class GameEngine {
     resumedPlaybackMode: PlaybackMode;
   } {
     const active = this.state.phase104?.activeMilestonePresentation;
+    // Reject stale taps before dispatch so a wrong id cannot consume the real command id.
+    if (active && ((params?.milestoneId && params.milestoneId !== active.milestoneId) ||
+        (params?.presentationId && params.presentationId !== active.presentationId))) {
+      return { acknowledged: false, idempotentReplay: true, acknowledgedMilestoneId: null,
+        promotedNextMilestone: active, resumedPlaybackMode: this.state.playbackMode };
+    }
     const targetMilestoneId = params?.milestoneId || active?.milestoneId || 'none';
     const targetPresId =
       params?.presentationId ||
@@ -1436,7 +1466,9 @@ export class GameEngine {
 
     // If all milestones are now acknowledged and no pendingEvent is active, check queued Mandatory Choice Events
     if (
+      ackData.acknowledged &&
       !this.state.phase104?.activeMilestonePresentation &&
+      !this.state.lastOutcomeBanner &&
       this.state.pendingEvent === null &&
       this.state.character.alive &&
       this.state.status === 'PLAYING'
@@ -1448,6 +1480,9 @@ export class GameEngine {
         MonthlyDirector3.checkpointPending(this.state);
         Phase104ReleaseCandidateEngine.syncPlaybackModeWithPauseReasons(this.state);
         ackData.resumedPlaybackMode = this.state.playbackMode;
+      } else if (this.state.phase10?.tickCheckpoint?.worldMonth === this.state.tick) {
+        Phase10NextGenEngine.completeTickCheckpointAfterChoice(this.state);
+        ackData.resumedPlaybackMode = Phase104ReleaseCandidateEngine.syncPlaybackModeWithPauseReasons(this.state);
       }
     }
 
@@ -1502,6 +1537,7 @@ export class GameEngine {
     if (
       token.schedulerGeneration !== lock.schedulerGeneration ||
       token.sessionId !== currentSessionId ||
+      (token.worldId !== undefined && token.worldId !== (this.state.worldId || this.state.world?.worldId || `world_${this.state.seed}`)) ||
       token.activeCharacterId !== currentCharId ||
       this.state.playbackMode !== 'RUNNING' ||
       this.state.pendingEvent !== null ||
@@ -1526,8 +1562,7 @@ export class GameEngine {
   }
 
   public dismissOutcomeBanner(): void {
-    this.state.lastOutcomeBanner = null;
-    this.autoSave();
+    this.continueAfterChoiceOutcome();
   }
 
   // Skip to Next Major Event: processes every month along the way (never skips logic)
