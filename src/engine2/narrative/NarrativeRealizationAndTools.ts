@@ -563,20 +563,26 @@ export function evaluateStoryletHardEligibility(
   const boundActorIds: string[] = [ctx.player.characterId];
   for (const role of storylet.actorRoles) {
     if (role === 'player') continue;
-    let match = ctx.knownNpcs.find((n) => {
-      if (!n.alive) return false;
-      if (role === 'parent') return n.role === 'parent';
-      if (role === 'child') return n.role === 'child';
-      if (role === 'friend') return n.role === 'friend';
-      if (role === 'mentor') return n.role === 'mentor' || n.ageMonths >= ctx.player.ageMonths + 60;
-      return true;
+    const match = ctx.knownNpcs.find(n => {
+      if (!n.alive || !n.available || boundActorIds.includes(n.npcId)) return false;
+      if (role === 'parent' || role === 'child' || role === 'friend') return n.role === role;
+      const job = [n.role, n.archetype, n.careerId, n.occupation].join(' ');
+      if (role === 'student') return n.ageMonths >= 72 && /student|นักเรียน|นักศึกษา/i.test(job);
+      if (n.ageMonths < 216) return false;
+      switch (role) {
+        case 'mentor': return /mentor|teacher|อาจารย์|ครู/i.test(job);
+        case 'org_rep': return /org_rep|guild_leader|city_leader|employer|political_actor|หัวหน้ากิลด์/i.test(job);
+        case 'merchant': return /merchant|trader|พ่อค้า|แม่ค้า|ค้าขาย/i.test(job);
+        case 'scholar': return /scholar|researcher|นักวิชาการ|นักวิจัย|ปราชญ์/i.test(job);
+        case 'artisan': return /artisan|smith|craft|ช่าง/i.test(job);
+        case 'healer': return /healer|doctor|medic|แพทย์|หมอ|ผู้รักษา/i.test(job);
+        case 'guildmate': return /guildmate|guild_member|สมาชิกกิลด์/i.test(job);
+        default: return n.role === role;
+      }
     });
-    if (!match && (role === 'org_rep' || role === 'merchant' || role === 'scholar' || role === 'artisan' || role === 'healer' || role === 'student')) {
-      match = ctx.knownNpcs.find((n) => n.alive);
-    }
     if (match) {
       boundActorIds.push(match.npcId);
-    } else if (role === 'friend' || role === 'parent' || role === 'child') {
+    } else {
       reasons.push(`MISSING_LIVING_ACTOR_ROLE:${role}`);
     }
   }

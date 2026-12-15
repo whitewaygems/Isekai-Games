@@ -790,6 +790,8 @@ export class Phase1051ChildhoodEventDirector {
 
     // 2. If Age 12+ (144+ months), check if an active Childhood Story Chain has a post-age-12 continuation stage due!
     if (ageMonths >= 144) {
+      if (!this.evaluateChildhoodBudgetAndPacing(state).allowedForOptional ||
+          ageMonths === 144 || ageMonths === 180) return { handled: false, event: null };
       const post12Chain = this.trySelectEligibleChildhoodChainStage(state, rng, true);
       if (post12Chain) {
         return { handled: true, event: post12Chain };
@@ -1263,13 +1265,14 @@ export class Phase1051ChildhoodEventDirector {
     return event;
   }
 
-  private static recordPresentation(state: GameState, queueCategory: EventQueueCategory1051) {
+  public static recordPresentation(state: GameState, queueCategory: EventQueueCategory1051) {
     const dir = this.ensureDirectorState(state);
     if (queueCategory === 'MANDATORY') {
       if (!dir.mandatoryDecisionMonths.includes(state.tick)) {
         dir.mandatoryDecisionMonths.push(state.tick);
       }
     } else {
+      dir.optionalDecisionMonths = dir.optionalDecisionMonths.filter(month => month > state.tick - 12);
       if (!dir.optionalDecisionMonths.includes(state.tick)) {
         dir.optionalDecisionMonths.push(state.tick);
       }

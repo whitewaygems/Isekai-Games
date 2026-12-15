@@ -32,7 +32,8 @@ export class EventEngine {
     rng: SeededRNG,
     forcedEventId?: string,
     forcedActorBindings?: Record<string, string>,
-    forcedTargetNpcId?: string
+    forcedTargetNpcId?: string,
+    mainNodeDue = false
   ): ActiveEventInstance | null {
     ContextualRealismEngine.ensurePhase65State(state);
     Phase99ProceduralNarrativeEngine.ensurePhase99State(state);
@@ -208,6 +209,10 @@ export class EventEngine {
       }
     }
 
+    // Do not let a random fallback consume the slot after the main story reserved it.
+    if (mainNodeDue || forcedEventId || state.phase104?.pendingMilestoneQueue?.length ||
+        state.character.ageMonths === 144 || state.character.ageMonths === 180) return null;
+
     // 3. Determine whether an interactive event triggers this month (Age 12+)
     const budget = Phase1051ChildhoodEventDirector.evaluateChildhoodBudgetAndPacing(state);
     if (!budget.allowedForOptional) {
@@ -227,11 +232,8 @@ export class EventEngine {
       return null;
     }
 
-    // Leave interactive story nodes to LifeSimulationEngine's dedicated fallback.
-    if (!forcedEventId) {
-      const chronicle = Phase1051ChildhoodEventDirector.tryChronicle(state, rng);
-      if (chronicle) return chronicle;
-    }
+    const chronicle = Phase1051ChildhoodEventDirector.tryChronicle(state, rng);
+    if (chronicle) return chronicle;
 
     // 3b. Phase 9.9 Dynamic Story Director & Procedural Narrative Blending (respecting semantic cooldowns)
     const p99 = state.phase99Narrative;

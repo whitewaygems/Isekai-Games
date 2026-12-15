@@ -781,15 +781,17 @@ export default function App() {
   };
 
   const handleSelectChoice = (choiceId: string) => {
-    if (!engineRef.current) return;
-    const st = engineRef.current.getState();
+    if (!engineRef.current || !gameState.pendingEvent) return;
+    // Bind to the rendered decision. A delayed tap must not target a newer modal.
+    const st = gameState;
     const res = engineRef.current.dispatchCommand({
       commandId: `cmd_choice_${st.tick}_${choiceId}_${Date.now()}`,
       worldId: st.worldId || st.world.worldId || 'world_main',
       actorId: st.character.characterId || st.activeCharacterId || 'player_gen_1',
       sessionId: st.sessionId || 'sess_ui',
       commandType: 'ResolveChoice',
-      payload: { choiceId }
+      issuedAtWorldMonth: st.tick,
+      payload: { choiceId, instanceId: st.pendingEvent?.instanceId }
     });
     syncStateFromEngine(true);
     if (!res.success) {

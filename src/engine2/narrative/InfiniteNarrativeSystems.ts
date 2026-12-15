@@ -1,3 +1,4 @@
+import { NARRATIVE_VERSION } from '../core/Engine3';
 import { GameState, NPCEntity } from '../../types/game';
 import { SeededRNG } from '../../utils/rng';
 import {
@@ -17,7 +18,6 @@ import {
   NarrativeOpportunityRecord,
   NarrativePacingPhase,
   PersonalMainStoryThemeId,
-  PHASE_11_2_NARRATIVE_VERSION,
   PlayerWorldStoryRole,
   StoryArcInstance2,
   StoryIntersectionInstance,
@@ -53,7 +53,7 @@ export function ensureInfiniteNarrativeState(
     const charId = state.character.characterId || state.activeCharacterId || 'player_gen_1';
     const initialTheme = PERSONAL_MAIN_STORY_THEMES_16[0];
     e2.infiniteNarrative = {
-      narrativeVersion: PHASE_11_2_NARRATIVE_VERSION,
+      narrativeVersion: NARRATIVE_VERSION,
       facts: [],
       opportunities: [],
       dynamicQuests: [],
@@ -232,6 +232,8 @@ export function buildDeepNarrativeContext(
         .filter((g) => g.status === 'ACTIVE')
         .map((g) => g.category),
       occupation: npc.careerName || npc.role,
+      archetype: npc.functionalArchetype,
+      careerId: npc.careerId,
       wealth: npc.stats?.wealth ?? 100,
       locationId: npc.location || state.world.primaryCityName || 'loc_capital',
       available: npc.alive && !committedNpcSet.has(npc.id)
@@ -1262,16 +1264,17 @@ export function registerCallbackCandidate(
  */
 export function findEligibleNarrativeCallback(
   state: GameState,
-  e2: Engine2RuntimeState
+  e2: Engine2RuntimeState,
+  participants?: readonly string[]
 ): NarrativeCallbackRecord | null {
   const nar = ensureInfiniteNarrativeState(state, e2);
   for (const cb of nar.callbacks) {
-    if (cb.triggeredWorldMonth !== undefined) continue;
+    if (cb.triggeredWorldMonth !== undefined || (participants && !participants.includes(cb.actorId))) continue;
     if (state.tick - cb.originWorldMonth < 24) continue;
     const actor = state.npcs.find((n) => n.id === cb.actorId && n.alive);
     if (!actor) continue;
     const histExists = CausalHistoryEngine.findRecordById(e2, cb.originRecordId);
-    if (!histExists) continue;
+    if (!histExists || !histExists.actorIds.includes(state.character.characterId || state.activeCharacterId || 'player_gen_1')) continue;
     return cb;
   }
   return null;
@@ -1534,6 +1537,11 @@ export function handleGenerationalNarrativeTransfer(
   successorCharacterId: string
 ): void {
   const nar = ensureInfiniteNarrativeState(state, e2);
+
+  nar.popupCursor = 0;
+  nar.callbacks = [];
+  nar.facts = nar.facts.filter(f => f.visibilityScope !== 'PRIVATE' ||
+    !f.subjectIds.includes(previousCharacterId));
 
   // 0. Clear stale ancestor pendingEvent and ensure successor birthWorldMonth matches ageMonths
   if (state.pendingEvent && state.pendingEvent.characterId !== successorCharacterId) {

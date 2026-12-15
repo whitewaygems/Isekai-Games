@@ -1,3 +1,4 @@
+import { ENGINE_VERSION, NARRATIVE_VERSION } from '../engine2/core/Engine3';
 import React, { useEffect, useRef, useState } from 'react';
 import {
   FeedbackReportCategory,
@@ -346,7 +347,7 @@ export const MainMenuScreen: React.FC<MainMenuScreenProps> = ({
       <footer className="relative z-10 w-full py-3 px-4 border-t border-white/10 bg-[#050817]/80 text-center text-[11px] text-white/60 flex flex-wrap items-center justify-center gap-x-4 gap-y-1">
         <span>
           ONE LIFE, TWO WORLDS — ชีวิตเดียว สองโลก •{' '}
-          <strong className="text-white/85">Version {PHASE_88_GAME_VERSION}</strong>
+          <strong className="text-white/85">Version {PHASE_88_GAME_VERSION} · Engine {ENGINE_VERSION}</strong>
         </span>
         <span>•</span>
         <span>100% Offline Deterministic Simulation (Zero Runtime AI API)</span>
@@ -2750,6 +2751,9 @@ export const AboutGameModal: React.FC<{ onClose: () => void }> = ({ onClose }) =
             <div className="flex flex-wrap items-center justify-center gap-2 pt-2 font-mono-num text-[11px]">
               <span className="px-2.5 py-0.5 rounded bg-[#27E5FF]/20 text-[#8CEFFF]">
                 Game Version: v{PHASE_88_GAME_VERSION}
+              </span>
+              <span className="px-2.5 py-0.5 rounded bg-[#27E5FF]/20 text-[#8CEFFF]">
+                Engine v{ENGINE_VERSION} · Narrative v{NARRATIVE_VERSION}
               </span>
               <span className="px-2.5 py-0.5 rounded bg-[#7549F8]/25 text-[#E3D4FF]">
                 Save Schema: v{PHASE_88_SAVE_SCHEMA_VERSION}

@@ -170,7 +170,7 @@ export const BUILTIN_STORYLETS_2: StoryletDefinition2[] = [
  * Semantic Novelty Engine, Continuous Story Engine & Narrative Realizer
  * (Phase 11 Sections 28-36).
  */
-export class GameDirector2 {
+export class GameDirector3 {
   private static customStorylets: StoryletDefinition2[] = [];
 
   public static registerStorylet(storylet: StoryletDefinition2): void {
@@ -360,14 +360,15 @@ export class GameDirector2 {
   public static tryComposeContextualStorylet(
     state: GameState,
     e2: Engine2RuntimeState,
-    rng: SeededRNG
+    rng: SeededRNG,
+    maxOptional?: number
   ): ActiveEventInstance | null {
     if (state.pendingEvent !== null) return null;
     // Childhood (<12y) is strictly protected by Hotfix 10.5.1 Childhood Catalog & Budget
     if (state.character.ageMonths < 144) return null;
 
     // Phase 11.2: Primary Infinite Narrative Framework Composer (180 Storylets + Custom Packs)
-    const infiniteComposed = this.composeInfiniteStorylet(state, e2, rng);
+    const infiniteComposed = this.composeInfiniteStorylet(state, e2, rng, { maxOptional });
     if (infiniteComposed) return infiniteComposed;
 
     const storylets = this.getAllStorylets();
@@ -654,7 +655,9 @@ export class GameDirector2 {
     if (state.character.ageMonths < 144) return null;
     if (!e2.npcInitiatives || e2.npcInitiatives.length === 0) return null;
 
-    const pendingInit = e2.npcInitiatives.find((init) => init.status === 'PROPOSED');
+    const player = state.character.characterId || state.activeCharacterId || 'player_gen_1';
+    const pendingInit = e2.npcInitiatives.find((init) =>
+      init.status === 'PROPOSED' && init.targetActorId === player && init.expiryWorldMonth > state.tick);
     if (!pendingInit) return null;
 
     const proposer = state.npcs.find((n) => n.id === pendingInit.proposerNpcId && n.alive);
@@ -855,6 +858,7 @@ export class GameDirector2 {
     e2: Engine2RuntimeState,
     rng: SeededRNG,
     options?: {
+      maxOptional?: number;
       forceStoryletId?: string;
       bypassBudget?: boolean;
       allowChildhoodInTest?: boolean;
@@ -867,9 +871,17 @@ export class GameDirector2 {
 
     const nar = ensureInfiniteNarrativeState(state, e2);
     const ctx = buildDeepNarrativeContext(state, e2);
-    const allStorylets = options?.forceStoryletId
-      ? NarrativeContentRegistry2.getAllStorylets().filter((s) => s.storyletId === options.forceStoryletId)
-      : NarrativeContentRegistry2.getAllStorylets();
+    let allStorylets: NarrativeStoryletArchetype2[];
+    if (options?.forceStoryletId) {
+      const one = NarrativeContentRegistry2.getStoryletById(options.forceStoryletId);
+      allStorylets = one ? [one] : [];
+    } else {
+      const cursor = Number.isSafeInteger(nar.popupCursor) && nar.popupCursor! >= 0 ? nar.popupCursor! : (state.seed >>> 0);
+      const window = NarrativeContentRegistry2.getPopupWindow(ctx.worldType, ctx.player.ageMonths,
+        ctx.firstGateOpened, cursor, options?.maxOptional ?? 18);
+      nar.popupCursor = window.next;
+      allStorylets = window.items;
+    }
 
     const rejectedReasonsList: string[] = [];
     const candidates: Array<{
@@ -912,14 +924,14 @@ export class GameDirector2 {
 
       // 4. Resource Conflict Guard (at least 1 non-conflicting action)
       const npcIdsNeeded = elig.boundActorIds.filter((id) => id !== playerId);
-      const hasUsableResource = feasibleBps.some((bp) => {
+      const usable = feasibleBps.filter((bp) => {
         const resCheck = checkStoryResourceAllocation(state, e2, {
           moneyNeeded: bp.resourceCost.money || 0,
           npcIdsNeeded
         });
         return resCheck.allowed;
       });
-      if (!hasUsableResource) {
+      if (!usable.length) {
         if (rejectedReasonsList.length < 12) rejectedReasonsList.push('RESOURCE_CONFLICT');
         continue;
       }
@@ -941,7 +953,7 @@ export class GameDirector2 {
       candidates.push({
         storylet: stl,
         boundActorIds: elig.boundActorIds,
-        feasibleBlueprints: feasibleBps,
+        feasibleBlueprints: usable,
         priorityScore: score
       });
     }
@@ -980,7 +992,7 @@ export class GameDirector2 {
       ? state.npcs.find((n) => n.id === primaryNpcId && n.alive) || null
       : null;
 
-    const callback = findEligibleNarrativeCallback(state, e2);
+    const callback = findEligibleNarrativeCallback(state, e2, boundActorIds);
     const settlementName = boundNpc?.location || state.world.primaryCityName || 'เมืองหลัก';
     const realized = realizeKnowledgeAwareNarrative({
       storylet,
@@ -1021,11 +1033,12 @@ export class GameDirector2 {
         requirements: bp.resourceCost.money ? { minMoney: bp.resourceCost.money } : undefined,
         successOutcome: {
           statChanges: {
-            ...(bp.resourceCost.money ? { money: -bp.resourceCost.money } : {}),
+            ...(bp.resourceCost.money || bp.expectedEffectDomain === 'economy'
+              ? { money: (bp.expectedEffectDomain === 'economy' ? 40 : 0) - (bp.resourceCost.money || 0) }
+              : {}),
             ...(bp.resourceCost.hp ? { hp: -bp.resourceCost.hp } : {}),
             ...(bp.expectedEffectDomain === 'knowledge' || bp.expectedEffectDomain === 'research' ? { int: 1, sense: 1 } : {}),
             ...(bp.expectedEffectDomain === 'relationship' || bp.expectedEffectDomain === 'community' ? { mood: 2, fame: 1 } : {}),
-            ...(bp.expectedEffectDomain === 'economy' ? { money: 40 } : {}),
             ...(bp.expectedEffectDomain === 'combat' || bp.expectedEffectDomain === 'power' ? { str: 1, fame: 2 } : {}),
             ...(bp.intent === 'withdraw' || bp.intent === 'defer' || bp.intent === 'recover' ? { stress: -2 } : {})
           },
@@ -1300,3 +1313,5 @@ export class GameDirector2 {
   }
 }
 
+
+export { GameDirector3 as GameDirector2 };

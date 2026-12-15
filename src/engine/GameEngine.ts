@@ -1,3 +1,4 @@
+import { assertReadableRuntime } from '../engine2/core/Engine3';
 import {
   BusinessStrategyType,
   CommitmentAgreementType,
@@ -70,7 +71,7 @@ import { CharacterEngine } from './CharacterEngine';
 import { TimeEngine } from './TimeEngine';
 import { WorldSimulationEngine } from './WorldSimulationEngine';
 import { RelationshipEngine } from './RelationshipEngine';
-import { LifeSimulationEngine } from './LifeSimulationEngine';
+import { MonthlyDirector3 } from './MonthlyDirector3';
 import { ConsequenceEngine } from './ConsequenceEngine';
 import { RPGProgressionEngine } from './RPGProgressionEngine';
 import { CombatResolutionEngine } from './CombatResolutionEngine';
@@ -107,8 +108,8 @@ import {
 import { Phase10NextGenEngine } from './Phase10NextGenEngine';
 import { Phase104ReleaseCandidateEngine } from './Phase104ReleaseCandidateEngine';
 import { Phase1051ChildhoodEventDirector } from './Phase1051ChildhoodEventDirector';
-import { SimulationKernel2 } from '../engine2/core/SimulationKernel';
-import { GameDirector2 } from '../engine2/narrative/GameDirector2';
+import { SimulationKernel3 } from '../engine2/core/SimulationKernel';
+import { GameDirector3 } from '../engine2/narrative/GameDirector2';
 import { NpcSocialAndInitiativeEngine } from '../engine2/cognition/NpcSocialAndInitiativeEngine';
 import {
   CommandResult,
@@ -138,7 +139,7 @@ export class GameEngine {
   private state: GameState;
   private static lifeEntropyCounter = 0;
   private rng: SeededRNG;
-  private kernel!: SimulationKernel2;
+  private kernel!: SimulationKernel3;
   private isResolvingChoice = false;
   private lastSafeSnapshot: GameState | null = null;
   private lastSafeRngState: number = 0;
@@ -169,8 +170,8 @@ export class GameEngine {
     this.kernel = this.createSimulationKernel();
   }
 
-  private createSimulationKernel(): SimulationKernel2 {
-    return new SimulationKernel2({
+  private createSimulationKernel(): SimulationKernel3 {
+    return new SimulationKernel3({
       createNewLifeState: (params) =>
         this.createNewLifeState(
           params.worldType,
@@ -186,14 +187,14 @@ export class GameEngine {
       },
       getRng: () => this.rng,
       setMonthlyFocus: (focus) => this.setMonthlyFocus(focus),
-      selectEventChoice: (choiceId) => this.selectEventChoice(choiceId),
+      selectEventChoice: (choiceId) => this.applyEventChoice(choiceId),
       continueAfterChoiceOutcome: () => this.continueAfterChoiceOutcome(),
       setSpeedMultiplier: (speed) => this.setSpeedMultiplier(speed),
       toggleUserAutoPlay: () => this.toggleUserAutoPlay(),
       transferToSuccessor: (successorNpcId) => {
-        const res = this.transferToSuccessor(successorNpcId);
+        const res = this.applySuccessorTransfer(successorNpcId);
         return {
-          success: res.success,
+          ...res,
           message: res.error || (res.success ? 'โอนย้ายผู้สืบทอดเรียบร้อย' : 'ไม่สามารถโอนย้ายได้'),
           generationNumber: res.generationNumber
         };
@@ -201,7 +202,7 @@ export class GameEngine {
     });
   }
 
-  public getKernel(): SimulationKernel2 {
+  public getKernel(): SimulationKernel3 {
     return this.kernel;
   }
 
@@ -336,7 +337,7 @@ export class GameEngine {
     return this.kernel.validateRelationshipContent3();
   }
 
-  public getDynastyHubReadModel3(treeQuery?: Parameters<SimulationKernel2['getDynastyHubReadModel3']>[0]) {
+  public getDynastyHubReadModel3(treeQuery?: Parameters<SimulationKernel3['getDynastyHubReadModel3']>[0]) {
     return this.kernel.getDynastyHubReadModel3(treeQuery);
   }
 
@@ -358,7 +359,7 @@ export class GameEngine {
 
   public bindActiveSlot(slotId: 1 | 2 | 3): void {
     this.kernel.dispatchCommand({
-      commandId: SimulationKernel2.makeCommandId('bind_slot'),
+      commandId: SimulationKernel3.makeCommandId('bind_slot'),
       worldId: this.state.worldId || this.state.world.worldId || 'world_main',
       actorId: this.state.character.characterId || this.state.activeCharacterId || 'player_gen_1',
       sessionId: this.state.sessionId || 'sess_ui',
@@ -576,9 +577,10 @@ export class GameEngine {
     Phase10NextGenEngine.ensurePhase10State(newState);
     Phase1051ChildhoodEventDirector.ensureDirectorState(newState);
     Phase10NextGenEngine.syncCanonicalGameState(newState, { preferMoneyFrom: 'stats' });
-    SimulationKernel2.ensureEngine2State(newState);
+    SimulationKernel3.ensureEngine2State(newState);
     newState.rngState = this.rng.getState();
     this.state = newState;
+    this.lastSafeSnapshot = null;
     this.kernel = this.createSimulationKernel();
     this.autoSave();
     return this.state;
@@ -592,6 +594,20 @@ export class GameEngine {
   }
 
   public transferToSuccessor(successorNpcId: string): SuccessorTransferResult {
+    const state = this.state;
+    const result = this.kernel.dispatchCommand<{ successorNpcId: string }, SuccessorTransferResult>({
+      commandId: SimulationKernel3.makeCommandId('succession'),
+      worldId: state.worldId || state.world.worldId || 'world_main',
+      actorId: state.character.characterId || state.activeCharacterId || 'player_gen_1',
+      sessionId: state.sessionId || 'sess_headless',
+      issuedAtWorldMonth: state.tick,
+      commandType: 'SelectSuccessor',
+      payload: { successorNpcId }
+    });
+    return result.data ?? { success: false, error: result.message, errorCode: 'TRANSFER_ROLLBACK' };
+  }
+
+  private applySuccessorTransfer(successorNpcId: string): SuccessorTransferResult {
     this.isResolvingChoice = false;
     const res = Phase97GenerationalEngine.executeAtomicSuccessorTransfer(
       this.state,
@@ -603,10 +619,11 @@ export class GameEngine {
       }
     );
     if (res.success) {
+      this.lastSafeSnapshot = null;
       this.rng.setState(this.state.rngState);
       this.state.playbackMode = 'MANUAL';
       this.state.wasAutoRunning = false;
-      SimulationKernel2.ensureEngine2State(this.state);
+      SimulationKernel3.ensureEngine2State(this.state);
     }
     return res;
   }
@@ -1074,6 +1091,7 @@ export class GameEngine {
       stackTrace: stack
     };
     this.state = snapshot;
+    this.kernel = this.createSimulationKernel();
     this.rng.setState(prevRngState);
     this.state.rngState = prevRngState;
     if (this.state.playbackMode === 'RUNNING') {
@@ -1112,15 +1130,16 @@ export class GameEngine {
     // so multi-megabyte structuredClone does not stall per-tick frame budgets.
     const snapshotInterval = this.state.npcs.length > 2000 ? 60 : 12;
     if (
-      (!this.lastSafeSnapshot && this.state.npcs.length <= 2000) ||
+      !this.lastSafeSnapshot ||
       (this.state.tick > 0 && this.state.tick % snapshotInterval === 0)
     ) {
       this.lastSafeRngState = this.rng.getState();
       this.lastSafeSnapshot = structuredClone(this.state);
     }
     try {
-      // Phase 11: Single Authoritative Simulation Kernel 2.0 drives the monthly pipeline
+      // Phase 11: Single Authoritative Simulation Kernel 3.0 drives the monthly pipeline
       const cmdRes = this.kernel.advanceMonth();
+      if (!cmdRes.success && !cmdRes.data && cmdRes.rolledBack === false) throw new Error(cmdRes.message);
       const res = cmdRes.data || {
         advanced: cmdRes.success,
         hasNewPendingEvent: this.state.pendingEvent !== null,
@@ -1330,7 +1349,7 @@ export class GameEngine {
     if (nextMandatory) {
       this.state.pendingEvent = nextMandatory;
       this.state.lastTriggeredEventId = nextMandatory.eventId;
-      Phase10NextGenEngine.transitionAutoPlayStatus(this.state, 'PAUSED_BY_CHOICE');
+      MonthlyDirector3.checkpointPending(this.state);
       Phase104ReleaseCandidateEngine.syncPlaybackModeWithPauseReasons(this.state);
       this.autoSave();
       return { resumedAuto: false };
@@ -1344,7 +1363,7 @@ export class GameEngine {
 
   /**
    * Hotfix 11.3.1 Section 15 & 17: Authoritative Milestone Acknowledgement API
-   * Dispatches 'AcknowledgeMilestonePresentation' command through SimulationKernel2.
+   * Dispatches 'AcknowledgeMilestonePresentation' command through SimulationKernel3.
    * Strictly idempotent: rapid clicks never duplicate stats/skills/blessings, never reroll rarity,
    * and never advance the world month.
    */
@@ -1426,7 +1445,7 @@ export class GameEngine {
       if (nextMandatory) {
         this.state.pendingEvent = nextMandatory;
         this.state.lastTriggeredEventId = nextMandatory.eventId;
-        Phase10NextGenEngine.transitionAutoPlayStatus(this.state, 'PAUSED_BY_CHOICE');
+        MonthlyDirector3.checkpointPending(this.state);
         Phase104ReleaseCandidateEngine.syncPlaybackModeWithPauseReasons(this.state);
         ackData.resumedPlaybackMode = this.state.playbackMode;
       }
@@ -1559,6 +1578,21 @@ export class GameEngine {
     success: boolean;
     message: string;
   } {
+    const state = this.state;
+    const result = this.kernel.dispatchCommand({
+      commandId: SimulationKernel3.makeCommandId('choice'),
+      worldId: state.worldId || state.world.worldId || 'world_main',
+      actorId: state.character.characterId || state.activeCharacterId || 'player_gen_1',
+      sessionId: state.sessionId || 'sess_headless',
+      issuedAtWorldMonth: state.tick,
+      commandType: 'ResolveChoice',
+      payload: { choiceId, instanceId: state.pendingEvent?.instanceId }
+    });
+    return { success: result.success, message: result.message };
+  }
+
+  // Only called from the kernel transaction. Exceptions unwind to its pre-choice snapshot.
+  private applyEventChoice(choiceId: string): { success: boolean; message: string } {
     // Step 1: Lock Current Event & prevent double resolution
     if (this.isResolvingChoice) {
       return { success: false, message: 'กำลังประมวลผลการตัดสินใจ กรุณารอสักครู่' };
@@ -1591,7 +1625,6 @@ export class GameEngine {
     }
 
     this.isResolvingChoice = true;
-    const preRngState = this.rng.getState();
     try {
       // Mark instance resolved immediately before applying consequences
       this.state.resolvedEventInstances.push(instanceKey);
@@ -1671,7 +1704,7 @@ export class GameEngine {
 
       // Phase 11.1 & 11.2: Unified atomic resolution for NPC Initiatives & Infinite Narrative Storylets
       if (active.eventId.startsWith('npcinit_') || active.eventId.startsWith('inf_stl::')) {
-        const e2 = SimulationKernel2.ensureEngine2State(this.state);
+        const e2 = SimulationKernel3.ensureEngine2State(this.state);
         if (active.eventId.startsWith('npcinit_')) {
           const decision = choiceId.endsWith('_accept') ? 'ACCEPT' : 'REJECT';
           NpcSocialAndInitiativeEngine.resolveNpcInitiativeResponse(
@@ -1699,7 +1732,7 @@ export class GameEngine {
               }
             }
           }
-          GameDirector2.resolveInfiniteStoryletChoice(
+          GameDirector3.resolveInfiniteStoryletChoice(
             this.state,
             e2,
             active.eventId,
@@ -1780,6 +1813,7 @@ export class GameEngine {
 
       // Step 12: Clear Active Event & complete tick continuation checkpoint
       this.state.pendingEvent = null;
+      this.lastSafeSnapshot = null;
       this.state.lastTickCompletion = {
         worldMonth: this.state.tick,
         fullyCompleted: true
@@ -1803,18 +1837,6 @@ export class GameEngine {
       return {
         success: true,
         message: `${RISK_LEVEL_LABELS[evaluated.riskLevel].label}: ${res.narrativeText}`
-      };
-    } catch (err) {
-      this.recordDeveloperErrorAndRecover(
-        this.state,
-        preRngState,
-        'CHOICE_RESOLUTION_ERROR',
-        err,
-        active.eventId
-      );
-      return {
-        success: false,
-        message: 'เกิดข้อผิดพลาดในการประมวลผลตัวเลือก ระบบได้กู้คืนสถานะก่อนตัดสินใจแล้ว'
       };
     } finally {
       this.isResolvingChoice = false;
@@ -2942,9 +2964,7 @@ export class GameEngine {
           message: 'รูปแบบไฟล์ Save JSON ไม่ถูกต้องหรือข้อมูลสำคัญไม่ครบถ้วน'
         };
       }
-      this.state = GameEngine.migrateSaveData(parsed);
-      this.rng = new SeededRNG(this.state.seed);
-      this.rng.setState(this.state.rngState);
+      this.loadState(parsed);
       this.autoSave();
       return {
         success: true,
@@ -2962,6 +2982,7 @@ export class GameEngine {
    * Backward-compatible Save Migration from Phase 1 / Phase 2 / Phase 2.5 / Phase 3 / Phase 4 / Phase 5 to Phase 6 (v6.0.0)
    */
   public static migrateSaveData(state: GameState): GameState {
+    assertReadableRuntime(state);
     if (!state.storyMemory) {
       state.storyMemory = {
         flags: { ...(state.storyFlags || {}) },
@@ -2994,6 +3015,7 @@ export class GameEngine {
           : 'MANUAL';
     }
     if (state.pendingEvent !== null && state.playbackMode === 'RUNNING') {
+      state.wasAutoRunning = true;
       state.playbackMode = 'PAUSED_BY_CHOICE';
     }
 
@@ -3120,8 +3142,9 @@ export class GameEngine {
     // Hotfix 10.5.1 Section 24: Safe Existing Save Repair (clean duplicate/expired optional queues & reconstruct semantic cooldowns)
     Phase1051ChildhoodEventDirector.repairExistingSaveChildhoodState(state);
 
-    // Phase 11 Section 43: Safe Engine 2.0 State Initialization / Migration (preserves IDs, names, worldMonth, milestones)
-    SimulationKernel2.ensureEngine2State(state);
+    // Phase 12.10: Safe Engine 3.0 State Initialization / Migration (preserves IDs, names, worldMonth, milestones)
+    SimulationKernel3.ensureEngine2State(state);
+    MonthlyDirector3.checkpointPending(state);
 
     // Phase 7.5 Isekai Death & Reincarnation Prologue Migration (Backward-compatible)
     if (state.previousLife === undefined) {

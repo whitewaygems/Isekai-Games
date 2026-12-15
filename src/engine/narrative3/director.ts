@@ -2,6 +2,18 @@ import type { ActiveEventInstance, GameState, NPCEntity } from '../../types/game
 import type { SeededRNG } from '../../utils/rng';
 import { effects, stories, type Decision, type Story } from './stories';
 
+// Build only the opening buckets. A continuation must stay reachable after the
+// opening age window ends (e.g. a childhood letter opened at age 12).
+const byId = new Map(stories.map(story => [story.id, story]));
+const byAge = new Map<number, Story[]>();
+for (const story of stories) {
+  for (let year = story.ages[0]; year <= story.ages[1]; year++) {
+    const bucket = byAge.get(year) ?? [];
+    bucket.push(story);
+    byAge.set(year, bucket);
+  }
+}
+
 interface Chapter {
   route: number;
   actorId?: string;
@@ -192,7 +204,12 @@ export function selectChronicle(s: GameState, rng: SeededRNG): ActiveEventInstan
       (mission && ['IN_PROGRESS', 'WAITING_FOR_DECISION', 'WAITING_FOR_SUPPORT'].includes(mission))) return null;
 
   const pool: { item: Candidate; weight: number }[] = [];
-  for (const story of stories) {
+  const available = new Set(byAge.get(Math.floor(s.character.ageMonths / 12)));
+  for (const [id, chapter] of Object.entries(mem.chapters)) {
+    const story = byId.get(id);
+    if (story && chapter.ending === undefined) available.add(story);
+  }
+  for (const story of available) {
     const item = candidateFor(s, story);
     if (!item) continue;
     if (!item.chapter && story.secret && !rng.chance(0.18)) continue;
@@ -213,7 +230,7 @@ export function selectChronicle(s: GameState, rng: SeededRNG): ActiveEventInstan
 
 export function recordChronicle(s: GameState, active: ActiveEventInstance, choiceId: string) {
   if (!active.eventId.startsWith('p12_')) return;
-  const story = stories.find(x => active.chainId === 'p12_' + x.id);
+  const story = active.chainId?.startsWith('p12_') ? byId.get(active.chainId.slice(4)) : undefined;
   const i = active.choices.findIndex(x => x.choice.id === choiceId);
   if (!story || i < 0 || i > 1) return;
   const mem = journal(s);
