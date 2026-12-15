@@ -5,6 +5,7 @@ import {
   LifeLogEntry
 } from '../types/game';
 import { TimeEngine } from '../engine/TimeEngine';
+import { getChronicleRecap } from '../engine/narrative3/director';
 import { Phase99ProceduralNarrativeEngine } from '../engine/Phase99ProceduralNarrativeEngine';
 import { buildDynamicStoryJournalReadModel } from '../engine2/narrative/NarrativeRealizationAndTools';
 import { NpcProfileModal } from './NpcProfileModal';
@@ -13,6 +14,7 @@ interface EventAndLogCenterProps {
   state: GameState;
   settings?: GlobalGameSettings;
   onOpenStatsPopup: () => void;
+  onReadingChange: (open: boolean) => void;
   onRespondToOpportunity?: (opportunityId: string, decision: 'ACCEPT' | 'DECLINE') => void;
 }
 
@@ -374,6 +376,7 @@ export const EventAndLogCenter: React.FC<EventAndLogCenterProps> = ({
   state,
   settings,
   onOpenStatsPopup,
+  onReadingChange,
   onRespondToOpportunity
 }) => {
   const [logFilter, setLogFilter] = useState<LogFilterTab>('all');
@@ -408,6 +411,14 @@ export const EventAndLogCenter: React.FC<EventAndLogCenterProps> = ({
   const inspectedNpc = inspectNpcId
     ? state.npcs.find((n) => n.id === inspectNpcId) || null
     : null;
+
+  const reading = showStoryJournalModal || Boolean(inspectedNpc);
+  React.useLayoutEffect(() => {
+    if (!reading) return;
+    onReadingChange(true);
+    return () => onReadingChange(false);
+  }, [reading, onReadingChange]);
+  const recap = showStoryJournalModal ? getChronicleRecap(state) : [];
 
   const storyJournalVM = useMemo(
     () => Phase99ProceduralNarrativeEngine.buildStoryJournalViewModel(state),
@@ -630,7 +641,7 @@ export const EventAndLogCenter: React.FC<EventAndLogCenterProps> = ({
                 isIsekai ? 'text-[#4B23C9]' : 'text-[#27E5FF]'
               }`}
             >
-              บันทึกเส้นทางชีวิต & ข่าวสารโลก (Life & World Journal)
+              ชีวิตของฉัน
             </h2>
             {playbackMode === 'RUNNING' && (
               <span
@@ -663,7 +674,7 @@ export const EventAndLogCenter: React.FC<EventAndLogCenterProps> = ({
                   : 'bg-[#27E5FF]/20 border-[#27E5FF]/50 text-[#27E5FF] hover:bg-[#27E5FF]/30'
               }`}
             >
-              <span>📚 สมุดเรื่องราว (9 หมวด)</span>
+              <span>📚 เรื่องราว</span>
               {storyJournalVM.ongoingThreads.length > 0 && (
                 <span className="px-1.5 py-0.2 rounded-full text-[10px] bg-amber-400 text-stone-950 font-extrabold">
                   {storyJournalVM.ongoingThreads.length}
@@ -679,7 +690,7 @@ export const EventAndLogCenter: React.FC<EventAndLogCenterProps> = ({
                   : 'bg-[#172A5E] border-[#27E5FF]/40 text-[#27E5FF] hover:bg-[#1F3778]'
               }`}
             >
-              ดูค่าสถานะ
+              สถานะ
             </button>
           </div>
         </div>
@@ -689,13 +700,13 @@ export const EventAndLogCenter: React.FC<EventAndLogCenterProps> = ({
           {(
             [
               { id: 'all', label: 'ทั้งหมด' },
-              { id: 'life', label: 'Life (ชีวิต)' },
+              { id: 'life', label: 'ชีวิต' },
               { id: 'major', label: 'เหตุการณ์สำคัญ' },
               { id: 'npc', label: 'NPC' },
-              { id: 'guild', label: 'Guild (กิลด์)' },
-              { id: 'kingdom', label: 'Kingdom (อาณาจักร)' },
-              { id: 'gate', label: 'Gate / ดันเจี้ยน' },
-              { id: 'world_events', label: 'World Events' }
+              { id: 'guild', label: 'กิลด์' },
+              { id: 'kingdom', label: 'อาณาจักร' },
+              { id: 'gate', label: 'เกตและดันเจี้ยน' },
+              { id: 'world_events', label: 'ข่าวโลก' }
             ] as const
           ).map((tab) => {
             const active = logFilter === tab.id;
@@ -838,7 +849,7 @@ export const EventAndLogCenter: React.FC<EventAndLogCenterProps> = ({
             <div className="flex items-center justify-between gap-2 border-b border-white/10 pb-3 mb-3">
               <div>
                 <h3 className="text-base sm:text-lg font-bold text-amber-300">
-                  📚 สมุดบันทึกเรื่องราวชีวิตและพงศาวดารโลก (Story Journal — 9 หมวด)
+                  📚 สมุดเรื่องราว
                 </h3>
                 <p className="text-xs text-slate-300 mt-0.5">
                   ธีมหลักปัจจุบัน: <strong className="text-cyan-300">{storyJournalVM.myLifeStory.themeTh}</strong>
@@ -894,9 +905,24 @@ export const EventAndLogCenter: React.FC<EventAndLogCenterProps> = ({
               {/* 1. เรื่องราวชีวิตของฉัน */}
               {activeJournalCategory === 'เรื่องราวชีวิตของฉัน' && (
                 <div className="space-y-3">
+                  {recap.length > 0 && (
+                    <section className="rounded-xl bg-slate-900 border border-indigo-400/30 px-3.5 py-3">
+                      <h4 className="text-amber-200 font-bold mb-2">ทางที่ฉันเลือก · {recap.length} เรื่อง</h4>
+                      {recap.map((entry, index) => (
+                        <details key={entry.id} open={index === 0} className="border-t border-white/10 py-2">
+                          <summary className="cursor-pointer py-1 font-semibold">
+                            {entry.title}{entry.npc && <span className="text-cyan-200"> · {entry.npc}</span>}
+                            <span className="ml-2 text-xs text-slate-400">{entry.conclusion ? 'จบแล้ว' : 'เคยเลือกไว้'}</span>
+                          </summary>
+                          <p className="text-slate-300 leading-relaxed">คุณเลือก “{entry.choice}”</p>
+                          {entry.conclusion && <p className="mt-1 text-emerald-200 leading-relaxed">{entry.conclusion}</p>}
+                        </details>
+                      ))}
+                    </section>
+                  )}
                   <div className="p-3.5 rounded-xl bg-indigo-950/50 border border-indigo-500/40 space-y-1.5">
                     <div className="text-xs text-indigo-300 font-bold">
-                      แก่นเรื่องชีวิตหลัก (Personal Main Story)
+                      เรื่องหลักในชีวิต
                     </div>
                     <div className="text-base font-bold text-amber-300">
                       {dynamicJournal2?.personalMainStory.activeThemeTitleTh || storyJournalVM.myLifeStory.themeTh}

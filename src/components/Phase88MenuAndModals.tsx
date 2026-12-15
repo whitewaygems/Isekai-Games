@@ -107,25 +107,10 @@ export const MainMenuScreen: React.FC<MainMenuScreenProps> = ({
 
       {/* Main Content Container */}
       <div className="relative z-10 w-full max-w-2xl mx-auto px-4 pt-6 pb-8 flex-1 flex flex-col justify-center gap-5">
-        {/* Dual World Pill Badges */}
-        <div className="flex items-center justify-between gap-2 text-[11px] sm:text-xs font-bold">
-          <span className="px-3 py-1 rounded-full bg-[#7549F8]/25 border border-[#FFC857]/40 text-[#FFE19C] shadow-sm">
-            ✦ โลกต่างมิติแฟนตาซี (Isekai)
-          </span>
-          <span className="px-2.5 py-0.5 rounded-full bg-white/10 border border-white/20 text-white/80 text-[10px]">
-            2 จักรวาล • 3 ช่องเซฟ
-          </span>
-          <span className="px-3 py-1 rounded-full bg-[#27E5FF]/20 border border-[#27E5FF]/45 text-[#9EEFFF] shadow-sm">
-            💠 โลกฮันเตอร์ยุคใหม่ (Hunter)
-          </span>
-        </div>
 
         {/* Hero Title Card */}
         <div className="text-center space-y-2 py-2">
-          <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-white/10 border border-white/15 text-xs font-semibold text-[#D0E2FF]">
-            <span>🌀</span>
-            <span>Fantasy & Modern Hunter Life Simulation RPG</span>
-          </div>
+
           <h1 className="text-2xl sm:text-4xl font-extrabold tracking-tight bg-gradient-to-r from-[#FFE08C] via-white to-[#27E5FF] bg-clip-text text-transparent drop-shadow">
             ONE LIFE, TWO WORLDS
           </h1>
@@ -133,17 +118,17 @@ export const MainMenuScreen: React.FC<MainMenuScreenProps> = ({
             ชีวิตเดียว สองโลก
           </p>
           <p className="text-xs sm:text-sm text-[#B8CCF0] max-w-md mx-auto leading-relaxed">
-            หนึ่งชีวิตที่ไม่อาจย้อนกลับ เลือกเกิดใหม่ในต่างโลกแฟนตาซีหรือตื่นพลังในโลกฮันเตอร์ยุคใหม่ ที่ทุกการตัดสินใจเปลี่ยนชะตาโลกไปตลอดกาล
+            เริ่มจากวัยเด็ก เลือกคนที่อยากผูกพัน แล้วดูว่าการตัดสินใจวันนี้จะเปลี่ยนชีวิตในอีกหลายปีอย่างไร
           </p>
         </div>
 
-        {/* Primary Action: 1. เล่นต่อ (Continue Game) */}
+        {contMeta && (
         <div className="rounded-2xl p-4 border bg-[#101A3B]/85 border-white/15 shadow-xl backdrop-blur-md space-y-3">
           <div className="flex items-center justify-between gap-2">
             <span className="text-xs font-bold uppercase tracking-wider text-[#9EC5FF]">
               เซฟล่าสุดที่สามารถเล่นต่อได้
             </span>
-            {contMeta ? (
+
               <span
                 className={`px-2.5 py-0.5 rounded-full text-[11px] font-bold border ${
                   contMeta.worldType === 'isekai'
@@ -154,14 +139,10 @@ export const MainMenuScreen: React.FC<MainMenuScreenProps> = ({
                 SAVE SLOT 0{contMeta.slotId} •{' '}
                 {contMeta.worldType === 'isekai' ? 'โลกแฟนตาซี (Isekai)' : 'โลกฮันเตอร์ (Hunter)'}
               </span>
-            ) : (
-              <span className="px-2.5 py-0.5 rounded-full text-[11px] font-semibold bg-white/10 text-white/60">
-                ไม่มีเซฟที่กำลังมีชีวิต
-              </span>
-            )}
+
           </div>
 
-          {contMeta ? (
+
             <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 bg-[#091028]/80 rounded-xl p-3 border border-white/10">
               <div className="space-y-1 min-w-0">
                 <div className="flex items-center gap-2 flex-wrap">
@@ -202,21 +183,8 @@ export const MainMenuScreen: React.FC<MainMenuScreenProps> = ({
                 ▶ เล่นต่อ
               </button>
             </div>
-          ) : (
-            <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 bg-[#091028]/60 rounded-xl p-3.5 border border-white/10">
-              <div className="text-xs sm:text-sm text-white/70">
-                ยังไม่มีชีวิตที่สามารถเล่นต่อได้ กรุณากด <strong>“เริ่มชีวิตใหม่”</strong> หรือนำเข้าไฟล์เซฟ
-              </div>
-              <button
-                type="button"
-                disabled
-                className="min-h-[44px] px-4 py-2 rounded-xl font-bold text-xs bg-white/10 text-white/40 border border-white/10 cursor-not-allowed shrink-0"
-              >
-                เล่นต่อ (ไม่มีเซฟ)
-              </button>
-            </div>
-          )}
         </div>
+        )}
 
         {/* Main 8-Button Navigation Grid (Buttons 2 to 8) */}
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
@@ -231,7 +199,7 @@ export const MainMenuScreen: React.FC<MainMenuScreenProps> = ({
               <span>เริ่มชีวิตใหม่</span>
             </span>
             <span className="text-xs font-semibold px-2 py-0.5 rounded-md bg-black/25 text-white/90">
-              เลือกช่องเซฟ & โลก
+              {occupiedSlotsCount === 0 ? 'เลือกโลก' : 'เลือกช่องเซฟ'}
             </span>
           </button>
 
@@ -1168,10 +1136,10 @@ export const WorldSelectionAndGenesisScreen: React.FC<
       <div className="shrink-0 px-4 py-3.5 border-b border-white/10 bg-[#0E1838]/95 flex items-center justify-between">
         <div>
           <span className="text-[11px] font-bold text-[#27E5FF]">
-            กำลังเตรียมสร้างชีวิตใหม่ใน SAVE SLOT 0{targetSlotId}
+            บันทึกในช่อง 0{targetSlotId}
           </span>
           <h2 className="text-base sm:text-lg font-extrabold text-white">
-            เลือกโลกและตั้งค่าต้นกำเนิดชีวิตใหม่
+            เลือกโลกของคุณ
           </h2>
         </div>
         <button
@@ -1189,6 +1157,7 @@ export const WorldSelectionAndGenesisScreen: React.FC<
           {/* World A: Isekai */}
           <button
             type="button"
+            aria-pressed={selectedWorld === 'isekai'}
             onClick={() => setSelectedWorld('isekai')}
             className={`text-left rounded-2xl p-4 border-2 transition-all flex flex-col justify-between gap-3 ${
               selectedWorld === 'isekai'
@@ -1206,26 +1175,18 @@ export const WorldSelectionAndGenesisScreen: React.FC<
                 )}
               </div>
               <h3 className="text-base sm:text-lg font-extrabold text-white">
-                เกิดใหม่ในต่างโลก (Isekai Fantasy)
+                เกิดใหม่ในต่างโลก
               </h3>
               <p className="text-xs text-[#D6C9FF] leading-relaxed">
-                เริ่มต้นชีวิตใหม่ตั้งแต่แรกเกิดในโลกแห่งเวทมนตร์ อาณาจักร กิลด์ และโชคชะตา เติบโตผ่านวัยเด็ก เข้าร่วมพิธีรับพรเมื่ออายุ 12 ปี ค้นพบพรสวรรค์ ฝึกฝนวิชา สร้างชื่อเสียง หรือสร้างตระกูลที่สืบทอดต่อไปหลายรุ่น
+                เติบโตท่ามกลางเวทมนตร์ รับพรเมื่ออายุ 12 ปี แล้วออกสำรวจอาณาจักรหรือเปิดร้านของตัวเอง
               </p>
-            </div>
-
-            <div className="text-[11px] bg-black/30 rounded-xl p-2.5 border border-white/10 space-y-1 text-white/85">
-              <div>• พิธีรับพรแห่งเทพเมื่ออายุ 12 ปี และระบบพรสวรรค์</div>
-              <div>• เวทมนตร์ ทักษะการต่อสู้ การช่าง การค้า และวิชาการ</div>
-              <div>• กิลด์นักผจญภัย อาณาจักร และการสืบทอดตระกูล</div>
-              <div className="text-[#FFD984] font-semibold">
-                * พรศักดิ์สิทธิ์และพรสวรรค์จะถูกเปิดเผยเมื่ออายุครบ 12 ปี
-              </div>
             </div>
           </button>
 
           {/* World B: Hunter */}
           <button
             type="button"
+            aria-pressed={selectedWorld === 'hunter'}
             onClick={() => setSelectedWorld('hunter')}
             className={`text-left rounded-2xl p-4 border-2 transition-all flex flex-col justify-between gap-3 ${
               selectedWorld === 'hunter'
@@ -1243,29 +1204,21 @@ export const WorldSelectionAndGenesisScreen: React.FC<
                 )}
               </div>
               <h3 className="text-base sm:text-lg font-extrabold text-white">
-                ชีวิตในยุคฮันเตอร์ (Modern Hunter)
+                ชีวิตในยุคฮันเตอร์
               </h3>
               <p className="text-xs text-[#C2DCFF] leading-relaxed">
-                เริ่มต้นชีวิตในโลกยุคปัจจุบัน ก่อนที่การปรากฏของ Gate แห่งแรกจะเปลี่ยนโลกไปตลอดกาล คุณอาจตื่นพลังเป็นฮันเตอร์หลังจากอายุครบ 12 ปี หรือสร้างเส้นทางของตัวเองในโลกที่เต็มไปด้วยอันตราย โอกาส และอำนาจใหม่
+                เมื่อเกตแรกเปิด เมืองที่คุ้นเคยจะเปลี่ยนไป ค้นพบพลังของคุณหรือใช้ชีวิตพลเรือนในโลกใหม่
               </p>
-            </div>
-
-            <div className="text-[11px] bg-black/30 rounded-xl p-2.5 border border-white/10 space-y-1 text-white/85">
-              <div>• โลกยุคปัจจุบันที่เปลี่ยนไปหลังเหตุการณ์ First Gate</div>
-              <div>• การตื่นพลังเฉพาะตัวและระบบแรงก์ F ถึง SSS</div>
-              <div>• สมาคมฮันเตอร์ กิลด์ ธุรกิจ และวิกฤต Gate</div>
-              <div className="text-[#8CEFFF] font-semibold">
-                * ชีวิตพลเรือนมีความหมายไม่แพ้เส้นทางฮันเตอร์
-              </div>
             </div>
           </button>
         </div>
 
         {/* Optional Character Name / Gender / Seed */}
-        <div className="rounded-2xl bg-[#101A3B] border border-white/15 p-4 space-y-3.5">
-          <h4 className="text-xs sm:text-sm font-bold text-[#9EC5FF]">
-            ตั้งค่าตัวละครเริ่มต้น (เว้นว่างเพื่อให้ระบบสุ่มตามธรรมชาติ)
-          </h4>
+        <details className="rounded-2xl bg-[#101A3B] border border-white/15 p-4 space-y-3.5">
+          <summary className="cursor-pointer text-sm font-bold text-[#B9D6FF]">
+            กำหนดชื่อ เพศ และรหัสโลกเอง
+          </summary>
+
 
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
             <div>
@@ -1320,9 +1273,9 @@ export const WorldSelectionAndGenesisScreen: React.FC<
               />
             </div>
           </div>
-        </div>
+        </details>
 
-        {/* Confirm Start Button */}
+        <p className="text-center text-xs text-[#B9D6FF]">เว้นช่องที่อยากให้เกมสุ่มไว้ได้เลย</p>
         <div className="flex items-center justify-end gap-3">
           <button
             type="button"
@@ -1341,13 +1294,13 @@ export const WorldSelectionAndGenesisScreen: React.FC<
               setStepIndex(0);
               setIsGenerating(true);
             }}
-            className={`min-h-[48px] px-6 py-2.5 rounded-xl font-extrabold text-sm sm:text-base shadow-xl transition-all disabled:opacity-50 ${
+            className={`flex-1 min-h-[48px] px-2 py-2.5 rounded-xl font-extrabold text-sm sm:text-base shadow-xl transition-all disabled:opacity-50 ${
               selectedWorld === 'isekai'
                 ? 'bg-gradient-to-r from-[#7549F8] to-[#FFC857] text-[#140B2E]'
                 : 'bg-gradient-to-r from-[#3578FF] to-[#27E5FF] text-[#061228]'
             }`}
           >
-            🌟 กำเนิดชีวิตใหม่ใน SAVE SLOT 0{targetSlotId}
+            {selectedWorld === 'isekai' ? 'เกิดใหม่ในต่างโลก' : 'เริ่มชีวิตในยุคฮันเตอร์'}
           </button>
         </div>
       </div>

@@ -17,6 +17,7 @@ export const ChoiceEventModal: React.FC<ChoiceEventModalProps> = ({
   onContinueLife
 }) => {
   const [inspectNpcId, setInspectNpcId] = useState<string | null>(null);
+  const [showHints, setShowHints] = useState(false);
   const { pendingEvent, lastOutcomeBanner, character } = state;
   const isOpen = pendingEvent !== null || lastOutcomeBanner !== null;
 
@@ -59,14 +60,16 @@ export const ChoiceEventModal: React.FC<ChoiceEventModalProps> = ({
         />
 
         {/* Scrollable Modal Body */}
-        <div className="p-4 sm:p-6 overflow-y-auto space-y-4">
+        <div key={pendingEvent?.instanceId || (lastOutcomeBanner ? 'result-' + lastOutcomeBanner.eventId : 'choice')}
+          className="p-4 sm:p-6 overflow-y-auto overscroll-contain space-y-3">
           {pendingEvent ? (
             <>
               {/* Header Meta */}
               <div className="flex flex-wrap items-center justify-between gap-2 text-xs">
                 <span className={`inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md font-bold ${headerBadgeClass}`}>
                   <Sparkles className="w-3.5 h-3.5" />
-                  เหตุการณ์สำคัญ · {pendingEvent.category.toUpperCase()}
+                  {pendingEvent.chainStep === 2 && pendingEvent.eventId.startsWith('p12_')
+                    ? 'ตอนต่อ' : pendingEvent.chainStep === 1 && pendingEvent.eventId.startsWith('p12_') ? 'เรื่องใหม่' : 'จุดตัดสินใจ'}
                 </span>
                 <span className={`font-mono-num font-semibold ${isIsekai ? 'text-[#534085]' : 'text-[#A5C4FF]'}`}>
                   อายุ {formattedLifeAge}
@@ -160,7 +163,7 @@ export const ChoiceEventModal: React.FC<ChoiceEventModalProps> = ({
                   }`}
                 >
                   <div className="font-bold flex items-center justify-between gap-2">
-                    <span>บริบทและสถานการณ์ปัจจุบัน</span>
+                    <span>{pendingEvent.chainStep === 2 ? 'ความเดิม' : 'ก่อนตัดสินใจ'}</span>
                     {pendingEvent.contextSnapshot?.triggerReason && (
                       <span className="text-[11px] opacity-80 font-normal">
                         {pendingEvent.contextSnapshot.triggerReason}
@@ -206,12 +209,17 @@ export const ChoiceEventModal: React.FC<ChoiceEventModalProps> = ({
               {/* Choices List */}
               <div className="space-y-2.5 pt-1">
                 <div
-                  className={`text-xs font-bold flex items-center gap-1.5 ${
+                  className={`text-xs font-bold flex items-center justify-between gap-1.5 ${
                     isIsekai ? 'text-[#534085]' : 'text-[#A5C4FF]'
                   }`}
                 >
-                  <ShieldAlert className="w-3.5 h-3.5" />
-                  <span>เลือกเส้นทางตัดสินใจของคุณ:</span>
+                  <span className="flex items-center gap-1"><ShieldAlert className="w-3.5 h-3.5" />คุณจะทำอย่างไร</span>
+                  {pendingEvent.choices.some(item => item.choice.longTermPreview) && (
+                    <button type="button" className="min-h-[40px] px-2 underline underline-offset-4"
+                      aria-pressed={showHints} onClick={() => setShowHints(value => !value)}>
+                      {showHints ? 'ซ่อนแนวโน้ม' : 'ดูแนวโน้มระยะยาว'}
+                    </button>
+                  )}
                 </div>
 
                 {pendingEvent.choices.map((item) => {
@@ -269,8 +277,10 @@ export const ChoiceEventModal: React.FC<ChoiceEventModalProps> = ({
                           isIsekai ? 'text-[#534085]' : 'text-[#A5C4FF]'
                         }`}
                       >
-                        <div>การกระทำและผลระยะสั้น: {item.choice.shortTermPreview}</div>
-                        <div>แนวโน้มระยะยาว: {item.choice.longTermPreview}</div>
+                        {item.choice.shortTermPreview && <div>{item.choice.shortTermPreview}</div>}
+                        {showHints && item.choice.longTermPreview && (
+                          <div className="pt-1 font-semibold">{item.choice.longTermPreview}</div>
+                        )}
                         {(item.requirementSummary || item.knownCostText) && (
                           <div className="pt-0.5 font-mono-num opacity-90">
                             {item.requirementSummary ? `[เกณฑ์: ${item.requirementSummary}] ` : ''}
@@ -375,12 +385,12 @@ export const ChoiceEventModal: React.FC<ChoiceEventModalProps> = ({
                   }`}
                 >
                   <div className="font-extrabold text-xs sm:text-sm">
-                    สรุปผลกระทบหลายระดับ (True Multi-Layer Consequences)
+                    สิ่งที่เปลี่ยนไป
                   </div>
 
                   {layers.playerEffects.length > 0 && (
                     <div>
-                      <div className="font-bold opacity-85 mb-1">1. ผลต่อผู้เล่น (Player):</div>
+                      <div className="font-bold opacity-85 mb-1">ตัวคุณ</div>
                       <div className="flex flex-wrap gap-1.5 font-mono-num">
                         {layers.playerEffects.map((ef, idx) => (
                           <span
@@ -400,7 +410,7 @@ export const ChoiceEventModal: React.FC<ChoiceEventModalProps> = ({
 
                   {layers.npcEffects.length > 0 && (
                     <div>
-                      <div className="font-bold opacity-85 mb-1">2. ผลต่อ NPC:</div>
+                      <div className="font-bold opacity-85 mb-1">คนที่เกี่ยวข้อง</div>
                       <div className="flex flex-wrap gap-1.5">
                         {layers.npcEffects.map((ef, idx) => (
                           <span
@@ -416,7 +426,7 @@ export const ChoiceEventModal: React.FC<ChoiceEventModalProps> = ({
 
                   {layers.relationshipEffects.length > 0 && (
                     <div>
-                      <div className="font-bold opacity-85 mb-1">3. ผลต่อความสัมพันธ์และเครือข่ายสังคม:</div>
+                      <div className="font-bold opacity-85 mb-1">ความสัมพันธ์</div>
                       <div className="flex flex-wrap gap-1.5">
                         {layers.relationshipEffects.map((ef, idx) => (
                           <span
@@ -432,7 +442,7 @@ export const ChoiceEventModal: React.FC<ChoiceEventModalProps> = ({
 
                   {layers.careerAndResourceEffects.length > 0 && (
                     <div>
-                      <div className="font-bold opacity-85 mb-1">4. ผลต่ออาชีพและทรัพยากร:</div>
+                      <div className="font-bold opacity-85 mb-1">อาชีพและทรัพยากร</div>
                       <div className="flex flex-wrap gap-1.5">
                         {layers.careerAndResourceEffects.map((ef, idx) => (
                           <span
@@ -448,7 +458,7 @@ export const ChoiceEventModal: React.FC<ChoiceEventModalProps> = ({
 
                   {layers.worldAndFactionEffects.length > 0 && (
                     <div>
-                      <div className="font-bold opacity-85 mb-1">5. ผลต่อเมือง องค์กร และสถานะโลก:</div>
+                      <div className="font-bold opacity-85 mb-1">เมืองและโลก</div>
                       <div className="flex flex-wrap gap-1.5">
                         {layers.worldAndFactionEffects.map((ef, idx) => (
                           <span
@@ -464,7 +474,7 @@ export const ChoiceEventModal: React.FC<ChoiceEventModalProps> = ({
 
                   {layers.longTermThreads.length > 0 && (
                     <div>
-                      <div className="font-bold opacity-85 mb-1">6. ผลระยะยาวที่อาจตามมา:</div>
+                      <div className="font-bold opacity-85 mb-1">ผลที่อาจตามมา</div>
                       <div className="flex flex-wrap gap-1.5">
                         {layers.longTermThreads.map((ef, idx) => (
                           <span
@@ -508,6 +518,11 @@ export const ChoiceEventModal: React.FC<ChoiceEventModalProps> = ({
                 )
               )}
 
+            </div>
+          ) : null}
+        </div>
+        {!pendingEvent && lastOutcomeBanner && (
+          <div className="shrink-0 px-4 pt-2 pb-4 border-t border-current/10">
               <button
                 type="button"
                 onClick={onContinueLife}
@@ -517,12 +532,11 @@ export const ChoiceEventModal: React.FC<ChoiceEventModalProps> = ({
                     : 'bg-gradient-to-r from-[#3578FF] to-[#27E5FF] hover:opacity-95 text-[#08122E]'
                 }`}
               >
-                <span>ดำเนินชีวิตต่อ</span>
+                <span>{state.phase104?.activeMilestonePresentation ? 'อ่านเหตุการณ์ถัดไป' : 'ดำเนินชีวิตต่อ'}</span>
                 <ArrowRight className="w-4 h-4" />
               </button>
-            </div>
-          ) : null}
-        </div>
+          </div>
+        )}
       </div>
 
       {/* Read-Only NPC Profile Modal */}
