@@ -85,6 +85,9 @@ export default function App() {
   );
   const [activeTab, setActiveTab] = useState<ActiveTabId>('main');
   const [isStatsModalOpen, setIsStatsModalOpen] = useState<boolean>(false);
+  const [isDockOpen, setIsDockOpen] = useState(false);
+  const [isReadingJournal, setIsReadingJournal] = useState(false);
+  const quickStartToken = useRef<number | null>(null);
   const [isPauseMenuOpen, setIsPauseMenuOpen] = useState<boolean>(false);
   const [isSettingsOpen, setIsSettingsOpen] = useState<boolean>(false);
   const [isHowToPlayOpen, setIsHowToPlayOpen] = useState<boolean>(false);
@@ -141,6 +144,8 @@ export default function App() {
       setGameState(structuredClone(blank));
     }
     setActiveTab('main');
+    setIsDockOpen(false);
+    setIsReadingJournal(false);
     setIsStatsModalOpen(false);
     setIsPauseMenuOpen(false);
     setIsFTUETutorialOpen(false);
@@ -351,6 +356,8 @@ export default function App() {
     if (gameState.playbackMode !== 'RUNNING') return;
     if (
       activeTab !== 'main' ||
+      isDockOpen ||
+      isReadingJournal ||
       isStatsModalOpen ||
       isAchievementsOpen ||
       isLifeChronicleOpen ||
@@ -422,6 +429,8 @@ export default function App() {
     gameState.character.alive,
     gameState.status,
     activeTab,
+    isDockOpen,
+    isReadingJournal,
     isStatsModalOpen,
     isAchievementsOpen,
     isLifeChronicleOpen,
@@ -513,6 +522,14 @@ export default function App() {
       return;
     }
 
+    // The shortcut never grants permission to replace a slot filled by another tab.
+    if (quickStartToken.current === params.operationToken &&
+        Phase88SaveAndSettingsEngine.inspectSlot(params.slotId).status !== 'EMPTY') {
+      bumpGenesisOperationToken();
+      refreshSlotsAndArchive();
+      setScreenMode('SAVE_SLOT_SELECTION');
+      return;
+    }
     const res = Phase88SaveAndSettingsEngine.createNewLifeInSlot(
       params.slotId,
       params.worldType,
@@ -733,7 +750,7 @@ export default function App() {
   // GAMEPLAY ACTION HANDLERS
   // ==========================================================
   const handleNextMonth = () => {
-    if (!engineRef.current || isTickRunningRef.current) return;
+    if (!engineRef.current || isTickRunningRef.current || activeTab !== 'main' || isReadingJournal || isDockOpen) return;
     isTickRunningRef.current = true;
     try {
       const res = engineRef.current.advanceOneMonth();
@@ -747,10 +764,7 @@ export default function App() {
   };
 
   const handleToggleAutoPlay = () => {
-    if (!engineRef.current) return;
-    if (activeTab !== 'main') {
-      setActiveTab('main');
-    }
+    if (!engineRef.current || activeTab !== 'main' || isReadingJournal || isDockOpen) return;
     engineRef.current.toggleUserAutoPlay();
     syncStateFromEngine(false);
   };
@@ -919,9 +933,16 @@ export default function App() {
           achievementsTotalCount={60}
           onContinueLatest={handleContinueLatest}
           onStartNewGameFlow={() => {
-            refreshSlotsAndArchive();
+            const slots = Phase88SaveAndSettingsEngine.getAllSaveSlots();
+            setSaveSlots(slots);
             setSlotSelectionPurpose('NEW_GAME_PICK_SLOT');
-            setScreenMode('SAVE_SLOT_SELECTION');
+            if (slots.length === 3 && slots.every(slot => slot.status === 'EMPTY')) {
+              quickStartToken.current = bumpGenesisOperationToken();
+              setPendingNewLifeSlotId(1);
+              setScreenMode('WORLD_SELECTION');
+            } else {
+              setScreenMode('SAVE_SLOT_SELECTION');
+            }
           }}
           onOpenLoadGame={() => {
             refreshSlotsAndArchive();
@@ -1087,6 +1108,7 @@ export default function App() {
               <EventAndLogCenter
                 state={gameState}
                 settings={globalSettings}
+                onReadingChange={setIsReadingJournal}
                 onOpenStatsPopup={() => setIsStatsModalOpen(true)}
                 onRespondToOpportunity={handleRespondToOpportunity}
               />
@@ -1650,8 +1672,8 @@ export default function App() {
             )}
           </main>
 
-          {/* BOTTOM: Compact Controls (Focus + Play/Pause + Speed x1..x10 + Navigation) */}
           <BottomControlDock
+            onPanelChange={setIsDockOpen}
             state={gameState}
             activeTab={activeTab}
             onSelectTab={handleSelectTab}

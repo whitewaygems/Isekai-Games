@@ -1,5 +1,5 @@
 import { GameEngine } from '../engine/GameEngine';
-import { candidateFor, compose, recordChronicle, selectChronicle } from '../engine/narrative3/director';
+import { candidateFor, compose, getChronicleRecap, recordChronicle, selectChronicle } from '../engine/narrative3/director';
 import { stories, type Story } from '../engine/narrative3/stories';
 import { SeededRNG } from '../utils/rng';
 import type { GameState, WorldType } from '../types/game';
@@ -79,7 +79,7 @@ for (const story of stories) {
       const prior = find(story.after[0]);
       const previous = fixture(prior);
       previous.character.world = s.character.world;
-      playPair(previous, prior, story.after[1], 0);
+      playPair(previous, prior, story.after[1], story.after[2] ?? 0);
       s.narrative3 = previous.narrative3;
       s.tick = previous.tick + 120;
     }
@@ -104,6 +104,24 @@ for (const story of stories) {
   }
 }
 check(ids.size === stories.length * 3, 'duplicate scene IDs');
+const planted = fixture(find('seed'));
+const opening = scene(planted, find('seed'), 0);
+const snapshot = JSON.stringify(planted);
+const recap = getChronicleRecap(planted);
+check(recap.length === 1 && recap[0].choice === opening.choices[0].choice.text &&
+  !recap[0].conclusion && !JSON.stringify(recap).includes(find('seed').routes[0][1]), 'journal spoiler');
+check(snapshot === JSON.stringify(planted), 'journal mutated state');
+advance(planted, 6);
+const inPot = jsonCopy(planted);
+scene(inPot, find('seed'), 1);
+scene(planted, find('seed'), 0);
+advance(inPot, 120);
+advance(planted, 120);
+check(!candidateFor(inPot, find('grove')) && candidateFor(planted, find('grove')), 'wrong childhood ending');
+const finished = getChronicleRecap(jsonCopy(planted))[0];
+check(finished.conclusion === find('seed').routes[0][3][1] && finished.latest === 506, 'lost ending');
+planted.generationNumber = 3;
+check(getChronicleRecap(planted).length === 0, 'journal leaked across generations');
 const kite = find('kite');
 const bound = fixture(kite);
 scene(bound, kite, 1);

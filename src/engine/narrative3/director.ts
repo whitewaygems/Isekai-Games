@@ -20,6 +20,7 @@ interface Chapter {
   context?: string;
   started: number;
   ending?: number;
+  endedAt?: number;
 }
 interface Legacy {
   generation: number;
@@ -128,6 +129,7 @@ export function candidateFor(s: GameState, story: Story): Candidate | undefined 
   if (story.id === 'heirloom' && !chapter && mem.legacy && mem.chapters.inherit?.ending === undefined && s.character.ageMonths < 360) return;
   const previous = story.after ? mem.chapters[story.after[0]] : undefined;
   if (story.after && (previous?.ending === undefined || previous.route !== story.after[1])) return;
+  if (story.after?.[2] !== undefined && previous?.ending !== story.after[2]) return;
   const fixedId = chapter?.actorId || previous?.actorId;
   if (story.actor && (chapter || previous) && !fixedId) return;
   const actor = story.actor ? actorFor(s, story, fixedId) : undefined;
@@ -194,6 +196,24 @@ export function compose(s: GameState, { story, actor, chapter }: Candidate): Act
   };
 }
 
+// Read past choices directly from this generation. No eligibility rolls or future titles.
+export function getChronicleRecap(s: GameState) {
+  return Object.entries(journal(s).chapters).flatMap(([id, entry]) => {
+    const story = byId.get(id);
+    const route = story?.routes[entry.route];
+    if (!story || !route) return [];
+    const npc = entry.actorId ? s.npcs.find(n => n.id === entry.actorId)?.name : undefined;
+    const render = (line: string) => line.replace(/\{(\w+)\}/g, (_, key) =>
+      key === 'npc' ? npc || 'อีกฝ่าย' : '…');
+    const ending = entry.ending === 0 ? route[3] : entry.ending === 1 ? route[4] : undefined;
+    return [{
+      id, title: story.title, npc, started: entry.started, latest: entry.endedAt ?? entry.started,
+      choice: render(route[0][0]),
+      conclusion: ending ? render(ending[1]) : undefined
+    }];
+  }).sort((a, b) => b.latest - a.latest);
+}
+
 // Called only after the shared monthly budget and trigger roll, never from modal dismissal.
 export function selectChronicle(s: GameState, rng: SeededRNG): ActiveEventInstance | null {
   const mem = journal(s);
@@ -239,6 +259,7 @@ export function recordChronicle(s: GameState, active: ActiveEventInstance, choic
     mem.chapters[story.id] = { route: i, actorId: active.targetNpcId, started: s.tick, context: context(s, story) };
   } else if (active.chainStep === 2 && entry && entry.ending === undefined) {
     entry.ending = i;
+    entry.endedAt = s.tick;
     const key = 'p12_' + story.id;
     if (!s.storyMemory.completedChains.includes(key)) s.storyMemory.completedChains.push(key);
     if (story.id === 'heirloom') {

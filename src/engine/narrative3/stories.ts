@@ -1,4 +1,5 @@
 import type { MonthlyFocusType, NPCRelationshipRole, WorldType } from '../../types/game';
+import { crossroads } from './crossroads';
 
 export const effects = {
   learn: { int: 1, stress: 1 }, observe: { sense: 1 }, joy: { mood: 4 },
@@ -21,7 +22,7 @@ export interface Story {
   actor?: NPCRelationshipRole | 'partner';
   requires?: 'school' | 'work' | 'power' | 'ordinary' | 'guild' | 'gate' | 'history' | 'legacy' | 'ceremony';
   secret?: 'sense' | 'int' | 'luck';
-  after?: [story: string, route: number];
+  after?: [story: string, route: number, ending?: number];
   title: string;
   opening: string;
   routes: [Route, Route];
@@ -414,4 +415,5 @@ export const stories: Story[] = [
        ['ขอเก็บม้านั่งไว้หลังจบงาน', 'เมืองได้มุมพักสำหรับคนที่คิดถึงใครสักคน', 'protect'], ['เขียนข้อความขอบคุณวางไว้', 'สัปดาห์ถัดมาดอกไม้ถูกแบ่งไว้ให้คุณหนึ่งดอก', 'joy']]
     ]
   },
+  ...crossroads,
 ];
