@@ -179,6 +179,7 @@ export default function App() {
         forceSave ||
         current.pendingEvent !== null ||
         current.lastOutcomeBanner !== null ||
+        Boolean(current.phase104?.activeMilestonePresentation) ||
         current.status === 'DEAD' ||
         !current.character.alive;
 
@@ -235,8 +236,8 @@ export default function App() {
       }
       setGameState(latest);
 
-      // If a Choice Event occurs while Character Stats Popup is open, close Stats Popup so Choice Popup takes priority
-      if (latest.pendingEvent !== null || latest.lastOutcomeBanner !== null) {
+      // A blocking presentation always has priority over the character sheet.
+      if (latest.pendingEvent || latest.lastOutcomeBanner || latest.phase104?.activeMilestonePresentation) {
         setIsStatsModalOpen(false);
       }
 
@@ -350,6 +351,9 @@ export default function App() {
     if (gameState.playbackMode !== 'RUNNING') return;
     if (
       activeTab !== 'main' ||
+      isStatsModalOpen ||
+      isAchievementsOpen ||
+      isLifeChronicleOpen ||
       isPauseMenuOpen ||
       isSettingsOpen ||
       isHowToPlayOpen ||
@@ -418,6 +422,9 @@ export default function App() {
     gameState.character.alive,
     gameState.status,
     activeTab,
+    isStatsModalOpen,
+    isAchievementsOpen,
+    isLifeChronicleOpen,
     isPauseMenuOpen,
     isSettingsOpen,
     isHowToPlayOpen,
@@ -478,20 +485,8 @@ export default function App() {
 
     activeSessionRef.current =
       loaded.commitToken || Phase88SaveAndSettingsEngine.getActiveSessionToken(slotId);
-    engineRef.current!.loadState(loaded.record.gameState);
-    const st = engineRef.current!.getState();
+    const st = engineRef.current!.loadSlotState(loaded.record.gameState);
     st.activeSlotId = slotId;
-    if (st.pendingEvent) {
-      st.playbackMode = 'PAUSED_BY_CHOICE';
-    } else if (
-      st.phase104?.activeMilestonePresentation &&
-      st.phase104.activeMilestonePresentation.acknowledgementStatus !== 'ACKNOWLEDGED'
-    ) {
-      st.playbackMode = 'PAUSED_BY_MILESTONE';
-    } else {
-      st.playbackMode = 'MANUAL';
-      st.wasAutoRunning = false;
-    }
     setGameState(structuredClone(st));
     setActiveTab('main');
     setIsPauseMenuOpen(false);
@@ -810,8 +805,12 @@ export default function App() {
   };
 
   const handleContinueAfterChoice = () => {
-    if (!engineRef.current) return;
-    engineRef.current.continueAfterChoiceOutcome();
+    const engine = engineRef.current;
+    const current = engine?.getState();
+    if (!engine || !current || !gameState.lastOutcomeBanner ||
+        current.sessionId !== gameState.sessionId || current.tick !== gameState.tick ||
+        current.lastOutcomeBanner?.eventId !== gameState.lastOutcomeBanner.eventId) return;
+    engine.continueAfterChoiceOutcome();
     syncStateFromEngine(true);
   };
 
@@ -1380,7 +1379,7 @@ export default function App() {
                       Phase88SaveAndSettingsEngine.getActiveSessionToken(
                         currentGameplaySlotId
                       );
-                    engineRef.current!.loadState(res.record.gameState);
+                    engineRef.current!.loadSlotState(res.record.gameState);
                     setGameState(structuredClone(engineRef.current!.getState()));
                     refreshSlotsAndArchive();
                     showToast(
@@ -1784,14 +1783,7 @@ export default function App() {
                 state={gameState}
                 onBeginNewLife={() => {
                   if (!engineRef.current) return;
-                  engineRef.current.completeIsekaiPrologue();
-                  if (
-                    globalSettings.autoStartOnNewLife &&
-                    !engineRef.current.getState().pendingEvent
-                  ) {
-                    engineRef.current.getState().playbackMode = 'RUNNING';
-                    engineRef.current.getState().wasAutoRunning = true;
-                  }
+                  engineRef.current.completeIsekaiPrologue(globalSettings.autoStartOnNewLife);
                   syncStateFromEngine(true);
                   if (
                     globalSettings.showBeginnerTips &&
@@ -1831,9 +1823,13 @@ export default function App() {
                 milestone={gameState.phase104.activeMilestonePresentation}
                 isIsekai={isIsekai}
                 onDismiss={(milestoneId) => {
-                  if (!engineRef.current) return;
-                  engineRef.current.acknowledgeMilestonePresentation({ milestoneId });
-                  syncStateFromEngine(false);
+                  const engine = engineRef.current;
+                  if (!engine || engine.getState().sessionId !== gameState.sessionId) return;
+                  const result = engine.acknowledgeMilestonePresentation({
+                    milestoneId,
+                    presentationId: gameState.phase104?.activeMilestonePresentation?.presentationId
+                  });
+                  if (result.acknowledged) syncStateFromEngine(true);
                 }}
               />
             )}

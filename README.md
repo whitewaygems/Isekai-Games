@@ -11,7 +11,9 @@
 | **Game Title** | ONE LIFE, TWO WORLDS (ชีวิตเดียว สองโลก) |
 | **Game Version** | `1.0.0` (Official Release Ready) |
 | **Build Version** | `1.0.0-build.105` |
-| **Save Schema Version** | `10.5.0` |
+| **Game Engine / Narrative Engine** | `3.0.0` / `3.0.0` |
+| **โครงสร้างข้อมูลภายในเอนจิน** | `12.10.0` ใน `gameState.engine2.schemaVersion` |
+| **โครงสร้างช่องเซฟ** | `10.5.0` ใน `SaveMetadata.saveVersion` |
 | **Content Version** | `1.0.0-offline-thai` |
 | **Balance Version** | `10.2.1` |
 | **Asset Cache Version** | `1.0.0-pwa-cache-v1` |
@@ -37,7 +39,7 @@
 
 ## 3. ข้อกำหนดระบบและการติดตั้ง (Environment & Setup)
 
-- **Node.js**: รุ่น 18.x หรือ 20.x ขึ้นไป
+- แนะนำ **Node.js 24** สำหรับการพัฒนาและทดสอบเกม
 - **npm**: รุ่น 9.x ขึ้นไป
 - **เว็บเบราว์เซอร์ที่รองรับ**: Chrome, Edge, Safari, Firefox (รองรับหน้าจอแนวตั้ง Mobile Portrait ตั้งแต่ 320px–480px ตลอดจน Tablet และ Desktop)
 
@@ -52,6 +54,9 @@ npm run dev
 
 # 3. ตรวจสอบ TypeScript Type Checking
 npm run typecheck
+
+# ตรวจการย้ายเซฟ การเล่นต่อ และเส้นเรื่อง Phase 12
+npm run test:stability
 
 # 4. รันชุดทดสอบความพร้อมรุ่น 1.0 (Phase 10.5 Release Readiness & 2,000-Life Regression Suite)
 npm test
@@ -79,17 +84,28 @@ npm run preview
 
 ---
 
-## 5. เอกสารประกอบรุ่น 1.0.0 (Release Documentation)
+## 5. ค้นหาเอกสารตามงาน
+
+### เล่นเกมและดูแลเซฟ
+
+- [`PLAYER_GUIDE.md`](./PLAYER_GUIDE.md) — คู่มือการเล่นฉบับสมบูรณ์สำหรับผู้เล่น
+- [`BACKUP_AND_RECOVERY.md`](./BACKUP_AND_RECOVERY.md) — คู่มือการสำรองและกู้คืนข้อมูลสำหรับผู้เล่น
+- [`KNOWN_ISSUES.md`](./KNOWN_ISSUES.md) — ข้อจำกัดที่ทราบและรายการดูแลรักษาหลังเปิดตัว
+- [`PRIVACY_INFORMATION.md`](./PRIVACY_INFORMATION.md) — ข้อมูลความเป็นส่วนตัวและการทำงานของเครือข่าย
+
+### พัฒนาและทดสอบ
+
+- [ตรวจการเล่นต่อและเส้นเรื่อง](./docs/testing/playback.md) — จุดที่ควรตรวจเมื่อเปลี่ยนระบบเวลา หน้าต่างเหตุการณ์ หรือการโหลดเซฟ
+- [`SAVE_FORMAT.md`](./SAVE_FORMAT.md) — โครงสร้างข้อมูลไฟล์บันทึกและกฎการอัปเกรดข้ามเวอร์ชัน
+- [`DEPLOYMENT_GUIDE.md`](./DEPLOYMENT_GUIDE.md) — คู่มือการเตรียมติดตั้งสำหรับระบบ Static Web / PWA
+- [`THIRD_PARTY_LICENSES.md`](./THIRD_PARTY_LICENSES.md) — รายการไลบรารี ฟอนต์ และสัญญาอนุญาตทั้งหมด
+
+### ประวัติรุ่นและผลตรวจเดิม
+
+รายงานกลุ่มนี้บันทึกผล ณ รุ่นที่ระบุ หากแก้เอนจินให้รันชุดทดสอบของรุ่นปัจจุบันอีกครั้ง
 
 - [`CHANGELOG.md`](./CHANGELOG.md) — ประวัติการพัฒนาตั้งแต่รุ่นเริ่มต้นจนถึง Version 1.0.0
-- [`PLAYER_GUIDE.md`](./PLAYER_GUIDE.md) — คู่มือการเล่นฉบับสมบูรณ์สำหรับผู้เล่น
-- [`KNOWN_ISSUES.md`](./KNOWN_ISSUES.md) — ข้อจำกัดที่ทราบและรายการดูแลรักษาหลังเปิดตัว
-- [`SAVE_FORMAT.md`](./SAVE_FORMAT.md) — โครงสร้างข้อมูลไฟล์บันทึกและกฎการอัปเกรดข้ามเวอร์ชัน
-- [`BACKUP_AND_RECOVERY.md`](./BACKUP_AND_RECOVERY.md) — คู่มือการสำรองและกู้คืนข้อมูลสำหรับผู้เล่น
 - [`TEST_REPORT.md`](./TEST_REPORT.md) — รายงานผลการทดสอบอัตโนมัติและผลจำลอง 2,000 ชีวิต
 - [`RELEASE_CHECKLIST.md`](./RELEASE_CHECKLIST.md) — ตารางตรวจสอบ 14 Release Gates
 - [`RELEASE_REPORT.md`](./RELEASE_REPORT.md) — บันทึกการปล่อยรุ่น Version 1.0.0 (Release Notes ภาษาไทย)
-- [`PRIVACY_INFORMATION.md`](./PRIVACY_INFORMATION.md) — ข้อมูลความเป็นส่วนตัวและการทำงานของเครือข่าย
-- [`THIRD_PARTY_LICENSES.md`](./THIRD_PARTY_LICENSES.md) — รายการไลบรารี ฟอนต์ และสัญญาอนุญาตทั้งหมด
-- [`DEPLOYMENT_GUIDE.md`](./DEPLOYMENT_GUIDE.md) — คู่มือการเตรียมติดตั้งสำหรับระบบ Static Web / PWA
 - [`PHASE_10_5_FINAL_RELEASE_REPORT.md`](./PHASE_10_5_FINAL_RELEASE_REPORT.md) — รายงานสรุปผลการตรวจสอบทางวิศวกรรมครบ 52 หัวข้อ
