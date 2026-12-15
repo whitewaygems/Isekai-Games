@@ -227,6 +227,12 @@ export class EventEngine {
       return null;
     }
 
+    // Leave interactive story nodes to LifeSimulationEngine's dedicated fallback.
+    if (!forcedEventId) {
+      const chronicle = Phase1051ChildhoodEventDirector.tryChronicle(state, rng);
+      if (chronicle) return chronicle;
+    }
+
     // 3b. Phase 9.9 Dynamic Story Director & Procedural Narrative Blending (respecting semantic cooldowns)
     const p99 = state.phase99Narrative;
     const hasReadyArcStage = (p99?.storyThreads || []).some(

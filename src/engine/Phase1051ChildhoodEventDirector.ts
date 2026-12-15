@@ -1,3 +1,4 @@
+import { selectChronicle, recordChronicle } from './narrative3/director';
 import {
   ActiveEventInstance,
   ChildhoodDevelopmentMemoryState,
@@ -294,10 +295,11 @@ export class Phase1051ChildhoodEventDirector {
         rolling12MonthOptionalCount: rolling12,
         rolling12MonthTargetMax: 6,
         monthsSinceLastOptional: monthsSinceLast,
-        minMonthsSpacingTarget: 1,
+        minMonthsSpacingTarget: 2,
         monthlyTriggerChance: 0.26,
-        allowedForOptional: !alreadyHadOptionalThisMonth,
-        blockReason: alreadyHadOptionalThisMonth ? 'BUDGET_EXCEEDED' : null
+        allowedForOptional: !alreadyHadOptionalThisMonth && rolling12 < 6 && monthsSinceLast >= 2,
+        blockReason: alreadyHadOptionalThisMonth || rolling12 >= 6 ? 'BUDGET_EXCEEDED' :
+          monthsSinceLast < 2 ? 'PACING_SPACING_ACTIVE' : null
       };
     }
 
@@ -839,6 +841,9 @@ export class Phase1051ChildhoodEventDirector {
       }
     }
 
+    const chronicle = this.tryChronicle(state, rng);
+    if (chronicle) return { handled: true, event: chronicle };
+
     // 3b. Collect eligible Phase 10.5.1 Childhood Archetypes (Common + World + Era)
     const world = state.character.world;
     const isPostFirstGate = Boolean(state.world.firstGateOpened || state.worldMilestones?.firstGateTriggered);
@@ -1245,6 +1250,21 @@ export class Phase1051ChildhoodEventDirector {
       }
     }
 
+    this.recordPresentation(state, queueCategory);
+    return inst;
+  }
+
+  public static tryChronicle(state: GameState, rng: SeededRNG): ActiveEventInstance | null {
+    const event = selectChronicle(state, rng);
+    if (!event) return null;
+    state.eventCooldowns[event.eventId] = state.tick;
+    if (!state.storyMemory.eventHistory.includes(event.eventId)) state.storyMemory.eventHistory.push(event.eventId);
+    this.recordPresentation(state, 'OPTIONAL');
+    return event;
+  }
+
+  private static recordPresentation(state: GameState, queueCategory: EventQueueCategory1051) {
+    const dir = this.ensureDirectorState(state);
     if (queueCategory === 'MANDATORY') {
       if (!dir.mandatoryDecisionMonths.includes(state.tick)) {
         dir.mandatoryDecisionMonths.push(state.tick);
@@ -1255,8 +1275,6 @@ export class Phase1051ChildhoodEventDirector {
       }
       dir.lastOptionalDecisionWorldMonth = state.tick;
     }
-
-    return inst;
   }
 
   /**
@@ -1300,6 +1318,8 @@ export class Phase1051ChildhoodEventDirector {
     // Remove from mandatoryQueue/scheduledQueue if present
     dir.mandatoryQueue = dir.mandatoryQueue.filter((q) => q.eventId !== active.eventId);
     dir.scheduledQueue = dir.scheduledQueue.filter((q) => q.eventId !== active.eventId);
+
+    if (succeeded) recordChronicle(state, active, choice.id);
 
     // Update Childhood Development Memory from Phase 10.5.1 standalone archetypes
     const meta = META_BY_ID[active.eventId];
