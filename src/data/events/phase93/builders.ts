@@ -147,10 +147,17 @@ export function buildPhase93StandaloneEvents(seeds: Phase93OrgEventSeed[]): Game
         actionBadgeThai: 'ประเมินอย่างรอบคอบ',
         difficulty: 0,
         primaryStat: 'sense',
-        shortTermPreview: 'ลดความเสี่ยงเฉพาะหน้าและเก็บข้อมูลเพิ่ม',
+        shortTermPreview: 'ลดความเสี่ยงเฉพาะหน้าและเก็บข้อมูลเพิ่ม (อาจเสียโอกาสสร้างชื่อเสียง)',
         longTermPreview: 'รักษาความมั่นคงส่วนตัวและตำแหน่งงาน',
         successOutcome: {
-          statChanges: s.cautiousStats,
+          statChanges: (() => {
+            const hasCost = Object.entries(s.cautiousStats).some(
+              ([k, v]) => (k === 'stress' ? v > 0 : v < 0)
+            );
+            return hasCost
+              ? s.cautiousStats
+              : { ...s.cautiousStats, stress: Math.min(s.cautiousStats.stress ?? -2, -2), fame: -1 };
+          })(),
           setFlags: [`${s.id}_prudent_done`],
           narrativeText: s.cautiousOutcomeText,
         },
@@ -312,12 +319,12 @@ export function buildPhase93ChainEvents(themes: Phase93OrgChainTheme[]): GameEve
           actionBadgeThai: 'สายรัดกุมและประคองสถานการณ์',
           difficulty: 0,
           primaryStat: 'vit',
-          shortTermPreview: 'เลือกทางปลอดภัยเพื่อลดความเสียหายและเก็บข้อมูล',
+          shortTermPreview: 'เลือกทางปลอดภัยเพื่อลดความเสียหายและเก็บข้อมูล (เสียจังหวะสร้างผลงาน)',
           longTermPreview: 'ประคองสถานะปัจจุบันโดยไม่เสี่ยงเกินตัว',
           successOutcome: {
             statChanges: isFinal
-              ? { vit: 3, sense: 3, stress: -6, mood: 4 }
-              : { sense: 2, stress: -3 },
+              ? { vit: 3, sense: 3, stress: -6, mood: 4, fame: -2 }
+              : { sense: 2, stress: -3, fame: -1 },
             setFlags: [
               `${t.flagPrefix}_s${step}_done`,
               `${t.flagPrefix}_branch_prudent`,

@@ -85,14 +85,30 @@ function buildPhase6Event(bp: Phase6EventBlueprint): GameEventDefinition {
       {
         id: `${bp.id}_c2`,
         text: bp.choiceBText,
-        difficulty: 0,
+        difficulty:
+          bp.category === 'childhood' ||
+          (bp.maxAgeYears !== undefined && bp.maxAgeYears <= 11) ||
+          Object.entries(bp.choiceBStats).some(([k, v]) => (k === 'stress' ? v > 0 : v < 0))
+            ? 0
+            : Math.max(12, Math.round(bp.difficulty * 0.4)),
+        primaryStat: 'sense',
         shortTermPreview: bp.choiceBShort,
         longTermPreview: bp.choiceBLong,
         successOutcome: {
           statChanges: bp.choiceBStats,
           setFlags: [bp.choiceBFlag],
           narrativeText: bp.choiceBSuccessText
-        }
+        },
+        failureOutcome:
+          bp.category === 'childhood' ||
+          (bp.maxAgeYears !== undefined && bp.maxAgeYears <= 11) ||
+          Object.entries(bp.choiceBStats).some(([k, v]) => (k === 'stress' ? v > 0 : v < 0))
+            ? undefined
+            : {
+                statChanges: { sense: 1, stress: 2 },
+                setFlags: [bp.choiceBFlag],
+                narrativeText: `${bp.choiceBSuccessText} แม้ผลลัพธ์จะเรียบง่ายกว่าที่ตั้งใจไว้เล็กน้อย`
+              }
       }
     ]
   };

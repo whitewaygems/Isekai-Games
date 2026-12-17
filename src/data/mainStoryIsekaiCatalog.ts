@@ -174,8 +174,8 @@ export const ISEKAI_MAIN_STORY_NODES: StoryNodeDefinition[] = [
         shortTermPreview: 'ปลอดภัย · ไม่เสี่ยงอันตราย',
         longTermPreview: 'ปล่อยให้หอคอยจอมเวทดำเนินการสำรวจตามลำพัง',
         successOutcome: {
-          statChanges: { int: 2, mood: 2 },
-          narrativeText: 'คุณจดจำข่าวความผิดปกติของมานาไว้ในใจและใช้ชีวิตของตนต่อไป'
+          statChanges: { int: 2, mood: 2, fame: -1 },
+          narrativeText: 'คุณจดจำข่าวความผิดปกติของมานาไว้ในใจและใช้ชีวิตของตนต่อไป แม้จะพลาดโอกาสสร้างชื่อกับคณะสำรวจ'
         }
       }
     ],
@@ -249,24 +249,30 @@ export const ISEKAI_MAIN_STORY_NODES: StoryNodeDefinition[] = [
         id: 'c_ms_ise_a1n2_trade_relics',
         text: 'ลงทุนค้าขายเสบียงและรับซื้อวัตถุโบราณรอบค่ายสำรวจ (60 เหรียญ)',
         requirements: { minMoney: 60 },
-        difficulty: 0,
-        shortTermPreview: 'ลงทุน 60 เหรียญ · รับกำไรการค้า 120 เหรียญ',
+        difficulty: 20,
+        primaryStat: 'int',
+        shortTermPreview: 'ลงทุน 60 เหรียญ · มีโอกาสทำกำไรการค้า 120 เหรียญหรือขาดทุนบางส่วน',
         longTermPreview: 'กระตุ้นเศรษฐกิจและสร้างเส้นสายกับกิลด์นักผจญภัย',
         successOutcome: {
           statChanges: { money: 60, int: 2, fame: 4 },
           setFlags: ['ms_isekai_merchant_ruins_backer'],
           worldChanges: { economy: 4 },
           narrativeText: 'ขบวนสินค้าของคุณทำกำไรงามจากการส่งเสบียงให้ค่ายสำรวจซากโบราณ!'
+        },
+        failureOutcome: {
+          statChanges: { money: -30, stress: 4 },
+          setFlags: ['ms_isekai_merchant_ruins_backer'],
+          narrativeText: 'ขบวนเสบียงล่าช้าจากมอนสเตอร์ระหว่างทางจนขาดทุนเล็กน้อย แต่คุณยังสร้างเส้นสายไว้ในค่ายสำรวจได้'
         }
       },
       {
         id: 'c_ms_ise_a1n2_stay_away',
         text: 'หลีกเลี่ยงพื้นที่ซากโบราณที่มีอันตรายและทำงานในเมือง',
         difficulty: 0,
-        shortTermPreview: 'ปลอดภัย · ไม่เสี่ยงกับดักโบราณ',
+        shortTermPreview: 'ปลอดภัย · ไม่เสี่ยงกับดักโบราณ แต่พลาดโอกาสสร้างชื่อเสียง',
         longTermPreview: 'กิลด์นักผจญภัยและตัวแทนผู้กล้าเป็นผู้รับผิดชอบการสำรวจ',
         successOutcome: {
-          statChanges: { vit: 2 },
+          statChanges: { vit: 2, fame: -1 },
           narrativeText: 'คุณเลือกทำงานในเมืองอย่างปลอดภัยและติดตามข่าวจากป้ายประกาศกิลด์'
         }
       }
@@ -454,7 +460,7 @@ export const ISEKAI_MAIN_STORY_NODES: StoryNodeDefinition[] = [
         shortTermPreview: 'สร้างสายสัมพันธ์กับตัวแทนผู้กล้า · ได้รับความไว้วางใจ',
         longTermPreview: 'ตัวแทนผู้กล้า NPC จะแข็งแกร่งขึ้นในการรับมือวิกฤตยุคถัดไป',
         successOutcome: {
-          statChanges: { fame: 6, mood: 6 },
+          statChanges: { fame: 6, mood: 6, stress: 4 },
           setFlags: ['ms_npc_is_primary_hero', 'ms_supported_npc_hero', 'ms_isekai_act2_unlocked'],
           npcEffects: {
             role: 'rival',
@@ -675,8 +681,8 @@ export const ISEKAI_MAIN_STORY_NODES: StoryNodeDefinition[] = [
         shortTermPreview: 'ปลอดภัย · ไม่เข้าไปพัวพันการเมืองระดับประเทศ',
         longTermPreview: 'แม่ทัพและผู้ปกครองอาณาจักรตัดสินใจตามดุลอำนาจจริง',
         successOutcome: {
-          statChanges: { mood: 3, vit: 2 },
-          narrativeText: 'คุณดูแลครอบครัวและกิจการของตนอย่างรอบคอบท่ามกลางกระแสข่าวการเคลื่อนทัพ'
+          statChanges: { mood: 3, vit: 2, fame: -2 },
+          narrativeText: 'คุณดูแลครอบครัวและกิจการของตนอย่างรอบคอบท่ามกลางกระแสข่าวการเคลื่อนทัพ แม้จะลดบทบาทในสายตาชนชั้นนำลง'
         }
       }
     ],
@@ -1686,7 +1692,7 @@ export const ISEKAI_MAIN_STORY_NODES: StoryNodeDefinition[] = [
         shortTermPreview: 'สถาปนาสันติภาพและการค้าระหว่างอาณาจักร',
         longTermPreview: 'บรรลุฉากจบหลัก "สนธิสัญญาสันติภาพสามอาณาจักร"',
         successOutcome: {
-          statChanges: { fame: 20, mood: 15, money: 250 },
+          statChanges: { fame: 20, mood: 15, money: 250, stress: 8 },
           setFlags: ['ending_isekai_peaceful_accord', 'main_story_ended'],
           worldChanges: { stability: 22, economy: 20, warTension: -35 },
           narrativeText:
@@ -1700,7 +1706,7 @@ export const ISEKAI_MAIN_STORY_NODES: StoryNodeDefinition[] = [
         shortTermPreview: 'สถาปนาจักรวรรดิรวมศูนย์อันเกรียงไกร',
         longTermPreview: 'บรรลุฉากจบหลัก "อาณาจักรรวมเป็นหนึ่งภายใต้มงกุฎผลึก"',
         successOutcome: {
-          statChanges: { fame: 25, str: 3, money: 300 },
+          statChanges: { fame: 25, str: 3, money: 300, hp: -8, stress: 10 },
           setFlags: ['ending_isekai_unified_crown', 'main_story_ended'],
           worldChanges: { stability: 20, publicSafety: 22, warTension: -40 },
           narrativeText:
@@ -1772,7 +1778,7 @@ export const ISEKAI_MAIN_STORY_NODES: StoryNodeDefinition[] = [
         shortTermPreview: 'ฟื้นฟูธรรมชาติและพลังเวทบริสุทธิ์ทั่วทวีป',
         longTermPreview: 'บรรลุฉากจบหลัก "การฟื้นฟูสมดุลชีพจรมานาโลก"',
         successOutcome: {
-          statChanges: { mana: 6, int: 4, fame: 20 },
+          statChanges: { mana: 6, int: 4, fame: 20, hp: -8, stress: 8 },
           setFlags: ['ending_isekai_mana_equilibrium', 'main_story_ended'],
           worldChanges: { stability: 25, threatLevel: -30, economy: 18 },
           narrativeText:
@@ -1786,7 +1792,7 @@ export const ISEKAI_MAIN_STORY_NODES: StoryNodeDefinition[] = [
         shortTermPreview: 'เปลี่ยนผ่านสังคมสู่ยุคแห่งวิทยาการและปัญญามนุษย์',
         longTermPreview: 'บรรลุฉากจบหลัก "การสลายระบบเวทมนตร์โบราณ"',
         successOutcome: {
-          statChanges: { int: 6, money: 250, fame: 18 },
+          statChanges: { int: 6, money: 250, fame: 18, mana: -4, stress: 6 },
           setFlags: ['ending_isekai_fading_magic', 'main_story_ended'],
           worldChanges: { economy: 20, threatLevel: -35, stability: 15 },
           narrativeText:
@@ -1856,7 +1862,7 @@ export const ISEKAI_MAIN_STORY_NODES: StoryNodeDefinition[] = [
         shortTermPreview: 'สร้างฐานที่มั่นที่ปลอดภัยให้ผู้คน',
         longTermPreview: 'บันทึกฉากจบ "ยุคสมัยแห่งสงครามยืดเยื้อ"',
         successOutcome: {
-          statChanges: { fame: 18, str: 3, vit: 3 },
+          statChanges: { fame: 18, str: 3, vit: 3, hp: -10, stress: 8 },
           setFlags: ['ending_isekai_endless_war', 'main_story_ended'],
           worldChanges: { publicSafety: 8, stability: 4 },
           narrativeText:
@@ -1870,7 +1876,7 @@ export const ISEKAI_MAIN_STORY_NODES: StoryNodeDefinition[] = [
         shortTermPreview: 'รักษาเปลวไฟแห่งความหวังของมนุษยชาติ',
         longTermPreview: 'บันทึกฉากจบ "รัตติกาลแห่งหุบเหวครองทวีป"',
         successOutcome: {
-          statChanges: { fame: 15, sense: 4, mood: 5 },
+          statChanges: { fame: 15, sense: 4, mood: 5, hp: -8, stress: 12 },
           setFlags: ['ending_isekai_abyss_triumph', 'main_story_ended'],
           worldChanges: { publicSafety: 4 },
           narrativeText:
@@ -1952,9 +1958,9 @@ export const ISEKAI_SIDE_STORY_NODES: StoryNodeDefinition[] = [
         shortTermPreview: 'ปลอดภัย · ได้รับค่าตอบแทนเล็กน้อย',
         longTermPreview: 'หัวหน้านักวิจัยเป็นผู้เก็บรักษาคัมภีร์',
         successOutcome: {
-          statChanges: { money: 40 },
+          statChanges: { money: 40, fame: -1 },
           setFlags: ['side_ise_grimoire_tower_kept'],
-          narrativeText: 'คุณส่งมอบเบาะแสให้หอคอยจอมเวทและได้รับเงินรางวัลนำส่ง'
+          narrativeText: 'คุณส่งมอบเบาะแสให้หอคอยจอมเวทและได้รับเงินรางวัลนำส่ง โดยสละสิทธิ์การมีชื่อในผลงานวิจัย'
         }
       }
     ],
@@ -2059,7 +2065,7 @@ export const ISEKAI_SIDE_STORY_NODES: StoryNodeDefinition[] = [
         shortTermPreview: 'เพิ่มความปลอดภัยสาธารณะและชื่อเสียง',
         longTermPreview: 'จบสายเนื้อเรื่องคัมภีร์ดาราแบบมรดกปัญญาเพื่อส่วนรวม',
         successOutcome: {
-          statChanges: { int: 4, fame: 12, mood: 8 },
+          statChanges: { int: 4, fame: 12, mood: 8, stress: 6 },
           setFlags: ['side_arc_isekai_grimoire_good_end'],
           worldChanges: { publicSafety: 6, stability: 4 },
           narrativeText: 'องค์ความรู้จากคัมภีร์ถูกนำมาสร้างม่านพลังคุ้มครองเมืองให้ปลอดภัยยิ่งขึ้น!'
@@ -2069,12 +2075,12 @@ export const ISEKAI_SIDE_STORY_NODES: StoryNodeDefinition[] = [
         id: 'c_side_ise_grim3_monopolize',
         text: 'เก็บความลับบทเวทโจมตีขั้นสูงไว้ใช้เฉพาะตนเองและกลุ่มพันธมิตร',
         difficulty: 0,
-        shortTermPreview: 'พลังเวทส่วนตัวเพิ่มขึ้นอย่างมาก',
+        shortTermPreview: 'พลังเวทส่วนตัวเพิ่มขึ้นอย่างมาก แต่ถูกหอคอยจอมเวทระแวง',
         longTermPreview: 'จบสายเนื้อเรื่องคัมภีร์ดาราแบบผู้ถือครองศาสตร์ลับ',
         successOutcome: {
-          statChanges: { mana: 8, str: 3 },
+          statChanges: { mana: 8, str: 3, fame: -5, stress: 5 },
           setFlags: ['side_arc_isekai_grimoire_secret_end'],
-          narrativeText: 'คุณซึมซับแก่นเวทดาราต้องห้ามไว้เป็นไพ่ตายเฉพาะตัว!'
+          narrativeText: 'คุณซึมซับแก่นเวทดาราต้องห้ามไว้เป็นไพ่ตายเฉพาะตัว ท่ามกลางสายตาหวาดระแวงจากสภาจอมเวท!'
         }
       }
     ],
@@ -2119,14 +2125,20 @@ export const ISEKAI_SIDE_STORY_NODES: StoryNodeDefinition[] = [
         id: 'c_side_ise_car1_invest',
         text: 'ร่วมเดินทางและลงทุนเปิดเส้นทางคาราวานสายใหม่ (60 เหรียญ)',
         requirements: { minMoney: 60 },
-        difficulty: 0,
-        shortTermPreview: 'จ่าย 60 เหรียญ · เปิดโอกาสทางธุรกิจระยะยาว',
+        difficulty: 22,
+        primaryStat: 'int',
+        shortTermPreview: 'ลงทุน 60 เหรียญ · ลุ้นผลกำไรและโอกาสทางธุรกิจระยะยาว',
         longTermPreview: 'เริ่มต้นสายเนื้อเรื่องเส้นทางการค้าเซฟีเรีย',
         successOutcome: {
           statChanges: { money: 40, fame: 5, int: 2 },
           setFlags: ['side_ise_caravan_started'],
           worldChanges: { economy: 3 },
           narrativeText: 'การเดินทางเที่ยวแรกประสบความสำเร็จและทำกำไรกลับมาอย่างงดงาม!'
+        },
+        failureOutcome: {
+          statChanges: { money: -45, stress: 5 },
+          setFlags: ['side_ise_caravan_started'],
+          narrativeText: 'พายุทรายทำให้ขบวนสินค้าเที่ยวแรกเสียหายจนขาดทุนบางส่วน แต่ยังเปิดเส้นทางสำรวจได้สำเร็จ'
         }
       },
       {
@@ -2256,7 +2268,7 @@ export const ISEKAI_SIDE_STORY_NODES: StoryNodeDefinition[] = [
         shortTermPreview: 'รับเงินปันผล 200 เหรียญและชื่อเสียงระดับทวีป',
         longTermPreview: 'จบสายเนื้อเรื่องคาราวานด้วยการสร้างเมืองท่ามนุษยธรรม',
         successOutcome: {
-          statChanges: { money: 200, fame: 14, mood: 10 },
+          statChanges: { money: 200, fame: 14, mood: 10, stress: 6 },
           setFlags: ['side_arc_isekai_caravan_freeport_end'],
           worldChanges: { economy: 8, stability: 6 },
           narrativeText: 'เซฟีเรียกลายเป็นศูนย์กลางการค้าและที่พึ่งพิงทางเศรษฐกิจของผู้คนทั่วทั้งทวีป!'
@@ -2266,12 +2278,12 @@ export const ISEKAI_SIDE_STORY_NODES: StoryNodeDefinition[] = [
         id: 'c_side_ise_car3_syndicate',
         text: 'รวมศูนย์สัมปทานการค้าเพื่อสร้างเครือข่ายทุนผู้มั่งคั่ง',
         difficulty: 0,
-        shortTermPreview: 'รับผลกำไรมหาศาล 380 เหรียญ',
+        shortTermPreview: 'รับผลกำไรมหาศาล 380 เหรียญ · เพิ่มความตึงเครียดทางสังคม',
         longTermPreview: 'จบสายเนื้อเรื่องคาราวานในฐานะเจ้าสัวใหญ่แห่งทวีป',
         successOutcome: {
-          statChanges: { money: 380, int: 3, fame: 6 },
+          statChanges: { money: 380, int: 3, fame: 6, stress: 4 },
           setFlags: ['side_arc_isekai_caravan_tycoon_end'],
-          worldChanges: { economy: 6 },
+          worldChanges: { economy: 6, stability: -4 },
           narrativeText: 'คุณก้าวขึ้นเป็นผู้ถือหุ้นใหญ่ของเครือข่ายการค้าที่ทรงอิทธิพลที่สุดในเอลโดรา!'
         }
       }
@@ -2333,9 +2345,10 @@ export const ISEKAI_SIDE_STORY_NODES: StoryNodeDefinition[] = [
         shortTermPreview: 'รับเงิน 90 เหรียญ',
         longTermPreview: 'ความสัมพันธ์กับผู้พิทักษ์พงไพรลดลง',
         successOutcome: {
-          statChanges: { money: 90 },
+          statChanges: { money: 90, fame: -3 },
           setFlags: ['side_ise_sylvania_exploited'],
-          narrativeText: 'คุณนำแก่นไม้เวทหายากมาขายได้กำไรงาม'
+          worldChanges: { stability: -2 },
+          narrativeText: 'คุณนำแก่นไม้เวทหายากมาขายได้กำไรงาม แต่สร้างความไม่พอใจแก่ผู้พิทักษ์พงไพรอย่างหนัก'
         }
       }
     ],
@@ -2440,7 +2453,7 @@ export const ISEKAI_SIDE_STORY_NODES: StoryNodeDefinition[] = [
         shortTermPreview: 'VIT +5 · HP ฟื้นฟู · ความปลอดภัยของโลกเพิ่มขึ้น',
         longTermPreview: 'จบสายเนื้อเรื่องซิลวาเนียด้วยพันธมิตรพงไพรถาวร',
         successOutcome: {
-          statChanges: { vit: 5, hp: 20, fame: 12 },
+          statChanges: { vit: 5, hp: 20, fame: 12, stress: 5 },
           setFlags: ['side_arc_isekai_sylvania_harmony_end'],
           worldChanges: { publicSafety: 6, threatLevel: -5 },
           narrativeText: 'พรจากมหาพฤกษาเสริมพลังชีวิตให้คุณและกางม่านพลังธรรมชาติคุ้มครองพรมแดน!'
@@ -2453,7 +2466,7 @@ export const ISEKAI_SIDE_STORY_NODES: StoryNodeDefinition[] = [
         shortTermPreview: 'รับเงิน 220 เหรียญและสมุนไพรล้ำค่า',
         longTermPreview: 'จบสายเนื้อเรื่องซิลวาเนียด้วยข้อตกลงการค้าสมุนไพร',
         successOutcome: {
-          statChanges: { money: 220, int: 3, fame: 8 },
+          statChanges: { money: 220, int: 3, fame: 8, stress: 4, mood: -2 },
           setFlags: ['side_arc_isekai_sylvania_trade_end'],
           worldChanges: { economy: 6 },
           narrativeText: 'ข้อตกลงการค้าสมุนไพรสร้างความมั่งคั่งให้ทั้งสองดินแดนอย่างยั่งยืน!'

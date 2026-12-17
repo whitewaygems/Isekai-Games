@@ -26,7 +26,7 @@ export const HUNTER_EVENTS: GameEventDefinition[] = [
         shortTermPreview: 'ยืนยันการตื่นพลัง (Awakening) และปลดล็อกทักษะประจำสายพลังเริ่มต้น',
         longTermPreview: 'เตรียมความพร้อมก่อนขึ้นทะเบียนฮันเตอร์อย่างเป็นทางการเมื่ออายุ 15 ปี',
         successOutcome: {
-          statChanges: { mana: 8, str: 4, agi: 4, sense: 5, mood: 15 },
+          statChanges: { mana: 8, str: 4, agi: 4, sense: 5, mood: 15, hp: -4, stress: 5 },
           setFlags: ['hunter_awakened', 'survived_first_gate_day'],
           grantSkillId: 'skill_ether_control',
           grantSkillExp: 45,
@@ -59,10 +59,10 @@ export const HUNTER_EVENTS: GameEventDefinition[] = [
         id: 'c_hunter_evacuate_study',
         text: 'พาครอบครัวอพยพเข้าหลุมหลบภัยและเรียนรู้การเอาชีวิตรอดในยุคสมัยแห่งเกต',
         difficulty: 0,
-        shortTermPreview: 'ปลอดภัยไร้บาดแผล เตรียมพร้อมสำหรับโลกยุคใหม่',
+        shortTermPreview: 'ปลอดภัยไร้บาดแผล เตรียมพร้อมสำหรับโลกยุคใหม่ (เครียดจากภาวะอพยพ)',
         longTermPreview: 'คนธรรมดาสามารถก้าวหน้าในสายนักวิจัย เจ้าหน้าที่สมาคม นักธุรกิจ หรือตื่นพลังภายหลัง (Late Awakening) ได้',
         successOutcome: {
-          statChanges: { int: 8, sense: 5, mood: 8, luck: 4 },
+          statChanges: { int: 8, sense: 5, mood: 8, luck: 4, stress: 4, fame: -1 },
           setFlags: ['survived_first_gate_day'],
           grantSkillId: 'skill_scholarship',
           grantSkillExp: 45,
@@ -92,7 +92,7 @@ export const HUNTER_EVENTS: GameEventDefinition[] = [
         longTermPreview: 'สามารถเข้าเคลียร์เกต ไต่แรงก์สู่ระดับ S และเป็นมาสเตอร์กิลด์',
         successOutcome: {
           changeCareerId: 'hunter_licensed_e',
-          statChanges: { str: 5, agi: 5, fame: 6, mood: 10 },
+          statChanges: { str: 5, agi: 5, fame: 6, mood: 10, hp: -4, stress: 5 },
           setFlags: ['chose_first_career'],
           narrativeText: 'คุณได้รับบัตรประจำตัวฮันเตอร์แม่เหล็กจากสมาคม พร้อมก้าวเข้าสู่สมรภูมิในรอยแยกมิติ!'
         }
@@ -105,7 +105,7 @@ export const HUNTER_EVENTS: GameEventDefinition[] = [
         longTermPreview: 'สะสมเงินทุน ประสบการณ์ดันเจี้ยน และมีโอกาสตื่นพลังภายหลัง',
         successOutcome: {
           changeCareerId: 'hunter_porter',
-          statChanges: { vit: 6, str: 4, sense: 4, money: 80 },
+          statChanges: { vit: 6, str: 4, sense: 4, money: 80, hp: -5, stress: 4 },
           setFlags: ['chose_first_career'],
           grantSkillId: 'skill_gate_cartography',
           grantSkillExp: 40,
@@ -120,7 +120,7 @@ export const HUNTER_EVENTS: GameEventDefinition[] = [
         longTermPreview: 'ก้าวหน้าด้วยสติปัญญาและเทคโนโลยีหินเวทโดยไม่ต้องเสี่ยงตายแนวหน้า',
         successOutcome: {
           changeCareerId: 'hunter_porter',
-          statChanges: { int: 8, sense: 5, money: 90 },
+          statChanges: { int: 8, sense: 5, money: 90, stress: 5 },
           setFlags: ['chose_first_career', 'research_intern_track'],
           grantSkillId: 'skill_core_engineering',
           grantSkillExp: 50,
@@ -135,7 +135,7 @@ export const HUNTER_EVENTS: GameEventDefinition[] = [
         longTermPreview: 'มุ่งสู่เส้นทางนักธุรกิจอุตสาหกรรมหินเวทและมหาเศรษฐีกลุ่มทุน',
         successOutcome: {
           changeCareerId: 'hunter_porter',
-          statChanges: { money: 120, int: 6, luck: 4, mood: 8 },
+          statChanges: { money: 120, int: 6, luck: 4, mood: 8, stress: 4, fame: -1 },
           setFlags: ['chose_first_career', 'civilian_business_track'],
           grantSkillId: 'skill_finance',
           grantSkillExp: 50,
@@ -198,8 +198,8 @@ export const HUNTER_EVENTS: GameEventDefinition[] = [
         shortTermPreview: 'ปลอดภัย 100% และได้รับเงินรางวัลแจ้งเบาะแส 200 เหรียญ',
         longTermPreview: 'ไม่เสี่ยงตายในวิหารลับ',
         successOutcome: {
-          statChanges: { money: 200, fame: 6 },
-          narrativeText: 'สมาคมฮันเตอร์ส่งทีมผู้ตรวจการระดับสูงมาปิดผนึกเกตวิปริต และมอบเงินรางวัลความรอบคอบให้คุณ'
+          statChanges: { money: 200, fame: 6, stress: 3, mood: -2 },
+          narrativeText: 'สมาคมฮันเตอร์ส่งทีมผู้ตรวจการระดับสูงมาปิดผนึกเกตวิปริตและสอบปากคำคุณก่อนมอบเงินรางวัล แม้คุณจะอดเสียดายปริศนาที่ทิ้งไว้เบื้องหลังไม่ได้'
         }
       }
     ]
@@ -225,7 +225,7 @@ export const HUNTER_EVENTS: GameEventDefinition[] = [
         shortTermPreview: 'ตื่นพลังสมบูรณ์และค่าสถานะทุกด้านพุ่งทะยาน',
         longTermPreview: 'สามารถเติบโตไร้ขีดจำกัดและเข้าสู่วิหารชั้นในสุดได้',
         successOutcome: {
-          statChanges: { str: 8, agi: 8, mana: 12, sense: 8, vit: 6, mood: 15 },
+          statChanges: { str: 8, agi: 8, mana: 12, sense: 8, vit: 6, mood: 15, hp: -10, stress: 8 },
           setFlags: ['hunter_awakened', 'reawakened_anomaly'],
           grantSkillId: 'skill_awakened_burst',
           grantSkillExp: 70,
@@ -588,8 +588,8 @@ export const HUNTER_EVENTS: GameEventDefinition[] = [
         shortTermPreview: 'รับเงินสด 350 เหรียญโดยไม่ต้องบริหารเอง',
         longTermPreview: 'ยุติบทบาทเจ้าของสิทธิบัตร',
         successOutcome: {
-          statChanges: { money: 350 },
-          narrativeText: 'คุณรับเช็คเงินสดก้อนงามและปล่อยให้บริษัทยักษ์ใหญ่ไปบริหารความเสี่ยงกันเอง'
+          statChanges: { money: 350, fame: -2 },
+          narrativeText: 'คุณรับเช็คเงินสดก้อนงามและปล่อยให้บริษัทยักษ์ใหญ่ไปบริหารความเสี่ยงกันเอง ทิ้งชื่อเสียงในฐานะผู้บุกเบิกให้กลุ่มทุนครอบครอง'
         }
       }
     ]
@@ -652,7 +652,7 @@ export const HUNTER_EVENTS: GameEventDefinition[] = [
         shortTermPreview: 'ได้รับเงินปันผล 2,200 เหรียญ และชื่อเสียงระดับประเทศ',
         longTermPreview: 'ยกระดับเศรษฐกิจและความมั่นคงของโลกยุคเกตอย่างถาวร',
         successOutcome: {
-          statChanges: { money: 2200, fame: 30, int: 6, mood: 25 },
+          statChanges: { money: 2200, fame: 30, int: 6, mood: 25, stress: 8 },
           setFlags: ['ether_energy_magnate'],
           worldChanges: { economy: 20, stability: 15, publicSafety: 10 },
           narrativeText: 'แม้ไม่ต้องกวัดแกว่งอาวุธในดันเจี้ยนทุกวัน แต่ปัญญาและวิสัยทัศน์ของ {playerName} ก็ได้เปลี่ยนโฉมหน้าโลกยุคเกตไปตลอดกาล!'
@@ -741,8 +741,8 @@ export const HUNTER_EVENTS: GameEventDefinition[] = [
     category: 'world_crisis',
     descriptionTemplate: 'สัญญาณเตือนภัยระดับสีแดงดังสนั่นทั่ว {cityName}! เกตที่ถูกปล่อยทิ้งไว้เกิน 7 วันในเขตการค้าเกิด "Dungeon Break" ฝูงหมาป่าอสูรพุ่งทะลักออกมากลางถนน!',
     requirements: { minAgeYears: 15 },
-    weight: 28,
-    cooldownMonths: 36,
+    weight: 38,
+    cooldownMonths: 24,
     choices: [
       {
         id: 'c_engage_break_monsters',
@@ -785,8 +785,8 @@ export const HUNTER_EVENTS: GameEventDefinition[] = [
     category: 'career',
     descriptionTemplate: 'ศูนย์ค้าหินเวทแห่ง {cityName} เปิดประมูลล็อตหินเวทที่ยังไม่ผ่านการคัดแยก ซึ่งอาจมีแก่นคริสตัลระดับสูงปะปนอยู่ (ราคา 180 เหรียญ)',
     requirements: { minAgeYears: 16, minStats: { money: 180 } },
-    weight: 25,
-    cooldownMonths: 36,
+    weight: 36,
+    cooldownMonths: 24,
     choices: [
       {
         id: 'c_scan_and_bid_cores',
@@ -814,8 +814,8 @@ export const HUNTER_EVENTS: GameEventDefinition[] = [
         shortTermPreview: 'รักษาเงินทุนไว้ครบถ้วน',
         longTermPreview: 'เรียนรู้กลไกราคาหินเวท',
         successOutcome: {
-          statChanges: { int: 1 },
-          narrativeText: 'คุณจดบันทึกสถิติราคาประมูลไว้ใช้วิเคราะห์แนวโน้มตลาดในครั้งหน้า'
+          statChanges: { int: 1, mood: -1 },
+          narrativeText: 'คุณจดบันทึกสถิติราคาประมูลไว้ใช้วิเคราะห์แนวโน้มตลาดในครั้งหน้า แม้จะรู้สึกเสียดายที่ปล่อยผ่านโอกาสทำกำไรไป'
         }
       }
     ]
@@ -827,8 +827,8 @@ export const HUNTER_EVENTS: GameEventDefinition[] = [
     category: 'career',
     descriptionTemplate: 'ผลงานของ {playerName} ไปเข้าตาฝ่ายทรัพยากรบุคคลของกิลด์อีจิสแวนการ์ด พวกเขาจึงส่งตัวแทนมายื่นสัญญาโบนัสร่วมทีมเฉพาะกิจ',
     requirements: { minAgeYears: 18, minStats: { fame: 20 } },
-    weight: 26,
-    cooldownMonths: 48,
+    weight: 36,
+    cooldownMonths: 30,
     choices: [
       {
         id: 'c_negotiate_high_bonus',
@@ -856,10 +856,10 @@ export const HUNTER_EVENTS: GameEventDefinition[] = [
         shortTermPreview: 'เพิ่มค่าพลังการต่อสู้และความคล่องตัว',
         longTermPreview: 'แข็งแกร่งขึ้นสำหรับการลงเกตระดับสูง',
         successOutcome: {
-          statChanges: { str: 4, agi: 4, sense: 3, money: 100 },
+          statChanges: { str: 4, agi: 4, sense: 3, money: 100, hp: -5, stress: 5 },
           grantSkillId: 'skill_cqc_combat',
           grantSkillExp: 45,
-          narrativeText: 'การได้เข้าใช้ศูนย์ฝึกจำลองสภาพเกตของกิลด์ใหญ่ช่วยยกระดับทักษะการต่อสู้ของคุณอย่างรวดเร็ว'
+          narrativeText: 'การฝึกโหดในศูนย์จำลองสภาพเกตของกิลด์ใหญ่ทำให้ร่างกายระบมไปหมด แต่ก็ช่วยยกระดับทักษะการต่อสู้ของคุณอย่างรวดเร็ว'
         }
       }
     ]
@@ -871,8 +871,8 @@ export const HUNTER_EVENTS: GameEventDefinition[] = [
     category: 'dungeon',
     descriptionTemplate: 'ระหว่างการลำเลียงแร่ออกจากเกต พอร์ตเตอร์หนุ่มคนหนึ่งสะดุดล้มและกำลังจะถูกแมงมุมถ้ำกระโจนเข้าขย้ำ!',
     requirements: { minAgeYears: 15 },
-    weight: 26,
-    cooldownMonths: 36,
+    weight: 36,
+    cooldownMonths: 24,
     choices: [
       {
         id: 'c_save_porter_strike',
@@ -902,8 +902,8 @@ export const HUNTER_EVENTS: GameEventDefinition[] = [
     category: 'career',
     descriptionTemplate: 'รายการโทรทัศน์ยอดนิยมใน {cityName} ติดต่อขอสัมภาษณ์และถ่ายทอดสดการทำงานของ {playerName} ในฐานะ {careerName}',
     requirements: { minAgeYears: 18, minStats: { fame: 25 } },
-    weight: 24,
-    cooldownMonths: 42,
+    weight: 35,
+    cooldownMonths: 28,
     choices: [
       {
         id: 'c_media_showcase_power',
@@ -928,9 +928,9 @@ export const HUNTER_EVENTS: GameEventDefinition[] = [
         shortTermPreview: 'สร้างความตระหนักรู้และเพิ่มความปลอดภัยสาธารณะ',
         longTermPreview: 'ได้รับการยอมรับในความรับผิดชอบต่อสังคม',
         successOutcome: {
-          statChanges: { fame: 10, int: 2, mood: 8 },
+          statChanges: { fame: 10, int: 2, mood: 8, stress: 4 },
           worldChanges: { publicSafety: 5, stability: 3 },
-          narrativeText: 'คำแนะนำที่เป็นประโยชน์ของคุณช่วยลดอัตราการบาดเจ็บของพลเรือนเมื่อเกิดเหตุเกตเปิดฉุกเฉินได้จริง'
+          narrativeText: 'แม้การออกสื่อและตอบคำถามสดอย่างจริงจังจะสร้างความกดดันอยู่บ้าง แต่คำแนะนำของคุณช่วยลดอัตราการบาดเจ็บของพลเรือนได้จริง'
         }
       }
     ]
@@ -942,8 +942,8 @@ export const HUNTER_EVENTS: GameEventDefinition[] = [
     category: 'training',
     descriptionTemplate: 'นายหน้าค้าของหายากนำ "หินรูนสกิล" ที่ดรอปจากบอสเกตระดับสูงมาเสนอขายให้ {playerName} ในราคา 300 เหรียญ',
     requirements: { minAgeYears: 17, minStats: { money: 300 } },
-    weight: 22,
-    cooldownMonths: 60,
+    weight: 34,
+    cooldownMonths: 36,
     uniqueOncePerLife: true,
     choices: [
       {
@@ -972,8 +972,8 @@ export const HUNTER_EVENTS: GameEventDefinition[] = [
         shortTermPreview: 'รักษาเงิน 300 เหรียญไว้',
         longTermPreview: 'ไม่เสี่ยงกับของตลาดมืด',
         successOutcome: {
-          statChanges: { int: 1 },
-          narrativeText: 'คุณเลือกบริหารงบประมาณอย่างรัดกุม'
+          statChanges: { int: 1, mood: -1 },
+          narrativeText: 'คุณเลือกบริหารงบประมาณอย่างรัดกุม แม้จะแอบเสียดายหินรูนหายากชิ้นนั้นอยู่ลึกๆ'
         }
       }
     ]
@@ -985,8 +985,8 @@ export const HUNTER_EVENTS: GameEventDefinition[] = [
     category: 'random_life',
     descriptionTemplate: 'ฮันเตอร์นอกรีตที่ใช้พลังพิเศษในทางอาชญากรรมบุกปล้นคลังเก็บหินเวทกลางเมือง {cityName} และจับตัวประกันไว้!',
     requirements: { minAgeYears: 17 },
-    weight: 24,
-    cooldownMonths: 42,
+    weight: 35,
+    cooldownMonths: 28,
     choices: [
       {
         id: 'c_takedown_rogue_hunter',
@@ -1028,8 +1028,8 @@ export const HUNTER_EVENTS: GameEventDefinition[] = [
     category: 'training',
     descriptionTemplate: 'สถาบันวิจัยอีเธอร์แห่งชาติเปิดรับอาสาสมัครเข้าร่วมทดสอบห้องจำลองแรงกดดันมิติระดับสูง',
     requirements: { minAgeYears: 16 },
-    weight: 25,
-    cooldownMonths: 36,
+    weight: 36,
+    cooldownMonths: 24,
     choices: [
       {
         id: 'c_endure_gravity_chamber',
@@ -1071,8 +1071,8 @@ export const HUNTER_EVENTS: GameEventDefinition[] = [
     category: 'dungeon',
     descriptionTemplate: 'เกิดเกตระดับ C เปิดขึ้นเหนือแท่นขุดเจาะพลังงานกลางทะเลใกล้ {cityName} มอนสเตอร์ครึ่งบกครึ่งน้ำกำลังทำลายโครงสร้างแท่น!',
     requirements: { minAgeYears: 18 },
-    weight: 24,
-    cooldownMonths: 48,
+    weight: 35,
+    cooldownMonths: 30,
     choices: [
       {
         id: 'c_join_helicopter_raid',
@@ -1102,8 +1102,8 @@ export const HUNTER_EVENTS: GameEventDefinition[] = [
     category: 'career',
     descriptionTemplate: 'เกตระดับ B เปิดขึ้นตรงเส้นแบ่งเขตรับผิดชอบของสองกิลด์ใหญ่ใน {cityName} จนทั้งสองฝ่ายยกพลมาเผชิญหน้ากันหน้าประตูเกต!',
     requirements: { minAgeYears: 19 },
-    weight: 22,
-    cooldownMonths: 48,
+    weight: 34,
+    cooldownMonths: 30,
     choices: [
       {
         id: 'c_propose_joint_raid',
@@ -1134,8 +1134,8 @@ export const HUNTER_EVENTS: GameEventDefinition[] = [
     category: 'career',
     descriptionTemplate: 'เปลือกแข็งและเส้นใยของมอนสเตอร์ที่เหลือทิ้งจากการเคลียร์เกตสามารถนำมาแปรรูปเป็นวัสดุก่อสร้างนิรภัยและชุดเกราะน้ำหนักเบาได้',
     requirements: { minAgeYears: 18 },
-    weight: 24,
-    cooldownMonths: 42,
+    weight: 36,
+    cooldownMonths: 28,
     choices: [
       {
         id: 'c_invest_recycling_plant',
@@ -1161,8 +1161,8 @@ export const HUNTER_EVENTS: GameEventDefinition[] = [
     category: 'dungeon',
     descriptionTemplate: 'ขณะที่ {playerName} กำลังเดินผ่านลานจอดรถใต้ดิน รอยแยกเกตขนาดเล็กเพิ่งก่อตัวขึ้นและมีอสูรเงาหลุดออกมาก่อนที่เซ็นเซอร์สมาคมจะตรวจพบ!',
     requirements: { minAgeYears: 15 },
-    weight: 26,
-    cooldownMonths: 36,
+    weight: 36,
+    cooldownMonths: 24,
     choices: [
       {
         id: 'c_solo_close_mini_gate',
@@ -1193,8 +1193,8 @@ export const HUNTER_EVENTS: GameEventDefinition[] = [
     category: 'training',
     descriptionTemplate: 'ศูนย์ฝึกสมาคมฮันเตอร์แห่ง {cityName} เปิดให้ใช้งานห้องโฮโลแกรมที่จำลองรูปแบบการโจมตีของบอสแรงก์ A ในอดีต',
     requirements: { minAgeYears: 16 },
-    weight: 26,
-    cooldownMonths: 30,
+    weight: 36,
+    cooldownMonths: 24,
     choices: [
       {
         id: 'c_train_boss_patterns',
@@ -1220,8 +1220,8 @@ export const HUNTER_EVENTS: GameEventDefinition[] = [
     category: 'career',
     descriptionTemplate: 'ตัวแทนฮันเตอร์ นักวิจัย และผู้นำกิลด์จากทั่วเอเชียเดินทางมาร่วมประชุมแลกเปลี่ยนยุทธศาสตร์ที่ {cityName}',
     requirements: { minAgeYears: 20, minStats: { fame: 30 } },
-    weight: 22,
-    cooldownMonths: 48,
+    weight: 34,
+    cooldownMonths: 30,
     choices: [
       {
         id: 'c_present_gate_strategy',
@@ -1246,8 +1246,8 @@ export const HUNTER_EVENTS: GameEventDefinition[] = [
     category: 'random_life',
     descriptionTemplate: 'ทุกปีเมือง {cityName} จะจัดพิธีรำลึกถึงเหล่าฮันเตอร์ ทหาร และพอร์ตเตอร์ที่เสียชีวิตจากการปกป้องเมือง',
     requirements: { minAgeYears: 18 },
-    weight: 22,
-    cooldownMonths: 48,
+    weight: 34,
+    cooldownMonths: 30,
     choices: [
       {
         id: 'c_donate_fallen_families',
@@ -1269,8 +1269,8 @@ export const HUNTER_EVENTS: GameEventDefinition[] = [
         shortTermPreview: 'จิตใจสงบและรำลึกถึงคุณค่าของชีวิต',
         longTermPreview: 'ลดความเครียด',
         successOutcome: {
-          statChanges: { mood: 6, stress: -6, fame: 3 },
-          narrativeText: 'คุณยืนสงบนิ่งหน้าอนุสรณ์สถาน ตั้งมั่นว่าจะใช้ชีวิตและพลังของตนอย่างคุ้มค่าที่สุด'
+          statChanges: { mood: 6, stress: -6, fame: 3, hp: -2 },
+          narrativeText: 'คุณยืนสงบนิ่งท่ามกลางสายฝนโปรยหน้าอนุสรณ์สถานจนเหน็บหนาว แต่จิตใจกลับสงบและตั้งมั่นว่าจะใช้พลังของตนอย่างคุ้มค่าที่สุด'
         }
       }
     ]
@@ -1282,8 +1282,8 @@ export const HUNTER_EVENTS: GameEventDefinition[] = [
     category: 'dungeon',
     descriptionTemplate: 'ภายในเกตที่ {playerName} เข้าไปปฏิบัติงาน บอสประจำห้องดูดกลืนแร่อีเธอร์รอบห้องจนกลายพันธุ์ข้ามระดับเป็นแรงก์ที่สูงขึ้นต่อหน้าต่อตา!',
     requirements: { minAgeYears: 18 },
-    weight: 24,
-    cooldownMonths: 48,
+    weight: 35,
+    cooldownMonths: 30,
     choices: [
       {
         id: 'c_interrupt_mutation_core',
@@ -1324,8 +1324,8 @@ export const HUNTER_EVENTS: GameEventDefinition[] = [
     category: 'world_crisis',
     descriptionTemplate: 'พลเรือนที่ไม่ตื่นพลังใน {cityName} เริ่มป่วยด้วยภาวะหลับลึกจากความเข้มข้นของอนุภาคเกตในอากาศ โรงพยาบาลต้องการความช่วยเหลือด่วน!',
     requirements: { minAgeYears: 17 },
-    weight: 22,
-    cooldownMonths: 60,
+    weight: 34,
+    cooldownMonths: 36,
     choices: [
       {
         id: 'c_fund_elixir_synthesis',
@@ -1364,8 +1364,8 @@ export const HUNTER_EVENTS: GameEventDefinition[] = [
     category: 'world_crisis',
     descriptionTemplate: 'เกตระดับ S สีดำทะมึนเปิดขึ้นกลางอ่าวใกล้ {cityName} สมาคมฮันเตอร์และกองทัพประกาศระดมกำลังผู้มีความสามารถทุกสายอาชีพเข้าร่วมปฏิบัติการปกป้องแผ่นดิน!',
     requirements: { minAgeYears: 20, minStats: { str: 40 } },
-    weight: 24,
-    cooldownMonths: 60,
+    weight: 35,
+    cooldownMonths: 36,
     choices: [
       {
         id: 'c_join_s_gate_vanguard',
@@ -1409,8 +1409,8 @@ export const HUNTER_EVENTS: GameEventDefinition[] = [
     category: 'training',
     descriptionTemplate: 'แผนกพัฒนาอาวุธของโนวาอีเธอร์ คอร์ป เชิญ {playerName} มาร่วมทดสอบอาวุธต้นแบบรุ่นใหม่ที่ผสานเทคโนโลยีสมัยใหม่เข้ากับแก่นมอนสเตอร์',
     requirements: { minAgeYears: 17 },
-    weight: 24,
-    cooldownMonths: 42,
+    weight: 35,
+    cooldownMonths: 28,
     choices: [
       {
         id: 'c_test_overclock_weapon',
@@ -1440,8 +1440,8 @@ export const HUNTER_EVENTS: GameEventDefinition[] = [
     category: 'dungeon',
     descriptionTemplate: 'แทนที่จะเป็นถ้ำธรรมชาติ เกตแห่งนี้กลับเป็นซากเมืองโบราณของโลกต่างมิติที่มีจารึกเกี่ยวกับต้นกำเนิดของรอยแยกเกต!',
     requirements: { minAgeYears: 17 },
-    weight: 22,
-    cooldownMonths: 54,
+    weight: 34,
+    cooldownMonths: 32,
     choices: [
       {
         id: 'c_record_gate_origin',
@@ -1468,8 +1468,8 @@ export const HUNTER_EVENTS: GameEventDefinition[] = [
     category: 'dungeon',
     descriptionTemplate: '{playerName} พบกลุ่มคนร้ายลักลอบเข้าไปขุดหินเวทในเกตที่สมาคมสั่งห้ามเข้า โดยไม่ยอมฆ่าบอสเพื่อเลี้ยงมอนสเตอร์ไว้ฟาร์มแร่ ซึ่งเสี่ยงเกิดดันเจี้ยนเบรกสูงมาก!',
     requirements: { minAgeYears: 17 },
-    weight: 24,
-    cooldownMonths: 42,
+    weight: 35,
+    cooldownMonths: 28,
     choices: [
       {
         id: 'c_arrest_gate_poachers',
@@ -1499,8 +1499,8 @@ export const HUNTER_EVENTS: GameEventDefinition[] = [
     category: 'random_life',
     descriptionTemplate: 'ศูนย์เยาวชนใน {cityName} ขาดแคลนพี่เลี้ยงที่มีประสบการณ์มาช่วยสอนเด็กวัยรุ่นที่เพิ่งตื่นพลังและยังควบคุมแรงตัวเองไม่ได้จนทำข้าวของพัง',
     requirements: { minAgeYears: 19 },
-    weight: 22,
-    cooldownMonths: 48,
+    weight: 34,
+    cooldownMonths: 30,
     choices: [
       {
         id: 'c_volunteer_mentor_youth',
@@ -1509,9 +1509,9 @@ export const HUNTER_EVENTS: GameEventDefinition[] = [
         shortTermPreview: 'เพิ่มชื่อเสียง ความสุข และความเข้าใจในพลังของตนเอง',
         longTermPreview: 'สร้างเครือข่ายฮันเตอร์รุ่นใหม่ที่เคารพคุณ',
         successOutcome: {
-          statChanges: { fame: 9, mood: 12, sense: 3, stress: -6 },
+          statChanges: { fame: 9, mood: 12, sense: 3, stress: -6, hp: -4 },
           worldChanges: { publicSafety: 4 },
-          narrativeText: 'คำแนะนำของคุณช่วยให้เด็กๆ ควบคุมพลังได้อย่างปลอดภัย และมองคุณเป็นไอดอลในดวงใจ'
+          narrativeText: 'แม้จะเหนื่อยล้าจากการช่วยรับมือแรงปะทุพลังของเด็กๆ แต่คำแนะนำของคุณก็ช่วยให้พวกเขาควบคุมพลังได้อย่างปลอดภัยและมองคุณเป็นแบบอย่าง'
         }
       }
     ]
@@ -1523,8 +1523,8 @@ export const HUNTER_EVENTS: GameEventDefinition[] = [
     category: 'random_life',
     descriptionTemplate: 'ขณะโดยสารรถไฟฟ้าใต้ดินใน {cityName} ไฟในขบวนรถดับวูบลงพร้อมเสียงกรงเล็บของมอนสเตอร์กิ้งก่าพรางตัวที่หลุดรอดมาจากเกตใกล้เคียง!',
     requirements: { minAgeYears: 15 },
-    weight: 25,
-    cooldownMonths: 42,
+    weight: 36,
+    cooldownMonths: 28,
     choices: [
       {
         id: 'c_detect_invisible_lizard',
@@ -1553,8 +1553,8 @@ export const HUNTER_EVENTS: GameEventDefinition[] = [
     category: 'career',
     descriptionTemplate: 'แฮกเกอร์และสายลับธุรกิจพยายามเจาะระบบฐานข้อมูลพิกัดเกตและคลังหินเวทของหน่วยงานที่ {playerName} สังกัดอยู่!',
     requirements: { minAgeYears: 18 },
-    weight: 22,
-    cooldownMonths: 48,
+    weight: 34,
+    cooldownMonths: 30,
     choices: [
       {
         id: 'c_trace_and_trap_hacker',
@@ -1581,8 +1581,8 @@ export const HUNTER_EVENTS: GameEventDefinition[] = [
     category: 'career',
     descriptionTemplate: 'กองกำลังป้องกันเมือง {cityName} ดำเนินโครงการติดตั้งป้อมปืนอัตโนมัติที่ใช้แก่นคริสตัลมอนสเตอร์เป็นแหล่งพลังงาน',
     requirements: { minAgeYears: 18 },
-    weight: 22,
-    cooldownMonths: 48,
+    weight: 34,
+    cooldownMonths: 30,
     choices: [
       {
         id: 'c_calibrate_railgun_cores',
@@ -1609,8 +1609,8 @@ export const HUNTER_EVENTS: GameEventDefinition[] = [
     category: 'milestone',
     descriptionTemplate: 'หอจดหมายเหตุแห่งชาติติดต่อขอสัมภาษณ์ {playerName} ในฐานะผู้ที่เกิดทันยุคก่อนเกตเปิดและผ่านร้อนผ่านหนาวมาจนถึงยุคปัจจุบัน',
     requirements: { minAgeYears: 32 },
-    weight: 30,
-    cooldownMonths: 120,
+    weight: 40,
+    cooldownMonths: 60,
     uniqueOncePerLife: true,
     choices: [
       {
@@ -1620,9 +1620,9 @@ export const HUNTER_EVENTS: GameEventDefinition[] = [
         shortTermPreview: 'ได้รับค่าลิขสิทธิ์ 350 เหรียญ และเกียรติยศในฐานะพยานประวัติศาสตร์',
         longTermPreview: 'จารึกชื่อในหอจดหมายเหตุยุคเกต',
         successOutcome: {
-          statChanges: { money: 350, fame: 18, mood: 15, stress: -10 },
+          statChanges: { money: 350, fame: 18, mood: 15, stress: -10, hp: -3 },
           setFlags: ['gate_era_chronicler'],
-          narrativeText: 'คำบอกเล่าของ {playerName} กลายเป็นเอกสารสำคัญที่คนรุ่นหลังใช้ศึกษาเรื่องราวของรุ่นบุกเบิกยุคสองโลก!'
+          narrativeText: 'หลังการถ่ายทำและเดินทางลงพื้นที่ย้อนรอยหลายวัน คำบอกเล่าของ {playerName} ก็กลายเป็นเอกสารสำคัญให้คนรุ่นหลังศึกษาเรื่องราวของรุ่นบุกเบิกยุคสองโลก!'
         }
       }
     ]
@@ -1634,8 +1634,8 @@ export const HUNTER_EVENTS: GameEventDefinition[] = [
     category: 'dungeon',
     descriptionTemplate: 'สมาคมฮันเตอร์ทดสอบส่งฝูงโดรนสอดแนมเข้าไปสแกนแผนที่สามมิติภายในเกตที่เพิ่งเปิดใน {cityName}',
     requirements: { minAgeYears: 16 },
-    weight: 24,
-    cooldownMonths: 36,
+    weight: 35,
+    cooldownMonths: 24,
     choices: [
       {
         id: 'c_pilot_ether_drone',
@@ -1665,8 +1665,8 @@ export const HUNTER_EVENTS: GameEventDefinition[] = [
     category: 'training',
     descriptionTemplate: 'สนามกีฬาแห่งชาติ {cityName} จัดแมตช์ประลองยุทธวิธีระหว่างตัวแทนสังกัดต่างๆ เพื่อระดมทุนเข้ากองทุนป้องกันเมือง',
     requirements: { minAgeYears: 17 },
-    weight: 24,
-    cooldownMonths: 36,
+    weight: 35,
+    cooldownMonths: 24,
     choices: [
       {
         id: 'c_compete_charity_match',
@@ -1695,8 +1695,8 @@ export const HUNTER_EVENTS: GameEventDefinition[] = [
     category: 'random_life',
     descriptionTemplate: 'นักชีววิทยาเกตค้นพบว่าลูกหมาป่าคริสตัลบางตัวที่เกิดในเกตระดับต่ำไม่มีสัญชาตญาณดุร้าย และสามารถฝึกเป็นผู้ช่วยตรวจจับคลื่นเกตได้',
     requirements: { minAgeYears: 16 },
-    weight: 20,
-    cooldownMonths: 60,
+    weight: 32,
+    cooldownMonths: 36,
     uniqueOncePerLife: true,
     choices: [
       {
@@ -1722,8 +1722,8 @@ export const HUNTER_EVENTS: GameEventDefinition[] = [
     category: 'career',
     descriptionTemplate: 'บริษัทประกันภัยใน {cityName} ต้องการผู้เชี่ยวชาญช่วยคำนวณความเสี่ยงการเกิดเกตในย่านธุรกิจใหม่เพื่อกำหนดเบี้ยประกันที่เป็นธรรม',
     requirements: { minAgeYears: 18 },
-    weight: 22,
-    cooldownMonths: 42,
+    weight: 35,
+    cooldownMonths: 28,
     choices: [
       {
         id: 'c_calculate_gate_risk_model',
@@ -1749,8 +1749,8 @@ export const HUNTER_EVENTS: GameEventDefinition[] = [
     category: 'random_life',
     descriptionTemplate: 'เมฆพายุที่พัดผ่านรอยแยกเกตบนท้องฟ้าก่อให้เกิดสายฟ้าสีครามผ่าลงมาตามเสาส่งไฟฟ้าของ {cityName}',
     requirements: { minAgeYears: 15 },
-    weight: 22,
-    cooldownMonths: 48,
+    weight: 34,
+    cooldownMonths: 30,
     choices: [
       {
         id: 'c_ground_ether_surge',
@@ -1779,8 +1779,8 @@ export const HUNTER_EVENTS: GameEventDefinition[] = [
     category: 'random_life',
     descriptionTemplate: '{playerName} ได้รับคำเชิญให้เข้าไปในบาร์เล็กๆ ย่านเมืองเก่า ซึ่งเป็นที่รวมตัวของอดีตฮันเตอร์และพอร์ตเตอร์รุ่นบุกเบิกยุคเกตปีแรก',
     requirements: { minAgeYears: 20 },
-    weight: 22,
-    cooldownMonths: 48,
+    weight: 36,
+    cooldownMonths: 30,
     choices: [
       {
         id: 'c_listen_veteran_survival_tips',

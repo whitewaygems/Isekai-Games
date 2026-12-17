@@ -4,6 +4,36 @@
 
 ---
 
+## [1.0.0-ux.2.2] — UX Phase 2.2: Event Pacing Benchmark & Hunter Catalog Weight Tuning
+
+### Added
+- **Event Pacing Benchmark (`src/tests/phase22EventPacingTest.ts`, `npm run test:pacing`)**: สคริปต์วัดจังหวะเหตุการณ์ถาวรจำลอง 200 ชีวิต Isekai + 200 ชีวิต Hunter (รวม 400 ชีวิต) แยก 6 ช่วงวัย (`0-5`, `6-11`, `12-17`, `18-29`, `30-49`, `50+`) โดยใช้ `GameEngine.advanceOneMonth()` ตัวจริงของเกม พร้อมตรวจเป้าหมาย 3–6 Choice Events/ปี สำหรับช่วงวัย 12+
+
+### Changed
+- **Data-Only Hunter Adult Catalog Weights & Cooldowns (`phase7/normalizer.ts`, `phase85/normalizer85.ts`, `phase94/builders.ts`, `phase95/builders.ts`, `phase96/builders.ts`)**: ปรับเฉพาะค่า `weight` (+8) และลด `cooldownMonths` (`36 → 24` เดือน) ของเหตุการณ์เดี่ยววัย 12+ โลก Hunter เพื่อให้สัดส่วนน้ำหนักเหตุการณ์เฉพาะโลก Hunter ของพลเรือนไม่ตื่นพลังเพิ่มขึ้นจาก `47.0%` เป็น `52.2%` โดยไม่แก้ logic ของเอนจิน ลำดับ RNG หรือ `event.id`/`choice.id` เดิม
+
+---
+
+## [1.0.0-ux.2.1] — UX Phase 2.1: Skip-to-Next-Event & Collapsible Quiet Months
+
+### Added
+- **Skip-to-Next-Event Mode (`App.tsx`, `BottomControlDock.tsx`)**: เพิ่มปุ่ม **⏭ เหตุการณ์ / ⏹ หยุด** ข้างปุ่ม `+1 เดือน` และ `▶ ออโต้` โดยวนเรียกฟังก์ชัน `advanceOneMonth()` ตัวเดิมในชั้น UI ต่อเนื่องจนกว่าจะพบเหตุการณ์ตัดสินใจ (Choice Event), จุดเปลี่ยนสำคัญ (Milestone), การเสียชีวิตของตัวละคร, หรือครบเพดานสูงสุด 12 เดือน เพื่อให้ผลสุ่มและสถานะเซฟตรงกับการกด `+1 เดือน` ด้วยมือ 100% พร้อมหยุดทันทีเมื่อเปิดหน้าต่างป๊อปอัป เปลี่ยนแท็บ เปิดเมนู หรือซ่อนแท็บเบราว์เซอร์ตามเงื่อนไข Hotfix 11.3.1
+- **UI-Layer Collapsible Quiet-Month Folding (`src/utils/quietMonthFold.ts`, `EventAndLogCenter.tsx`)**: รวบบันทึกเดือนว่างที่ถูกข้าม (`category === 'focus'` และไม่ใช่เหตุการณ์สำคัญ) ตั้งแต่ 2 เดือนขึ้นไปให้แสดงเป็นแถวสรุป 1 บรรทัดที่แตะกางดูบันทึกแต่ละเดือนจริงได้ โดยอ้างอิงข้อความจากบันทึกจริงล้วนและไม่แก้ข้อมูล `state.lifeLog` หรือ RNG ของเอนจิน
+
+---
+
+## [1.0.0-ux.1] — UX Phase 1: UI Simplification & Progressive Disclosure
+
+### Changed
+- **5-Group Primary Bottom Navigation (`BottomControlDock.tsx`, `SecondaryGroupSubTabs.tsx`)**: ยุบรวมแถบนำทางด้านล่างจาก 17 แท็บ/เมนูเพิ่มเติม เหลือ 5 กลุ่มหลัก (**ชีวิต**, **ตัวฉัน**, **ผู้คน**, **เส้นทาง**, **โลก**) พร้อมคง `ActiveTabId` เดิมทั้ง 17 ค่าเพื่อไม่ให้ลิงก์ข้ามแท็บและระบบเดิมเสียหาย และย้าย **บันทึก (ช่องเซฟ 01–03)** กับ **ตั้งค่า** ไปไว้ในเมนูมุมขวาบน (`☰ เมนู`)
+- **Progressive Disclosure (`ProgressiveDisclosure.ts`)**: ซ่อนแท็บย่อยที่ยังไม่เกี่ยวข้องในช่วงวัยเริ่มต้น และค่อยๆ ปลดล็อกตามอายุ/เหตุการณ์สำคัญ พร้อมข้อความแจ้งเตือนสั้นๆ เมื่อปลดล็อกใหม่ระหว่างเล่น (ไม่ซ่อนข้อมูลที่มีอยู่แล้วในเซฟเดิม และมีระบบย้อนกลับพร้อมแจ้งเตือนสั้นหากลิงก์ข้ามแท็บชี้ไปยังแท็บที่ยังล็อก)
+- **Simplified "ชีวิต" Screen & Header (`TopStatusHeader.tsx`, `EventAndLogCenter.tsx`)**: แสดงเฉพาะการ์ดเป้าหมายปัจจุบัน บันทึกชีวิต และปุ่มควบคุมเวลา/จุดเน้นบนหน้าหลัก ส่วนรายละเอียดค่าพลัง 6 ด้านและที่มาของสถานะถูกจัดเก็บไว้ใต้ปุ่ม **ดูรายละเอียด**
+- **4-Group Monthly Focus with Explicit 1-Tap Sub-Options (`src/data/common/index.ts`, `BottomControlDock.tsx`)**: จัดกลุ่มจุดเน้นรายเดือนเป็น 4 กลุ่มหลัก (**ฝึกฝน**, **ทำงาน / ผจญภัย**, **เข้าสังคม**, **พักผ่อน**) โดยให้ผู้เล่นเลือกจุดเน้นย่อยแตะเดียวด้วยตนเอง (จำค่าย่อยล่าสุดไว้ และคง `MonthlyFocusType` ทั้ง 7 ค่าครบถ้วน)
+- **Compact Risk Icon Disclosure (`ChoiceEventModal.tsx`)**: แสดงป้ายไอคอนและสีระดับความเสี่ยงแบบย่อบนแต่ละทางเลือก และแตะที่ป้ายความเสี่ยงเพื่อขยายดูรายละเอียดระดับ 1–6 เปอร์เซ็นต์โอกาส และคำแนะนำโดยไม่กดส่งคำตอบ
+- **Concise 3-Step Onboarding (`Phase9ReleaseComponents.tsx`)**: ปรับคำแนะนำผู้เล่นใหม่เป็น 3 ขั้นตอนกระชับที่กดข้ามได้และไม่แสดงซ้ำเมื่อผ่านแล้ว พร้อมอัปเดต `PLAYER_GUIDE.md` และคู่มือวิธีเล่นในเกมให้สอดคล้องกับการนำทางแบบใหม่
+
+---
+
 ## [1.0.0] — Phase 10.5: Official Release Readiness & Final Certification
 
 ### Added

@@ -115,9 +115,9 @@ function createAdultEngine(world: 'isekai' | 'hunter', seed: number, money = 100
 // --- ACCOUNTING (01-10) ---
 runTest('TEST 01: Ledger entries are strictly balanced (debit === credit) and schema matches current Engine 2 version', () => {
   assert(
-    ENGINE_2_SAVE_SCHEMA_VERSION === '11.9.0' ||
-      ENGINE_2_SAVE_SCHEMA_VERSION === '11.8.0' ||
-      ENGINE_2_SAVE_SCHEMA_VERSION === '11.7.0',
+    ['12.10.0', '12.0.0', '11.9.0', '11.8.0', '11.7.0'].includes(
+      String(ENGINE_2_SAVE_SCHEMA_VERSION)
+    ),
     `Unexpected schema ${ENGINE_2_SAVE_SCHEMA_VERSION}`
   );
   assert(PHASE_11_7_ECONOMY_VERSION === '2.7.0', 'Expected 2.7.0');

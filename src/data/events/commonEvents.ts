@@ -111,7 +111,7 @@ export const COMMON_EVENTS: GameEventDefinition[] = [
         shortTermPreview: 'เพิ่มค่าสถานะการต่อสู้และกำลังใจ',
         longTermPreview: 'สหายคนนี้จะก้าวขึ้นเป็นกำลังสำคัญในอนาคต',
         successOutcome: {
-          statChanges: { str: 4, agi: 4, mood: 10 },
+          statChanges: { str: 4, agi: 4, mood: 10, hp: -5, stress: 4 },
           setFlags: ['orphan_sworn_partner'],
           npcEffects: { role: 'friend', affectionDelta: 25, trustDelta: 30, addMemoryTag: 'sworn_partner', addMemoryText: 'สาบานเป็นสหายร่วมเป็นร่วมตาย' },
           scheduleConsequence: {
@@ -165,7 +165,7 @@ export const COMMON_EVENTS: GameEventDefinition[] = [
         shortTermPreview: 'ได้รับเงินทุน 800 ชื่อเสียงพุ่งสูง และความมั่นคงเพิ่มขึ้น',
         longTermPreview: 'มีพันธมิตรระดับผู้นำคอยหนุนหลังในทุกวิกฤต',
         successOutcome: {
-          statChanges: { money: 800, fame: 18, mood: 15, stress: -10 },
+          statChanges: { money: 800, fame: 18, mood: 15, stress: 6 },
           setFlags: ['butterfly_protector_alliance'],
           worldChanges: { stability: 5, publicSafety: 6 },
           narrativeText: 'การตัดสินใจช่วยชีวิตเด็กคนหนึ่งเมื่อหลายปีก่อน ได้แปรเปลี่ยนเป็นขุมกำลังพันธมิตรที่สั่นสะเทือนทั้งเมือง {cityName}'
@@ -178,7 +178,7 @@ export const COMMON_EVENTS: GameEventDefinition[] = [
         shortTermPreview: 'ชื่อเสียงเกียรติยศเพิ่มขึ้นอย่างมาก',
         longTermPreview: 'เมืองมีความปลอดภัยและเสถียรภาพสูงขึ้นอย่างยั่งยืน',
         successOutcome: {
-          statChanges: { fame: 28, mood: 20, luck: 5 },
+          statChanges: { fame: 28, mood: 20, luck: 5, stress: 4 },
           setFlags: ['butterfly_city_guardian'],
           worldChanges: { stability: 10, publicSafety: 12, economy: 6 },
           narrativeText: 'ผู้คนทั่วทั้ง {cityName} ต่างยกย่องคุณและสหายในฐานะผู้พิทักษ์ที่แท้จริงของสามัญชน'
@@ -353,7 +353,7 @@ export const COMMON_EVENTS: GameEventDefinition[] = [
         shortTermPreview: 'ได้คู่หูระดับยอดฝีมือและเพิ่มพลังทุกด้าน',
         longTermPreview: 'สร้างตำนานคู่หูไร้พ่ายในประวัติศาสตร์',
         successOutcome: {
-          statChanges: { str: 6, agi: 6, sense: 6, fame: 20, mood: 18 },
+          statChanges: { str: 6, agi: 6, sense: 6, fame: 20, mood: 18, hp: -8, stress: 6 },
           setFlags: ['legendary_duo_formed'],
           npcEffects: { role: 'rival', affectionDelta: 30, trustDelta: 30 },
           narrativeText: 'จากคู่ปรับวัยเยาว์สู่สหายศึกผู้รู้ใจเพียงมองตา ชื่อของพวกคุณทั้งสองถูกจารึกเคียงคู่กันทั่วทั้งแผ่นดิน'
@@ -602,8 +602,8 @@ export const COMMON_EVENTS: GameEventDefinition[] = [
         shortTermPreview: 'จิตใจแน่วแน่กับการฝึกฝน',
         longTermPreview: 'ครองตัวเป็นโสดเพื่อทุ่มเทให้สายอาชีพ',
         successOutcome: {
-          statChanges: { int: 2, sense: 2 },
-          narrativeText: 'คุณเลือกเก็บความประทับใจไว้ในใจแล้วเดินกลับไปสู่เส้นทางแห่งความทะเยอทะยานของตนเอง'
+          statChanges: { int: 2, sense: 2, mood: -3 },
+          narrativeText: 'คุณเลือกเก็บความประทับใจไว้ในใจแล้วเดินกลับไปสู่เส้นทางแห่งความทะเยอทะยานของตนเอง แม้จะแอบเสียดายอยู่ลึกๆ'
         }
       }
     ]
@@ -648,7 +648,7 @@ export const COMMON_EVENTS: GameEventDefinition[] = [
         shortTermPreview: 'ประหยัดค่าใช้จ่ายและอบอุ่นใจ',
         longTermPreview: 'เริ่มต้นชีวิตคู่และมีโอกาสมีบุตรในอนาคต',
         successOutcome: {
-          statChanges: { mood: 16, stress: -10 },
+          statChanges: { mood: 16, stress: -10, fame: -2 },
           setFlags: ['is_married'],
           scheduleConsequence: {
             delayMonths: 24,
@@ -681,7 +681,7 @@ export const COMMON_EVENTS: GameEventDefinition[] = [
         shortTermPreview: 'ความสุขพุ่งถึงขีดสุด ได้รับสมาชิกใหม่ในครอบครัว',
         longTermPreview: 'ลูกของคุณจะเติบโตขึ้นเป็นกำลังสำคัญของตระกูล',
         successOutcome: {
-          statChanges: { mood: 25, vit: 3, stress: -10 },
+          statChanges: { mood: 25, vit: 3, stress: 6 },
           setFlags: ['has_child_heir'],
           npcEffects: {
             spawnNewNpc: {
@@ -925,7 +925,7 @@ export const COMMON_EVENTS: GameEventDefinition[] = [
         shortTermPreview: 'รู้สึกอิ่มเอมใจที่ได้ช่วยเหลือ',
         longTermPreview: 'ฝึกทักษะการปฐมพยาบาล',
         successOutcome: {
-          statChanges: { mood: 6, int: 1 },
+          statChanges: { mood: 6, int: 1, stress: 2 },
           grantSkillId: 'skill_first_aid',
           grantSkillExp: 25,
           narrativeText: 'เมื่อแผลเริ่มสมาน มันหันมามองคุณเป็นครั้งสุดท้ายก่อนวิ่งเข้าป่าไปอย่างแข็งแรง'
@@ -967,8 +967,8 @@ export const COMMON_EVENTS: GameEventDefinition[] = [
         shortTermPreview: 'รักษาเงินในกระเป๋าไว้ได้',
         longTermPreview: 'ไม่ตกเป็นเหยื่อกลโกง',
         successOutcome: {
-          statChanges: { int: 1 },
-          narrativeText: 'คุณยิ้มมุมปากแล้วเดินจากมาอย่างรอบคอบ'
+          statChanges: { int: 1, mood: -1 },
+          narrativeText: 'คุณยิ้มมุมปากแล้วเดินจากมาอย่างรอบคอบ แม้จะแอบสงสัยว่าข้างในกล่องมีอะไรซ่อนอยู่'
         }
       }
     ]
@@ -1050,7 +1050,7 @@ export const COMMON_EVENTS: GameEventDefinition[] = [
         shortTermPreview: 'เพิ่มพูนความรู้โดยไม่ต้องเสี่ยงหน้าแตก',
         longTermPreview: 'สะสมประสบการณ์ทางปัญญา',
         successOutcome: {
-          statChanges: { int: 3, sense: 1 },
+          statChanges: { int: 3, sense: 1, stress: 2 },
           grantSkillId: 'skill_scholarship',
           grantSkillExp: 20,
           narrativeText: 'สมุดบันทึกของคุณเต็มไปด้วยแนวคิดใหม่ๆ ที่สามารถนำไปต่อยอดในสายอาชีพได้'
@@ -1144,8 +1144,8 @@ export const COMMON_EVENTS: GameEventDefinition[] = [
         shortTermPreview: 'เงินต้นปลอดภัย 100%',
         longTermPreview: 'ความเครียดลดลง',
         successOutcome: {
-          statChanges: { stress: -2 },
-          narrativeText: 'คุณเลือกความมั่นคงและไม่เอาเงินเก็บไปเสี่ยงกับกระแสเก็งกำไรระยะสั้น'
+          statChanges: { stress: -2, fame: -1 },
+          narrativeText: 'คุณเลือกความมั่นคงและไม่เอาเงินเก็บไปเสี่ยงกับกระแสเก็งกำไรระยะสั้น แม้พ่อค้าบางคนจะมองว่าคุณระวังตัวเกินไป'
         }
       }
     ]
@@ -1448,8 +1448,8 @@ export const COMMON_EVENTS: GameEventDefinition[] = [
         shortTermPreview: 'เพิ่มค่าประสาทสัมผัสและความเข้าใจเชิงยุทธ์',
         longTermPreview: 'ปลอดภัยไร้บาดแผล',
         successOutcome: {
-          statChanges: { sense: 3, int: 2 },
-          narrativeText: 'การเฝ้าสังเกตจังหวะก้าวเท้าและออกอาวุธของคู่ชิงชนะเลิศช่วยให้คุณเข้าใจหลักการต่อสู้ลึกซึ้งขึ้น'
+          statChanges: { sense: 3, int: 2, fame: -1 },
+          narrativeText: 'การเฝ้าสังเกตจังหวะก้าวเท้าและออกอาวุธของคู่ชิงชนะเลิศช่วยให้คุณเข้าใจหลักการต่อสู้ลึกซึ้งขึ้น แม้จะไม่ได้สร้างชื่อบนสังเวียน'
         }
       }
     ]
@@ -1509,9 +1509,9 @@ export const COMMON_EVENTS: GameEventDefinition[] = [
         shortTermPreview: 'ความสัมพันธ์แน่นแฟ้นและทายาทแข็งแกร่งขึ้น',
         longTermPreview: 'สืบทอดเจตนารมณ์ของตระกูล',
         successOutcome: {
-          statChanges: { mood: 15, fame: 6 },
+          statChanges: { mood: 15, fame: 6, hp: -4, stress: 5 },
           npcEffects: { role: 'child', affectionDelta: 25, trustDelta: 25, addMemoryTag: 'trained_by_parent', addMemoryText: 'ได้รับการถ่ายทอดวิชาโดยตรงจากคุณ' },
-          narrativeText: 'ลูกของคุณเรียนรู้ได้อย่างรวดเร็วและมองคุณเป็นแบบอย่างสูงสุดในชีวิต'
+          narrativeText: 'แม้จะเหน็ดเหนื่อยกับการเคี่ยวกรำฝึกซ้อม แต่ลูกของคุณก็เรียนรู้ได้อย่างรวดเร็วและมองคุณเป็นแบบอย่างสูงสุดในชีวิต'
         }
       },
       {
@@ -1560,8 +1560,8 @@ export const COMMON_EVENTS: GameEventDefinition[] = [
         shortTermPreview: 'ฟื้นฟูพลังใจและความมุ่งมั่น',
         longTermPreview: 'พร้อมลุยภารกิจระดับสูง',
         successOutcome: {
-          statChanges: { str: 3, mana: 4, mood: 12, stress: -8 },
-          narrativeText: 'อายุเป็นเพียงตัวเลข เปลวไฟในดวงตาของคุณยังคงลุกโชนไม่ต่างจากวันแรกที่ออกเดินทาง'
+          statChanges: { str: 3, mana: 4, mood: 12, stress: 6 },
+          narrativeText: 'อายุเป็นเพียงตัวเลข เปลวไฟในดวงตาของคุณยังคงลุกโชนพร้อมแรงกดดันครั้งใหม่ไม่ต่างจากวันแรกที่ออกเดินทาง'
         }
       }
     ]
@@ -1647,8 +1647,8 @@ export const COMMON_EVENTS: GameEventDefinition[] = [
         shortTermPreview: 'ประหยัดเงิน 150 เหรียญ',
         longTermPreview: 'ไม่มีความเสี่ยง',
         successOutcome: {
-          statChanges: { mood: 1 },
-          narrativeText: 'คุณปล่อยให้เศรษฐีนักสะสมคนอื่นประมูลตัดหน้าไป'
+          statChanges: { stress: -2, mood: -1 },
+          narrativeText: 'คุณปล่อยให้เศรษฐีนักสะสมคนอื่นประมูลตัดหน้าไป แม้จะแอบเสียดายโอกาสอยู่เล็กน้อย'
         }
       }
     ]
@@ -1689,8 +1689,8 @@ export const COMMON_EVENTS: GameEventDefinition[] = [
         shortTermPreview: 'ฟื้นฟูอารมณ์และเก็บข้อมูลข่าวสาร',
         longTermPreview: 'รู้ทันความเคลื่อนไหวของฝ่ายต่างๆ',
         successOutcome: {
-          statChanges: { mood: 10, sense: 2, stress: -6 },
-          narrativeText: 'คุณได้อิ่มอร่อยกับอาหารชั้นเลิศพร้อมได้ยินข่าวลือวงในที่มีประโยชน์หลายเรื่อง'
+          statChanges: { mood: 10, sense: 2, stress: -6, fame: -2 },
+          narrativeText: 'คุณได้อิ่มอร่อยกับอาหารชั้นเลิศพร้อมได้ยินข่าวลือวงในที่มีประโยชน์หลายเรื่อง แม้จะไม่ได้สร้างความโดดเด่นในวงสนทนา'
         }
       }
     ]
@@ -1751,10 +1751,11 @@ export const COMMON_EVENTS: GameEventDefinition[] = [
         id: 'c_accept_disciple',
         text: 'รับไว้เป็นศิษย์และถ่ายทอดวิชาความรู้ให้',
         difficulty: 0,
-        shortTermPreview: 'เพิ่มชื่อเสียงและความภาคภูมิใจ',
+        requirements: { minMoney: 80 },
+        shortTermPreview: 'จ่ายค่าอุปกรณ์และทุ่มเวลาดูแลศิษย์ (-80 เหรียญ, เครียด +5) แต่ได้ชื่อเสียงและศิษย์เอก',
         longTermPreview: 'มีลูกศิษย์คอยช่วยเหลือและสืบทอดชื่อเสียง',
         successOutcome: {
-          statChanges: { fame: 10, mood: 12, int: 2 },
+          statChanges: { fame: 10, mood: 10, int: 2, money: -80, stress: 5, hp: -3 },
           setFlags: ['has_personal_disciple'],
           npcEffects: {
             spawnNewNpc: {
@@ -1765,18 +1766,23 @@ export const COMMON_EVENTS: GameEventDefinition[] = [
               goals: 'เชิดชูเกียรติของอาจารย์'
             }
           },
-          narrativeText: 'การได้สอนผู้อื่นทำให้คุณเองก็ค้นพบมุมมองใหม่ๆ ในวิชาของตนเองเช่นกัน'
+          narrativeText: 'แม้จะต้องสละเวลาและค่าใช้จ่ายในการดูแลลูกศิษย์ แต่การได้สอนผู้อื่นทำให้คุณเองก็ค้นพบมุมมองใหม่ๆ ในวิชาของตนเองเช่นกัน'
         }
       },
       {
         id: 'c_give_advice_only',
         text: 'มอบคำแนะนำชี้แนะแนวทางแล้วให้เขาไปฝึกฝนด้วยตนเอง',
-        difficulty: 0,
-        shortTermPreview: 'ไม่ต้องแบกรับภาระการดูแลระยะยาว',
-        longTermPreview: 'รักษาเวลาส่วนตัว',
+        difficulty: 12,
+        primaryStat: 'int',
+        shortTermPreview: 'ไม่ต้องแบกรับภาระระยะยาวและได้พักใจ (วัดไหวพริบการถ่ายทอด INT)',
+        longTermPreview: 'รักษาเวลาส่วนตัวและลดความเหนื่อยล้า',
         successOutcome: {
-          statChanges: { fame: 4, mood: 4 },
-          narrativeText: 'เด็กคนนั้นก้มกราบขอบคุณในคำชี้แนะอันทรงคุณค่าก่อนออกเดินทางไปตามทางของตน'
+          statChanges: { fame: 4, sense: 2, mood: 4, stress: -5 },
+          narrativeText: 'เด็กคนนั้นก้มกราบขอบคุณในคำชี้แนะอันทรงคุณค่าก่อนออกเดินทางไปตามทางของตน ส่วนคุณยังคงรักษาเวลาส่วนตัวไว้ได้ครบถ้วน'
+        },
+        failureOutcome: {
+          statChanges: { mood: 1, stress: -2 },
+          narrativeText: 'คำแนะนำที่สั้นเกินไปอาจยังทำให้เด็กคนนั้นลังเลอยู่บ้าง แต่เขาก็เคารพการตัดสินใจของคุณและออกเดินทางต่อ'
         }
       }
     ]
@@ -1839,20 +1845,20 @@ export const COMMON_EVENTS: GameEventDefinition[] = [
         shortTermPreview: 'ได้รับเบี้ยหวัด 500 เหรียญ และเกียรติยศสูงสุด',
         longTermPreview: 'เพิ่มเสถียรภาพและความมั่งคั่งของโลก',
         successOutcome: {
-          statChanges: { money: 500, fame: 20, mood: 15 },
+          statChanges: { money: 500, fame: 20, mood: 15, hp: -4, stress: 8 },
           setFlags: ['city_elder_councilor'],
           worldChanges: { stability: 8, economy: 6, publicSafety: 5 },
-          narrativeText: 'คำแนะนำอันสุขุมของคุณช่วยประสานรอยร้าวระหว่างกลุ่มอำนาจและนำพาเมืองสู่ความรุ่งเรือง'
+          narrativeText: 'คำแนะนำอันสุขุมของคุณช่วยประสานรอยร้าวระหว่างกลุ่มอำนาจและนำพาเมืองสู่ความรุ่งเรือง แม้ภาระงานสภาจะหนักหน่วงไม่น้อย'
         }
       },
       {
         id: 'c_decline_retire_peace',
         text: 'ปฏิเสธอย่างสุภาพเพื่อใช้ชีวิตบั้นปลายอย่างอิสระไร้พันธนาการ',
         difficulty: 0,
-        shortTermPreview: 'ความเครียดลดลงอย่างมากและจิตใจสงบสุข',
+        shortTermPreview: 'ความเครียดลดลงอย่างมากและจิตใจสงบสุข แต่ลดบทบาทในสังคม',
         longTermPreview: 'รักษาสุขภาพในวัยชรา',
         successOutcome: {
-          statChanges: { stress: -25, mood: 20, hp: 10 },
+          statChanges: { stress: -25, mood: 20, hp: 10, fame: -3 },
           narrativeText: 'ผู้คนต่างเคารพในการตัดสินใจของคุณ และปล่อยให้คุณได้พักผ่อนท่ามกลางธรรมชาติอย่างสงบ'
         }
       }
@@ -1875,8 +1881,8 @@ export const COMMON_EVENTS: GameEventDefinition[] = [
         shortTermPreview: 'จิตใจเบิกบานและเป็นแรงบันดาลใจให้คนหนุ่มสาว',
         longTermPreview: 'ชื่อเสียงคงอยู่สืบไป',
         successOutcome: {
-          statChanges: { mood: 15, stress: -15, fame: 8 },
-          narrativeText: 'เด็กๆ นั่งตาเป็นประกายฟังเรื่องราวชีวิตอันน่าทึ่งของคุณราวกับฟังตำนานที่มีชีวิต'
+          statChanges: { mood: 15, stress: -15, fame: 8, hp: -3 },
+          narrativeText: 'เด็กๆ นั่งตาเป็นประกายฟังเรื่องราวชีวิตอันน่าทึ่งของคุณราวกับฟังตำนานที่มีชีวิตจนคุณเล่าเพลินแทบหมดแรง'
         }
       },
       {
@@ -2030,8 +2036,8 @@ export const COMMON_EVENTS: GameEventDefinition[] = [
         shortTermPreview: 'ได้สินน้ำใจและชื่อเสียงความซื่อสัตย์',
         longTermPreview: 'เพิ่มค่าโชคชะตาและเกียรติยศ',
         successOutcome: {
-          statChanges: { money: 50, fame: 7, luck: 3, mood: 8 },
-          narrativeText: 'เจ้าของกระเป๋าชื่นชมในความซื่อสัตย์ของคุณอย่างมาก จึงมอบเงินรางวัลตอบแทนพร้อมกล่าวคำอวยพร'
+          statChanges: { money: 50, fame: 7, luck: 3, mood: 8, stress: 2 },
+          narrativeText: 'แม้จะเสียเวลาเดินตามหาเจ้าของกระเป๋าอยู่นาน แต่เขาก็ชื่นชมในความซื่อสัตย์ของคุณอย่างมากและมอบเงินรางวัลตอบแทนให้'
         }
       },
       {
@@ -2165,8 +2171,8 @@ export const COMMON_EVENTS: GameEventDefinition[] = [
         shortTermPreview: 'ได้ความรู้โดยไม่ต้องกดดัน',
         longTermPreview: 'เพิ่มค่าสติปัญญาเล็กน้อย',
         successOutcome: {
-          statChanges: { int: 2 },
-          narrativeText: 'การมองจากมุมคนดูช่วยให้คุณเห็นภาพรวมของกระดานได้ชัดเจนขึ้น'
+          statChanges: { int: 2, fame: -1 },
+          narrativeText: 'การมองจากมุมคนดูช่วยให้คุณเห็นภาพรวมของกระดานได้ชัดเจนขึ้น แม้จะไม่ได้ลงสนามแสดงฝีมือ'
         }
       }
     ]
@@ -2202,8 +2208,8 @@ export const COMMON_EVENTS: GameEventDefinition[] = [
         shortTermPreview: 'รักษาสภาพคล่องทางการเงิน',
         longTermPreview: 'พร้อมใช้จ่ายในยามฉุกเฉิน',
         successOutcome: {
-          statChanges: { int: 1 },
-          narrativeText: 'คุณเลือกถือครองเงินสดไว้เพื่อความคล่องตัวในการรับมือเหตุการณ์ไม่คาดฝัน'
+          statChanges: { int: 1, fame: -2 },
+          narrativeText: 'คุณเลือกถือครองเงินสดไว้เพื่อความคล่องตัวในการรับมือเหตุการณ์ไม่คาดฝัน แทนการยกระดับหน้าตาในสังคม'
         }
       }
     ]
@@ -2278,8 +2284,8 @@ export const COMMON_EVENTS: GameEventDefinition[] = [
         shortTermPreview: 'ลดความเครียดและเพิ่มความสุข',
         longTermPreview: 'ฟื้นฟูสมดุลจิตใจ',
         successOutcome: {
-          statChanges: { mood: 10, stress: -12 },
-          narrativeText: 'สายลมอ่อนและกลิ่นหอมของใบไม้ช่วยให้จิตใจของคุณผ่อนคลายอย่างแท้จริง'
+          statChanges: { mood: 10, stress: -12, fame: -1 },
+          narrativeText: 'สายลมอ่อนและกลิ่นหอมของใบไม้ช่วยให้จิตใจของคุณผ่อนคลายอย่างแท้จริงในวันที่คุณวางมือจากเรื่องวุ่นวายภายนอก'
         }
       }
     ]

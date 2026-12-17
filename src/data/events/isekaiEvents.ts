@@ -23,7 +23,7 @@ export const ISEKAI_EVENTS: GameEventDefinition[] = [
         shortTermPreview: 'ปลุกพลังเวทและพรสวรรค์ประจำตัวให้ตื่นรู้',
         longTermPreview: 'เปิดเส้นทางจอมเวทและนักผจญภัยแห่งทวีปเอลโดรา',
         successOutcome: {
-          statChanges: { mana: 14, int: 6, sense: 6, mood: 15 },
+          statChanges: { mana: 14, int: 6, sense: 6, mood: 15, stress: 4 },
           setFlags: ['isekai_blessing_awakened'],
           grantSkillId: 'skill_elemental_magic',
           grantSkillExp: 40,
@@ -34,10 +34,10 @@ export const ISEKAI_EVENTS: GameEventDefinition[] = [
         id: 'c_isekai_channel_aura',
         text: 'หลอมรวมพรแห่งเทพเข้ากับเลือดเนื้อและปราณนักรบ',
         difficulty: 0,
-        shortTermPreview: 'เสริมพละกำลังกายภาพและปราณออร่าขั้นต้น',
+        shortTermPreview: 'เสริมพละกำลังกายภาพและปราณออร่าขั้นต้น (เหนื่อยล้าเล็กน้อย)',
         longTermPreview: 'เปิดเส้นทางอัศวินและนักรบแนวหน้า',
         successOutcome: {
-          statChanges: { str: 10, agi: 8, vit: 8, mana: 6, mood: 15 },
+          statChanges: { str: 10, agi: 8, vit: 8, mana: 6, mood: 15, hp: -4, stress: 3 },
           setFlags: ['isekai_blessing_awakened'],
           grantSkillId: 'skill_swordsmanship',
           grantSkillExp: 40,
@@ -48,10 +48,10 @@ export const ISEKAI_EVENTS: GameEventDefinition[] = [
         id: 'c_isekai_insight_blessing',
         text: 'ตั้งจิตอธิษฐานขอปัญญาและดวงตาแห่งโชคชะตา',
         difficulty: 0,
-        shortTermPreview: 'เพิ่มสติปัญญา โชคชะตา และประสาทสัมผัส',
+        shortTermPreview: 'เพิ่มสติปัญญา โชคชะตา และประสาทสัมผัส (รับภาระทางจิตใจเล็กน้อย)',
         longTermPreview: 'ได้เปรียบในการวางกลยุทธ์ การค้า และการเมือง',
         successOutcome: {
-          statChanges: { int: 10, luck: 10, sense: 8, fame: 5 },
+          statChanges: { int: 10, luck: 10, sense: 8, fame: 5, stress: 5 },
           setFlags: ['isekai_blessing_awakened'],
           grantSkillId: 'skill_diplomacy',
           grantSkillExp: 40,
@@ -81,7 +81,7 @@ export const ISEKAI_EVENTS: GameEventDefinition[] = [
         successOutcome: {
           changeCareerId: 'isekai_apprentice_adventurer',
           grantRank: 'F',
-          statChanges: { str: 4, agi: 4, fame: 5, mood: 10 },
+          statChanges: { str: 4, agi: 4, fame: 5, mood: 10, hp: -4, stress: 4 },
           setFlags: ['chose_first_career', 'adventurer_registered'],
           narrativeText: 'คุณได้รับป้ายโลหะสัมฤทธิ์ Rank F จากสมาคมนักผจญภัย ก้าวแรกสู่ตำนานการพิชิตเขาวงกตเริ่มต้นขึ้นแล้ว!'
         }
@@ -96,7 +96,7 @@ export const ISEKAI_EVENTS: GameEventDefinition[] = [
         successOutcome: {
           changeCareerId: 'isekai_apprentice_mage',
           grantRank: 'F',
-          statChanges: { int: 6, mana: 8, fame: 6 },
+          statChanges: { int: 6, mana: 8, fame: 6, stress: 5 },
           setFlags: ['chose_first_career', 'mage_tower_member'],
           grantSkillId: 'skill_elemental_magic',
           grantSkillExp: 50,
@@ -112,7 +112,7 @@ export const ISEKAI_EVENTS: GameEventDefinition[] = [
         successOutcome: {
           changeCareerId: 'isekai_squire_soldier',
           grantRank: 'F',
-          statChanges: { str: 5, vit: 6, fame: 4 },
+          statChanges: { str: 5, vit: 6, fame: 4, hp: -5, stress: 4 },
           setFlags: ['chose_first_career', 'royal_army_member'],
           grantSkillId: 'skill_swordsmanship',
           grantSkillExp: 45,
@@ -127,7 +127,7 @@ export const ISEKAI_EVENTS: GameEventDefinition[] = [
         longTermPreview: 'มุ่งสู่ตำแหน่งประธานหอการค้าและขุนนางศักดินา',
         successOutcome: {
           changeCareerId: 'isekai_merchant_peddler',
-          statChanges: { money: 100, int: 4, luck: 4 },
+          statChanges: { money: 100, int: 4, luck: 4, stress: 4, fame: -1 },
           setFlags: ['chose_first_career', 'merchant_guild_member'],
           grantSkillId: 'skill_finance',
           grantSkillExp: 45,
@@ -190,8 +190,8 @@ export const ISEKAI_EVENTS: GameEventDefinition[] = [
         shortTermPreview: 'ได้เงิน 350 เหรียญทันทีโดยไม่เสี่ยงอันตราย',
         longTermPreview: 'ยุติความเกี่ยวข้องกับมรดกมังกร',
         successOutcome: {
-          statChanges: { money: 350, fame: 5 },
-          narrativeText: 'เหล่านักเวทแห่งหอคอยรีบรับซื้อผลึกโบราณไปด้วยราคาสูงลิ่ว'
+          statChanges: { money: 350, fame: 5, mood: -2 },
+          narrativeText: 'เหล่านักเวทแห่งหอคอยรีบรับซื้อผลึกโบราณไปด้วยราคาสูงลิ่ว แม้ลึกๆ คุณจะแอบเสียดายโอกาสอันลี้ลับที่ปล่อยผ่านไป'
         }
       }
     ]
@@ -286,7 +286,7 @@ export const ISEKAI_EVENTS: GameEventDefinition[] = [
         shortTermPreview: 'ได้รับอาวุธระดับ A และค่าพลังเพิ่มขึ้นมหาศาล',
         longTermPreview: 'กลายเป็นหนึ่งในผู้แข็งแกร่งที่สุดของทวีปเอลโดรา',
         successOutcome: {
-          statChanges: { str: 10, mana: 12, vit: 8, fame: 25, mood: 20 },
+          statChanges: { str: 10, mana: 12, vit: 8, fame: 25, mood: 20, hp: -8, stress: 6 },
           setFlags: ['dragon_sovereign_awakened'],
           grantEquipment: {
             id: 'eq_dragon_star_halberd',
@@ -440,7 +440,7 @@ export const ISEKAI_EVENTS: GameEventDefinition[] = [
         shortTermPreview: 'ได้รับเงิน 1,200 เหรียญ และก้าวสู่ชนชั้นขุนนางระดับสูง',
         longTermPreview: 'มีอำนาจทางการเมืองและรายได้มหาศาล',
         successOutcome: {
-          statChanges: { money: 1200, fame: 25, mood: 20 },
+          statChanges: { money: 1200, fame: 25, mood: 20, stress: 7 },
           setFlags: ['royal_champion_noble'],
           worldChanges: { stability: 10, economy: 8 },
           narrativeText: 'ดาบเกียรติยศแตะลงบนบ่าของคุณ บัดนี้ชื่อของ {playerName} ถูกจารึกในทำเนียบขุนนางชั้นผู้ใหญ่แห่งอาณาจักร!'
@@ -690,7 +690,7 @@ export const ISEKAI_EVENTS: GameEventDefinition[] = [
         shortTermPreview: 'ได้รับเครื่องประดับระดับ A และเพิ่มพลังมานา/อายุขัย',
         longTermPreview: 'ธรรมชาติและวิญญาณธาตุคอยเกื้อหนุนคุณตลอดชีวิต',
         successOutcome: {
-          statChanges: { mana: 14, sense: 10, luck: 10, hp: 20, mood: 20 },
+          statChanges: { mana: 14, sense: 10, luck: 10, hp: 20, mood: 20, stress: 5 },
           setFlags: ['arch_spirit_contractor'],
           grantEquipment: {
             id: 'eq_spirit_sovereign_ring',
@@ -866,8 +866,8 @@ export const ISEKAI_EVENTS: GameEventDefinition[] = [
         shortTermPreview: 'ได้เงิน 60 เหรียญแน่นอน',
         longTermPreview: 'ไม่เสี่ยงหม้อต้มระเบิด',
         successOutcome: {
-          statChanges: { money: 60 },
-          narrativeText: 'ร้านขายยารับซื้อสมุนไพรสดของคุณไปในราคามาตรฐาน'
+          statChanges: { money: 60, mood: -1 },
+          narrativeText: 'ร้านขายยารับซื้อสมุนไพรสดของคุณไปในราคามาตรฐาน แม้จะแอบเสียดายที่ไม่ได้ลองปรุงยาเอง'
         }
       }
     ]
@@ -951,10 +951,10 @@ export const ISEKAI_EVENTS: GameEventDefinition[] = [
         shortTermPreview: 'เพิ่มพลังมานาและประสาทสัมผัสโดยตรง',
         longTermPreview: 'ศัตรูคาดเดาจังหวะร่ายเวทของคุณไม่ได้',
         successOutcome: {
-          statChanges: { mana: 6, sense: 4 },
+          statChanges: { mana: 6, sense: 4, fame: -2, stress: 4 },
           grantSkillId: 'skill_elemental_magic',
           grantSkillExp: 45,
-          narrativeText: 'คุณฝึกฝนการร่ายเวทฉับไวเงียบๆ จนกลายเป็นไพ่ตายที่ไร้ผู้ใดล่วงรู้'
+          narrativeText: 'คุณฝึกฝนการร่ายเวทฉับไวเงียบๆ จนกลายเป็นไพ่ตายที่ไร้ผู้ใดล่วงรู้ แม้จะห่างเหินจากแวดวงวิชาการของหอคอย'
         }
       }
     ]
@@ -1183,9 +1183,9 @@ export const ISEKAI_EVENTS: GameEventDefinition[] = [
         shortTermPreview: 'ได้รับเงินรางวัลนำจับ 100 เหรียญและชื่อเสียง',
         longTermPreview: 'เพิ่มความปลอดภัยของเมือง',
         successOutcome: {
-          statChanges: { money: 100, fame: 6 },
+          statChanges: { money: 100, fame: 6, stress: 4 },
           worldChanges: { publicSafety: 3 },
-          narrativeText: 'หน่วยผู้ตรวจการเวทมนตร์เข้าจับกุมพ่อค้าตลาดมืดและมอบรางวัลนำจับแก่คุณ'
+          narrativeText: 'หน่วยผู้ตรวจการเวทมนตร์เข้าจับกุมพ่อค้าตลาดมืดและสอบปากคำคุณอย่างละเอียด ก่อนมอบรางวัลนำจับแก่คุณ'
         }
       }
     ]
@@ -1251,8 +1251,8 @@ export const ISEKAI_EVENTS: GameEventDefinition[] = [
         shortTermPreview: 'ฟื้นฟู HP และสภาพจิตใจอย่างมาก',
         longTermPreview: 'เพิ่มโชคชะตาและความแข็งแรง',
         successOutcome: {
-          statChanges: { hp: 25, mood: 15, stress: -15, luck: 4 },
-          narrativeText: 'แสงสีขาวอบอุ่นจากฝ่ามือของนักบุญหญิงช่วยสมานบาดแผลและเติมเต็มพลังชีวิตในร่างของคุณ'
+          statChanges: { hp: 25, mood: 15, stress: -15, luck: 4, fame: -1 },
+          narrativeText: 'หลังยืนต่อแถวร่วมกับชาวบ้านอย่างเรียบง่าย แสงสีขาวอบอุ่นจากฝ่ามือของนักบุญหญิงก็ช่วยสมานบาดแผลและเติมเต็มพลังชีวิตให้คุณ'
         }
       },
       {
@@ -1304,8 +1304,8 @@ export const ISEKAI_EVENTS: GameEventDefinition[] = [
         shortTermPreview: 'ไม่เสียเงิน 100 เหรียญ',
         longTermPreview: 'ปลอดภัยไว้ก่อน',
         successOutcome: {
-          statChanges: { int: 1 },
-          narrativeText: 'คุณเลือกเก็บเหรียญทองไว้ในถุงเงินอย่างระมัดระวัง'
+          statChanges: { int: 1, mood: -1 },
+          narrativeText: 'คุณเลือกเก็บเหรียญทองไว้ในถุงเงินอย่างระมัดระวัง แม้จะอดสงสัยไม่ได้ว่าสมบัติในแผนที่มีอยู่จริงหรือไม่'
         }
       }
     ]
@@ -1392,8 +1392,8 @@ export const ISEKAI_EVENTS: GameEventDefinition[] = [
         shortTermPreview: 'ปลอดภัยและได้ความสบายใจ',
         longTermPreview: 'ไม่เสี่ยงปะทะอสูรระดับสูง',
         successOutcome: {
-          statChanges: { mood: 5, sense: 2 },
-          narrativeText: 'แม่กริฟฟอนบินลงมารับลูกของมันไปพร้อมหันมามองคุณด้วยสายตาขอบคุณ'
+          statChanges: { mood: 5, sense: 2, fame: -1 },
+          narrativeText: 'แม่กริฟฟอนบินลงมารับลูกของมันไปพร้อมหันมามองคุณด้วยสายตาขอบคุณ แม้คุณจะพลาดโอกาสผูกพันธะกับสัตว์อสูรในตำนาน'
         }
       }
     ]
@@ -1606,8 +1606,8 @@ export const ISEKAI_EVENTS: GameEventDefinition[] = [
         shortTermPreview: 'ฟื้นฟูอารมณ์และกระชับมิตรไมตรี',
         longTermPreview: 'ลดความเครียดสะสม',
         successOutcome: {
-          statChanges: { mood: 12, stress: -12, fame: 3 },
-          narrativeText: 'ค่ำคืนแห่งเสียงดนตรีและรอยยิ้มช่วยเติมพลังชีวิตให้คุณพร้อมเผชิญวันพรุ่งนี้'
+          statChanges: { mood: 12, stress: -12, fame: 3, hp: -3 },
+          narrativeText: 'ค่ำคืนแห่งเสียงดนตรีและรอยยิ้มช่วยเติมพลังใจให้คุณอย่างเต็มเปี่ยม แม้จะเหน็ดเหนื่อยจากการเต้นรำจนดึกดื่น'
         }
       }
     ]
@@ -1856,8 +1856,8 @@ export const ISEKAI_EVENTS: GameEventDefinition[] = [
         shortTermPreview: 'รักษาชีวิตไว้รอโอกาสที่มั่นใจกว่า',
         longTermPreview: 'เพิ่มความรอบคอบ',
         successOutcome: {
-          statChanges: { sense: 2, vit: 2 },
-          narrativeText: 'นักผจญภัยที่แท้จริงย่อมรู้ขีดจำกัดของตนและไม่เอาชีวิตไปทิ้งโดยไร้การเตรียมพร้อม'
+          statChanges: { sense: 2, vit: 2, fame: -2 },
+          narrativeText: 'นักผจญภัยที่แท้จริงย่อมรู้ขีดจำกัดของตน แม้จะมีเสียงซุบซิบในสมาคมอยู่บ้างว่าคุณหลีกเลี่ยงภารกิจใหญ่'
         }
       }
     ]

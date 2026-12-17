@@ -191,18 +191,22 @@ export function normalizePhase85Events(
     if (spec.c3) {
       choices.push(buildChoiceFromSpec(spec.id, spec.title, 3, spec.c3));
     } else {
-      // Automatically provide a 3rd thoughtful / analytical / cautious choice so every Phase 8.5 event has >= 3 choices
+      // Automatically provide a 3rd thoughtful / cautious choice with distinct stress-relief profile
       const fallbackNextId = spec.c2.nextEventId || spec.c1.nextEventId;
+      const isChildhoodOnly = spec.category === 'childhood' || spec.maxAgeYears <= 11;
       choices.push(
         buildChoiceFromSpec(spec.id, spec.title, 3, {
           idSuffix: 'c3_adaptive',
           text: 'ประเมินสถานการณ์อย่างรอบคอบและเลือกทางสายกลางที่สมดุล',
-          stat: 'int',
-          diff: 25,
-          winText: `คุณใช้สติและประสบการณ์ไตร่ตรองอย่างรอบด้านใน "${spec.title}" จนค้นพบทางออกที่ปลอดภัยและได้ประโยชน์ในระยะยาว`,
-          winStats: { int: 2, mood: 4 },
+          stat: 'sense',
+          diff: isChildhoodOnly ? 0 : 14,
+          winText: `คุณใช้สติและประสบการณ์ไตร่ตรองอย่างรอบด้านใน "${spec.title}" จนค้นพบทางออกที่ปลอดภัยและช่วยผ่อนคลายความตึงเครียด`,
+          winStats: isChildhoodOnly
+            ? { sense: 2, stress: -4, mood: 3 }
+            : { sense: 2, stress: -5, mood: 3, fame: -1 },
+          winFlags: [`${spec.id}_adaptive_resolved`],
           failText: `แม้จะวางแผนอย่างระมัดระวังแล้ว แต่สถานการณ์ใน "${spec.title}" ก็ยังมีความท้าทายที่คุณต้องปรับตัวรับมือ`,
-          failStats: { mood: -2 },
+          failStats: { stress: 2, mood: -1 },
           nextEventId: fallbackNextId,
           nextDelayMonths: spec.c2.nextDelayMonths ?? spec.c1.nextDelayMonths ?? 4,
         })
@@ -230,8 +234,20 @@ export function normalizePhase85Events(
         maxAgeMonths,
         ...(spec.req || {}),
       },
-      weight: spec.weight ?? (spec.chainStep && spec.chainStep > 1 ? 35 : 18),
-      cooldownMonths: spec.cooldownMonths ?? (spec.uniqueOnce ? 9999 : 36),
+      weight:
+        spec.weight ??
+        (spec.chainStep && spec.chainStep > 1
+          ? 35
+          : spec.world === 'hunter' && !spec.chainStep && spec.minAgeYears >= 12
+          ? 26
+          : 18),
+      cooldownMonths:
+        spec.cooldownMonths ??
+        (spec.uniqueOnce
+          ? 9999
+          : spec.world === 'hunter' && !spec.chainStep && spec.minAgeYears >= 12
+          ? 24
+          : 36),
       uniqueOncePerLife: spec.uniqueOnce ?? Boolean(spec.chainStep),
       intensityLevel: spec.intensity ?? 2,
       isRareEvent: spec.isRare ?? false,

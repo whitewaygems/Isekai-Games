@@ -253,7 +253,7 @@ export const PHASE4_CHAIN_EVENTS: GameEventDefinition[] = [
         shortTermPreview: 'เพิ่มความเชื่อใจกับเพื่อนและสมาคมฮันเตอร์',
         longTermPreview: 'นำไปสู่การปฏิรูปกิลด์เพื่อความปลอดภัยของเมือง',
         successOutcome: {
-          statChanges: { fame: 7, mood: 5 },
+          statChanges: { fame: 7, mood: 5, stress: 5 },
           setFlags: ['p4_guild_backed_guardian'],
           npcEffects: {
             role: 'friend',
@@ -278,8 +278,9 @@ export const PHASE4_CHAIN_EVENTS: GameEventDefinition[] = [
         shortTermPreview: 'รับเงินทุนสนับสนุนทันที 250 เหรียญ',
         longTermPreview: 'กิลด์มุ่งเน้นกำไรและความมั่งคั่งแต่ความตึงเครียดเพิ่มขึ้น',
         successOutcome: {
-          statChanges: { money: 250, int: 3 },
+          statChanges: { money: 250, int: 3, stress: 4 },
           setFlags: ['p4_guild_backed_corporate'],
+          worldChanges: { warTension: 3, stability: -3 },
           npcEffects: {
             role: 'rival',
             affectionDelta: 12,
@@ -384,7 +385,7 @@ export const PHASE4_CHAIN_EVENTS: GameEventDefinition[] = [
         shortTermPreview: 'รับเงินปันผล 600 เหรียญ และอิทธิพลในวงการฮันเตอร์',
         longTermPreview: 'เพิ่มความมั่นคงและเศรษฐกิจของมหานคร',
         successOutcome: {
-          statChanges: { money: 600, fame: 12, mood: 10 },
+          statChanges: { money: 600, fame: 12, mood: 10, stress: 6 },
           setFlags: ['p4_guild_executive_honored'],
           worldChanges: { economy: 7, stability: 6 },
           narrativeText: 'กิลด์เติบโตอย่างแข็งแกร่งภายใต้โครงสร้างใหม่ และมอบส่วนแบ่งผลตอบแทนมหาศาลให้แก่คุณ!'
@@ -397,7 +398,7 @@ export const PHASE4_CHAIN_EVENTS: GameEventDefinition[] = [
         shortTermPreview: 'รับชื่อเสียง +18 และลดภัยคุกคามระดับโลก',
         longTermPreview: 'ประชาชนปลอดภัยจากเกตปะทุมากขึ้น',
         successOutcome: {
-          statChanges: { fame: 18, money: 200, mood: 12 },
+          statChanges: { fame: 18, money: 200, mood: 12, hp: -4, stress: 5 },
           setFlags: ['p4_guild_defense_patron'],
           worldChanges: { threatLevel: -10, publicSafety: 12, stability: 8 },
           narrativeText: 'การตัดสินใจของคุณช่วยปกป้องชีวิตพลเรือนนับหมื่นจากการตั้งป้อมเรดาร์สกัดเกตทั่วเมือง!'
@@ -586,7 +587,7 @@ export const PHASE4_CHAIN_EVENTS: GameEventDefinition[] = [
         shortTermPreview: 'รับเงินรางวัล 550 เหรียญ · ชื่อเสียง +16 · พลังทีมพุ่งทะยาน',
         longTermPreview: 'ลดภัยคุกคามโลกและสร้างตำนานคู่หูฮันเตอร์',
         successOutcome: {
-          statChanges: { money: 550, fame: 16, str: 3, mana: 4, mood: 15 },
+          statChanges: { money: 550, fame: 16, str: 3, mana: 4, mood: 15, hp: -10, stress: 6 },
           setFlags: ['p4_twin_hunter_legends'],
           worldChanges: { threatLevel: -10, stability: 7 },
           narrativeText: 'การผสานพลังของคุณและเพื่อนร่วมรุ่นที่รอดตายมาด้วยกัน กลายเป็นตำนานบทใหม่ที่ไม่มีเกตใดต้านทานได้!'
@@ -599,7 +600,7 @@ export const PHASE4_CHAIN_EVENTS: GameEventDefinition[] = [
         shortTermPreview: 'ได้รับแรงบันดาลใจฝึกฝนพลังและเงินมรดกสมทบ 300 เหรียญ',
         longTermPreview: 'แบกรับความหวังของรุ่นไว้บนบ่า',
         successOutcome: {
-          statChanges: { money: 300, sense: 5, mana: 5, fame: 8 },
+          statChanges: { money: 300, sense: 5, mana: 5, fame: 8, stress: 6, mood: -3 },
           setFlags: ['p4_inherited_rival_will'],
           narrativeText: 'บันทึกยุทธวิธีที่คู่แข่งทิ้งไว้ช่วยให้คุณก้าวข้ามขีดจำกัดของตนเอง และก้าวเดินต่อไปในฐานะตัวแทนของคนทั้งรุ่น!'
         }
@@ -935,7 +936,7 @@ export const PHASE4_CHAIN_EVENTS: GameEventDefinition[] = [
         shortTermPreview: 'รับเงินภาษีศักดินา 650 เหรียญ และชื่อเสียงสูงสุดในราชสำนัก',
         longTermPreview: 'อาณาจักรมั่นคงและตระกูลของคุณรุ่งเรืองสืบไป',
         successOutcome: {
-          statChanges: { money: 650, fame: 18, mood: 15 },
+          statChanges: { money: 650, fame: 18, mood: 15, hp: -5, stress: 7 },
           setFlags: ['p4_isekai_frontier_lord'],
           worldChanges: { stability: 8, publicSafety: 8 },
           narrativeText: 'คุณได้รับการแต่งตั้งเป็นผู้พิทักษ์เขตชายแดน มีกองกำลังและรายได้จากศักดินาหลั่งไหลเข้ามาอย่างมั่นคง!'
@@ -948,7 +949,7 @@ export const PHASE4_CHAIN_EVENTS: GameEventDefinition[] = [
         shortTermPreview: 'รับผลกำไรการค้า 800 เหรียญ และกระตุ้นเศรษฐกิจทั่วทวีป',
         longTermPreview: 'เศรษฐกิจทวีปเอลโดราเฟื่องฟูถึงขีดสุด',
         successOutcome: {
-          statChanges: { money: 800, int: 4, fame: 12 },
+          statChanges: { money: 800, int: 4, fame: 12, stress: 8, mood: -2 },
           setFlags: ['p4_isekai_mithril_tycoon'],
           worldChanges: { economy: 12, warTension: -8 },
           narrativeText: 'เครือข่ายการค้าแร่มิธริลของคุณเชื่อมโยงทั้งสามอาณาจักรเข้าด้วยกัน สร้างความมั่งคั่งที่ไม่มีสงครามใดทำลายได้!'
@@ -1114,7 +1115,7 @@ export const PHASE4_CHAIN_EVENTS: GameEventDefinition[] = [
         shortTermPreview: 'ชื่อเสียง +20 · เงินสนับสนุนจากราชสำนัก +400 เหรียญ',
         longTermPreview: 'ยกระดับความมั่นคงและการศึกษาของอาณาจักรอย่างยั่งยืน',
         successOutcome: {
-          statChanges: { money: 400, fame: 20, int: 4, mood: 15 },
+          statChanges: { money: 400, fame: 20, int: 4, mood: 15, stress: 7 },
           setFlags: ['p4_isekai_grand_patron'],
           worldChanges: { stability: 9, economy: 7, threatLevel: -5 },
           narrativeText: 'สถาบันที่คุณก่อตั้งผลิตยอดฝีมือรุ่นใหม่มากมาย และชื่อของคุณได้รับการยกย่องในฐานะผู้สร้างอนาคตของอาณาจักร!'
@@ -1127,9 +1128,9 @@ export const PHASE4_CHAIN_EVENTS: GameEventDefinition[] = [
         shortTermPreview: 'รับรายได้รวม 750 เหรียญ และความมั่งคั่งระดับมหาเศรษฐี',
         longTermPreview: 'กระตุ้นเศรษฐกิจนครหลวงให้คึกคัก',
         successOutcome: {
-          statChanges: { money: 750, fame: 10, mood: 10 },
+          statChanges: { money: 750, fame: 10, mood: 10, stress: 5 },
           setFlags: ['p4_isekai_wealth_dynasty'],
-          worldChanges: { economy: 10 },
+          worldChanges: { economy: 10, stability: -3 },
           narrativeText: 'อาณาจักรการค้าและที่ดินของคุณสร้างรายได้มหาศาล กลายเป็นหนึ่งในตระกูลที่มั่งคั่งที่สุดของทวีป!'
         }
       }
@@ -1345,7 +1346,7 @@ export const PHASE4_CHAIN_EVENTS: GameEventDefinition[] = [
         shortTermPreview: 'สร้างสายสัมพันธ์อาจารย์-ศิษย์ และเพิ่มความสุขใจ',
         longTermPreview: 'ศิษย์จะเติบโตเป็นกำลังสำคัญและสร้างชื่อเสียงให้คุณในอนาคต',
         successOutcome: {
-          statChanges: { mood: 10, fame: 6, int: 2 },
+          statChanges: { mood: 10, fame: 6, int: 2, hp: -4, stress: 5 },
           setFlags: ['p4_took_apprentice'],
           npcEffects: {
             spawnNewNpc: {
@@ -1376,7 +1377,7 @@ export const PHASE4_CHAIN_EVENTS: GameEventDefinition[] = [
         shortTermPreview: 'รับค่าธรรมเนียมแรกเข้า 100 เหรียญ',
         longTermPreview: 'สร้างรายได้ระยะยาวจากผลงานของศิษย์',
         successOutcome: {
-          statChanges: { money: 100, int: 3 },
+          statChanges: { money: 100, int: 3, fame: -2, stress: 3 },
           setFlags: ['p4_contract_apprentice'],
           scheduleConsequence: {
             delayMonths: 48,
@@ -1462,7 +1463,7 @@ export const PHASE4_CHAIN_EVENTS: GameEventDefinition[] = [
         shortTermPreview: 'รับเงินสนับสนุน 550 เหรียญ · ชื่อเสียง +18',
         longTermPreview: 'ยกระดับความมั่นคงและกำลังพลของโลกอย่างยั่งยืน',
         successOutcome: {
-          statChanges: { money: 550, fame: 18, mood: 15 },
+          statChanges: { money: 550, fame: 18, mood: 15, hp: -5, stress: 7 },
           setFlags: ['p4_grandmaster_lineage'],
           worldChanges: { stability: 8, publicSafety: 8, threatLevel: -6 },
           narrativeText: 'สำนักของคุณและศิษย์เอกกลายเป็นสถาบันอันดับหนึ่งที่สร้างผู้พิทักษ์รุ่นใหม่ให้แก่โลกอย่างไม่ขาดสาย!'
@@ -1475,10 +1476,10 @@ export const PHASE4_CHAIN_EVENTS: GameEventDefinition[] = [
         shortTermPreview: 'รับเงิน 750 เหรียญ และลดความเครียดสะสม',
         longTermPreview: 'มีหลักประกันความมั่งคั่งตลอดช่วงชีวิตที่เหลือ',
         successOutcome: {
-          statChanges: { money: 750, mood: 15, stress: -20, fame: 10 },
+          statChanges: { money: 750, mood: 15, stress: -20, fame: -2 },
           setFlags: ['p4_wealthy_mentor_retired'],
           worldChanges: { economy: 5 },
-          narrativeText: 'ศิษย์เอกมอบส่วนแบ่งความสำเร็จก้อนงามให้คุณ ทำให้คุณใช้ชีวิตได้อย่างมั่งคั่งและภาคภูมิใจ!'
+          narrativeText: 'ศิษย์เอกมอบส่วนแบ่งความสำเร็จก้อนงามให้คุณ ทำให้คุณวางมือจากวงการและใช้ชีวิตได้อย่างมั่งคั่งและภาคภูมิใจ!'
         }
       }
     ]

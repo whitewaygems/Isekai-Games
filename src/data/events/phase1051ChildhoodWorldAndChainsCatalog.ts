@@ -39,7 +39,7 @@ const ISEKAI_ROWS: CompactWorldRow[] = [
   ['c1051_isk_03_basic_herbs', 'isekai', 'ANY', 'MIDDLE_6_8', 72, 118, 'isekai_herb_basics', 'learning', 'identify_herbs', undefined, ['study', 'adventure'], 'skill', 'basic_herbs', 'สมุนไพรพื้นฐาน', 'เรียนรู้การแยกชนิดสมุนไพรพื้นบ้าน', 'หมอสมุนไพรประจำชุมชนสาธิตวิธีแยกใบสมุนไพรที่ใช้ทำชาสมานแผลกับวัชพืชทั่วไปให้เด็กๆ ดู', 'จดจำกลิ่น ลักษณะใบ และวิธีตากแห้งอย่างละเอียด', { int: 3, sense: 2, mood: 4 }, 'ความรู้สมุนไพรพื้นฐานติดตัวเป็นทักษะที่มีประโยชน์จริง', 'ช่วยบดและจัดชุดสมุนไพรให้เรียบร้อยตามคำแนะนำ', { vit: 1, sense: 2, cha: 1, mood: 5 }, 'มือที่คล่องแคล่วได้รับคำชมจากหมอประจำย่าน'],
   ['c1051_isk_04_local_artisan', 'isekai', 'ANY', 'MIDDLE_6_8', 74, 130, 'isekai_artisan_craft', 'craft', 'watch_artisan', undefined, ['work', 'study'], 'interest', 'artisan_craft', 'งานช่างฝีมือ', 'แวะชมโรงงานช่างฝีมือประจำเมือง', 'เสียงค้อนตีเหล็กและกลิ่นไม้แกะสลักจากโรงช่างใน {cityName} ดึงดูดความสนใจของ {playerName}', 'ยืนสังเกตขั้นตอนการขึ้นรูปและการวัดสัดส่วนอย่างเงียบๆ', { sense: 3, int: 2, mood: 4 }, 'คุณเห็นว่าความประณีตต้องอาศัยความอดทนและการฝึกฝนนับปี', 'ขออนุญาตช่างลองขัดชิ้นไม้เล็กๆ ด้วยตนเอง', { str: 2, agi: 1, mood: 5 }, 'ชิ้นงานเล็กๆ ที่ทำเองช่วยเสริมความภาคภูมิใจ'],
   ['c1051_isk_05_street_magic_show', 'isekai', 'ANY', 'EARLY_3_5', 48, 102, 'isekai_magic_wonder', 'wonder', 'watch_magic_show', undefined, ['social', 'study'], 'interest', 'magic_theory', 'ความหลงใหลในศาสตร์เวท', 'ชมการแสดงแสงเวทมนตร์กลางลานเมือง', 'นักเดินทางผู้ชำนาญศาสตร์เวทจุดประกายแสงหลากสีเป็นรูปผีเสื้อกลางจัตุรัสสร้างความตื่นตาให้เด็กๆ', 'สังเกตจังหวะการร่ายและรูปแบบการเคลื่อนไหวของแสง', { int: 2, sense: 2, mood: 6 }, 'คุณเริ่มสงสัยในหลักการเบื้องหลังเวทมนตร์ (โดยยังไม่มีพลังพิเศษ)', 'ปรบมือชื่นชมและชวนเพื่อนทายรูปทรงต่อไปของแสง', { cha: 2, mood: 7 }, 'บรรยากาศแห่งความมหัศจรรย์สร้างความทรงจำวัยเด็กที่งดงาม'],
-  ['c1051_isk_06_kingdom_history', 'isekai', 'ANY', 'MIDDLE_6_8', 78, 136, 'isekai_history_study', 'learning', 'study_history', 'mentor', ['study'], 'school', 'kingdom_history', 'ประวัติศาสตร์ราชอาณาจักร', 'ศึกษาพงศาวดารและภูมิศาสตร์ของทวีป', 'ในห้องเรียนชุมชน อาจารย์นำแผนที่อาณาจักรและลำดับยุคสมัยมาเล่าให้เด็กๆ ฟังอย่างละเอียด', 'จดบันทึกความสัมพันธ์ของแคว้นต่างๆ และเส้นทางค้าขาย', { int: 3, sense: 1, mood: 4 }, 'ความเข้าใจภูมิรัฐศาสตร์เบื้องต้นเติบโตอย่างมั่นคง', 'ตั้งคำถามถึงสาเหตุความรุ่งเรืองและล่มสลายของยุคก่อน', { int: 3, cha: 1, mood: 5 }, 'อาจารย์ชื่นชมวิธีคิดที่มองไกลเกินวัย'],
+  ['c1051_isk_06_kingdom_history', 'isekai', 'ANY', 'MIDDLE_6_8', 78, 136, 'isekai_history_study', 'learning', 'study_history', 'mentor', ['study'], 'school', 'kingdom_history', 'ประวัติศาสตร์ราชอาณาจักร', 'ศึกษาพงศาวดารและภูมิศาสตร์ของทวีป', 'ในห้องเรียนชุมชน อาจารย์นำแผนที่อาณาจักรและลำดับยุคสมัยมาเล่าให้เด็กๆ ฟังอย่างละเอียด', 'จดบันทึกความสัมพันธ์ของแคว้นต่างๆ และเส้นทางค้าขาย', { int: 4, sense: 2, mood: 3 }, 'ความเข้าใจภูมิรัฐศาสตร์เบื้องต้นเติบโตอย่างมั่นคง', 'ตั้งคำถามถึงสาเหตุความรุ่งเรืองและล่มสลายของยุคก่อน', { cha: 3, fame: 2, mood: 6 }, 'อาจารย์ชื่นชมวิธีคิดที่มองไกลเกินวัย'],
   ['c1051_isk_07_meet_visiting_mage', 'isekai', 'ANY', 'PRETEEN_9_11', 108, 143, 'isekai_mage_encounter', 'mentorship', 'talk_to_mage', undefined, ['study'], 'interest', 'magic_theory_adv', 'ทฤษฎีมานาเบื้องต้น', 'สนทนากับนักเวทผู้มาเยือนหอสมุด', 'นักเวทประจำสภาแวะมาค้นเอกสารที่เมือง {cityName} และอธิบายทฤษฎีมานาเบื้องต้นให้เด็กที่สนใจฟัง (เฉพาะภาคทฤษฎี)', 'สอบถามหลักการสมดุลของธาตุและข้อควรระวังในการศึกษา', { int: 4, sense: 2, mood: 5 }, 'คุณเข้าใจทฤษฎีเวทมนตร์พื้นฐานอย่างถูกต้องโดยไม่เร่งรีบเกินวัย', 'จดคำแนะนำเรื่องการฝึกสมาธิเพื่อรอวันที่พร้อมในอนาคต', { int: 3, stress: -4, mood: 5 }, 'ความอดทนและพื้นฐานสมาธิมั่นคงขึ้น'],
   ['c1051_isk_08_animal_care', 'isekai', 'ANY', 'MIDDLE_6_8', 72, 124, 'isekai_animal_husbandry', 'care', 'tend_animals', undefined, ['work', 'rest'], 'hobby', 'animal_care', 'การดูแลสัตว์เลี้ยงและม้า', 'ช่วยดูแลลูกม้าและสัตว์เลี้ยงในคอกชุมชน', 'ผู้ดูแลคอกสัตว์ชวน {playerName} มาลองแปรงขนและให้อาหารลูกม้าที่เพิ่งหัดวิ่ง', 'เข้าหาอย่างใจเย็นและคอยสังเกตภาษากายของสัตว์', { sense: 2, cha: 2, mood: 6 }, 'ลูกม้าไว้วางใจคุณและยอมเดินตามอย่างเชื่องช้า', 'ช่วยขนฟางและจัดน้ำสะอาดให้ครบทุกคอก', { str: 2, vit: 2, mood: 4 }, 'ร่างกายแข็งแรงขึ้นพร้อมเรียนรู้ความรับผิดชอบ'],
   ['c1051_isk_09_town_harvest_festival', 'isekai', 'ANY', 'EARLY_3_5', 45, 130, 'isekai_town_festival', 'culture', 'attend_festival', 'parent', ['social'], 'family', 'town_festival', 'เทศกาลประจำเมือง', 'เที่ยวงานเทศกาลโคมไฟประจำเมือง', 'ถนนทั้งสายของเมือง {cityName} ประดับด้วยโคมไฟสีทอง มีขบวนพาเหรด ขนมพื้นเมือง และการละเล่นมากมาย', 'เดินเที่ยวชมซุ้มการละเล่นและชิมขนมกับครอบครัว', { cha: 2, mood: 7, stress: -5 }, 'ความสุขเรียบง่ายในงานเทศกาลช่วยเติมพลังใจอย่างเต็มเปี่ยม', 'ช่วยแขวนโคมอธิษฐานและขอพรให้ครอบครัวปลอดภัย', { cha: 1, sense: 2, mood: 6 }, 'สายสัมพันธ์ครอบครัวอบอุ่นและน่าจดจำ'],
@@ -67,7 +67,7 @@ const ISEKAI_ROWS: CompactWorldRow[] = [
   ['c1051_hnt_pre_02_elementary_class', 'hunter', 'PRE_FIRST_GATE', 'MIDDLE_6_8', 72, 102, 'hunter_pre_modern_school', 'school_milestone', 'modern_classroom', 'friend', ['study', 'social'], 'school', 'modern_school', 'การเรียนในโรงเรียนสมัยใหม่', 'ชั่วโมงเรียนและเพื่อนใหม่ในโรงเรียนประถม', 'ห้องเรียนสว่างสดใสใน {cityName} มีทั้งกระดานอัจฉริยะและมุมหนังสือให้เด็กๆ ได้เรียนรู้ร่วมกัน', 'ตั้งใจตอบคำถามในห้องและจดโน้ตอย่างเป็นระเบียบ', { int: 3, sense: 1, mood: 5 }, 'คุณปรับตัวกับการเรียนได้อย่างรวดเร็วและสนุกกับบทเรียน', 'ชวนเพื่อนร่วมโต๊ะไปกินข้าวกลางวันและคุยเรื่องการ์ตูนโปรด', { cha: 3, mood: 6 }, 'มิตรภาพในโรงเรียนเริ่มต้นอย่างเป็นธรรมชาติ'],
   ['c1051_hnt_pre_03_hobby_collection', 'hunter', 'PRE_FIRST_GATE', 'MIDDLE_6_8', 74, 118, 'hunter_pre_hobby_kit', 'hobby_discovery', 'model_building', undefined, ['rest', 'study'], 'hobby', 'model_craft', 'งานอดิเรกและของสะสม', 'ต่อชุดหุ่นยนต์จำลองและสะสมหนังสือการ์ตูน', 'ร้านหนังสือใกล้บ้านมีชุดต่อโมเดลและหนังสือภาพความรู้วางเรียงรายชวนหลงใหล', 'ตั้งใจประกอบชิ้นส่วนทีละชิ้นตามคู่มืออย่างละเอียด', { int: 2, sense: 3, mood: 5 }, 'ทักษะความละเอียดและการวางแผนเป็นลำดับขั้นพัฒนาได้ดี', 'แลกเปลี่ยนของสะสมและพูดคุยกับเพื่อนที่ชอบเรื่องเดียวกัน', { cha: 3, mood: 6 }, 'งานอดิเรกช่วยให้คุณมีกลุ่มเพื่อนที่มีความสนใจร่วมกัน'],
   ['c1051_hnt_pre_04_youth_sports_club', 'hunter', 'PRE_FIRST_GATE', 'MIDDLE_6_8', 76, 130, 'hunter_pre_youth_sports', 'physical_growth', 'youth_athletics', 'friend', ['physical'], 'hobby', 'youth_sports', 'กีฬาและการฝึกซ้อมเยาวชน', 'ชมรมฟุตบอลและกรีฑาเยาวชนหลังเลิกเรียน', 'สนามกีฬาโรงเรียนเปิดซ้อมกีฬาเยาวชนช่วงเย็น เด็กๆ ต่างวิ่งไล่ลูกบอลและฝึกอบอุ่นร่างกายกันอย่างคึกคัก', 'ฝึกซ้อมความอึดและการวิ่งสปรินต์อย่างสม่ำเสมอ', { str: 2, agi: 3, vit: 2, mood: 5 }, 'ร่างกายแข็งแรงและคล่องแคล่วเหนือเด็กวัยเดียวกัน', 'เน้นฝึกการส่งบอลและการเล่นเป็นทีมกับเพื่อน', { agi: 2, cha: 3, mood: 6 }, 'ความเข้าขากับเพื่อนร่วมทีมทำให้การเล่นกีฬาสนุกยิ่งขึ้น'],
-  ['c1051_hnt_pre_05_science_fair', 'hunter', 'PRE_FIRST_GATE', 'PRETEEN_9_11', 108, 143, 'hunter_pre_science_exp', 'inquiry', 'science_fair', 'mentor', ['study'], 'interest', 'science_inquiry', 'วิทยาศาสตร์และการทดลอง', 'โครงงานวิทยาศาสตร์ประจำปีของโรงเรียน', 'ห้องปฏิบัติการโรงเรียนเปิดให้นักเรียนประถมปลายทำโครงงานวิทยาศาสตร์เรื่องพลังงานแสงอาทิตย์และวงจรไฟฟ้าอย่างง่าย', 'ออกแบบการทดลองเปรียบเทียบและบันทึกกราฟผลลัพธ์', { int: 4, sense: 2, fame: 2, mood: 5 }, 'โครงงานของคุณได้รับคำชื่นชมด้านความแม่นยำและเหตุผล', 'สร้างแบบจำลองที่ใช้งานได้จริงเพื่อนำเสนอหน้าชั้น', { int: 3, cha: 2, sense: 2, mood: 6 }, 'เพื่อนๆ ต่างตื่นตาตื่นใจกับการนำเสนอที่เข้าใจง่าย'],
+  ['c1051_hnt_pre_05_science_fair', 'hunter', 'PRE_FIRST_GATE', 'PRETEEN_9_11', 108, 143, 'hunter_pre_science_exp', 'inquiry', 'science_fair', 'mentor', ['study'], 'interest', 'science_inquiry', 'วิทยาศาสตร์และการทดลอง', 'โครงงานวิทยาศาสตร์ประจำปีของโรงเรียน', 'ห้องปฏิบัติการโรงเรียนเปิดให้นักเรียนประถมปลายทำโครงงานวิทยาศาสตร์เรื่องพลังงานแสงอาทิตย์และวงจรไฟฟ้าอย่างง่าย', 'ออกแบบการทดลองเปรียบเทียบและบันทึกกราฟผลลัพธ์', { int: 5, sense: 3, fame: 2, mood: 4 }, 'โครงงานของคุณได้รับคำชื่นชมด้านความแม่นยำและเหตุผล', 'สร้างแบบจำลองที่ใช้งานได้จริงเพื่อนำเสนอหน้าชั้น', { cha: 4, agi: 2, fame: 3, mood: 6 }, 'เพื่อนๆ ต่างตื่นตาตื่นใจกับการนำเสนอที่เข้าใจง่าย'],
   ['c1051_hnt_pre_06_coding_tablet', 'hunter', 'PRE_FIRST_GATE', 'PRETEEN_9_11', 108, 143, 'hunter_pre_tech_literacy', 'learning', 'basic_coding', undefined, ['study', 'work'], 'skill', 'tech_basics', 'เทคโนโลยีและการเขียนโปรแกรมเบื้องต้น', 'ชั่วโมงคอมพิวเตอร์และตรรกะการเขียนโค้ดเด็ก', 'ในห้องคอมพิวเตอร์ของโรงเรียน {playerName} ได้ลองเขียนบล็อกคำสั่งควบคุมตัวละครเกมและแก้ปัญหาเชิงตรรกะ', 'สร้างมินิเกมง่ายๆ ที่มีเงื่อนไขซับซ้อนขึ้นด้วยตนเอง', { int: 4, sense: 2, mood: 5 }, 'ทักษะการคิดเชิงคำนวณและแก้ปัญหาเป็นระบบเติบโตอย่างก้าวกระโดด', 'ช่วยอธิบายหลักการทำงานให้เพื่อนที่ติดปัญหาในห้อง', { int: 2, cha: 3, mood: 6 }, 'คุณกลายเป็นที่พึ่งด้านเทคโนโลยีของเพื่อนร่วมชั้น'],
   ['c1051_hnt_pre_07_bookstore_reading', 'hunter', 'PRE_FIRST_GATE', 'MIDDLE_6_8', 78, 134, 'hunter_pre_reading_habit', 'learning', 'bookstore_visit', undefined, ['study', 'rest'], 'interest', 'modern_reading', 'การอ่านหนังสือและสารานุกรม', 'มุมหนังสือความรู้ในห้องสมุดเมือง', 'ห้องสมุดประชาชนใน {cityName} มีทั้งสารานุกรมอวกาศ นิยายสืบสวน และชีวประวัติบุคคลสำคัญ', 'เลือกอ่านสารานุกรมวิทยาศาสตร์และเทคโนโลยีสมัยใหม่', { int: 3, sense: 2, mood: 4 }, 'คลังความรู้รอบตัวของคุณขยายกว้างอย่างรวดเร็ว', 'เลือกอ่านนิยายผจญภัยและวิเคราะห์ปมเรื่องราว', { int: 2, cha: 2, stress: -5, mood: 6 }, 'จินตนาการและความเข้าใจจิตใจผู้คนพัฒนาขึ้น'],
   ['c1051_hnt_pre_08_school_olympiad', 'hunter', 'PRE_FIRST_GATE', 'PRETEEN_9_11', 112, 143, 'hunter_pre_math_contest', 'competition', 'math_olympiad', 'mentor', ['study'], 'achievement', 'school_olympiad', 'การแข่งขันทักษะวิชาการ', 'การแข่งขันคณิตศาสตร์และตรรกะระหว่างโรงเรียน', 'โรงเรียนส่งทีมตัวแทนเข้าร่วมแข่งขันแก้โจทย์ปัญหาประจำเขตในเมือง {cityName}', 'ทุ่มเทฝึกทำโจทย์หลากหลายแนวและลงแข่งอย่างใจเย็น', { int: 4, sense: 2, fame: 3, mood: 5 }, 'คุณได้รับเกียรติบัตรและความมั่นใจในศักยภาพทางปัญญา', 'วางกลยุทธ์แบ่งโจทย์ตามความถนัดของสมาชิกในทีม', { int: 3, cha: 3, fame: 2, mood: 6 }, 'ทีมของคุณทำคะแนนได้ดีเยี่ยมจากความสามัคคี'],
@@ -404,59 +404,80 @@ export const PHASE1051_CHILDHOOD_STORY_CHAINS: ChildhoodStoryChainDefinition1051
 
 export const PHASE1051_CHILDHOOD_CHAIN_EVENTS: GameEventDefinition[] =
   PHASE1051_CHILDHOOD_STORY_CHAINS.flatMap((chain) =>
-    chain.stages.map((st) => ({
-      id: st.eventId,
-      title: `${chain.titleTh}: ${st.title}`,
-      world: chain.world,
-      category: 'chain' as const,
-      chainId: `p1051_${chain.chainId}`,
-      chainStep: st.stage,
-      descriptionTemplate: st.desc,
-      requirements: {
-        minAgeYears: Math.floor(st.minAgeMonths / 12),
-        maxAgeYears: Math.floor(st.maxAgeMonths / 12),
-        requiresAliveNpcRole: chain.primaryActorRole,
-        requiresAfterFirstGate:
-          chain.world === 'hunter' && chain.era === 'POST_FIRST_GATE' ? true : undefined,
-        requiresBeforeFirstGate:
-          chain.world === 'hunter' && chain.era === 'PRE_FIRST_GATE' && st.stage <= 3
-            ? true
-            : undefined
-      },
-      weight: 5,
-      cooldownMonths: 999,
-      uniqueOncePerLife: true,
-      choices: [
-        {
-          id: `${st.eventId}_c1`,
-          text: st.c1Text,
-          difficulty: 0,
-          shortTermPreview: `ดำเนินเนื้อเรื่อง "${chain.titleTh}" ขั้นที่ ${st.stage}/${chain.stages.length}`,
-          longTermPreview: 'ส่งผลต่อความคืบหน้าและบทสรุปของเรื่องราวต่อเนื่อง',
-          successOutcome: {
-            statChanges: normalizeChildhoodStatChanges(st.c1Stats),
-            setFlags: [
-              `c1051_chain::${chain.chainId}::s${st.stage}::${st.c1BranchKey}`,
-              `c1051_done::${st.eventId}`
-            ],
-            narrativeText: st.c1Narr
-          }
+    chain.stages.map((st) => {
+      const isTeenTransitionStage = Math.floor(st.maxAgeMonths / 12) >= 12;
+      const c1Flags = [
+        `c1051_chain::${chain.chainId}::s${st.stage}::${st.c1BranchKey}`,
+        `c1051_done::${st.eventId}`
+      ];
+      const c2Flags = [
+        `c1051_chain::${chain.chainId}::s${st.stage}::${st.c2BranchKey}`,
+        `c1051_done::${st.eventId}`
+      ];
+      return {
+        id: st.eventId,
+        title: `${chain.titleTh}: ${st.title}`,
+        world: chain.world,
+        category: 'chain' as const,
+        chainId: `p1051_${chain.chainId}`,
+        chainStep: st.stage,
+        descriptionTemplate: st.desc,
+        requirements: {
+          minAgeYears: Math.floor(st.minAgeMonths / 12),
+          maxAgeYears: Math.floor(st.maxAgeMonths / 12),
+          requiresAliveNpcRole: chain.primaryActorRole,
+          requiresAfterFirstGate:
+            chain.world === 'hunter' && chain.era === 'POST_FIRST_GATE' ? true : undefined,
+          requiresBeforeFirstGate:
+            chain.world === 'hunter' && chain.era === 'PRE_FIRST_GATE' && st.stage <= 3
+              ? true
+              : undefined
         },
-        {
-          id: `${st.eventId}_c2`,
-          text: st.c2Text,
-          difficulty: 0,
-          shortTermPreview: `ดำเนินเนื้อเรื่อง "${chain.titleTh}" ขั้นที่ ${st.stage}/${chain.stages.length}`,
-          longTermPreview: 'ส่งผลต่อความคืบหน้าและบทสรุปของเรื่องราวต่อเนื่อง',
-          successOutcome: {
-            statChanges: normalizeChildhoodStatChanges(st.c2Stats),
-            setFlags: [
-              `c1051_chain::${chain.chainId}::s${st.stage}::${st.c2BranchKey}`,
-              `c1051_done::${st.eventId}`
-            ],
-            narrativeText: st.c2Narr
+        weight: 5,
+        cooldownMonths: 999,
+        uniqueOncePerLife: true,
+        choices: [
+          {
+            id: `${st.eventId}_c1`,
+            text: st.c1Text,
+            difficulty: isTeenTransitionStage ? 14 : 0,
+            primaryStat: isTeenTransitionStage ? ('sense' as const) : undefined,
+            shortTermPreview: `ดำเนินเนื้อเรื่อง "${chain.titleTh}" ขั้นที่ ${st.stage}/${chain.stages.length}`,
+            longTermPreview: 'ส่งผลต่อความคืบหน้าและบทสรุปของเรื่องราวต่อเนื่อง',
+            successOutcome: {
+              statChanges: normalizeChildhoodStatChanges(st.c1Stats),
+              setFlags: c1Flags,
+              narrativeText: st.c1Narr
+            },
+            failureOutcome: isTeenTransitionStage
+              ? {
+                  statChanges: { sense: 1, stress: 2 },
+                  setFlags: c1Flags,
+                  narrativeText: `${st.c1Narr} แม้จะต้องใช้ความพยายามและความอดทนมากกว่าที่คาดไว้`
+                }
+              : undefined
+          },
+          {
+            id: `${st.eventId}_c2`,
+            text: st.c2Text,
+            difficulty: isTeenTransitionStage ? 16 : 0,
+            primaryStat: isTeenTransitionStage ? ('int' as const) : undefined,
+            shortTermPreview: `ดำเนินเนื้อเรื่อง "${chain.titleTh}" ขั้นที่ ${st.stage}/${chain.stages.length}`,
+            longTermPreview: 'ส่งผลต่อความคืบหน้าและบทสรุปของเรื่องราวต่อเนื่อง',
+            successOutcome: {
+              statChanges: normalizeChildhoodStatChanges(st.c2Stats),
+              setFlags: c2Flags,
+              narrativeText: st.c2Narr
+            },
+            failureOutcome: isTeenTransitionStage
+              ? {
+                  statChanges: { int: 1, stress: 2 },
+                  setFlags: c2Flags,
+                  narrativeText: `${st.c2Narr} แม้จะมีอุปสรรคเล็กน้อยให้ต้องปรับตัวระหว่างทาง`
+                }
+              : undefined
           }
-        }
-      ]
-    }))
+        ]
+      };
+    })
   );

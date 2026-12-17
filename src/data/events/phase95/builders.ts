@@ -162,10 +162,17 @@ export function buildPhase95StandaloneEvents(seeds: Phase95EconEventSeed[]): Gam
         actionBadgeThai: s.choiceCBadge,
         difficulty: 0,
         primaryStat: 'sense',
-        shortTermPreview: 'รักษากระแสเงินสดและหลีกเลี่ยงความเสี่ยงที่ยังไม่แน่นอน',
+        shortTermPreview: 'รักษากระแสเงินสดและหลีกเลี่ยงความเสี่ยงที่ยังไม่แน่นอน (เสียโอกาสขยายชื่อเสียงตลาด)',
         longTermPreview: 'ปกป้องฐานะการเงินและรักษาเสถียรภาพระยะยาว',
         successOutcome: {
-          statChanges: s.choiceCStats,
+          statChanges: (() => {
+            const hasCost = Object.entries(s.choiceCStats).some(
+              ([k, v]) => (k === 'stress' ? v > 0 : v < 0)
+            );
+            return hasCost
+              ? s.choiceCStats
+              : { ...s.choiceCStats, stress: Math.min(s.choiceCStats.stress ?? -2, -2), fame: -1 };
+          })(),
           setFlags: [`${s.id}_prudent_ok`],
           narrativeText: s.choiceCOutcome,
         },
@@ -195,8 +202,8 @@ export function buildPhase95StandaloneEvents(seeds: Phase95EconEventSeed[]): Gam
             ? ['age12_awakening_evaluated']
             : undefined,
       },
-      weight: 9,
-      cooldownMonths: 36,
+      weight: s.world === 'hunter' && safeMinAge >= 12 ? 17 : 9,
+      cooldownMonths: s.world === 'hunter' && safeMinAge >= 12 ? 24 : 36,
       packId: `pack_p95_${s.world}_econ`,
       tags: ['phase95_econ', s.subGroup.toLowerCase()],
       choices,
@@ -333,8 +340,8 @@ export function buildPhase95ChainEvents(themes: Phase95EconChainTheme[]): GameEv
           longTermPreview: 'หลีกเลี่ยงหนี้สินเกินตัวและคุมเกมได้อย่างปลอดภัย',
           successOutcome: {
             statChanges: isFinal
-              ? { money: 170, sense: 3, stress: -4, mood: 4 }
-              : { money: 35, sense: 1, stress: -2 },
+              ? { money: 170, sense: 3, stress: -4, mood: 4, fame: -2 }
+              : { money: 35, sense: 1, stress: -2, fame: -1 },
             setFlags: [
               `${t.flagPrefix}_s${step}_done`,
               `${t.flagPrefix}_route_prudent`,

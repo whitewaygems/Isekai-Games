@@ -230,7 +230,8 @@ export const HUNTER_MAIN_STORY_NODES: StoryNodeDefinition[] = [
       {
         id: 'c_ms_hun_a1n2_join_support_division',
         text: 'เข้าร่วมฝ่ายวิเคราะห์ข้อมูลเกตและโลจิสติกส์ (เหมาะสำหรับทุกสายอาชีพ/พลเรือน)',
-        difficulty: 0,
+        difficulty: 16,
+        primaryStat: 'int',
         shortTermPreview: 'INT +3 · รับค่าตอบแทน 70 เหรียญ',
         longTermPreview: 'เข้าถึงข้อมูลโครงสร้างเกตและเครือข่ายเจ้าหน้าที่สมาคม',
         successOutcome: {
@@ -239,6 +240,12 @@ export const HUNTER_MAIN_STORY_NODES: StoryNodeDefinition[] = [
           worldChanges: { stability: 3, economy: 2 },
           narrativeText:
             'ความสามารถด้านการวิเคราะห์และจัดการของคุณเป็นที่ยอมรับในฝ่ายสนับสนุนยุทธศาสตร์ของสมาคม!'
+        },
+        failureOutcome: {
+          statChanges: { int: 1, money: 30, stress: 5 },
+          setFlags: ['ms_hunter_support_analyst'],
+          narrativeText:
+            'ปริมาณข้อมูลรอยแยกมหาศาลทำให้คุณล้าหนัก แต่ยังช่วยจัดระบบเอกสารเบื้องต้นให้สมาคมได้สำเร็จ'
         }
       }
     ],
@@ -388,14 +395,20 @@ export const HUNTER_MAIN_STORY_NODES: StoryNodeDefinition[] = [
         id: 'c_ms_hun_a1n4_invest_ether_market',
         text: 'ลงทุนในตลาดค้าแกนเวทและเครือข่ายสนับสนุนกิลด์ (50 เหรียญ)',
         requirements: { minMoney: 50 },
-        difficulty: 0,
-        shortTermPreview: 'ลงทุน 50 เหรียญ · รับผลตอบแทน 130 เหรียญ',
+        difficulty: 22,
+        primaryStat: 'int',
+        shortTermPreview: 'ลงทุน 50 เหรียญ · ลุ้นผลตอบแทน 130 เหรียญหรือผันผวนตามตลาด',
         longTermPreview: 'สร้างอิทธิพลทางเศรษฐกิจในยุคเติบโตของกิลด์ฮันเตอร์',
         successOutcome: {
           statChanges: { money: 80, int: 3, fame: 5 },
           setFlags: ['ms_hunter_ether_investor', 'ms_hunter_act2_unlocked'],
           worldChanges: { economy: 6 },
           narrativeText: 'การลงทุนในอุตสาหกรรมแปรรูปแกนเวทตั้งแต่ยุคเริ่มต้นสร้างผลตอบแทนอย่างงดงามให้คุณ!'
+        },
+        failureOutcome: {
+          statChanges: { money: -35, stress: 5 },
+          setFlags: ['ms_hunter_ether_investor', 'ms_hunter_act2_unlocked'],
+          narrativeText: 'ตลาดแกนเวทช่วงแรกผันผวนรุนแรงจนคุณขาดทุนบางส่วน แต่ยังได้บทเรียนและเครือข่ายธุรกิจสำคัญ'
         }
       }
     ],
@@ -1535,7 +1548,7 @@ export const HUNTER_MAIN_STORY_NODES: StoryNodeDefinition[] = [
         shortTermPreview: 'โลกปลอดภัยและมั่งคั่งด้วยพลังงานสะอาดจากอีเธอร์',
         longTermPreview: 'บรรลุฉากจบหลัก "มนุษยชาติควบคุมโครงข่ายเกตได้อย่างสมบูรณ์"',
         successOutcome: {
-          statChanges: { fame: 22, money: 300, int: 4, mood: 15 },
+          statChanges: { fame: 22, money: 300, int: 4, mood: 15, stress: 8 },
           setFlags: ['ending_hunter_gate_control', 'main_story_ended'],
           worldChanges: { stability: 24, economy: 22, threatLevel: -35, publicSafety: 25 },
           narrativeText:
@@ -1549,7 +1562,7 @@ export const HUNTER_MAIN_STORY_NODES: StoryNodeDefinition[] = [
         shortTermPreview: 'ยุติปรากฏการณ์เกตบนโลกอย่างถาวร',
         longTermPreview: 'บรรลุฉากจบหลัก "การปิดผนึกรอยแยกมิติหลักอย่างถาวร"',
         successOutcome: {
-          statChanges: { fame: 25, mood: 18, vit: 3 },
+          statChanges: { fame: 25, mood: 18, vit: 3, hp: -10, stress: 8 },
           setFlags: ['ending_hunter_gates_sealed', 'main_story_ended'],
           worldChanges: { stability: 25, threatLevel: -40, publicSafety: 28 },
           narrativeText:
@@ -1620,7 +1633,7 @@ export const HUNTER_MAIN_STORY_NODES: StoryNodeDefinition[] = [
         shortTermPreview: 'เปิดยุคการทูตและวิทยาการข้ามมิติ',
         longTermPreview: 'บรรลุฉากจบหลัก "พันธสัญญาอยู่ร่วมกับอารยธรรมผู้ทรงภูมิจากรอยแยก"',
         successOutcome: {
-          statChanges: { fame: 26, int: 5, sense: 4, mood: 16 },
+          statChanges: { fame: 26, int: 5, sense: 4, mood: 16, stress: 8 },
           setFlags: ['ending_hunter_dimensional_coexistence', 'main_story_ended'],
           worldChanges: { stability: 22, economy: 24, threatLevel: -32 },
           narrativeText:
@@ -1634,7 +1647,7 @@ export const HUNTER_MAIN_STORY_NODES: StoryNodeDefinition[] = [
         shortTermPreview: 'เศรษฐกิจรุ่งเรือง · ฮันเตอร์และพลเรือนพึ่งพาอาศัยกัน',
         longTermPreview: 'บรรลุฉากจบหลัก "เกตกลายเป็นส่วนหนึ่งของสังคมและเศรษฐกิจถาวร"',
         successOutcome: {
-          statChanges: { money: 320, fame: 18, int: 3 },
+          statChanges: { money: 320, fame: 18, int: 3, stress: 6, mood: -2 },
           setFlags: ['ending_hunter_permanent_gate_society', 'main_story_ended'],
           worldChanges: { economy: 26, stability: 16, publicSafety: 15 },
           narrativeText:
@@ -1727,7 +1740,7 @@ export const HUNTER_MAIN_STORY_NODES: StoryNodeDefinition[] = [
         shortTermPreview: 'รักษาความปลอดภัยภายในกำแพงมหานคร',
         longTermPreview: 'บันทึกฉากจบ "โลกแบ่งแยกเป็นมหานครปราการและเขตรอยแยกอันตราย"',
         successOutcome: {
-          statChanges: { fame: 18, vit: 4, str: 3 },
+          statChanges: { fame: 18, vit: 4, str: 3, hp: -10, stress: 8 },
           setFlags: ['ending_hunter_divided_zones', 'main_story_ended'],
           worldChanges: { publicSafety: 10, stability: 6 },
           narrativeText:
@@ -1741,7 +1754,7 @@ export const HUNTER_MAIN_STORY_NODES: StoryNodeDefinition[] = [
         shortTermPreview: 'จุดประกายความหวังท่ามกลางวิกฤต',
         longTermPreview: 'บันทึกฉากจบ "การล่มสลายของแนวป้องกันมหานคร"',
         successOutcome: {
-          statChanges: { fame: 16, vit: 3, mood: 6 },
+          statChanges: { fame: 16, vit: 3, mood: 6, hp: -8, stress: 10 },
           setFlags: ['ending_hunter_cataclysmic_fallout', 'main_story_ended'],
           worldChanges: { publicSafety: 5 },
           narrativeText:
@@ -1932,7 +1945,7 @@ export const HUNTER_SIDE_STORY_NODES: StoryNodeDefinition[] = [
         shortTermPreview: 'ความปลอดภัยสาธารณะพุ่งสูง · ชื่อเสียงระดับประเทศ',
         longTermPreview: 'จบสายเนื้อเรื่องออราเคิลด้วยการลดความสูญเสียของพลเรือนอย่างถาวร',
         successOutcome: {
-          statChanges: { fame: 16, int: 4, mood: 10, money: 100 },
+          statChanges: { fame: 16, int: 4, mood: 10, money: 100, stress: 6 },
           setFlags: ['side_arc_hunter_oracle_public_end'],
           worldChanges: { publicSafety: 10, stability: 6, threatLevel: -5 },
           narrativeText: 'ระบบแจ้งเตือนออราเคิลช่วยชีวิตประชาชนนับแสนคนด้วยการแจ้งให้อพยพก่อนเกตเปิดล่วงหน้า!'
@@ -1942,12 +1955,12 @@ export const HUNTER_SIDE_STORY_NODES: StoryNodeDefinition[] = [
         id: 'c_side_hun_ora3_commercial_license',
         text: 'จำหน่ายสิทธิ์การเข้าถึงพิกัดเกตล่วงหน้าให้แก่กิลด์ชั้นนำ',
         difficulty: 0,
-        shortTermPreview: 'รับส่วนแบ่งรายได้มหาศาล 350 เหรียญ',
+        shortTermPreview: 'รับส่วนแบ่งรายได้มหาศาล 350 เหรียญ · พลเรือนขาดระบบเตือนภัยฟรี',
         longTermPreview: 'จบสายเนื้อเรื่องออราเคิลด้วยความมั่งคั่งทางเทคโนโลยี',
         successOutcome: {
-          statChanges: { money: 350, int: 3, fame: 5 },
+          statChanges: { money: 350, int: 3, fame: 5, stress: 4 },
           setFlags: ['side_arc_hunter_oracle_commercial_end'],
-          worldChanges: { economy: 8 },
+          worldChanges: { economy: 8, publicSafety: -4 },
           narrativeText: 'กิลด์ใหญ่ยอมจ่ายเงินมหาศาลเพื่อซื้อข้อมูลพิกัดเกตล่วงหน้า สร้างรายได้ก้อนโตให้คุณ!'
         }
       }
@@ -1996,7 +2009,7 @@ export const HUNTER_SIDE_STORY_NODES: StoryNodeDefinition[] = [
         shortTermPreview: 'ได้รับความเคารพจากทีมสนับสนุนและลูกหาบทั่วเมือง',
         longTermPreview: 'เริ่มต้นสายเนื้อเรื่องสหภาพผู้สนับสนุนแนวหลัง',
         successOutcome: {
-          statChanges: { fame: 7, mood: 6, vit: 2 },
+          statChanges: { fame: 7, mood: 6, vit: 2, stress: 5 },
           setFlags: ['side_hun_union_started'],
           worldChanges: { publicSafety: 3, stability: 3 },
           narrativeText: 'สหภาพผู้สนับสนุนแนวหลังก่อตั้งขึ้นสำเร็จพร้อมระบบประกันความปลอดภัยขั้นพื้นฐาน!'
@@ -2005,14 +2018,20 @@ export const HUNTER_SIDE_STORY_NODES: StoryNodeDefinition[] = [
       {
         id: 'c_side_hun_uni1_contractor',
         text: 'ตั้งบริษัทจัดหาทีมลูกหาบมืออาชีพรับงานตรงจากกิลด์ใหญ่',
-        difficulty: 0,
-        shortTermPreview: 'รับรายได้จากธุรกิจบริการเกต 90 เหรียญ',
+        difficulty: 20,
+        primaryStat: 'int',
+        shortTermPreview: 'ลุ้นรับรายได้จากธุรกิจบริการเกต 90 เหรียญ',
         longTermPreview: 'สร้างเครือข่ายธุรกิจโลจิสติกส์ดันเจี้ยน',
         successOutcome: {
           statChanges: { money: 90, int: 2 },
           setFlags: ['side_hun_union_started'],
           worldChanges: { economy: 3 },
           narrativeText: 'บริษัทจัดหาทีมสนับสนุนของคุณได้รับความนิยมจากกิลด์ฮันเตอร์อย่างรวดเร็ว!'
+        },
+        failureOutcome: {
+          statChanges: { money: 25, stress: 6 },
+          setFlags: ['side_hun_union_started'],
+          narrativeText: 'ช่วงเริ่มต้นธุรกิจเต็มไปด้วยปัญหาสัญญาและการแข่งขัน แต่บริษัทของคุณยังยืนหยัดตั้งหลักได้'
         }
       }
     ],
@@ -2113,7 +2132,7 @@ export const HUNTER_SIDE_STORY_NODES: StoryNodeDefinition[] = [
         shortTermPreview: 'เสถียรภาพสังคมและเศรษฐกิจดีขึ้น · รับเงินตอบแทน 160 เหรียญ',
         longTermPreview: 'จบสายเนื้อเรื่องสหภาพแนวหลังด้วยความเท่าเทียมของทุกอาชีพ',
         successOutcome: {
-          statChanges: { money: 160, fame: 14, mood: 10 },
+          statChanges: { money: 160, fame: 14, mood: 10, stress: 6 },
           setFlags: ['side_arc_hunter_union_charter_end'],
           worldChanges: { stability: 8, economy: 6, publicSafety: 5 },
           narrativeText: 'กฎบัตรผู้สนับสนุนทำให้คนธรรมดาและบุคลากรแนวหลังมีศักดิ์ศรีและความมั่นคงเทียบเท่าฮันเตอร์!'
@@ -2126,7 +2145,7 @@ export const HUNTER_SIDE_STORY_NODES: StoryNodeDefinition[] = [
         shortTermPreview: 'รับเงินปันผลธุรกิจ 300 เหรียญ',
         longTermPreview: 'จบสายเนื้อเรื่องสหภาพแนวหลังในฐานะผู้นำธุรกิจโลจิสติกส์เกต',
         successOutcome: {
-          statChanges: { money: 300, int: 4, fame: 8 },
+          statChanges: { money: 300, int: 4, fame: 8, stress: 5, mood: -2 },
           setFlags: ['side_arc_hunter_union_corp_end'],
           worldChanges: { economy: 9 },
           narrativeText: 'บรรษัทโลจิสติกส์เกตที่คุณร่วมบุกเบิกกลายเป็นผู้ให้บริการอันดับหนึ่งของประเทศ!'
@@ -2295,7 +2314,7 @@ export const HUNTER_SIDE_STORY_NODES: StoryNodeDefinition[] = [
         shortTermPreview: 'ความปลอดภัยและเสถียรภาพเมืองเพิ่มขึ้น · ชื่อเสียง +14',
         longTermPreview: 'จบสายเนื้อเรื่องตลาดมืดด้วยการฟื้นฟูชุมชนสีขาว',
         successOutcome: {
-          statChanges: { fame: 14, int: 3, mood: 8, money: 140 },
+          statChanges: { fame: 14, int: 3, mood: 8, money: 140, stress: 6 },
           setFlags: ['side_arc_hunter_bm_reformed_end'],
           worldChanges: { publicSafety: 8, threatLevel: -5, stability: 5 },
           narrativeText: 'เทคโนโลยีที่ยึดมาได้ถูกดัดแปลงเป็นหอฟอกอากาศอีเธอร์ ช่วยให้เขตสลัมกลายเป็นชุมชนที่สะอาดและปลอดภัย!'
@@ -2305,12 +2324,12 @@ export const HUNTER_SIDE_STORY_NODES: StoryNodeDefinition[] = [
         id: 'c_side_hun_bm3_control_syndicate',
         text: 'เข้าควบคุมเครือข่ายการค้าใต้ดินและเปลี่ยนเป็นตลาดประมูลยุทธภัณฑ์พิเศษ',
         difficulty: 0,
-        shortTermPreview: 'รับผลกำไรก้อนใหญ่ 320 เหรียญ',
+        shortTermPreview: 'รับผลกำไรก้อนใหญ่ 320 เหรียญ · ลดความปลอดภัยสาธารณะ',
         longTermPreview: 'จบสายเนื้อเรื่องตลาดมืดในฐานะผู้กุมเครือข่ายประมูลลับ',
         successOutcome: {
-          statChanges: { money: 320, sense: 3, fame: 6 },
+          statChanges: { money: 320, sense: 3, fame: 6, stress: 5 },
           setFlags: ['side_arc_hunter_bm_shadow_broker_end'],
-          worldChanges: { economy: 7 },
+          worldChanges: { economy: 7, publicSafety: -4 },
           narrativeText: 'คุณก้าวขึ้นเป็นผู้ควบคุมตลาดประมูลยุทธภัณฑ์หายากที่ฮันเตอร์ระดับสูงต่างต้องพึ่งพา!'
         }
       }

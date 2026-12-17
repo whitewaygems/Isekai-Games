@@ -57,12 +57,32 @@ interface CompactCommonEventSpec {
   };
 }
 
+function hasBatch1StatCost(stats: Record<string, number>, npcAff?: number): boolean {
+  if ((npcAff ?? 0) < 0) return true;
+  return Object.entries(stats).some(([k, v]) => (k === 'stress' ? v > 0 : v < 0));
+}
+
 function buildCommonBatchEvent(spec: CompactCommonEventSpec, packId: string): GameEventDefinition {
+  const isChildhoodOnly = spec.category === 'childhood' || spec.maxAge <= 11;
+  const c1Diff =
+    spec.c1.diff !== undefined
+      ? spec.c1.diff === 0 && !isChildhoodOnly && !hasBatch1StatCost(spec.c1.winStats, spec.c1.npcAff)
+        ? 18
+        : spec.c1.diff
+      : isChildhoodOnly
+      ? 0
+      : 25;
+  const c2NeedsCheck =
+    !isChildhoodOnly &&
+    (spec.c2.diff ?? 0) === 0 &&
+    !hasBatch1StatCost(spec.c2.winStats, spec.c2.npcAff);
+  const c2Diff = c2NeedsCheck ? Math.max(12, Math.round(c1Diff * 0.5)) : spec.c2.diff ?? 0;
+
   const choices: GameEventDefinition['choices'] = [
     {
       id: spec.c1.id,
       text: spec.c1.text,
-      difficulty: spec.c1.diff ?? 25,
+      difficulty: c1Diff,
       primaryStat: spec.c1.stat ?? 'int',
       shortTermPreview: spec.c1.short,
       longTermPreview: spec.c1.long,
@@ -80,19 +100,21 @@ function buildCommonBatchEvent(spec: CompactCommonEventSpec, packId: string): Ga
             : undefined,
         narrativeText: spec.c1.winText
       },
-      failureOutcome: spec.c1.failText
-        ? {
-            statChanges: spec.c1.failStats ?? { stress: 5, mood: -4 },
-            setFlags: spec.c1.failFlags,
-            narrativeText: spec.c1.failText
-          }
-        : undefined
+      failureOutcome:
+        spec.c1.failText || c1Diff > 0
+          ? {
+              statChanges: spec.c1.failStats ?? { stress: 5, mood: -4 },
+              setFlags: spec.c1.failFlags,
+              narrativeText:
+                spec.c1.failText ?? `${spec.c1.winText} แม้จะต้องเผชิญอุปสรรคมากกว่าที่คาดไว้`
+            }
+          : undefined
     },
     {
       id: spec.c2.id,
       text: spec.c2.text,
-      difficulty: spec.c2.diff ?? 0,
-      primaryStat: spec.c2.stat,
+      difficulty: c2Diff,
+      primaryStat: spec.c2.stat ?? (c2Diff > 0 ? 'sense' : undefined),
       shortTermPreview: spec.c2.short,
       longTermPreview: spec.c2.long,
       successOutcome: {
@@ -101,17 +123,28 @@ function buildCommonBatchEvent(spec: CompactCommonEventSpec, packId: string): Ga
         npcEffects: spec.c2.npcAff ? { role: 'parent', affectionDelta: spec.c2.npcAff } : undefined,
         narrativeText: spec.c2.winText
       },
-      failureOutcome: spec.c2.failText
-        ? {
-            statChanges: spec.c2.failStats ?? { stress: 5, mood: -4 },
-            setFlags: spec.c2.failFlags,
-            narrativeText: spec.c2.failText
-          }
-        : undefined
+      failureOutcome:
+        spec.c2.failText || c2Diff > 0
+          ? {
+              statChanges: spec.c2.failStats ?? { sense: 1, stress: 2 },
+              setFlags: spec.c2.failFlags ?? spec.c2.winFlags,
+              narrativeText:
+                spec.c2.failText ?? `${spec.c2.winText} แม้จะต้องปรับตัวและใช้ความพยายามเพิ่มเติม`
+            }
+          : undefined
     }
   ];
 
   if (spec.c3) {
+    const c3HasCost = hasBatch1StatCost(spec.c3.winStats);
+    const c3Stats =
+      isChildhoodOnly || c3HasCost
+        ? spec.c3.winStats
+        : {
+            ...spec.c3.winStats,
+            stress: Math.min(spec.c3.winStats.stress ?? -2, -2),
+            fame: -1
+          };
     choices.push({
       id: spec.c3.id,
       text: spec.c3.text,
@@ -119,7 +152,7 @@ function buildCommonBatchEvent(spec: CompactCommonEventSpec, packId: string): Ga
       shortTermPreview: spec.c3.short,
       longTermPreview: spec.c3.long,
       successOutcome: {
-        statChanges: spec.c3.winStats,
+        statChanges: c3Stats,
         setFlags: spec.c3.winFlags,
         narrativeText: spec.c3.winText
       }

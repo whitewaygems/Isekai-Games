@@ -311,6 +311,37 @@ export {
   buildDynastyHubReadModel3,
   buildDynastyDiagnosticsReport3,
 } from './dynasty/DynastyReadModelsAndTools';
+export { PHASE12_COMMON_STORYLETS_200 } from './packs/Phase12CommonStoryletsPack';
+export { PHASE12_ISEKAI_STORYLETS_200 } from './packs/Phase12IsekaiStoryletsPack';
+export { PHASE12_HUNTER_STORYLETS_200 } from './packs/Phase12HunterStoryletsPack';
+export {
+  PHASE12_COMMON_ARCS_20,
+  PHASE12_ISEKAI_ARCS_20,
+  PHASE12_HUNTER_ARCS_20,
+  PHASE12_STORY_ARCS_60,
+} from './packs/Phase12StoryArcsPack';
+export {
+  PHASE12_DIALOGUE_FAMILIES_120,
+  PHASE12_NPC_PERSONAL_STORIES_100,
+} from './packs/Phase12DialogueAndNpcPack';
+export {
+  PHASE12_MYSTERY_PATTERNS_80,
+  PHASE12_CONSEQUENCE_PATTERNS_100,
+  PHASE12_LIFELOG_PATTERNS_100,
+} from './packs/Phase12MysteryConsequenceLogPack';
+export {
+  NarrativeEngine3,
+  PHASE12_PACK_ID,
+  PHASE12_ALL_STORYLETS_600,
+  sanitizeThaiNarrativeText,
+  inferNpcCommunicationStyle3,
+  mapNpcRoleToThai,
+  mapEventCategoryToThai,
+  mapPersonalStageToThai,
+  mapWorldPerspectiveToThai,
+  nextWordingRandom,
+  pickWithWordingRng,
+} from './narrative/NarrativeEngine3';
 
 
 

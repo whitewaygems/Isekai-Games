@@ -1914,6 +1914,7 @@ interface InGamePauseMenuModalProps {
   activeSlotId: SaveSlotId;
   onResume: () => void;
   onManualSave: () => void;
+  onOpenManageSlots?: () => void;
   onOpenSettings: () => void;
   onOpenHowToPlay: () => void;
   onOpenFeedback: () => void;
@@ -1925,6 +1926,7 @@ export const InGamePauseMenuModal: React.FC<InGamePauseMenuModalProps> = ({
   activeSlotId,
   onResume,
   onManualSave,
+  onOpenManageSlots,
   onOpenSettings,
   onOpenHowToPlay,
   onOpenFeedback,
@@ -1941,7 +1943,7 @@ export const InGamePauseMenuModal: React.FC<InGamePauseMenuModalProps> = ({
           <span className="px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-[#27E5FF]/20 text-[#8CEFFF]">
             SAVE SLOT 0{activeSlotId} • หยุดเวลาชั่วคราว
           </span>
-          <h3 className="text-lg font-extrabold text-white">เมนูหยุดเกม (Pause Menu)</h3>
+          <h3 className="text-lg font-extrabold text-white">เมนูเกมและบันทึก</h3>
           <p className="text-xs text-[#9EC5FF]">
             {state.character.name} • อายุ {years} ปี {months} เดือน • Rank{' '}
             {state.character.rank}
@@ -1958,7 +1960,7 @@ export const InGamePauseMenuModal: React.FC<InGamePauseMenuModalProps> = ({
           <button
             type="button"
             onClick={onResume}
-            className="w-full min-h-[46px] px-4 py-2.5 rounded-xl font-extrabold text-sm bg-gradient-to-r from-[#37D9A0] to-[#27E5FF] text-[#071226] shadow-md"
+            className="w-full min-h-[48px] px-4 py-2.5 rounded-xl font-extrabold text-sm bg-gradient-to-r from-[#37D9A0] to-[#27E5FF] text-[#071226] shadow-md"
           >
             ▶ เล่นต่อ (Resume Game)
           </button>
@@ -1971,8 +1973,18 @@ export const InGamePauseMenuModal: React.FC<InGamePauseMenuModalProps> = ({
             }}
             className="w-full min-h-[44px] px-4 py-2 rounded-xl font-bold text-xs sm:text-sm bg-white/10 hover:bg-white/15 text-white border border-white/15"
           >
-            💾 บันทึกเกม (Save to Slot 0{activeSlotId})
+            💾 บันทึกเกมทันที (ช่อง 0{activeSlotId})
           </button>
+
+          {onOpenManageSlots && (
+            <button
+              type="button"
+              onClick={onOpenManageSlots}
+              className="w-full min-h-[44px] px-4 py-2 rounded-xl font-bold text-xs sm:text-sm bg-white/10 hover:bg-white/15 text-white border border-white/15"
+            >
+              📁 จัดการช่องเซฟ 01–03 (โหลด / ส่งออก / นำเข้า)
+            </button>
+          )}
 
           <button
             type="button"
@@ -2348,9 +2360,9 @@ export const HowToPlayModal: React.FC<{
       body: '• โลกต่างมิติแฟนตาซี (Isekai): เริ่มจากบทนำการเสียชีวิตในชาติก่อน สุ่มเผ่าพันธุ์ วงศ์ตระกูล และอาจได้รับพรจากทวยเทพ (Blessing) หรือไร้พรเพื่อฝึกฝนเวทมนตร์และดาบด้วยตนเอง\n• โลกฮันเตอร์ยุคใหม่ (Hunter): เติบโตในมหานครยุคใหม่ที่มีรอยแยกมิติ (Gate) ลุ้นการตื่นพลัง (Awakening) หรือใช้ชีวิตเป็นพลเรือน นักวิจัย นักธุรกิจ หรือฮันเตอร์ระดับแนวหน้า'
     },
     {
-      title: '3. การเดินเวลาและกิจกรรมรายเดือน (Time & Monthly Focus)',
+      title: '3. การเดินเวลา โฟกัสรายเดือน และแถบนำทาง 5 หมวด',
       icon: '⏱️',
-      body: 'เลือกโฟกัสประจำเดือนที่แถบด้านล่าง (เช่น ฝึกฝน, เรียน/วิจัย, ทำงาน, เข้าสังคม, สำรวจดันเจี้ยน/เกต, พักผ่อน) จากนั้นกด "+1 เดือน" เพื่อเดินเวลาทีละเดือน หรือกด "Play (x1 - x10)" เพื่อให้เวลาเดินอัตโนมัติและหยุดทันทีเมื่อมีเหตุการณ์สำคัญให้ตัดสินใจ'
+      body: '• เลือกโฟกัสประจำเดือน 4 กลุ่มหลัก (ฝึกฝน, ทำงาน/ผจญภัย, เข้าสังคม, พักผ่อน) พร้อมตัวเลือกย่อยแตะเดียว แล้วกด "+1 เดือน" หรือ "▶ ออโต้ (x1–x10)"\n• แถบนำทางด้านล่างจัดเป็น 5 หมวดหลัก: ชีวิต, ตัวฉัน (ตัวละคร/พลัง/ยุทธภัณฑ์), ผู้คน (ผู้คน/ครอบครัว), เส้นทาง (การศึกษา/อาชีพ/ผจญภัย/การค้า/ทรัพย์สิน/องค์กร) และ โลก (เนื้อเรื่องโลก/ข่าวโลก/จดหมายเหตุ) โดยระบบต่างๆ จะค่อยๆ ปลดล็อกตามช่วงวัย\n• ปุ่มบันทึก จัดการช่องเซฟ และตั้งค่าทั้งหมดรวมอยู่ที่ปุ่ม "☰ เมนู" มุมขวาบน'
     },
     {
       title: '4. พลัง อาชีพ สกิล และความสัมพันธ์กับ NPC',
@@ -2358,14 +2370,14 @@ export const HowToPlayModal: React.FC<{
       body: 'ตัวละครไม่จำเป็นต้องตื่นพลังเสมอไป! แม้ไม่ตื่นพลังก็สามารถเรียนรู้สกิลสายสามัญ วิชาชีพ การค้า การทูต หรือยุทธวิธีได้มากกว่า 220 สกิล และทุกการกระทำของคุณส่งผลต่อชีวิต ความทรงจำ และชะตากรรมของประชากร NPC ที่มีตัวตนจริงในโลก'
     },
     {
-      title: '5. ความเสี่ยง การบาดเจ็บ และความตายถาวร (Permadeath)',
+      title: '5. ความเสี่ยง 6 ระดับ การบาดเจ็บ และความตายถาวร',
       icon: '🛡️',
-      body: 'การฝืนลงดันเจี้ยนหรือเกตที่ระดับสูงเกินไป หรือปล่อยให้พลังชีวิต (HP) และความเครียดวิกฤต อาจนำไปสู่การบาดเจ็บถาวรหรือเสียชีวิตได้ ควรเตรียมอุปกรณ์ สกิล และเพื่อนร่วมทีมให้พร้อมก่อนเผชิญหน้าวิกฤตระดับโลก'
+      body: 'แต่ละตัวเลือกเหตุการณ์จะแสดงป้ายสีและไอคอนความเสี่ยง 1 ตัวเพื่อให้หน้าจออ่านสบาย แตะที่ป้ายไอคอนเพื่อขยายดูระดับความเสี่ยง (1–6) และโอกาสสำเร็จ (%) ได้ทันทีโดยไม่ลั่นกดเลือกคำตอบ ควรเตรียมสุขภาพและอุปกรณ์ให้พร้อมก่อนรับความเสี่ยงสูง'
     },
     {
       title: '6. ระบบ 3 ช่องเซฟ และการส่งออก/นำเข้าไฟล์',
       icon: '💾',
-      body: 'เกมรองรับช่องเซฟแยกอิสระ 3 ช่อง (Save Slot 01 - 03) คุณสามารถเล่นชีวิตโลกแฟนตาซีในช่องที่ 1 และโลกฮันเตอร์ในช่องที่ 2 ไปพร้อมกันได้โดยข้อมูลไม่ปะปนกัน พร้อมระบบส่งออกไฟล์เซฟ (.json) เพื่อสำรองข้อมูลไว้ในเครื่องได้ทุกเมื่อ'
+      body: 'เกมรองรับช่องเซฟแยกอิสระ 3 ช่อง (Save Slot 01 - 03) เข้าถึงได้จากปุ่ม "☰ เมนู" มุมขวาบน คุณสามารถเล่นโลกแฟนตาซีและโลกฮันเตอร์คนละช่องได้พร้อมกัน พร้อมส่งออก/นำเข้าไฟล์เซฟ (.json) เพื่อสำรองข้อมูลไว้ในเครื่องได้ทุกเมื่อ'
     }
   ];
 
@@ -2391,10 +2403,10 @@ export const HowToPlayModal: React.FC<{
             <div className="rounded-xl bg-amber-500/15 border border-amber-400/40 p-3.5 flex items-center justify-between gap-3">
               <div>
                 <div className="text-xs sm:text-sm font-extrabold text-amber-300">
-                  ✨ คำแนะนำผู้เล่นใหม่แบบทีละขั้นตอน (5-Step Interactive Guide)
+                  ✨ คำแนะนำผู้เล่นใหม่แบบรวดเร็ว (3 ขั้นตอน)
                 </div>
                 <div className="text-xs text-white/80">
-                  เปิดดูคำแนะนำวิธีเล่นพื้นฐาน 5 ขั้นตอนสำหรับผู้เริ่มต้นได้ทันที
+                  ทบทวนวิธีเดินเวลา เลือกโฟกัส ดูความเสี่ยง และแถบนำทาง 5 หมวดได้ทันที
                 </div>
               </div>
               <button
@@ -2403,9 +2415,9 @@ export const HowToPlayModal: React.FC<{
                   onClose();
                   onOpenFTUETutorial();
                 }}
-                className="px-3.5 py-2 rounded-xl bg-amber-400 hover:bg-amber-300 text-stone-950 font-bold text-xs shrink-0"
+                className="min-h-[40px] px-3.5 py-2 rounded-xl bg-amber-400 hover:bg-amber-300 text-stone-950 font-bold text-xs shrink-0"
               >
-                เปิดคำแนะนำ 5 ขั้นตอน
+                เปิดแนะนำ 3 ขั้นตอน
               </button>
             </div>
           )}

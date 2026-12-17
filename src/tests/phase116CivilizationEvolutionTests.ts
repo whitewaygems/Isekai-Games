@@ -88,10 +88,9 @@ function dispatchCiv(eng: GameEngine, commandType: string, payload: Record<strin
 
 runTest('TEST 01: Schema version matches current ENGINE_2_SAVE_SCHEMA_VERSION & Civilization version 2.6.0', () => {
   assert(
-    ENGINE_2_SAVE_SCHEMA_VERSION === '11.9.0' ||
-      ENGINE_2_SAVE_SCHEMA_VERSION === '11.8.0' ||
-      ENGINE_2_SAVE_SCHEMA_VERSION === '11.7.0' ||
-      ENGINE_2_SAVE_SCHEMA_VERSION === '11.6.0',
+    ['12.10.0', '12.0.0', '11.9.0', '11.8.0', '11.7.0', '11.6.0'].includes(
+      String(ENGINE_2_SAVE_SCHEMA_VERSION)
+    ),
     `Unexpected schema ${ENGINE_2_SAVE_SCHEMA_VERSION}`
   );
   assert(PHASE_11_6_CIVILIZATION_VERSION === '2.6.0', 'Invalid civ version');

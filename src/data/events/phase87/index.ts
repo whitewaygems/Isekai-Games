@@ -619,13 +619,13 @@ function buildPhase87ChainEvents(): GameEventDefinition[] {
               step === 5
                 ? `${theme.routeBText} (บทสรุปสายสมดุล/ความเสถียร)`
                 : `${theme.routeBText} (มุ่งเน้นความเสถียรและลดความเสี่ยง)`,
-            difficulty: 0,
+            difficulty: 12 + step * 2,
             primaryStat: 'int',
             secondaryStat: 'vit',
             shortTermPreview:
               step === 5
-                ? 'สำเร็จวิชาสายสมดุลอย่างปลอดภัยและได้รับความเชื่อมั่น'
-                : 'พัฒนาทักษะอย่างมั่นคงโดยไม่เสี่ยงบาดเจ็บ',
+                ? 'สำเร็จวิชาสายสมดุลอย่างมั่นคงและได้รับความเชื่อมั่น'
+                : 'พัฒนาทักษะอย่างเป็นระบบด้วยความเสี่ยงต่ำกว่าสายรุก',
             longTermPreview: nextId
               ? 'ดำเนินเนื้อเรื่องสายความเสถียรสู่บทถัดไป'
               : 'สร้างรากฐานทักษะที่มั่นคงระยะยาว',
@@ -657,6 +657,26 @@ function buildPhase87ChainEvents(): GameEventDefinition[] {
                 step === 5
                   ? theme.endingBText
                   : `คุณเลือกประคองจังหวะและวางรากฐานทักษะอย่างรอบคอบในบทที่ ${step} เตรียมพร้อมสำหรับก้าวต่อไป`
+            },
+            failureOutcome: {
+              statChanges: {
+                int: 1,
+                stress: 2
+              },
+              grantSkillId: grantSkillThisStep,
+              grantSkillExp: 15,
+              setFlags: setFlagsB,
+              scheduleConsequence: nextId
+                ? {
+                    delayMonths: 12,
+                    description: `ผลลัพธ์ต่อเนื่องจาก ${theme.chainName} (บทที่ ${step + 1})`,
+                    forcedEventId: nextId
+                  }
+                : undefined,
+              narrativeText:
+                step === 5
+                  ? `${theme.endingBText} แม้จะต้องใช้สมาธิและเวลาปรับจูนมากกว่าที่วางแผนไว้`
+                  : `การควบคุมจังหวะในบทที่ ${step} ยังติดขัดเล็กน้อย แต่คุณได้เก็บเกี่ยวพื้นฐานสำคัญไว้พร้อมสำหรับก้าวต่อไป`
             }
           }
         ]
@@ -1413,10 +1433,10 @@ function buildPhase87StandaloneEvents(): GameEventDefinition[] {
         {
           id: `${seed.id}_c2`,
           text: seed.choiceBText,
-          difficulty: 0,
+          difficulty: 14,
           primaryStat: 'int',
           secondaryStat: 'vit',
-          shortTermPreview: 'พัฒนาความชำนาญทักษะทางเลือกอย่างปลอดภัย',
+          shortTermPreview: 'พัฒนาความชำนาญทักษะทางเลือกอย่างเป็นระบบ (ความเสี่ยงต่ำ)',
           longTermPreview: 'เพิ่มความหลากหลายของทักษะที่ใช้รับมือสถานการณ์ต่างๆ',
           successOutcome: {
             statChanges: { int: 3, vit: 2, sense: 2, mood: 3, stress: -3 },
@@ -1424,6 +1444,13 @@ function buildPhase87StandaloneEvents(): GameEventDefinition[] {
             grantSkillExp: 35,
             setFlags: setFlagsB,
             narrativeText: seed.outcomeBText
+          },
+          failureOutcome: {
+            statChanges: { int: 1, stress: 2 },
+            grantSkillId: seed.skillIdB,
+            grantSkillExp: 15,
+            setFlags: setFlagsB,
+            narrativeText: `${seed.outcomeBText} แม้จะต้องใช้สมาธิและเวลาฝึกเพิ่มเติมมากกว่าที่คาดไว้`
           }
         }
       ]

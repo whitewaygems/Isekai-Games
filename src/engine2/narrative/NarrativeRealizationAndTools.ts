@@ -20,6 +20,79 @@ import {
   NarrativeContentRegistry2,
   compileAndValidateNarrativeContent
 } from '../packs/InfiniteNarrativeContentPack';
+import {
+  NarrativeEngine3,
+  mapNpcRoleToThai,
+  mapPersonalStageToThai,
+  mapWorldPerspectiveToThai,
+  sanitizeThaiNarrativeText
+} from './NarrativeEngine3';
+
+const PACING_PHASE_TH: Record<string, string> = {
+  CALM: 'ช่วงสงบเรียบง่าย',
+  QUIET: 'ช่วงสงบเรียบง่าย',
+  RECOVERY: 'ช่วงพักฟื้นและตั้งหลัก',
+  OPPORTUNITY: 'ช่วงมีโอกาสใหม่เข้ามา',
+  DEVELOPMENT: 'ช่วงพัฒนาและก้าวหน้า',
+  TENSION: 'ช่วงสถานการณ์ตึงเครียด',
+  TURNING_POINT: 'ช่วงจุดเปลี่ยนสำคัญ',
+  AFTERMATH: 'ช่วงผลสืบเนื่องและปรับตัว'
+};
+
+const ARC_SCOPE_TH: Record<string, string> = {
+  PERSONAL: 'เรื่องส่วนตัว',
+  RELATIONSHIP: 'ความสัมพันธ์',
+  CAREER: 'เส้นทางอาชีพ',
+  COMMUNITY: 'ชุมชนและท้องถิ่น',
+  ORGANIZATION: 'องค์กรและสมาคม',
+  REGIONAL: 'ภูมิภาค',
+  WORLD: 'ระดับโลก'
+};
+
+const ARC_STAGE_TH: Record<string, string> = {
+  HOOK: 'จุดเริ่มต้น',
+  SETUP: 'วางรากฐาน',
+  DISCOVERY: 'การค้นพบ',
+  OPPORTUNITY: 'โอกาสเปิดทาง',
+  COMMITMENT: 'ตัดสินใจเข้าร่วม',
+  DEVELOPMENT: 'กำลังดำเนินเรื่อง',
+  ESCALATION: 'สถานการณ์เข้มข้น',
+  TURNING_POINT: 'จุดเปลี่ยนสำคัญ',
+  RESOLUTION: 'บทสรุป',
+  AFTERMATH: 'ผลสืบเนื่อง'
+};
+
+const CONFLICT_TYPE_TH: Record<string, string> = {
+  SCHEDULE_OVERLAP: 'กำหนดการทับซ้อน',
+  RESOURCE_COMPETITION: 'ทรัพยากรจำกัดต้องเลือกจัดสรร',
+  LOYALTY_TENSION: 'ความคาดหวังที่ขัดแย้งกันระหว่างสองฝ่าย',
+  GOAL_COLLISION: 'เป้าหมายสองด้านสวนทางกัน'
+};
+
+const TERMINATION_REASON_TH: Record<string, string> = {
+  RESOLVED: 'คลี่คลายเรียบร้อย',
+  COMPLETED: 'เสร็จสมบูรณ์',
+  ABANDONED: 'ยุติเส้นทางด้วยตนเอง',
+  DECLINED: 'เลือกไม่เข้าร่วม',
+  EXPIRED: 'สิ้นสุดตามระยะเวลา',
+  INACTIVE_HORIZON_EXPIRED: 'ปิดฉากตามกาลเวลา'
+};
+
+const WORLD_ROLE_TH: Record<string, string> = {
+  UNAWARE: 'ยังไม่ได้เกี่ยวข้องโดยตรง',
+  OBSERVER: 'ผู้สังเกตการณ์',
+  CIVILIAN: 'พลเรือนผู้ได้รับผลกระทบและใช้ชีวิตประจำวัน',
+  CONTRIBUTOR: 'ผู้มีส่วนร่วมสนับสนุน',
+  LEADER: 'ผู้มีบทบาทนำในการคลี่คลาย'
+};
+
+const RESOLUTION_MODE_TH: Record<string, string> = {
+  DIPLOMATIC: 'การเจรจาและข้อตกลง',
+  MILITARY: 'ปฏิบัติการภาคสนาม',
+  AUTONOMOUS_WORLD: 'องค์กรและผู้คนในโลกร่วมกันคลี่คลาย',
+  ECONOMIC: 'การฟื้นฟูด้านเศรษฐกิจและทรัพยากร',
+  RESEARCH: 'การวิจัยและเทคโนโลยี'
+};
 
 // =========================================================================
 // 1. KNOWLEDGE-AWARE EMOTIONAL THAI REALIZER (Sections 30, 31, 32)
@@ -52,6 +125,8 @@ export function realizeKnowledgeAwareNarrative(params: {
   sharedMemoryCount?: number;
   callbackReferenceTh?: string;
   hasUncertainNpcReason?: boolean;
+  state?: GameState;
+  e2?: Engine2RuntimeState;
 }): RealizedNarrativeScene {
   const actorName = params.boundNpc?.name || 'ผู้เกี่ยวข้องในท้องถิ่น';
   const rel = params.relationshipScore ?? params.boundNpc?.affection ?? 20;
@@ -76,10 +151,21 @@ export function realizeKnowledgeAwareNarrative(params: {
     }
   }
 
-  // Tone-aware observable dialogue based on actual relationship & shared history (Section 31)
+  // Phase 12 REALISM-03: Contextual Thai Dialogue Composer 3.0 (120 families, style + relationship + era aware)
   let dialogueTh: string | undefined;
   if (params.boundNpc && params.storylet.presentationPolicy.adaptiveLength !== 'ROUTINE_LOG') {
-    if (rel >= 60 && sharedCount > 0) {
+    if (params.state && params.e2) {
+      const dlg = NarrativeEngine3.composeContextualDialogue3({
+        state: params.state,
+        e2: params.e2,
+        npc: params.boundNpc,
+        situationTag: params.storylet.opportunityType || params.storylet.scenarioIntent,
+        includeFollowUp:
+          params.storylet.presentationPolicy.adaptiveLength === 'MAJOR_STORY_SCENE' ||
+          params.storylet.presentationPolicy.adaptiveLength === 'LIFE_TURNING_POINT'
+      });
+      dialogueTh = dlg.lineTh;
+    } else if (rel >= 60 && sharedCount > 0) {
       dialogueTh = `“เราเคยผ่านเรื่องราวด้วยกันมาหลายครั้งแล้ว ถ้าช่วงนี้พอมีเวลา ลองดูเรื่องนี้ด้วยกันไหม” — ${actorName}`;
     } else if (rel >= 30) {
       dialogueTh = `“มีเรื่องที่อยากปรึกษาและแลกเปลี่ยนความคิดเห็นด้วยสักหน่อย หากสะดวก” — ${actorName}`;
@@ -108,9 +194,9 @@ export function realizeKnowledgeAwareNarrative(params: {
     }
   }
 
-  // Guarantee zero unresolved placeholders
-  titleTh = titleTh.replace(/\{\{[^}]+\}\}/g, actorName);
-  bodyTh = bodyTh.replace(/\{\{[^}]+\}\}/g, actorName);
+  // Guarantee zero unresolved placeholders, undefined/null, or CJK leaks
+  titleTh = sanitizeThaiNarrativeText(titleTh, actorName);
+  bodyTh = sanitizeThaiNarrativeText(bodyTh, actorName);
 
   return {
     titleTh,
@@ -273,7 +359,19 @@ export function buildDynamicStoryJournalReadModel(
     };
   }
 
-  // 1. เรื่องราวชีวิตของฉัน (Personal Main Story + Real Chapters)
+  const nar3 = e2.narrative3;
+  const visibleMysteries = NarrativeEngine3.getPlayerVisibleMysteriesReadOnly(state);
+  const npcStoriesByNpcId = new Map(
+    (nar3?.npcPersonalStories3 || [])
+      .filter((s) => s.status === 'ACTIVE')
+      .map((s) => [s.npcId, s])
+  );
+
+  // 1. เรื่องราวชีวิตของฉัน (Personal Main Story 3.0 + Real Chapters)
+  const pmsStageText = nar3
+    ? `ขั้นเส้นเรื่องหลัก: ${mapPersonalStageToThai(nar3.personalStoryStage)}${nar3.personalStoryPaused ? ' (พักเส้นเรื่องชั่วคราว)' : ''}`
+    : `จังหวะเรื่องราว: ${PACING_PHASE_TH[nar.pacingPhase] || 'ดำเนินไปตามปกติ'}`;
+
   const myLifeStory: StoryJournalCard2[] = [
     {
       cardId: `pms_${nar.personalMainStory.activeThemeId}`,
@@ -281,7 +379,7 @@ export function buildDynamicStoryJournalReadModel(
       knownOriginTh: nar.personalMainStory.confidenceReasonTh,
       involvedActorNamesTh: [state.character.name],
       latestEventTh: nar.personalMainStory.summaryTh,
-      currentStatusTh: `จังหวะเรื่องราว: ${nar.pacingPhase}`,
+      currentStatusTh: `${pmsStageText} · ${PACING_PHASE_TH[nar.pacingPhase] || 'ดำเนินไปตามปกติ'}`,
       availableActionsTh: ['ดำเนินชีวิตตาม Focus และตัดสินใจเมื่อมีโอกาสจริง'],
       worldMonth: nar.personalMainStory.establishedWorldMonth
     },
@@ -307,30 +405,35 @@ export function buildDynamicStoryJournalReadModel(
     .map((a) => ({
       cardId: a.arcId,
       titleTh: a.titleTh,
-      knownOriginTh: `เริ่มต้นเมื่อเดือนโลกที่ ${a.startedWorldMonth} (ขอบเขต: ${a.scope})`,
+      knownOriginTh: `เริ่มต้นเมื่อเดือนโลกที่ ${a.startedWorldMonth} (ขอบเขต: ${ARC_SCOPE_TH[a.scope] || 'เหตุการณ์ต่อเนื่อง'})`,
       involvedActorNamesTh: mapActorNames(a.participantIds),
       latestEventTh: a.currentSituationTh,
-      currentStatusTh: `ขั้นปัจจุบัน: ${a.currentStage}`,
+      currentStatusTh: `ขั้นปัจจุบัน: ${ARC_STAGE_TH[a.currentStage] || 'กำลังดำเนินเรื่อง'}`,
       availableActionsTh: a.activeObjectives.length > 0 ? a.activeObjectives : ['ติดตามสถานการณ์ต่อ'],
       worldMonth: a.updatedWorldMonth
     }));
 
-  // 3. บุคคลสำคัญ (Known living or remembered NPCs — observable facts ONLY, zero hidden motives!)
+  // 3. บุคคลสำคัญ (Known living or remembered NPCs — observable facts ONLY, Thai roles + NPC personal story beats!)
   const importantPeople: StoryJournalCard2[] = state.npcs
     .filter((n) => n.affection >= 25 || n.role === 'parent' || n.role === 'spouse' || n.role === 'child')
     .slice(0, 12)
-    .map((n) => ({
-      cardId: `person_${n.id}`,
-      titleTh: `${n.name} (${n.role})`,
-      knownOriginTh: `สถานะ: ${n.alive ? `ยังมีชีวิต (อายุ ${Math.floor((n.ageMonths || 0) / 12)} ปี)` : 'เสียชีวิตแล้ว'}`,
-      involvedActorNamesTh: [n.name],
-      latestEventTh: n.careerName
-        ? `บทบาทที่รับรู้: ${n.careerName}`
-        : 'ความสัมพันธ์ดำเนินไปตามประสบการณ์ร่วมจริง',
-      currentStatusTh: n.affection >= 70 ? 'สนิทสนมใกล้ชิด' : n.affection >= 40 ? 'คุ้นเคยดี' : 'รู้จักกัน',
-      availableActionsTh: n.alive ? ['พบปะพูดคุยหรือร่วมมือเมื่อมีโอกาส'] : ['เก็บรักษาความทรงจำร่วมไว้'],
-      worldMonth: state.tick
-    }));
+    .map((n) => {
+      const npcStory = npcStoriesByNpcId.get(n.id);
+      return {
+        cardId: `person_${n.id}`,
+        titleTh: `${n.name} (${mapNpcRoleToThai(n.role)})`,
+        knownOriginTh: `สถานะ: ${n.alive ? `ยังมีชีวิต (อายุ ${Math.floor((n.ageMonths || 0) / 12)} ปี)` : 'เสียชีวิตแล้ว'}`,
+        involvedActorNamesTh: [n.name],
+        latestEventTh: npcStory
+          ? `เรื่องราวที่กำลังเผชิญ: ${npcStory.titleTh} — ${npcStory.lastBeatSummaryTh}`
+          : n.careerName
+          ? `บทบาทที่รับรู้: ${n.careerName}`
+          : 'ความสัมพันธ์ดำเนินไปตามประสบการณ์ร่วมจริง',
+        currentStatusTh: n.affection >= 70 ? 'สนิทสนมใกล้ชิด' : n.affection >= 40 ? 'คุ้นเคยดี' : 'รู้จักกัน',
+        availableActionsTh: n.alive ? ['พบปะพูดคุยหรือร่วมมือเมื่อมีโอกาส'] : ['เก็บรักษาความทรงจำร่วมไว้'],
+        worldMonth: npcStory?.lastUpdatedMonth ?? state.tick
+      };
+    });
 
   // 4. โอกาสที่เปิดอยู่ (Open Opportunities)
   const openOpportunities: StoryJournalCard2[] = nar.opportunities
@@ -380,8 +483,24 @@ export function buildDynamicStoryJournalReadModel(
       }))
   ];
 
-  // 7. เหตุการณ์ที่ยังไม่คลี่คลาย (Active Intersections & Unverified Rumors — NO future outcome spoiler!)
+  // 7. เหตุการณ์ที่ยังไม่คลี่คลาย (Intersections + Rumors + Spoiler-Free Known Mysteries — NEVER reveal hidden truth!)
   const unresolvedSituations: StoryJournalCard2[] = [
+    ...visibleMysteries
+      .filter((m) => m.status === 'ACTIVE')
+      .map((m) => ({
+        cardId: `mys_${m.mysteryId}`,
+        titleTh: `ปริศนา: ${m.titleTh}`,
+        knownOriginTh: `เริ่มสังเกตพบเมื่อเดือนโลกที่ ${m.startedWorldMonth} (เบาะแสที่พบ ${m.discoveredCount}/${m.totalClueCount})`,
+        involvedActorNamesTh: [state.character.name],
+        latestEventTh:
+          m.discoveredClues.length > 0
+            ? `เบาะแสล่าสุด: ${m.discoveredClues[m.discoveredClues.length - 1].detailTh}`
+            : m.premiseTh,
+        currentStatusTh:
+          m.discoveredCount >= 2 ? 'มีเบาะแสเพียงพอสำหรับสรุปข้อเท็จจริง' : 'ยังอยู่ระหว่างรวบรวมเบาะแส',
+        availableActionsTh: ['ติดตามเบาะแสเพิ่มเติมจากเหตุการณ์และผู้เกี่ยวข้อง'],
+        worldMonth: m.startedWorldMonth
+      })),
     ...nar.intersections
       .filter((i) => i.status === 'ACTIVE')
       .map((i) => ({
@@ -390,7 +509,7 @@ export function buildDynamicStoryJournalReadModel(
         knownOriginTh: `เกิดขึ้นเมื่อเดือนโลกที่ ${i.worldMonth}`,
         involvedActorNamesTh: mapActorNames(i.sharedActorIds),
         latestEventTh: i.summaryTh,
-        currentStatusTh: `รอการจัดการ (${i.conflictType})`,
+        currentStatusTh: `รอการจัดการ (${CONFLICT_TYPE_TH[i.conflictType] || 'สถานการณ์ทับซ้อน'})`,
         availableActionsTh: ['จัดสรรทรัพยากรใหม่', 'เจรจาปรับกำหนดการ'],
         worldMonth: i.worldMonth
       })),
@@ -409,15 +528,28 @@ export function buildDynamicStoryJournalReadModel(
       }))
   ];
 
-  // 8. เรื่องราวที่สิ้นสุดแล้ว (Archived / Completed Arcs & Quests)
+  // 8. เรื่องราวที่สิ้นสุดแล้ว (Archived Arcs, Solved Mysteries, Completed Quests)
   const completedStories: StoryJournalCard2[] = [
+    ...visibleMysteries
+      .filter((m) => m.status === 'SOLVED' && m.revealedTruthTh)
+      .slice(0, 6)
+      .map((m) => ({
+        cardId: `mys_done_${m.mysteryId}`,
+        titleTh: `ปริศนาที่คลี่คลายแล้ว: ${m.titleTh}`,
+        knownOriginTh: `รวบรวมเบาะแสครบ ${m.discoveredCount} จุด`,
+        involvedActorNamesTh: [state.character.name],
+        latestEventTh: m.revealedTruthTh || m.premiseTh,
+        currentStatusTh: 'คลี่คลายข้อเท็จจริงแล้ว',
+        availableActionsTh: [],
+        worldMonth: m.startedWorldMonth
+      })),
     ...nar.archivedStoryArcs.slice(0, 8).map((a) => ({
       cardId: a.arcId,
       titleTh: a.titleTh,
       knownOriginTh: `เริ่มเดือนที่ ${a.startedWorldMonth} · จบเดือนที่ ${a.updatedWorldMonth}`,
       involvedActorNamesTh: mapActorNames(a.participantIds),
       latestEventTh: a.currentSituationTh,
-      currentStatusTh: `สิ้นสุดแล้ว (${a.terminationReason || a.status})`,
+      currentStatusTh: `สิ้นสุดแล้ว (${TERMINATION_REASON_TH[a.terminationReason || a.status] || 'ปิดฉากเรียบร้อย'})`,
       availableActionsTh: [],
       worldMonth: a.updatedWorldMonth
     })),
@@ -436,14 +568,18 @@ export function buildDynamicStoryJournalReadModel(
       }))
   ];
 
-  // 9. ประวัติศาสตร์โลก (World Main Story + Aftermaths + Verified Public Causal Records)
+  // 9. ประวัติศาสตร์โลก (World Main Story + Player Perspective + Aftermaths)
+  const perspectiveLabel = nar3
+    ? mapWorldPerspectiveToThai(nar3.worldStoryPerspective)
+    : WORLD_ROLE_TH[nar.playerWorldStoryRole] || 'ผู้สังเกตการณ์';
+
   const worldHistory: StoryJournalCard2[] = [
     ...e2.continuousStories
       .filter((s) => s.scope === 'WORLD')
       .map((ws) => ({
         cardId: ws.threadId,
         titleTh: ws.titleTh,
-        knownOriginTh: `บทบาทของคุณในประวัติศาสตร์นี้: ${nar.playerWorldStoryRole}`,
+        knownOriginTh: `มุมมองและบทบาทของคุณ: ${perspectiveLabel} (${WORLD_ROLE_TH[nar.playerWorldStoryRole] || 'ผู้สังเกตการณ์'})`,
         involvedActorNamesTh: mapActorNames(ws.participantIds),
         latestEventTh: ws.currentSituation,
         currentStatusTh: ws.status === 'RESOLVED' ? 'เหตุการณ์หลักคลี่คลายแล้ว' : `ระยะที่ ${ws.currentStage}`,
@@ -456,7 +592,7 @@ export function buildDynamicStoryJournalReadModel(
     ...nar.worldAftermaths.slice(0, 4).map((af) => ({
       cardId: af.aftermathId,
       titleTh: af.titleTh,
-      knownOriginTh: `รูปแบบการคลี่คลาย: ${af.resolutionMode}`,
+      knownOriginTh: `รูปแบบการคลี่คลาย: ${RESOLUTION_MODE_TH[af.resolutionMode] || 'พลวัตของโลก'}`,
       involvedActorNamesTh: [af.responsibleOrgId],
       latestEventTh: af.effectsAppliedTh[af.effectsAppliedTh.length - 1] || 'กำลังดำเนินการฟื้นฟู',
       currentStatusTh:

@@ -759,7 +759,7 @@ export const Phase104AchievementToastBanner: React.FC<{
 
   return (
     <div
-      className="fixed bottom-4 right-4 z-40 max-w-sm w-[calc(100vw-2rem)] rounded-2xl border border-amber-400/60 bg-[#101C42]/95 text-white p-3.5 shadow-[0_12px_36px_rgba(0,0,0,0.65)] backdrop-blur-md flex items-start gap-3 animate-modal-pop"
+      className="fixed top-[106px] left-1/2 -translate-x-1/2 sm:left-auto sm:translate-x-0 sm:top-auto sm:bottom-[136px] sm:right-4 z-40 max-w-sm w-[calc(100vw-1.5rem)] rounded-2xl border border-amber-400/60 bg-[#101C42]/95 text-white p-3.5 shadow-[0_12px_36px_rgba(0,0,0,0.65)] backdrop-blur-md flex items-start gap-3 animate-modal-pop"
       role="status"
       aria-live="polite"
     >

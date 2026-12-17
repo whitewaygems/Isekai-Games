@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useEffect, useState } from 'react';
 import { GameState } from '../types/game';
 import { formatLifeAge } from '../engine/TimeEngine';
 import { RISK_LEVEL_LABELS } from '../data/common';
@@ -18,8 +18,13 @@ export const ChoiceEventModal: React.FC<ChoiceEventModalProps> = ({
 }) => {
   const [inspectNpcId, setInspectNpcId] = useState<string | null>(null);
   const [showHints, setShowHints] = useState(false);
+  const [expandedRiskChoiceId, setExpandedRiskChoiceId] = useState<string | null>(null);
   const { pendingEvent, lastOutcomeBanner, character } = state;
   const isOpen = pendingEvent !== null || lastOutcomeBanner !== null;
+
+  useEffect(() => {
+    setExpandedRiskChoiceId(null);
+  }, [pendingEvent?.instanceId]);
 
   if (!isOpen) return null;
 
@@ -224,81 +229,142 @@ export const ChoiceEventModal: React.FC<ChoiceEventModalProps> = ({
 
                 {pendingEvent.choices.map((item) => {
                   const riskInfo = RISK_LEVEL_LABELS[item.riskLevel];
+                  const isRiskExpanded = expandedRiskChoiceId === item.choice.id;
+                  const compactRiskTone =
+                    item.riskLevel === 'CERTAIN'
+                      ? isIsekai
+                        ? 'bg-emerald-100 text-emerald-800 border-emerald-400'
+                        : 'bg-emerald-950/80 text-emerald-300 border-emerald-500/60'
+                      : item.riskLevel === 'LIKELY'
+                      ? isIsekai
+                        ? 'bg-teal-100 text-teal-800 border-teal-400'
+                        : 'bg-teal-950/80 text-teal-300 border-teal-500/60'
+                      : item.riskLevel === 'RISKY'
+                      ? isIsekai
+                        ? 'bg-amber-100 text-amber-800 border-amber-400'
+                        : 'bg-amber-950/80 text-amber-300 border-amber-500/60'
+                      : item.riskLevel === 'HIGH_RISK'
+                      ? isIsekai
+                        ? 'bg-orange-100 text-orange-800 border-orange-400'
+                        : 'bg-orange-950/80 text-orange-300 border-orange-500/60'
+                      : item.riskLevel === 'NEAR_IMPOSSIBLE'
+                      ? isIsekai
+                        ? 'bg-rose-100 text-rose-800 border-rose-400'
+                        : 'bg-rose-950/80 text-rose-300 border-rose-500/60'
+                      : isIsekai
+                      ? 'bg-red-100 text-red-900 border-red-500'
+                      : 'bg-red-950/90 text-red-400 border-red-600/70';
+
                   return (
-                    <button
+                    <div
                       key={item.choice.id}
-                      type="button"
-                      disabled={!item.isAvailable}
-                      onClick={() => onSelectChoice(item.choice.id)}
-                      className={`w-full min-h-[52px] text-left rounded-xl border-2 p-3.5 transition-all ${
+                      className={`w-full rounded-xl border-2 transition-all overflow-hidden ${
                         !item.isAvailable
                           ? isIsekai
-                            ? 'opacity-55 cursor-not-allowed bg-stone-200/70 border-stone-300 text-stone-500'
-                            : 'opacity-50 cursor-not-allowed bg-slate-900/50 border-slate-700 text-slate-400'
+                            ? 'opacity-55 bg-stone-200/70 border-stone-300 text-stone-500'
+                            : 'opacity-50 bg-slate-900/50 border-slate-700 text-slate-400'
                           : isIsekai
-                          ? 'bg-white hover:bg-[#F5EEFF] border-[#7549F8]/35 hover:border-[#7549F8] shadow-sm hover:shadow-md active:scale-[0.99]'
-                          : 'bg-[#16275A]/90 hover:bg-[#1E3475] border-[#3578FF]/50 hover:border-[#27E5FF] shadow-sm hover:shadow-[0_0_15px_rgba(39,229,255,0.2)] active:scale-[0.99]'
+                          ? 'bg-white border-[#7549F8]/35 hover:border-[#7549F8] shadow-sm'
+                          : 'bg-[#16275A]/90 border-[#3578FF]/50 hover:border-[#27E5FF] shadow-sm'
                       }`}
                     >
-                      <div className="flex flex-wrap items-start justify-between gap-2 mb-1.5">
-                        <div className="flex flex-wrap items-center gap-1.5">
-                          {item.actionBadgeThai && (
+                      <div className="flex items-stretch gap-2 p-2.5 sm:p-3">
+                        <button
+                          type="button"
+                          disabled={!item.isAvailable}
+                          onClick={() => onSelectChoice(item.choice.id)}
+                          className="flex-1 min-w-0 min-h-[48px] text-left rounded-lg p-1 transition-colors active:scale-[0.99] disabled:cursor-not-allowed"
+                        >
+                          <div className="flex flex-wrap items-center gap-1.5 mb-1">
+                            {item.actionBadgeThai && (
+                              <span
+                                className={`text-[10px] font-bold px-1.5 py-0.5 rounded border shrink-0 ${
+                                  isIsekai
+                                    ? 'bg-[#7549F8]/10 text-[#5B32D6] border-[#7549F8]/30'
+                                    : 'bg-[#27E5FF]/15 text-[#27E5FF] border-[#27E5FF]/35'
+                                }`}
+                              >
+                                {item.actionBadgeThai}
+                              </span>
+                            )}
                             <span
-                              className={`text-[10px] font-bold px-1.5 py-0.5 rounded border shrink-0 ${
-                                isIsekai
-                                  ? 'bg-[#7549F8]/10 text-[#5B32D6] border-[#7549F8]/30'
-                                  : 'bg-[#27E5FF]/15 text-[#27E5FF] border-[#27E5FF]/35'
+                              className={`font-bold text-sm sm:text-base leading-snug ${
+                                isIsekai ? 'text-[#211447]' : 'text-white'
                               }`}
                             >
-                              {item.actionBadgeThai}
+                              {item.choice.text}
                             </span>
-                          )}
-                          <span
-                            className={`font-bold text-sm sm:text-base leading-snug ${
-                              isIsekai ? 'text-[#211447]' : 'text-white'
+                          </div>
+
+                          <div
+                            className={`text-xs space-y-0.5 ${
+                              isIsekai ? 'text-[#534085]' : 'text-[#A5C4FF]'
                             }`}
                           >
-                            {item.choice.text}
-                          </span>
-                        </div>
-                        <span
-                          className={`text-[11px] font-mono-num font-bold px-2 py-0.5 rounded-md border shrink-0 ${
-                            isIsekai
-                              ? 'bg-[#211447] text-white border-[#7549F8]/40'
-                              : riskInfo.colorClass
-                          }`}
+                            {item.choice.shortTermPreview && <div>{item.choice.shortTermPreview}</div>}
+                            {showHints && item.choice.longTermPreview && (
+                              <div className="pt-1 font-semibold">{item.choice.longTermPreview}</div>
+                            )}
+                            {(item.requirementSummary || item.knownCostText) && (
+                              <div className="pt-0.5 font-mono-num opacity-90">
+                                {item.requirementSummary ? `[เกณฑ์: ${item.requirementSummary}] ` : ''}
+                                {item.knownCostText ? `[ต้นทุน: ${item.knownCostText}]` : ''}
+                              </div>
+                            )}
+                            {item.limitationNote && (
+                              <div className="text-amber-500 font-semibold pt-0.5">
+                                ⚠ ข้อจำกัดปัจจุบัน: {item.limitationNote}
+                              </div>
+                            )}
+                            {!item.isAvailable && item.unavailableReason && (
+                              <div className="text-rose-500 font-bold pt-1">
+                                เงื่อนไขไม่ครบ: {item.unavailableReason}
+                              </div>
+                            )}
+                          </div>
+                        </button>
+
+                        {/* Compact Risk Badge: Color + Single Icon First; Tap to Expand Details */}
+                        <button
+                          type="button"
+                          onClick={(e) => {
+                            e.stopPropagation();
+                            setExpandedRiskChoiceId((prev) =>
+                              prev === item.choice.id ? null : item.choice.id
+                            );
+                          }}
+                          aria-expanded={isRiskExpanded}
+                          aria-label={`ดูรายละเอียดความเสี่ยง: ${riskInfo.label} (${item.calculatedSuccessChance}%)`}
+                          title={`แตะเพื่อดูความเสี่ยง (${riskInfo.shortLabel})`}
+                          className={`self-start min-w-[44px] min-h-[44px] rounded-xl border-2 flex items-center justify-center text-base font-extrabold shrink-0 transition-transform active:scale-95 ${compactRiskTone}`}
                         >
-                          {riskInfo.label} ({item.calculatedSuccessChance}%)
-                        </span>
+                          <span aria-hidden="true">{riskInfo.icon}</span>
+                        </button>
                       </div>
 
-                      <div
-                        className={`text-xs space-y-0.5 ${
-                          isIsekai ? 'text-[#534085]' : 'text-[#A5C4FF]'
-                        }`}
-                      >
-                        {item.choice.shortTermPreview && <div>{item.choice.shortTermPreview}</div>}
-                        {showHints && item.choice.longTermPreview && (
-                          <div className="pt-1 font-semibold">{item.choice.longTermPreview}</div>
-                        )}
-                        {(item.requirementSummary || item.knownCostText) && (
-                          <div className="pt-0.5 font-mono-num opacity-90">
-                            {item.requirementSummary ? `[เกณฑ์: ${item.requirementSummary}] ` : ''}
-                            {item.knownCostText ? `[ต้นทุน: ${item.knownCostText}]` : ''}
+                      {isRiskExpanded && (
+                        <div
+                          className={`px-3.5 py-2.5 border-t text-xs flex flex-col gap-1 ${
+                            isIsekai
+                              ? 'bg-[#F6F1FF] border-[#7549F8]/20 text-[#2B1B54]'
+                              : 'bg-[#0B1430]/90 border-[#27E5FF]/25 text-[#E6F1FF]'
+                          }`}
+                        >
+                          <div className="flex items-center justify-between gap-2">
+                            <span
+                              className={`inline-flex items-center gap-1.5 font-extrabold px-2 py-0.5 rounded-md border ${compactRiskTone}`}
+                            >
+                              <span aria-hidden="true">{riskInfo.icon}</span>
+                              <span>ความเสี่ยงระดับ {riskInfo.label}</span>
+                            </span>
+                            <span className="font-mono-num font-extrabold">
+                              โอกาสสำเร็จ {item.calculatedSuccessChance}%
+                            </span>
                           </div>
-                        )}
-                        {item.limitationNote && (
-                          <div className="text-amber-500 font-semibold pt-0.5">
-                            ⚠ ข้อจำกัดปัจจุบัน: {item.limitationNote}
-                          </div>
-                        )}
-                        {!item.isAvailable && item.unavailableReason && (
-                          <div className="text-rose-500 font-bold pt-1">
-                            เงื่อนไขไม่ครบ: {item.unavailableReason}
-                          </div>
-                        )}
-                      </div>
-                    </button>
+                          <p className="opacity-85 leading-relaxed">{riskInfo.hintTh}</p>
+                        </div>
+                      )}
+                    </div>
                   );
                 })}
               </div>

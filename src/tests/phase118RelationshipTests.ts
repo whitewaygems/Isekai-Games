@@ -200,8 +200,10 @@ if (runUnit) {
 // --- IDENTITY AND GRAPH (01-10) ---
 runTest('TEST 01: Relationship Edge uses canonical Character ID and schema is current Engine 2 / 3.0.0', () => {
   assert(
-    ENGINE_2_SAVE_SCHEMA_VERSION === '11.9.0' || ENGINE_2_SAVE_SCHEMA_VERSION === '11.8.0',
-    `Expected schema 11.8.0/11.9.0, got ${ENGINE_2_SAVE_SCHEMA_VERSION}`
+    ['12.10.0', '12.0.0', '11.9.0', '11.8.0'].includes(
+      String(ENGINE_2_SAVE_SCHEMA_VERSION)
+    ),
+    `Expected schema 11.8.0/11.9.0/12.0.0/12.10.0, got ${ENGINE_2_SAVE_SCHEMA_VERSION}`
   );
   assert(PHASE_11_8_RELATIONSHIP_VERSION === '3.0.0', `Expected rel version 3.0.0`);
   const eng = createAdultEngine('isekai', 11801);

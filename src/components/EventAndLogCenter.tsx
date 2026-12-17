@@ -9,11 +9,23 @@ import { getChronicleRecap } from '../engine/narrative3/director';
 import { Phase99ProceduralNarrativeEngine } from '../engine/Phase99ProceduralNarrativeEngine';
 import { buildDynamicStoryJournalReadModel } from '../engine2/narrative/NarrativeRealizationAndTools';
 import { NpcProfileModal } from './NpcProfileModal';
+import type { ActiveTabId } from './BottomControlDock';
+import { getCurrentGoalSummary, getTabUnlockStatus } from '../engine/ProgressiveDisclosure';
+import {
+  DisplayLifeLogItem,
+  SkippedQuietSpan,
+  buildFoldedDisplayLifeLogs
+} from '../utils/quietMonthFold';
+
+const EMPTY_EXPANDED_SPANS: ReadonlySet<string> = new Set();
 
 interface EventAndLogCenterProps {
   state: GameState;
   settings?: GlobalGameSettings;
+  skippedQuietSpans?: SkippedQuietSpan[];
+  isSkippingToEvent?: boolean;
   onOpenStatsPopup: () => void;
+  onSelectTab?: (tab: ActiveTabId) => void;
   onReadingChange: (open: boolean) => void;
   onRespondToOpportunity?: (opportunityId: string, decision: 'ACCEPT' | 'DECLINE') => void;
 }
@@ -290,6 +302,75 @@ const LogEntryRow: React.FC<LogEntryRowProps> = React.memo(
   }
 );
 
+interface FoldedQuietRowProps {
+  item: Extract<DisplayLifeLogItem, { kind: 'folded_quiet' }>;
+  isIsekai: boolean;
+  isExpanded: boolean;
+  onToggle: () => void;
+}
+
+const FoldedQuietRow: React.FC<FoldedQuietRowProps> = React.memo(
+  ({ item, isIsekai, isExpanded, onToggle }) => {
+    const surface = isIsekai
+      ? 'bg-[#F6F2FF]/85 border-[#7549F8]/20 text-[#2E2052] hover:bg-white/95'
+      : 'bg-[#0F1B3E]/85 border-[#5886CE]/30 text-[#D6E6FF] hover:bg-[#142452]';
+
+    return (
+      <article className={`rounded-xl border transition-colors ${surface}`}>
+        <button
+          type="button"
+          onClick={onToggle}
+          aria-expanded={isExpanded}
+          className="w-full min-h-[44px] px-3 py-2 text-left flex items-center justify-between gap-2"
+        >
+          <div className="min-w-0 flex-1">
+            <div className="text-xs sm:text-sm font-bold leading-snug truncate">
+              {item.summaryTitle}
+            </div>
+            <div className="text-[11px] opacity-75 truncate mt-0.5">
+              {item.summaryDetail}
+            </div>
+          </div>
+          <span
+            className={`text-[11px] font-bold shrink-0 whitespace-nowrap ${
+              isIsekai ? 'text-[#5829E0]' : 'text-[#27E5FF]'
+            }`}
+          >
+            {isExpanded ? 'พับเก็บ ▴' : `ดู ${item.entries.length} ด. ▾`}
+          </span>
+        </button>
+
+        {isExpanded && (
+          <div
+            className={`px-3 pb-2.5 pt-1.5 border-t space-y-1.5 ${
+              isIsekai ? 'border-[#7549F8]/15' : 'border-[#5886CE]/25'
+            }`}
+          >
+            {item.entries.map((sub) => (
+              <div
+                key={sub.id}
+                className="text-xs leading-relaxed flex flex-wrap items-baseline gap-x-1.5 gap-y-0.5"
+              >
+                <span className="font-mono-num font-bold opacity-80 shrink-0">
+                  อายุ {TimeEngine.formatLifeAgeFromParts(sub.ageYears, sub.ageMonths, sub.tick)}
+                </span>
+                <span aria-hidden="true" className="opacity-45">·</span>
+                <span className="font-semibold">{sub.title}</span>
+                {sub.detail && (
+                  <>
+                    <span aria-hidden="true" className="opacity-45">—</span>
+                    <span className="opacity-80">{sub.detail}</span>
+                  </>
+                )}
+              </div>
+            ))}
+          </div>
+        )}
+      </article>
+    );
+  }
+);
+
 export interface VirtualWindowRange {
   startIndex: number;
   endIndex: number;
@@ -304,7 +385,7 @@ export interface VirtualWindowRange {
  * across 1,000 / 10,000 / 50,000 / 100,000 entries with variable heights.
  */
 export function computeVirtualizedLogWindow(
-  entries: LifeLogEntry[],
+  entries: ReadonlyArray<Pick<LifeLogEntry, 'id' | 'category' | 'isMajor'>>,
   scrollTopPx: number,
   viewportHeightPx: number,
   measuredHeights?: ReadonlyMap<string, number>,
@@ -322,7 +403,7 @@ export function computeVirtualizedLogWindow(
     };
   }
 
-  const estimateHeight = (entry: LifeLogEntry): number => {
+  const estimateHeight = (entry: Pick<LifeLogEntry, 'id' | 'category' | 'isMajor'>): number => {
     const measured = measuredHeights?.get(entry.id);
     if (measured && measured > 20) return measured;
     const isRoutine = entry.category === 'focus' && !entry.isMajor;
@@ -375,9 +456,12 @@ export function computeVirtualizedLogWindow(
 export const EventAndLogCenter: React.FC<EventAndLogCenterProps> = ({
   state,
   settings,
+  skippedQuietSpans = [],
+  isSkippingToEvent = false,
   onOpenStatsPopup,
   onReadingChange,
-  onRespondToOpportunity
+  onRespondToOpportunity,
+  onSelectTab,
 }) => {
   const [logFilter, setLogFilter] = useState<LogFilterTab>('all');
   const [scrollMode, setScrollMode] = useState<'FOLLOW_LATEST' | 'READING_HISTORY'>('FOLLOW_LATEST');
@@ -386,6 +470,7 @@ export const EventAndLogCenter: React.FC<EventAndLogCenterProps> = ({
   const [viewportHeightPx, setViewportHeightPx] = useState<number>(520);
   const [inspectNpcId, setInspectNpcId] = useState<string | null>(null);
   const [showStoryJournalModal, setShowStoryJournalModal] = useState<boolean>(false);
+  const [expandedFoldedIds, setExpandedFoldedIds] = useState<Set<string>>(() => new Set());
   const [activeJournalCategory, setActiveJournalCategory] =
     useState<StoryJournalCategory>('เรื่องราวชีวิตของฉัน');
 
@@ -394,6 +479,16 @@ export const EventAndLogCenter: React.FC<EventAndLogCenterProps> = ({
   const measuredHeightsRef = useRef<Map<string, number>>(new Map());
   const lastTopEntryIdRef = useRef<string | null>(null);
   const lastFilteredCountRef = useRef<number>(0);
+
+  const toggleFoldedGroup = (id: string) => {
+    setExpandedFoldedIds((prev) => {
+      const next = new Set(prev);
+      if (next.has(id)) next.delete(id);
+      else next.add(id);
+      return next;
+    });
+    measuredHeightsRef.current.delete(id);
+  };
 
   const isFollowingLatest = scrollMode === 'FOLLOW_LATEST';
 
@@ -499,6 +594,11 @@ export const EventAndLogCenter: React.FC<EventAndLogCenterProps> = ({
     });
   }, [lifeLog, logFilter, settings?.hideMinorLogDetails]);
 
+  const displayLogs = useMemo(
+    () => buildFoldedDisplayLifeLogs(filteredLogs, skippedQuietSpans, EMPTY_EXPANDED_SPANS),
+    [filteredLogs, skippedQuietSpans]
+  );
+
   // Measure viewport height
   useEffect(() => {
     const el = scrollContainerRef.current;
@@ -518,13 +618,13 @@ export const EventAndLogCenter: React.FC<EventAndLogCenterProps> = ({
 
   // Smart Scroll State & Scroll Position Preservation when new logs arrive
   useEffect(() => {
-    const currentTopId = filteredLogs[0]?.id ?? null;
+    const currentTopId = displayLogs[0]?.id ?? null;
     const prevTopId = lastTopEntryIdRef.current;
 
     if (currentTopId && prevTopId && currentTopId !== prevTopId) {
-      let prependedCount = filteredLogs.findIndex((e) => e.id === prevTopId);
+      let prependedCount = displayLogs.findIndex((e) => e.id === prevTopId);
       if (prependedCount < 0) {
-        prependedCount = Math.max(1, filteredLogs.length - lastFilteredCountRef.current);
+        prependedCount = Math.max(1, displayLogs.length - lastFilteredCountRef.current);
       }
 
       if (!isFollowingLatest && prependedCount > 0) {
@@ -532,7 +632,7 @@ export const EventAndLogCenter: React.FC<EventAndLogCenterProps> = ({
         setNewEntriesWhileReading((prev) => prev + prependedCount);
         let addedHeightPx = 0;
         for (let i = 0; i < prependedCount; i++) {
-          const item = filteredLogs[i];
+          const item = displayLogs[i];
           if (!item) continue;
           const m = measuredHeightsRef.current.get(item.id);
           addedHeightPx += m && m > 20 ? m : item.category === 'focus' && !item.isMajor ? 56 : 148;
@@ -561,28 +661,28 @@ export const EventAndLogCenter: React.FC<EventAndLogCenterProps> = ({
     }
 
     lastTopEntryIdRef.current = currentTopId;
-    lastFilteredCountRef.current = filteredLogs.length;
-  }, [filteredLogs, isFollowingLatest, settings?.autoScrollLifeLog]);
+    lastFilteredCountRef.current = displayLogs.length;
+  }, [displayLogs, isFollowingLatest, settings?.autoScrollLifeLog]);
 
   // Compute virtualized viewport slice
   const virtualWindow = useMemo(
     () =>
       computeVirtualizedLogWindow(
-        filteredLogs,
+        displayLogs,
         scrollTopPx,
         viewportHeightPx,
         measuredHeightsRef.current,
         6
       ),
-    [filteredLogs, scrollTopPx, viewportHeightPx]
+    [displayLogs, scrollTopPx, viewportHeightPx, expandedFoldedIds]
   );
 
   const visibleSlice = useMemo(() => {
-    if (filteredLogs.length === 0 || virtualWindow.endIndex < virtualWindow.startIndex) {
+    if (displayLogs.length === 0 || virtualWindow.endIndex < virtualWindow.startIndex) {
       return [];
     }
-    return filteredLogs.slice(virtualWindow.startIndex, virtualWindow.endIndex + 1);
-  }, [filteredLogs, virtualWindow.startIndex, virtualWindow.endIndex]);
+    return displayLogs.slice(virtualWindow.startIndex, virtualWindow.endIndex + 1);
+  }, [displayLogs, virtualWindow.startIndex, virtualWindow.endIndex]);
 
   const handleScroll = () => {
     const el = scrollContainerRef.current;
@@ -631,120 +731,137 @@ export const EventAndLogCenter: React.FC<EventAndLogCenterProps> = ({
     <section
       className={`flex-1 min-h-0 w-full max-w-5xl mx-auto flex flex-col rounded-2xl border overflow-hidden relative ${containerSurface}`}
     >
-      {/* Compact Journal Header + Filter Bar */}
-      <div className={`shrink-0 px-3 sm:px-4 py-2 flex flex-col gap-1.5 ${headerStripSurface}`}>
+      {/* Compact Journal Header + Current Goal + Clean Filter Bar */}
+      <div className={`shrink-0 px-3 sm:px-4 py-2 flex flex-col gap-2 ${headerStripSurface}`}>
         <div className="flex items-center justify-between gap-2">
           <div className="flex items-center gap-2 min-w-0">
-            <span className="text-base">{isIsekai ? '📖' : '💠'}</span>
+            <span className="text-base" aria-hidden="true">{isIsekai ? '📖' : '💠'}</span>
             <h2
               className={`text-sm sm:text-base font-bold truncate ${
                 isIsekai ? 'text-[#4B23C9]' : 'text-[#27E5FF]'
               }`}
             >
-              ชีวิตของฉัน
+              บันทึกชีวิต
             </h2>
-            {playbackMode === 'RUNNING' && (
+            {isSkippingToEvent ? (
               <span
-                className={`inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[11px] font-bold ${
-                  isIsekai
-                    ? 'bg-[#37D9A0]/25 text-[#096A48] border border-[#37D9A0]/50'
-                    : 'bg-[#37D9A0]/20 text-[#37D9A0] border border-[#37D9A0]/50'
+                className={`text-[11px] font-bold whitespace-nowrap ${
+                  isIsekai ? 'text-[#8F5200]' : 'text-amber-300'
                 }`}
               >
-                <span className="w-1.5 h-1.5 rounded-full bg-[#37D9A0] animate-ping" />
-                AUTO x{speedMultiplier}
+                · กำลังข้ามเดือนว่าง
               </span>
-            )}
+            ) : playbackMode === 'RUNNING' ? (
+              <span
+                className={`text-[11px] font-bold whitespace-nowrap ${
+                  isIsekai ? 'text-[#096A48]' : 'text-[#37D9A0]'
+                }`}
+              >
+                · ออโต้ ×{speedMultiplier}
+              </span>
+            ) : null}
           </div>
 
           <div className="flex items-center gap-1.5 shrink-0">
-            <span
-              className={`hidden sm:inline text-xs font-mono-num ${
-                isIsekai ? 'text-[#53447A]' : 'text-[#9EC5FF]'
-              }`}
-            >
-              {filteredLogs.length.toLocaleString()} บันทึก
-            </span>
             <button
               type="button"
               onClick={() => setShowStoryJournalModal(true)}
-              className={`min-h-[38px] px-2.5 py-1 rounded-lg text-xs font-bold border transition-all flex items-center gap-1 ${
+              className={`min-h-[40px] px-2.5 py-1 rounded-xl text-xs font-bold border transition-colors flex items-center gap-1 whitespace-nowrap ${
                 isIsekai
-                  ? 'bg-[#7549F8] border-[#7549F8] text-white hover:bg-[#5F35E0]'
+                  ? 'bg-[#6739D3] border-[#6739D3] text-white hover:bg-[#572EC0]'
                   : 'bg-[#27E5FF]/20 border-[#27E5FF]/50 text-[#27E5FF] hover:bg-[#27E5FF]/30'
               }`}
             >
               <span>📚 เรื่องราว</span>
               {storyJournalVM.ongoingThreads.length > 0 && (
-                <span className="px-1.5 py-0.2 rounded-full text-[10px] bg-amber-400 text-stone-950 font-extrabold">
-                  {storyJournalVM.ongoingThreads.length}
+                <span className="font-mono-num text-[11px] opacity-90">
+                  ({storyJournalVM.ongoingThreads.length})
                 </span>
               )}
-            </button>
-            <button
-              type="button"
-              onClick={onOpenStatsPopup}
-              className={`min-h-[38px] px-2.5 py-1 rounded-lg text-xs font-bold border transition-all ${
-                isIsekai
-                  ? 'bg-white border-[#7549F8]/30 text-[#5829E0] hover:bg-[#F3ECFF]'
-                  : 'bg-[#172A5E] border-[#27E5FF]/40 text-[#27E5FF] hover:bg-[#1F3778]'
-              }`}
-            >
-              สถานะ
             </button>
           </div>
         </div>
 
-        {/* Filter Tabs (Phase 4 Section 15: Life / NPC / Guild / Kingdom / Gate / World Events) */}
+        {/* Current Goal Strip (Answers "What am I playing toward right now?") */}
+        {(() => {
+          const goal = getCurrentGoalSummary(state);
+          const canJumpToGoal =
+            Boolean(onSelectTab) &&
+            Boolean(goal.targetTab) &&
+            getTabUnlockStatus(state, goal.targetTab!).unlocked;
+          return (
+            <div
+              className={`px-3 py-2 rounded-xl border flex items-center justify-between gap-2 ${
+                isIsekai
+                  ? 'bg-white/85 border-[#7549F8]/20 text-[#2B1B54]'
+                  : 'bg-[#0B1430]/75 border-[#27E5FF]/25 text-[#E8F2FF]'
+              }`}
+            >
+              <div className="min-w-0 flex-1">
+                <div className="text-[11px] font-bold opacity-75">
+                  🎯 {goal.kickerTh}
+                </div>
+                <div className="text-xs sm:text-sm font-extrabold leading-snug truncate">
+                  {goal.titleTh}
+                </div>
+                <div className="text-[11px] opacity-80 leading-snug line-clamp-1">
+                  {goal.detailTh}
+                </div>
+              </div>
+              {canJumpToGoal && goal.targetTab && (
+                <button
+                  type="button"
+                  onClick={() => onSelectTab?.(goal.targetTab!)}
+                  className={`min-h-[38px] px-2.5 rounded-lg text-xs font-bold shrink-0 whitespace-nowrap ${
+                    isIsekai
+                      ? 'bg-[#F1E8FF] text-[#5829E0] hover:bg-[#E5D6FF]'
+                      : 'bg-[#172A5E] text-[#27E5FF] hover:bg-[#1F3778]'
+                  }`}
+                >
+                  ไปดู ›
+                </button>
+              )}
+            </div>
+          );
+        })()}
+
+        {/* Filter Tabs (Progressive Disclosure: show advanced world filters once relevant) */}
         <div className="flex items-center gap-1 overflow-x-auto no-scrollbar pb-0.5">
           {(
             [
-              { id: 'all', label: 'ทั้งหมด' },
-              { id: 'life', label: 'ชีวิต' },
-              { id: 'major', label: 'เหตุการณ์สำคัญ' },
-              { id: 'npc', label: 'NPC' },
-              { id: 'guild', label: 'กิลด์' },
-              { id: 'kingdom', label: 'อาณาจักร' },
-              { id: 'gate', label: 'เกตและดันเจี้ยน' },
-              { id: 'world_events', label: 'ข่าวโลก' }
+              { id: 'all', label: 'ทั้งหมด', unlocked: true },
+              { id: 'life', label: 'ชีวิต', unlocked: true },
+              { id: 'major', label: 'สำคัญ', unlocked: true },
+              { id: 'npc', label: 'ผู้คน', unlocked: true },
+              { id: 'world_events', label: 'ข่าวโลก', unlocked: true },
+              { id: 'gate', label: isIsekai ? 'ดันเจี้ยน' : 'เกต', unlocked: getTabUnlockStatus(state, 'dungeon').unlocked },
+              { id: 'guild', label: 'องค์กร', unlocked: getTabUnlockStatus(state, 'organization').unlocked },
+              { id: 'kingdom', label: 'อาณาจักร', unlocked: getTabUnlockStatus(state, 'world_story').unlocked }
             ] as const
-          ).map((tab) => {
-            const active = logFilter === tab.id;
-            return (
-              <button
-                key={tab.id}
-                type="button"
-                onClick={() => setLogFilter(tab.id)}
-                className={`min-h-[36px] px-2.5 py-1 rounded-lg text-xs font-bold transition-all whitespace-nowrap shrink-0 ${
-                  active
-                    ? isIsekai
-                      ? 'bg-[#7549F8] text-white shadow-sm'
-                      : 'bg-[#27E5FF] text-[#09122C] shadow-sm'
-                    : isIsekai
-                    ? 'bg-white/60 text-[#53447A] hover:bg-white'
-                    : 'bg-[#0B1430]/50 text-[#9EC5FF] hover:bg-[#0B1430]'
-                }`}
-              >
-                {tab.label}
-              </button>
-            );
-          })}
+          )
+            .filter((tab) => tab.unlocked)
+            .map((tab) => {
+              const active = logFilter === tab.id;
+              return (
+                <button
+                  key={tab.id}
+                  type="button"
+                  onClick={() => setLogFilter(tab.id)}
+                  className={`min-h-[38px] px-2.5 py-1 rounded-lg text-xs font-bold transition-colors whitespace-nowrap shrink-0 ${
+                    active
+                      ? isIsekai
+                        ? 'bg-[#6739D3] text-white'
+                        : 'bg-[#27E5FF] text-[#09122C]'
+                      : isIsekai
+                      ? 'bg-white/65 text-[#53447A] hover:bg-white'
+                      : 'bg-[#0B1430]/55 text-[#9EC5FF] hover:bg-[#0B1430]'
+                  }`}
+                >
+                  {tab.label}
+                </button>
+              );
+            })}
         </div>
-        {/* Beginner Tip Strip (Controlled by settings.showBeginnerTips) */}
-        {settings?.showBeginnerTips !== false && state.tick <= 24 && (
-          <div
-            className={`text-[11px] px-2.5 py-1 rounded-lg border flex items-center justify-between ${
-              isIsekai
-                ? 'bg-[#7549F8]/10 border-[#7549F8]/25 text-[#4B23C9]'
-                : 'bg-[#27E5FF]/10 border-[#27E5FF]/30 text-[#9EEFFF]'
-            }`}
-          >
-            <span>
-              💡 <strong>คำแนะนำผู้เล่นใหม่:</strong> เลือกโฟกัสประจำเดือนที่แถบด้านล่าง แล้วกด{' '}
-              <strong>+1 เดือน</strong> หรือ <strong>Play (x1-x10)</strong> เพื่อเดินเวลาชีวิต
-            </span>
-          </div>
-        )}
       </div>
 
       {/* Main Scrollable Virtualized Timeline Container (flex: 1, min-height: 0) — Newest at top */}
@@ -759,7 +876,7 @@ export const EventAndLogCenter: React.FC<EventAndLogCenterProps> = ({
             : 'text-sm'
         }`}
       >
-        {filteredLogs.length === 0 ? (
+        {displayLogs.length === 0 ? (
           <div
             className={`h-full flex flex-col items-center justify-center text-center py-12 text-xs sm:text-sm ${
               isIsekai ? 'text-[#6A5A94]' : 'text-[#84A7E0]'
@@ -768,7 +885,7 @@ export const EventAndLogCenter: React.FC<EventAndLogCenterProps> = ({
             <div className="text-2xl mb-2">{isIsekai ? '✨' : '💠'}</div>
             <p className="font-semibold">ยังไม่มีบันทึกเหตุการณ์ในหมวดหมู่นี้</p>
             <p className="text-xs opacity-80 mt-1">
-              กดปุ่ม "เล่นอัตโนมัติ (Play)" หรือ "+1 เดือน" ด้านล่างเพื่อเริ่มต้นเส้นทางชีวิต
+              กดปุ่ม "⏭ เหตุการณ์", "+1 เดือน" หรือ "▶ ออโต้" ด้านล่างเพื่อเริ่มต้นเส้นทางชีวิต
             </p>
           </div>
         ) : (
@@ -778,27 +895,36 @@ export const EventAndLogCenter: React.FC<EventAndLogCenterProps> = ({
             )}
 
             <div className="space-y-2">
-              {visibleSlice.map((entry, idx) => {
+              {visibleSlice.map((item, idx) => {
                 const absoluteIndex = virtualWindow.startIndex + idx;
                 return (
                   <div
-                    key={entry.id}
+                    key={item.id}
                     ref={(node) => {
                       if (node) {
                         const h = node.offsetHeight;
                         if (h > 20) {
-                          measuredHeightsRef.current.set(entry.id, h + 8);
+                          measuredHeightsRef.current.set(item.id, h + 8);
                         }
                       }
                     }}
                   >
-                    <LogEntryRow
-                      entry={entry}
-                      isIsekai={isIsekai}
-                      isLatest={absoluteIndex === 0}
-                      disableAnim={disableAnim}
-                      onInspectNpc={(id) => setInspectNpcId(id)}
-                    />
+                    {item.kind === 'folded_quiet' ? (
+                      <FoldedQuietRow
+                        item={item}
+                        isIsekai={isIsekai}
+                        isExpanded={expandedFoldedIds.has(item.id)}
+                        onToggle={() => toggleFoldedGroup(item.id)}
+                      />
+                    ) : (
+                      <LogEntryRow
+                        entry={item.entry}
+                        isIsekai={isIsekai}
+                        isLatest={absoluteIndex === 0}
+                        disableAnim={disableAnim}
+                        onInspectNpc={(id) => setInspectNpcId(id)}
+                      />
+                    )}
                   </div>
                 );
               })}

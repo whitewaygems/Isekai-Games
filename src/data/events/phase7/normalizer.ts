@@ -146,6 +146,10 @@ export function normalizePhase7CompactEvents(
       spec.rarity === 'epic' ||
       spec.rarity === 'legendary';
 
+    const mappedCategory = mapCategory(spec.category, Boolean(spec.chainId), spec.minAge);
+    const isChildhoodOnly = mappedCategory === 'childhood' || spec.maxAge <= 11;
+    const intensity = spec.intensityLevel || 2;
+
     const choices: EventChoiceDefinition[] = spec.choices.map((c, idx) => {
       const normalizedStats = normalizeStatChanges(c.statChanges, c.costMoney);
       const flags = [...(c.addFlags || [])];
@@ -153,11 +157,46 @@ export function normalizePhase7CompactEvents(
         flags.push(`${spec.id}_${c.id}_chosen`);
       }
 
+      const hasExistingCost = Object.entries(normalizedStats).some(([k, v]) =>
+        k === 'stress' ? (v || 0) > 0 : (v || 0) < 0
+      );
+
+      const checkStatKeys: (keyof CharacterStats)[] = [
+        'str',
+        'agi',
+        'vit',
+        'int',
+        'sense',
+        'mana',
+        'fame'
+      ];
+      let inferredPrimaryStat: keyof CharacterStats = idx === 0 ? 'int' : 'sense';
+      let bestStatVal = 0;
+      for (const k of checkStatKeys) {
+        const val = normalizedStats[k] || 0;
+        if (val > bestStatVal) {
+          bestStatVal = val;
+          inferredPrimaryStat = k;
+        }
+      }
+
+      const needsCheck = !isChildhoodOnly && !hasExistingCost;
+      const difficulty = needsCheck ? (idx === 0 ? 16 + intensity * 3 : 12 + intensity * 2) : 0;
+      const followUpSchedule = c.nextEventId
+        ? {
+            delayMonths: c.nextEventDelayMonths || 12,
+            description: `ผลสืบเนื่องจาก: ${spec.title}`,
+            forcedEventId: c.nextEventId,
+            flagToSet: `${spec.id}_completed`
+          }
+        : undefined;
+
       return {
         id: `${spec.id}_${c.id || `c${idx + 1}`}`,
         text: c.text,
         requirements: c.costMoney ? { minMoney: c.costMoney } : undefined,
-        difficulty: 0,
+        difficulty,
+        primaryStat: needsCheck ? inferredPrimaryStat : undefined,
         shortTermPreview: buildShortPreview(normalizedStats),
         longTermPreview: c.nextEventId
           ? 'เชื่อมโยงสู่เหตุการณ์ต่อเนื่องในสายเนื้อเรื่อง'
@@ -168,15 +207,23 @@ export function normalizePhase7CompactEvents(
           statChanges: normalizedStats,
           setFlags: flags,
           narrativeText: c.outcomeText,
-          scheduleConsequence: c.nextEventId
-            ? {
-                delayMonths: c.nextEventDelayMonths || 12,
-                description: `ผลสืบเนื่องจาก: ${spec.title}`,
-                forcedEventId: c.nextEventId,
-                flagToSet: `${spec.id}_completed`
-              }
-            : undefined
-        }
+          scheduleConsequence: followUpSchedule
+        },
+        failureOutcome: needsCheck
+          ? {
+              statChanges: {
+                stress: 3,
+                mood: -2,
+                [inferredPrimaryStat]: 1,
+                ...(c.costMoney && c.costMoney > 0
+                  ? { money: -Math.max(25, Math.round(c.costMoney * 0.45)) }
+                  : {})
+              },
+              setFlags: flags,
+              narrativeText: `${c.outcomeText} แต่ต้องแลกด้วยความเหน็ดเหนื่อยและบทเรียนเพิ่มเติมระหว่างทาง`,
+              scheduleConsequence: followUpSchedule
+            }
+          : undefined
       };
     });
 
@@ -185,7 +232,7 @@ export function normalizePhase7CompactEvents(
       packId,
       title: spec.title,
       world: spec.world,
-      category: mapCategory(spec.category, Boolean(spec.chainId), spec.minAge),
+      category: mappedCategory,
       chainId: spec.chainId,
       chainName: spec.chainId,
       chainStep: spec.chainStep,
@@ -200,8 +247,15 @@ export function normalizePhase7CompactEvents(
         prerequisiteEvents: spec.prerequisiteEventIds
       },
       prerequisites: spec.prerequisiteEventIds,
-      weight: spec.weight || 12,
-      cooldownMonths: isUnique ? 999 : 36,
+      weight:
+        spec.world === 'hunter' && !isUnique && spec.minAge >= 12
+          ? (spec.weight || 12) + 8
+          : spec.weight || 12,
+      cooldownMonths: isUnique
+        ? 999
+        : spec.world === 'hunter' && spec.minAge >= 12
+        ? 24
+        : 36,
       uniqueOncePerLife: isUnique,
       intensityLevel: spec.intensityLevel || 2,
       isRareEvent: Boolean(spec.isRareEvent || spec.rarity === 'legendary'),

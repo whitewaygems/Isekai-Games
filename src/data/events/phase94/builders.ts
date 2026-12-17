@@ -170,7 +170,18 @@ export function buildPhase94StandaloneEvents(seeds: Phase94RelEventSeed[]): Game
         shortTermPreview: 'สื่อสารขอบเขตอย่างตรงไปตรงมาและรักษาสมดุลชีวิตตนเอง',
         longTermPreview: 'หลีกเลี่ยงความกดดันเกินตัวและเคารพการตัดสินใจของตนเอง',
         successOutcome: {
-          statChanges: s.choiceCStats,
+          statChanges: (() => {
+            const isChildhoodOnly =
+              s.category === 'childhood' || (typeof s.maxAgeYears === 'number' && s.maxAgeYears <= 11);
+            if (isChildhoodOnly) return s.choiceCStats;
+            const hasStatCost = Object.entries(s.choiceCStats).some(
+              ([k, v]) => (k === 'stress' ? v > 0 : v < 0)
+            );
+            const hasNpcCost = (s.choiceCAff ?? 0) < 0 || (s.choiceCTrust ?? 0) < 0;
+            return hasStatCost || hasNpcCost
+              ? s.choiceCStats
+              : { ...s.choiceCStats, stress: Math.min(s.choiceCStats.stress ?? -2, -2), fame: -1 };
+          })(),
           setFlags: [`${s.id}_honest_done`],
           npcEffects:
             typeof s.choiceCAff === 'number' || typeof s.choiceCTrust === 'number'
@@ -199,8 +210,8 @@ export function buildPhase94StandaloneEvents(seeds: Phase94RelEventSeed[]): Game
         requiresAliveNpcRole: s.npcRole,
         prerequisiteFlags: prereqFlags.length > 0 ? prereqFlags : undefined,
       },
-      weight: 10,
-      cooldownMonths: 36,
+      weight: s.world === 'hunter' && safeMinAge >= 12 ? 18 : 10,
+      cooldownMonths: s.world === 'hunter' && safeMinAge >= 12 ? 24 : 36,
       packId: `pack_p94_${s.world}_rel`,
       tags: ['phase94_rel', s.subGroup.toLowerCase()],
       choices,
@@ -342,7 +353,11 @@ export function buildPhase94ChainEvents(themes: Phase94PersonalChainTheme[]): Ga
               `${t.flagPrefix}_route_independent`,
               ...(isFinal ? [`${t.flagPrefix}_ending_c`, `${t.chainId}_completed`] : []),
             ],
-            npcEffects: { role: t.npcRole, affectionDelta: 1, trustDelta: 2 },
+            npcEffects: {
+              role: t.npcRole,
+              affectionDelta: -1,
+              trustDelta: 2,
+            },
             scheduleConsequence: nextEvId
               ? {
                   delayMonths: 6,

@@ -182,6 +182,15 @@ function enrichLegacySingleChoiceEvent(ev: GameEventDefinition): GameEventDefini
     ? { int: 3, sense: 2, money: 120, fame: 3, mood: 4 }
     : { int: 3, sense: 2, vit: 2, mood: 5, stress: -4 };
 
+  const maxAgeYears =
+    ev.requirements?.maxAgeYears ??
+    (ev.maxAgeMonths ? Math.floor(ev.maxAgeMonths / 12) : 99);
+  const isChildhoodOnly = ev.category === 'childhood' || (maxAgeYears > 0 && maxAgeYears <= 11);
+  const altDiff = isChildhoodOnly
+    ? 0
+    : Math.max(14, Math.floor((c1.difficulty || 22) * 0.65));
+
+  const altFlags = [...(baseSuccess.setFlags || []), `${ev.id}_tactical_resolved`];
   const altChoice = {
     id: `${ev.id}_c2_tactical`,
     text: altText,
@@ -190,14 +199,14 @@ function enrichLegacySingleChoiceEvent(ev: GameEventDefinition): GameEventDefini
       : isCareerOrTrade
       ? ('NEGOTIATE_TRADE' as const)
       : ('STUDY_ANALYZE' as const),
-    difficulty: Math.max(0, Math.floor((c1.difficulty || 0) * 0.65)),
+    difficulty: altDiff,
     primaryStat: 'int' as const,
     secondaryStat: 'sense' as const,
     shortTermPreview: 'เลือกแนวทางที่เน้นความรอบคอบและลดความเสี่ยงเฉพาะหน้า',
     longTermPreview: 'สะสมความเข้าใจเชิงลึกและรักษาความต่อเนื่องของเหตุการณ์',
     successOutcome: {
       statChanges: altOutcomeStats,
-      setFlags: [...(baseSuccess.setFlags || []), `${ev.id}_tactical_resolved`],
+      setFlags: altFlags,
       grantSkillId: baseSuccess.grantSkillId,
       grantSkillExp: baseSuccess.grantSkillExp
         ? Math.max(15, Math.floor(baseSuccess.grantSkillExp * 0.8))
@@ -207,6 +216,15 @@ function enrichLegacySingleChoiceEvent(ev: GameEventDefinition): GameEventDefini
       scheduleConsequence: baseSuccess.scheduleConsequence,
       narrativeText: `${baseSuccess.narrativeText} โดยคุณเลือกใช้วิธีการที่รัดกุมและวางแผนล่วงหน้าอย่างรอบคอบ`,
     },
+    failureOutcome:
+      altDiff > 0
+        ? {
+            statChanges: { int: 1, stress: 3, mood: -2 },
+            setFlags: altFlags,
+            scheduleConsequence: baseSuccess.scheduleConsequence,
+            narrativeText: `แม้จะเตรียมการอย่างรัดกุมใน "${ev.title}" แต่สถานการณ์ก็ยังตึงเครียดกว่าที่คาดไว้`,
+          }
+        : undefined,
   };
 
   return {

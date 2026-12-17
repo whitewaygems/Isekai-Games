@@ -172,7 +172,16 @@ export function buildPhase96StandaloneEvents(
         shortTermPreview: 'เน้นความปลอดภัยของพลเรือนและการรักษาสมดุลในชุมชน',
         longTermPreview: 'ลดผลกระทบต่อชีวิตประจำวันและรักษาความสัมพันธ์กับผู้คนรอบข้าง',
         successOutcome: {
-          statChanges: s.choiceCStats,
+          statChanges: (() => {
+            if (safeMinAge < 12) return s.choiceCStats;
+            const hasCost = Object.entries(s.choiceCStats).some(
+              ([k, v]) => (k === 'stress' ? v > 0 : v < 0)
+            );
+            if (hasCost) return s.choiceCStats;
+            return (s.choiceCStats.money ?? 0) > 0
+              ? { ...s.choiceCStats, hp: -2 }
+              : { ...s.choiceCStats, money: -20 };
+          })(),
           setFlags: [`${s.id}_civic_ok`],
           worldChanges: s.choiceCWorld,
           narrativeText: s.choiceCOutcome,
@@ -203,8 +212,8 @@ export function buildPhase96StandaloneEvents(
             ? ['age12_awakening_evaluated']
             : undefined,
       },
-      weight: 9,
-      cooldownMonths: 36,
+      weight: s.world === 'hunter' && safeMinAge >= 12 ? 17 : 9,
+      cooldownMonths: s.world === 'hunter' && safeMinAge >= 12 ? 24 : 36,
       packId: `pack_p96_${s.world}_politics`,
       tags: ['phase96_politics', s.subGroup.toLowerCase()],
       choices,
@@ -366,6 +375,7 @@ export function buildPhase96ChainEvents(
               mood: 4,
               stress: -3,
               fame: isFinal ? 4 : 1,
+              money: isFinal ? -40 : -20,
             },
             setFlags: isFinal
               ? [stepFlag, `${t.flagPrefix}_done`, `${t.flagPrefix}_end_c`]

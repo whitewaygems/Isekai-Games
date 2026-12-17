@@ -23,6 +23,10 @@ import { DeathEngine } from './DeathEngine';
 import { TimeEngine } from './TimeEngine';
 import { Phase97FSaveAndPerformanceEngine } from './Phase97FSaveAndPerformanceEngine';
 import { Phase103PerformanceEngine } from './Phase103PerformanceEngine';
+import {
+  extractGameStateFromEnvelope,
+  serializeSlotEnvelopeForStorage
+} from './SaveCompression';
 
 export const PHASE_88_GAME_VERSION = '1.0.0';
 export const OFFICIAL_RELEASE_VERSION = '1.0.0';
@@ -1082,7 +1086,7 @@ export class Phase88SaveAndSettingsEngine {
 
     try {
       const parsed = JSON.parse(raw) as Partial<StoredSlotEnvelope> & Partial<GameState>;
-      const rawGameState = parsed.gameState ? parsed.gameState : (parsed as GameState);
+      const rawGameState = extractGameStateFromEnvelope(parsed);
       const validation = this.validateAndNormalizeGameState(rawGameState, slotId);
 
       if (!validation.valid || !validation.state) {
@@ -1447,13 +1451,17 @@ export class Phase88SaveAndSettingsEngine {
         if (existingRaw) {
           try {
             const parsedExisting = JSON.parse(existingRaw) as Partial<StoredSlotEnvelope>;
-            const candidate = parsedExisting.gameState || parsedExisting;
+            const candidate = extractGameStateFromEnvelope(parsedExisting);
             const existingLifeId =
               parsedExisting.metadata?.lifeId || (candidate as Partial<GameState>)?.lifeId;
             if (!existingLifeId || existingLifeId === lifeId) {
               const check = this.validateAndNormalizeGameState(candidate, slotId);
               if (check.valid) {
-                getStorage().setItem(backupKey, existingRaw);
+                try {
+                  getStorage().setItem(backupKey, existingRaw);
+                } catch {
+                  // Best-effort backup rotation: never block primary save on tight quota
+                }
                 existingCreatedAt = parsedExisting.metadata?.createdAt;
               }
             }
@@ -1477,35 +1485,48 @@ export class Phase88SaveAndSettingsEngine {
       });
       metadata.compactionApplied = true;
 
-      const envelope: StoredSlotEnvelope = {
-        slotId,
-        status,
-        metadata,
-        gameState: cloned
-      };
+      let serialized = serializeSlotEnvelopeForStorage(slotId, status, metadata, cloned);
 
-      let serialized = JSON.stringify(envelope);
-      metadata.payloadSizeBytes = serialized.length;
-
-      // Write primary key + backup + registry (NO legacy single-save writes!)
+      // Write primary key + best-effort backup + registry (NO legacy single-save writes!)
       try {
         getStorage().setItem(key, serialized);
-        if (isDifferentLife || !getStorage().getItem(backupKey)) {
-          getStorage().setItem(backupKey, serialized);
-        }
       } catch (writeErr) {
         const classifiedWrite = classifyStorageError(writeErr);
         if (classifiedWrite.code === 'STORAGE_QUOTA_EXCEEDED') {
-          // One-pass aggressive compaction retry before reporting quota exhaustion
-          Phase97FSaveAndPerformanceEngine.compactStateForPersistence(cloned, { aggressive: true });
-          serialized = JSON.stringify(envelope);
-          metadata.payloadSizeBytes = serialized.length;
-          getStorage().setItem(key, serialized);
-          if (isDifferentLife || !getStorage().getItem(backupKey)) {
-            getStorage().setItem(backupKey, serialized);
+          // Free space by losslessly compressing any legacy uncompressed slots + removing stale same-slot backup
+          this.recompressLegacyUncompressedSlots();
+          if (isDifferentLife) {
+            try {
+              getStorage().removeItem(backupKey);
+            } catch {
+              // ignore
+            }
           }
+          Phase97FSaveAndPerformanceEngine.compactStateForPersistence(cloned, { aggressive: true });
+          serialized = serializeSlotEnvelopeForStorage(slotId, status, metadata, cloned);
+          getStorage().setItem(key, serialized);
         } else {
           throw writeErr;
+        }
+      }
+
+      // Write backup mirror cleanly; if quota is tight after primary succeeded, keep primary intact
+      if (isDifferentLife || !getStorage().getItem(backupKey)) {
+        try {
+          getStorage().setItem(backupKey, serialized);
+        } catch (backupErr) {
+          const classifiedBackup = classifyStorageError(backupErr);
+          if (classifiedBackup.code === 'STORAGE_QUOTA_EXCEEDED') {
+            if (isDifferentLife) {
+              try {
+                getStorage().removeItem(backupKey);
+              } catch {
+                // ignore
+              }
+            }
+          } else {
+            throw backupErr;
+          }
         }
       }
 
@@ -1748,9 +1769,15 @@ export class Phase88SaveAndSettingsEngine {
         throw new Error('SIMULATED_STORAGE_WRITE_FAILURE');
       }
 
-      const preBackupJson = JSON.stringify(preBackupEnvelope);
-      const primaryJson = JSON.stringify(envelope);
-      metadata.payloadSizeBytes = primaryJson.length;
+      const preBackupStatus: SaveSlotStatus =
+        preBackupState.character.alive && preBackupState.status !== 'DEAD' ? 'ACTIVE' : 'COMPLETED';
+      const preBackupJson = serializeSlotEnvelopeForStorage(
+        slotId,
+        preBackupStatus,
+        preBackupMeta,
+        preBackupState
+      );
+      const primaryJson = serializeSlotEnvelopeForStorage(slotId, 'ACTIVE', metadata, cloned);
 
       // Atomic commit: write backup first, then primary, then registry
       getStorage().setItem(backupKey, preBackupJson);
@@ -2084,7 +2111,7 @@ export class Phase88SaveAndSettingsEngine {
       if (prevPrimaryRaw) {
         try {
           const parsedPrev = JSON.parse(prevPrimaryRaw) as Partial<StoredSlotEnvelope>;
-          const prevState = parsedPrev.gameState;
+          const prevState = extractGameStateFromEnvelope(parsedPrev);
           if (
             prevState &&
             (parsedPrev.status === 'COMPLETED' || !prevState.character?.alive || prevState.status === 'DEAD')
@@ -2207,7 +2234,8 @@ export class Phase88SaveAndSettingsEngine {
         return {
           success: false,
           errorCode: saveRes.errorCode || 'INITIAL_SAVE_FAILED',
-          error: 'ไม่สามารถสร้างชีวิตใหม่ได้ ข้อมูลเดิมยังคงอยู่ หากมี'
+          error:
+            saveRes.error || 'ไม่สามารถสร้างชีวิตใหม่ได้ ข้อมูลเดิมยังคงอยู่ หากมี'
         };
       }
 
@@ -2477,7 +2505,8 @@ export class Phase88SaveAndSettingsEngine {
 
     try {
       const parsed = JSON.parse(backupRaw) as Partial<StoredSlotEnvelope> & Partial<GameState>;
-      const backupGen = parsed.metadata?.slotGeneration ?? (parsed.gameState?.slotGeneration || 0);
+      const rawState = extractGameStateFromEnvelope(parsed);
+      const backupGen = parsed.metadata?.slotGeneration ?? (rawState?.slotGeneration || 0);
       if (reg.deletedGeneration !== null && backupGen > 0 && backupGen <= reg.deletedGeneration) {
         try {
           getStorage().removeItem(backupKey);
@@ -2491,7 +2520,6 @@ export class Phase88SaveAndSettingsEngine {
         };
       }
 
-      const rawState = parsed.gameState ? parsed.gameState : (parsed as GameState);
       const check = this.validateAndNormalizeGameState(rawState, slotId);
       if (!check.valid || !check.state) {
         return {
@@ -2621,7 +2649,7 @@ export class Phase88SaveAndSettingsEngine {
         };
       }
 
-      const rawGameState = parsed.gameState ? parsed.gameState : (parsed as GameState);
+      const rawGameState = extractGameStateFromEnvelope(parsed);
       const check = this.validateAndNormalizeGameState(rawGameState, targetSlotId);
       if (!check.valid || !check.state) {
         return {
@@ -3156,5 +3184,47 @@ export class Phase88SaveAndSettingsEngine {
 
     lines.push('==================================================');
     return lines.join('\n');
+  }
+
+  /**
+   * Losslessly migrates any legacy uncompressed localStorage slot envelopes (`gameState`)
+   * into the compact LZ15 format (`compressedGameState`), freeing ~85% of quota immediately
+   * without altering metadata, slotGeneration, saveRevision, or gameState contents.
+   */
+  public static recompressLegacyUncompressedSlots(): number {
+    let migratedCount = 0;
+    const storage = getStorage();
+    for (const s of [1, 2, 3] as SaveSlotId[]) {
+      for (const storageKey of [SLOT_STORAGE_KEYS[s], SLOT_BACKUP_KEYS[s]]) {
+        try {
+          const raw = storage.getItem(storageKey);
+          if (!raw || raw.length < 4096) continue;
+          const parsed = JSON.parse(raw) as Partial<StoredSlotEnvelope> & {
+            compressedGameState?: string;
+          };
+          if (
+            parsed &&
+            !parsed.compressedGameState &&
+            parsed.gameState &&
+            parsed.metadata &&
+            parsed.status
+          ) {
+            const compacted = serializeSlotEnvelopeForStorage(
+              parsed.slotId || s,
+              parsed.status,
+              parsed.metadata,
+              parsed.gameState
+            );
+            if (compacted.length < raw.length) {
+              storage.setItem(storageKey, compacted);
+              migratedCount += 1;
+            }
+          }
+        } catch {
+          // Never corrupt or drop an existing save during opportunistic recompression
+        }
+      }
+    }
+    return migratedCount;
   }
 }

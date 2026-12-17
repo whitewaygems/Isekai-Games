@@ -226,13 +226,43 @@ export const SafePWAUpdateBanner: React.FC<{
 };
 
 // ============================================================================
-// 4. FTUE 5-STEP INTERACTIVE TUTORIAL MODAL (Section 4)
+// 4. 3-STEP NEW PLAYER ONBOARDING MODAL (Phase 1 UX Simplification)
 // ============================================================================
+const ONBOARDING_3_STEPS = [
+  {
+    stepNumber: 1,
+    titleThai: 'เดินเวลาและเลือกโฟกัสประจำเดือน',
+    subtitleThai: 'ควบคุมจังหวะชีวิตด้วยมือเดียวที่แถบด้านล่าง',
+    explanationThai:
+      'แตะปุ่ม "โฟกัส" เพื่อเลือกแนวทางในเดือนนั้น (ฝึกฝน, ทำงาน/ผจญภัย, เข้าสังคม หรือพักผ่อน) ระบบจะจำตัวเลือกไว้ต่อเนื่อง จากนั้นกด "+1 เดือน" หรือ "▶ ออโต้" เพื่อเดินเวลา',
+    highlightBadgeThai: 'แถบควบคุมด้านล่างหน้า "ชีวิต"',
+    tipThai: 'เมื่อมีเหตุการณ์สำคัญหรือจุดเปลี่ยนวัย เกมจะหยุดเวลาให้อัตโนมัติเสมอ'
+  },
+  {
+    stepNumber: 2,
+    titleThai: 'อ่านสถานการณ์และตัดสินใจอย่างมีข้อมูล',
+    subtitleThai: 'แตะสัญลักษณ์ความเสี่ยงเพื่อดูโอกาสสำเร็จได้ทุกเมื่อ',
+    explanationThai:
+      'แต่ละตัวเลือกจะแสดงป้ายสีพร้อมไอคอนความเสี่ยง 1 ตัวเพื่อให้หน้าจออ่านง่าย หากอยากดูระดับความเสี่ยงและเปอร์เซ็นต์สำเร็จ สามารถแตะที่ป้ายไอคอนนั้นได้ทันทีโดยไม่ลั่นกดเลือกคำตอบ',
+    highlightBadgeThai: 'ปุ่มสีพร้อมไอคอนความเสี่ยงด้านขวาของแต่ละตัวเลือก',
+    tipThai: 'กด "ดูรายละเอียด" ด้านบนได้ทุกเมื่อเพื่อตรวจค่าพลังทั้ง 6 แกนและสภาพร่างกาย'
+  },
+  {
+    stepNumber: 3,
+    titleThai: 'โลกจะค่อยๆ เปิดกว้างเมื่อคุณเติบโต',
+    subtitleThai: 'แถบนำทาง 5 หมวดหลัก: ชีวิต · ตัวฉัน · ผู้คน · เส้นทาง · โลก',
+    explanationThai:
+      'ช่วงวัยเด็กเกมจะแสดงเฉพาะสิ่งที่จำเป็นก่อน และจะค่อยๆ ปลดล็อกระบบใหม่ เช่น การศึกษา (4 ปี) พลังและยุทธภัณฑ์ (10 ปี) อาชีพและผจญภัย (12 ปี) การค้าและองค์กร เมื่อถึงวัยหรือเหตุการณ์สำคัญ',
+    highlightBadgeThai: 'แถบนำทาง 5 หมวดด้านล่าง · เมนูบันทึกและตั้งค่าอยู่ที่ "☰ เมนู" มุมขวาบน',
+    tipThai: 'ทุกชีวิตบันทึกแยกได้ 3 ช่องเซฟ และสามารถกลับมาเปิดคู่มือนี้ได้จากเมนู ☰ เสมอ'
+  }
+] as const;
+
 export const FTUETutorialModal: React.FC<{
   isOpen: boolean;
   onClose: () => void;
 }> = ({ isOpen, onClose }) => {
-  const steps = Phase9ReleaseEngine.getFTUESteps();
+  const steps = ONBOARDING_3_STEPS;
   const [stepIdx, setStepIdx] = useState(0);
 
   useEffect(() => {
@@ -255,37 +285,36 @@ export const FTUETutorialModal: React.FC<{
     <div className="fixed inset-0 z-50 bg-black/80 backdrop-blur-sm flex items-center justify-center p-4">
       <div className="bg-slate-900 border border-amber-500/40 rounded-2xl max-w-md w-full p-5 shadow-2xl text-stone-100">
         <div className="flex items-center justify-between gap-2 pb-3 border-b border-stone-800">
-          <div className="flex items-center gap-2">
-            <span className="px-2.5 py-0.5 rounded-md bg-amber-500/20 border border-amber-500/40 text-amber-300 text-xs font-bold">
-              แนะนำผู้เล่นใหม่ ({currentStep.stepNumber}/{steps.length})
+          <div className="flex items-center gap-2 min-w-0">
+            <span className="text-xs font-extrabold text-amber-300 whitespace-nowrap">
+              เริ่มต้นใช้งาน {currentStep.stepNumber}/{steps.length}
             </span>
-            <span className="text-xs text-stone-400">คู่มือเริ่มต้นรวดเร็ว</span>
           </div>
           <button
             type="button"
             onClick={handleFinishOrSkip}
-            className="text-xs text-stone-400 hover:text-amber-300 font-semibold px-2 py-1 rounded-lg hover:bg-stone-800 transition cursor-pointer"
+            className="min-h-[40px] px-3 text-xs text-stone-300 hover:text-amber-300 font-bold rounded-xl hover:bg-stone-800 transition cursor-pointer whitespace-nowrap"
           >
-            ข้ามคำแนะนำ (Skip)
+            ข้ามคำแนะนำ
           </button>
         </div>
 
         <div className="py-4 space-y-3">
-          <h3 className="text-base font-bold text-amber-300 leading-snug">
+          <h3 className="text-base font-extrabold text-amber-300 leading-snug">
             {currentStep.titleThai}
           </h3>
           <p className="text-xs font-semibold text-cyan-300">
             {currentStep.subtitleThai}
           </p>
 
-          <div className="p-3.5 rounded-xl bg-stone-950/90 border border-stone-800 text-xs text-stone-200 leading-relaxed">
+          <div className="p-3.5 rounded-xl bg-stone-950/90 border border-stone-800 text-xs sm:text-sm text-stone-200 leading-relaxed">
             {currentStep.explanationThai}
           </div>
 
           <div className="p-2.5 rounded-xl bg-indigo-950/50 border border-indigo-500/30 flex items-start gap-2 text-xs">
             <Compass className="w-4 h-4 text-indigo-400 shrink-0 mt-0.5" />
             <div>
-              <span className="text-indigo-300 font-bold">ตำแหน่งบนหน้าจอ: </span>
+              <span className="text-indigo-300 font-bold">ตำแหน่ง: </span>
               <span className="text-stone-200">{currentStep.highlightBadgeThai}</span>
             </div>
           </div>
@@ -300,14 +329,14 @@ export const FTUETutorialModal: React.FC<{
         </div>
 
         {/* Step dots */}
-        <div className="flex items-center justify-center gap-1.5 py-2">
+        <div className="flex items-center justify-center gap-2 py-2">
           {steps.map((s, idx) => (
             <button
               key={s.stepNumber}
               type="button"
               onClick={() => setStepIdx(idx)}
-              className={`h-2 rounded-full transition-all cursor-pointer ${
-                idx === stepIdx ? 'w-6 bg-amber-400' : 'w-2 bg-stone-700 hover:bg-stone-500'
+              className={`h-2.5 rounded-full transition-all cursor-pointer ${
+                idx === stepIdx ? 'w-7 bg-amber-400' : 'w-2.5 bg-stone-700 hover:bg-stone-500'
               }`}
               aria-label={`ขั้นตอนที่ ${s.stepNumber}`}
             />
@@ -319,7 +348,7 @@ export const FTUETutorialModal: React.FC<{
             type="button"
             disabled={stepIdx === 0}
             onClick={() => setStepIdx((i) => Math.max(0, i - 1))}
-            className="flex items-center gap-1 px-3 py-2 rounded-xl bg-stone-800 hover:bg-stone-700 disabled:opacity-40 text-stone-200 text-xs font-semibold transition cursor-pointer"
+            className="min-h-[44px] flex items-center gap-1 px-3.5 py-2 rounded-xl bg-stone-800 hover:bg-stone-700 disabled:opacity-40 text-stone-200 text-xs font-bold transition cursor-pointer"
           >
             <ChevronLeft className="w-4 h-4" />
             <span>ก่อนหน้า</span>
@@ -329,7 +358,7 @@ export const FTUETutorialModal: React.FC<{
             <button
               type="button"
               onClick={() => setStepIdx((i) => Math.min(steps.length - 1, i + 1))}
-              className="flex items-center gap-1.5 px-4 py-2 rounded-xl bg-amber-500 hover:bg-amber-400 text-stone-950 text-xs font-bold transition cursor-pointer"
+              className="min-h-[44px] flex items-center gap-1.5 px-5 py-2 rounded-xl bg-amber-500 hover:bg-amber-400 text-stone-950 text-xs font-extrabold transition cursor-pointer"
             >
               <span>ถัดไป</span>
               <ChevronRight className="w-4 h-4" />
@@ -338,7 +367,7 @@ export const FTUETutorialModal: React.FC<{
             <button
               type="button"
               onClick={handleFinishOrSkip}
-              className="flex items-center gap-1.5 px-4 py-2 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-stone-950 text-xs font-bold transition cursor-pointer"
+              className="min-h-[44px] flex items-center gap-1.5 px-5 py-2 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-stone-950 text-xs font-extrabold transition cursor-pointer"
             >
               <CheckCircle2 className="w-4 h-4" />
               <span>เริ่มใช้ชีวิตเลย!</span>

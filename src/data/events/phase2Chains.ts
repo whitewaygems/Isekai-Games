@@ -159,9 +159,9 @@ export const PHASE2_CHAIN_EVENTS: GameEventDefinition[] = [
         shortTermPreview: 'ได้รับมรดก 1,000 เหรียญ และชื่อเสียงขุนนางชั้นสูง',
         longTermPreview: 'จบสายเนื้อเรื่องทายาทที่ถูกทอดทิ้งอย่างยิ่งใหญ่',
         successOutcome: {
-          statChanges: { money: 1000, fame: 25, str: 4, mood: 20 },
+          statChanges: { money: 1000, fame: 25, str: 4, mood: 20, stress: 8 },
           setFlags: ['ending_heir_reclaimed_throne'],
-          narrativeText: 'ธงประจำตระกูลถูกชักขึ้นเหนือคฤหาสน์อีกครั้ง บัดนี้ {playerName} คือประมุขผู้กอบกู้เกียรติยศของสายเลือดอย่างสมบูรณ์!'
+          narrativeText: 'ธงประจำตระกูลถูกชักขึ้นเหนือคฤหาสน์อีกครั้ง บัดนี้ {playerName} คือประมุขผู้กอบกู้เกียรติยศของสายเลือดพร้อมแบกรับภาระตระกูลใหญ่!'
         }
       },
       {
@@ -171,7 +171,7 @@ export const PHASE2_CHAIN_EVENTS: GameEventDefinition[] = [
         shortTermPreview: 'ได้รับทุนพระราชทาน 850 เหรียญ และค่า INT/LUCK เพิ่มขึ้น',
         longTermPreview: 'จบสายเนื้อเรื่องด้วยการเป็นผู้ก่อตั้งตระกูลใหม่แห่งเอลโดรา',
         successOutcome: {
-          statChanges: { money: 850, int: 6, luck: 8, fame: 20, mood: 20 },
+          statChanges: { money: 850, int: 6, luck: 8, fame: 20, mood: 20, stress: 6 },
           setFlags: ['ending_heir_new_dynasty'],
           narrativeText: 'คุณโยนตราประทับเก่าทิ้งต่อหน้าสภาขุนนาง และเริ่มต้นตำนานบทใหม่ในฐานะผู้ก่อตั้งตระกูลอิสระที่รุ่งเรืองกว่าเดิม!'
         }
@@ -329,7 +329,7 @@ export const PHASE2_CHAIN_EVENTS: GameEventDefinition[] = [
         shortTermPreview: 'ได้รับคทาเวทระดับ A และ MANA +15',
         longTermPreview: 'จบสายเนื้อเรื่องในฐานะจ้าวแห่งเวทเร้นลับ',
         successOutcome: {
-          statChanges: { mana: 15, int: 8, fame: 18, money: 700 },
+          statChanges: { mana: 15, int: 8, fame: 18, money: 700, stress: 7 },
           setFlags: ['ending_magic_clan_overlord'],
           grantEquipment: {
             id: 'eq_leyline_scepter',
@@ -341,6 +341,7 @@ export const PHASE2_CHAIN_EVENTS: GameEventDefinition[] = [
             statBonuses: { mana: 18, int: 12 },
             value: 3900
           },
+          worldChanges: { stability: -4 },
           narrativeText: 'ไม่มีจอมเวทคนใดกล้าทัดทานอำนาจของ {playerName} คุณก้าวขึ้นเป็นผู้ถือครองความลับสูงสุดแห่งวงการเวทมนตร์!'
         }
       },
@@ -351,7 +352,7 @@ export const PHASE2_CHAIN_EVENTS: GameEventDefinition[] = [
         shortTermPreview: 'ได้รับชื่อเสียงสูงสุด (+28 FAME) เงินสนับสนุน 900 เหรียญ และบ้านเมืองมั่นคง',
         longTermPreview: 'จบสายเนื้อเรื่องในฐานะมหาปราชญ์ผู้เปลี่ยนยุคสมัย',
         successOutcome: {
-          statChanges: { int: 10, sense: 8, fame: 28, money: 900, mood: 20 },
+          statChanges: { int: 10, sense: 8, fame: 28, money: 900, mood: 20, stress: 8 },
           setFlags: ['ending_magic_clan_reformer'],
           worldChanges: { economy: 10, stability: 10 },
           narrativeText: 'การตัดสินใจของ {playerName} ได้ทำลายการผูกขาดเวทมนตร์ที่มีมาหลายร้อยปี เปิดยุคทองแห่งวิทยาการเวทให้ {kingdomName}!'
@@ -519,7 +520,7 @@ export const PHASE2_CHAIN_EVENTS: GameEventDefinition[] = [
         shortTermPreview: 'ได้รับเกราะระดับ A พลังป้องกันสูง และ FAME +22',
         longTermPreview: 'จบสายเนื้อเรื่องสงครามชายแดนในฐานะแม่ทัพผู้เกรียงไกร',
         successOutcome: {
-          statChanges: { str: 6, vit: 8, fame: 22, money: 800, mood: 15 },
+          statChanges: { str: 6, vit: 8, fame: 22, money: 800, mood: 15, hp: -6, stress: 7 },
           setFlags: ['ending_border_war_commander'],
           grantEquipment: {
             id: 'eq_northern_fortress_plate',
@@ -541,7 +542,7 @@ export const PHASE2_CHAIN_EVENTS: GameEventDefinition[] = [
         shortTermPreview: 'ได้รับเงิน 1,500 เหรียญ และเศรษฐกิจอาณาจักรพุ่งทะยาน',
         longTermPreview: 'จบสายเนื้อเรื่องสงครามชายแดนในฐานะผู้สถาปนาสันติภาพ',
         successOutcome: {
-          statChanges: { money: 1500, int: 6, fame: 20, mood: 20 },
+          statChanges: { money: 1500, int: 6, fame: 20, mood: 20, stress: 7 },
           setFlags: ['ending_border_war_peacemaker'],
           worldChanges: { economy: 14, stability: 12, warTension: -15 },
           narrativeText: 'สมรภูมิเลือดแปรเปลี่ยนเป็นเมืองท่าการค้าที่คึกคัก {playerName} ได้รับการยกย่องเป็นวีรชนผู้มอบความมั่งคั่งและสันติสุขแก่อาณาจักร!'
@@ -681,7 +682,7 @@ export const PHASE2_CHAIN_EVENTS: GameEventDefinition[] = [
         shortTermPreview: 'STR +12, AGI +10 และยกระดับทักษะดาบสูงสุด',
         longTermPreview: 'จบสายเนื้อเรื่องอาจารย์ลึกลับในฐานะผู้สืบทอดปราชญ์ดาบ',
         successOutcome: {
-          statChanges: { str: 12, agi: 10, sense: 6, fame: 18, mood: 15 },
+          statChanges: { str: 12, agi: 10, sense: 6, fame: 18, mood: 15, hp: -8, stress: 5 },
           setFlags: ['ending_hermit_sword_saint'],
           grantSkillId: 'skill_swordsmanship',
           grantSkillExp: 120,
@@ -695,7 +696,7 @@ export const PHASE2_CHAIN_EVENTS: GameEventDefinition[] = [
         shortTermPreview: 'MANA +14, INT +10, LUCK +8 และทักษะออร่า/รูนพุ่งทะยาน',
         longTermPreview: 'จบสายเนื้อเรื่องอาจารย์ลึกลับในฐานะผู้สืบทอดจอมปราชญ์',
         successOutcome: {
-          statChanges: { mana: 14, int: 10, luck: 8, fame: 18, mood: 15 },
+          statChanges: { mana: 14, int: 10, luck: 8, fame: 18, mood: 15, stress: 8 },
           setFlags: ['ending_hermit_star_sage'],
           grantSkillId: 'skill_ancient_runes',
           grantSkillExp: 120,
@@ -844,7 +845,7 @@ export const PHASE2_CHAIN_EVENTS: GameEventDefinition[] = [
         shortTermPreview: 'ได้รับอาวุธระดับ A (+110 พลังรบ) และค่าสถานะรอบด้าน',
         longTermPreview: 'จบสายเนื้อเรื่องมิตรภาพต่างเผ่าพันธุ์ด้วยยุทธภัณฑ์ระดับตำนาน',
         successOutcome: {
-          statChanges: { str: 8, mana: 8, fame: 20, mood: 20 },
+          statChanges: { str: 8, mana: 8, fame: 20, mood: 20, hp: -6, stress: 5 },
           setFlags: ['ending_race_bond_champion'],
           grantEquipment: {
             id: 'eq_elven_dwarven_blade',
@@ -866,7 +867,7 @@ export const PHASE2_CHAIN_EVENTS: GameEventDefinition[] = [
         shortTermPreview: 'ได้รับเงิน 1,200 เหรียญ FAME +25 และความมั่นคงของโลกเพิ่มขึ้นสูงมาก',
         longTermPreview: 'จบสายเนื้อเรื่องในฐานะทูตสันติภาพผู้ยิ่งใหญ่',
         successOutcome: {
-          statChanges: { money: 1200, int: 8, luck: 8, fame: 25, mood: 20 },
+          statChanges: { money: 1200, int: 8, luck: 8, fame: 25, mood: 20, stress: 8 },
           setFlags: ['ending_race_bond_ambassador'],
           worldChanges: { economy: 12, stability: 12, publicSafety: 10 },
           narrativeText: 'ด้วยบารมีของ {playerName} ทั้งสามเผ่าพันธุ์ได้ลงนามเป็นพันธมิตรถาวร นำความรุ่งเรืองมาสู่ทวีปเอลโดรา!'
@@ -1036,7 +1037,7 @@ export const PHASE2_CHAIN_EVENTS: GameEventDefinition[] = [
         shortTermPreview: 'ได้รับเงินรางวัล 2,500 เหรียญ FAME +35 และสมญานามผู้พิชิตจอมมาร',
         longTermPreview: 'จบสายเนื้อเรื่องภัยจอมมารด้วยชัยชนะสมบูรณ์แบบ',
         successOutcome: {
-          statChanges: { str: 10, mana: 10, vit: 10, fame: 35, money: 2500, mood: 25 },
+          statChanges: { str: 10, mana: 10, vit: 10, fame: 35, money: 2500, mood: 25, hp: -12, stress: 8 },
           setFlags: ['ending_demon_dawn_slayer'],
           worldChanges: { threatLevel: -30, stability: 25, publicSafety: 25, economy: 15 },
           narrativeText: 'ร่างอวตารของจอมมารพังทลายลงด้วยน้ำมือของ {playerName}! ภัยคุกคามแห่งยุคสมัยถูกดับสูญตั้งแต่วันแรกที่มันเริ่มตื่นขึ้น!'
@@ -1049,7 +1050,7 @@ export const PHASE2_CHAIN_EVENTS: GameEventDefinition[] = [
         shortTermPreview: 'MANA +15, INT +12, LUCK +10 และปกป้องโลกอย่างยั่งยืน',
         longTermPreview: 'จบสายเนื้อเรื่องภัยจอมมารในฐานะผู้สถาปนามหาผนึกดารา',
         successOutcome: {
-          statChanges: { mana: 15, int: 12, luck: 10, fame: 32, money: 1800, mood: 25 },
+          statChanges: { mana: 15, int: 12, luck: 10, fame: 32, money: 1800, mood: 25, hp: -6, stress: 10 },
           setFlags: ['ending_demon_dawn_sealer'],
           worldChanges: { threatLevel: -28, stability: 25, manaOrDungeonAnomaly: -20 },
           narrativeText: 'โซ่ตรวนแห่งดวงดาวร้อยรัดรอยแยกมิติจนปิดสนิท ผู้คนทั่วทั้งทวีปเอลโดราต่างคุกเข่าสรรเสริญ {playerName} ในฐานะผู้พิทักษ์แห่งยุค!'
@@ -1218,7 +1219,7 @@ export const PHASE2_CHAIN_EVENTS: GameEventDefinition[] = [
         shortTermPreview: 'ได้รับอาวุธระดับ S (+145 พลังรบ) และ FAME +30',
         longTermPreview: 'จบสายเนื้อเรื่อง Gate แห่งหายนะในฐานะฮันเตอร์ผู้ไร้เทียมทาน',
         successOutcome: {
-          statChanges: { str: 10, agi: 10, mana: 10, fame: 30, mood: 25 },
+          statChanges: { str: 10, agi: 10, mana: 10, fame: 30, mood: 25, hp: -8, stress: 7 },
           setFlags: ['ending_calamity_national_hero'],
           grantEquipment: {
             id: 'eq_leviathan_abyss_blade',
@@ -1240,7 +1241,7 @@ export const PHASE2_CHAIN_EVENTS: GameEventDefinition[] = [
         shortTermPreview: 'ได้รับเงิน 3,000 เหรียญ INT +10 และเศรษฐกิจเมืองพุ่งสูง',
         longTermPreview: 'จบสายเนื้อเรื่องในฐานะผู้ทรงอิทธิพลสูงสุดแห่งนีโอ-แบงค็อก',
         successOutcome: {
-          statChanges: { money: 3000, int: 10, luck: 8, fame: 25, mood: 25 },
+          statChanges: { money: 3000, int: 10, luck: 8, fame: 25, mood: 25, stress: 9 },
           setFlags: ['ending_calamity_energy_mogul'],
           worldChanges: { economy: 18, stability: 15, publicSafety: 15 },
           narrativeText: 'พลังงานสะอาดจากแกนมานาที่คุณพัฒนาขึ้นเปลี่ยนโฉมหน้า {locationName} ไปตลอดกาล พร้อมสร้างความมั่งคั่งมหาศาลแก่คุณ!'
@@ -1401,7 +1402,7 @@ export const PHASE2_CHAIN_EVENTS: GameEventDefinition[] = [
         shortTermPreview: 'ต่างคนต่างเติบโตในสายของตน (+INT, +SENSE, +MANA)',
         longTermPreview: 'พบกันอีกครั้งในฐานะผู้นำกิลด์พันธมิตรในวัย 26 ปี',
         successOutcome: {
-          statChanges: { int: 5, sense: 5, mana: 5, fame: 10 },
+          statChanges: { int: 5, sense: 5, mana: 5, fame: 10, stress: 5 },
           setFlags: ['aren_friendly_rival_path'],
           npcEffects: {
             role: 'friend',
@@ -1447,7 +1448,7 @@ export const PHASE2_CHAIN_EVENTS: GameEventDefinition[] = [
         shortTermPreview: 'ได้รับเงินปันผล 1,200 เหรียญ FAME +22 และอาเรนช่วยหนุนหลังทุกศึก',
         longTermPreview: 'เตรียมรับมือศึกใหญ่ปกป้องกิลด์ในวัย 35 ปี',
         successOutcome: {
-          statChanges: { money: 1200, fame: 22, str: 5, int: 5, mood: 20 },
+          statChanges: { money: 1200, fame: 22, str: 5, int: 5, mood: 20, stress: 8 },
           setFlags: ['vice_guild_master_with_aren', 'guild_member'],
           npcEffects: {
             role: 'friend',
@@ -1472,7 +1473,7 @@ export const PHASE2_CHAIN_EVENTS: GameEventDefinition[] = [
         shortTermPreview: 'ได้รับทุนสนับสนุน 900 เหรียญ และยุทธภัณฑ์พิเศษจากกิลด์ของอาเรน',
         longTermPreview: 'ยังคงสายสัมพันธ์แน่นแฟ้นและพร้อมช่วยกิลด์ในยามวิกฤตวัย 35 ปี',
         successOutcome: {
-          statChanges: { money: 900, fame: 18, agi: 6, sense: 6, mood: 15 },
+          statChanges: { money: 900, fame: 18, agi: 6, sense: 6, mood: 15, hp: -5, stress: 4 },
           setFlags: ['allied_with_aren_guild'],
           scheduleConsequence: {
             delayMonths: 108,
@@ -1539,7 +1540,7 @@ export const PHASE2_CHAIN_EVENTS: GameEventDefinition[] = [
         shortTermPreview: 'ช่วยชีวิตทุกคนอย่างปลอดภัย ได้รับเงินปันผล 2,000 เหรียญ และอำนาจบริหารสูงสุด',
         longTermPreview: 'จบสายเนื้อเรื่องอาเรน: ผู้นำร่วมแห่งกิลด์อันดับหนึ่งของเอเชีย',
         successOutcome: {
-          statChanges: { money: 2000, int: 10, fame: 28, luck: 8, mood: 25 },
+          statChanges: { money: 2000, int: 10, fame: 28, luck: 8, mood: 25, stress: 9 },
           setFlags: ['ending_aren_co_guild_master'],
           worldChanges: { economy: 15, stability: 15 },
           narrativeText: 'ประตูมิติถูกเจาะเปิดออกรับทีมของ {npcName} กลับสู่โลกอย่างปลอดภัย หลังจากวันนั้นคุณและอาเรนได้ปกครองกิลด์อันดับหนึ่งร่วมกันอย่างยิ่งใหญ่!'
@@ -1696,7 +1697,7 @@ export const PHASE2_CHAIN_EVENTS: GameEventDefinition[] = [
         shortTermPreview: 'ได้รับเงินเดือนพิเศษ 1,800 เหรียญ FAME +28 และเกราะยุทธวิธีระดับ A',
         longTermPreview: 'จบสายเนื้อเรื่องความลับสมาคมในฐานะผู้กุมอำนาจสูงสุดของสมาคม',
         successOutcome: {
-          statChanges: { money: 1800, fame: 28, int: 6, str: 6, mood: 20 },
+          statChanges: { money: 1800, fame: 28, int: 6, str: 6, mood: 20, stress: 9 },
           setFlags: ['ending_assoc_supreme_inspector'],
           grantEquipment: {
             id: 'eq_aegis_commander_suit',
@@ -1718,7 +1719,7 @@ export const PHASE2_CHAIN_EVENTS: GameEventDefinition[] = [
         shortTermPreview: 'MANA +12, INT +10, เงิน 1,500 เหรียญ และลดภัยคุกคามโลก',
         longTermPreview: 'จบสายเนื้อเรื่องในฐานะผู้อยู่เบื้องหลังการยกระดับฮันเตอร์ทั้งประเทศ',
         successOutcome: {
-          statChanges: { mana: 12, int: 10, money: 1500, fame: 22, mood: 20 },
+          statChanges: { mana: 12, int: 10, money: 1500, fame: 22, mood: 20, hp: -5, stress: 7 },
           setFlags: ['ending_assoc_tech_pioneer'],
           worldChanges: { publicSafety: 15, threatLevel: -12, economy: 10 },
           narrativeText: 'คุณเปลี่ยนงานวิจัยมืดให้กลายเป็นศูนย์จำลองมิติฝึกซ้อม ช่วยให้ฮันเตอร์รุ่นใหม่ของ {locationName} แข็งแกร่งขึ้นอย่างก้าวกระโดด!'
@@ -1877,7 +1878,7 @@ export const PHASE2_CHAIN_EVENTS: GameEventDefinition[] = [
         shortTermPreview: 'FAME +28, เงินปันผล 1,400 เหรียญ และความปลอดภัยของเมืองเพิ่มขึ้นสูง',
         longTermPreview: 'จบสายเนื้อเรื่องในฐานะประธานสหพันธ์กิลด์ผู้เป็นที่รักของฮันเตอร์ทุกคน',
         successOutcome: {
-          statChanges: { fame: 28, money: 1400, int: 6, vit: 6, mood: 20 },
+          statChanges: { fame: 28, money: 1400, int: 6, vit: 6, mood: 20, stress: 8 },
           setFlags: ['ending_guild_rivalry_federation', 'guild_member'],
           worldChanges: { publicSafety: 15, stability: 12, economy: 10 },
           narrativeText: 'ยุคสมัยแห่งการแก่งแย่งสิ้นสุดลง ด้วยการนำของ {playerName} กิลด์ทั้งหมดใน {locationName} ได้รวมพลังเป็นหนึ่งเดียว!'
@@ -1890,9 +1891,9 @@ export const PHASE2_CHAIN_EVENTS: GameEventDefinition[] = [
         shortTermPreview: 'ได้รับเงินทุน 2,600 เหรียญ STR +8, INT +8 และอิทธิพลทางเศรษฐกิจสูงสุด',
         longTermPreview: 'จบสายเนื้อเรื่องในฐานะเจ้าพ่อกิลด์มหาอำนาจ',
         successOutcome: {
-          statChanges: { money: 2600, str: 8, int: 8, fame: 22, mood: 20 },
+          statChanges: { money: 2600, str: 8, int: 8, fame: 22, mood: 20, stress: 7 },
           setFlags: ['ending_guild_rivalry_monopoly', 'guild_member'],
-          worldChanges: { economy: 16 },
+          worldChanges: { economy: 16, stability: -4 },
           narrativeText: 'ตึกระฟ้าสำนักงานใหญ่ของคุณตั้งตระหง่านเหนือใจกลาง {locationName} ในฐานะกิลด์มหาอำนาจที่ควบคุมสัมปทานเกตทั่วประเทศ!'
         }
       }
@@ -2027,7 +2028,7 @@ export const PHASE2_CHAIN_EVENTS: GameEventDefinition[] = [
         longTermPreview: 'จบสายเนื้อเรื่องในฐานะฮันเตอร์ผู้ตื่นรู้ซ้อน (Re-Awakened Legend)',
         successOutcome: {
           grantRank: 'B',
-          statChanges: { str: 8, mana: 10, fame: 30, money: 1600, mood: 25 },
+          statChanges: { str: 8, mana: 10, fame: 30, money: 1600, mood: 25, stress: 8 },
           setFlags: ['ending_false_ranker_superstar'],
           narrativeText: 'แสงแฟลชกล้องนับร้อยสว่างวาบเมื่อหน้าจอควอนตัมระบุระดับพลังที่แท้จริงของ {playerName}! คุณกลายเป็นซูเปอร์สตาร์คนใหม่ของวงการฮันเตอร์ทันที!'
         }
@@ -2039,7 +2040,7 @@ export const PHASE2_CHAIN_EVENTS: GameEventDefinition[] = [
         shortTermPreview: 'AGI +10, SENSE +10, LUCK +10 และได้รับเครื่องประดับพรางมานาเกรด A',
         longTermPreview: 'จบสายเนื้อเรื่องในฐานะไพ่ตายลับสุดยอดของสมาคม',
         successOutcome: {
-          statChanges: { agi: 10, sense: 10, luck: 10, money: 1200, mood: 20 },
+          statChanges: { agi: 10, sense: 10, luck: 10, money: 1200, mood: 20, fame: -3, stress: 6 },
           setFlags: ['ending_false_ranker_phantom'],
           grantEquipment: {
             id: 'eq_phantom_cloak_ring',
@@ -2218,7 +2219,7 @@ export const PHASE2_CHAIN_EVENTS: GameEventDefinition[] = [
         shortTermPreview: 'ได้รับเกราะระดับ A (+115 พลังรบ) FAME +30 และเงินรางวัล 1,500 เหรียญ',
         longTermPreview: 'จบสายเนื้อเรื่องวิกฤต Dungeon Break ในฐานะวีรบุรุษขวัญใจประชาชน',
         successOutcome: {
-          statChanges: { str: 8, vit: 10, fame: 30, money: 1500, mood: 25 },
+          statChanges: { str: 8, vit: 10, fame: 30, money: 1500, mood: 25, hp: -6, stress: 7 },
           setFlags: ['ending_dbreak_city_guardian'],
           grantEquipment: {
             id: 'eq_arachnid_titanium_armor',
@@ -2241,7 +2242,7 @@ export const PHASE2_CHAIN_EVENTS: GameEventDefinition[] = [
         shortTermPreview: 'ได้รับเงินทุน 2,200 เหรียญ INT +10, SENSE +10 และลดความเสี่ยงเกตปะทุทั่วเมือง',
         longTermPreview: 'จบสายเนื้อเรื่องในฐานะผู้อำนวยการศูนย์ป้องกันภัยพิบัติมิติ',
         successOutcome: {
-          statChanges: { money: 2200, int: 10, sense: 10, fame: 26, mood: 25 },
+          statChanges: { money: 2200, int: 10, sense: 10, fame: 26, mood: 25, stress: 9 },
           setFlags: ['ending_dbreak_defense_director'],
           worldChanges: { manaOrDungeonAnomaly: -20, publicSafety: 20, economy: 12 },
           narrativeText: 'ระบบเซ็นเซอร์ตรวจจับเกตใต้ดินที่คุณสร้างขึ้นทำให้ {locationName} กลายเป็นมหานครที่ปลอดภัยจาก Dungeon Break ที่สุดในโลก!'

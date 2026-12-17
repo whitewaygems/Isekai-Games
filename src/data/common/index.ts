@@ -298,11 +298,106 @@ export function isRankAtLeast(current: RankTier, required: RankTier): boolean {
   return getRankIndex(current) >= getRankIndex(required);
 }
 
-export const RISK_LEVEL_LABELS: Record<RiskLevel, { label: string; colorClass: string }> = {
-  CERTAIN: { label: '1. แน่นอน', colorClass: 'text-emerald-400 border-emerald-500/40 bg-emerald-950/40' },
-  LIKELY: { label: '2. น่าจะสำเร็จ', colorClass: 'text-teal-300 border-teal-500/40 bg-teal-950/40' },
-  RISKY: { label: '3. เสี่ยง', colorClass: 'text-amber-300 border-amber-500/40 bg-amber-950/40' },
-  HIGH_RISK: { label: '4. เสี่ยงสูง', colorClass: 'text-orange-400 border-orange-500/40 bg-orange-950/40' },
-  NEAR_IMPOSSIBLE: { label: '5. แทบเป็นไปไม่ได้', colorClass: 'text-rose-400 border-rose-500/40 bg-rose-950/40' },
-  IMPOSSIBLE: { label: '6. เป็นไปไม่ได้เลย', colorClass: 'text-red-500 border-red-600/50 bg-red-950/60' }
+export type SimplifiedFocusGroupId = 'train' | 'career_action' | 'social' | 'rest';
+
+export interface SimplifiedFocusGroupDef {
+  id: SimplifiedFocusGroupId;
+  label: string;
+  icon: string;
+  oneLineDesc: {
+    isekai: string;
+    hunter: string;
+  };
+  subFocusIds: MonthlyFocusType[];
+}
+
+export const SIMPLIFIED_FOCUS_GROUPS: SimplifiedFocusGroupDef[] = [
+  {
+    id: 'train',
+    label: 'ฝึกฝน',
+    icon: '🔥',
+    oneLineDesc: {
+      isekai: 'เลือกฝึกความรู้ ร่างกาย หรือพลังเวทตามที่ปลดล็อก',
+      hunter: 'เลือกเรียนความรู้ ฟิตร่างกาย หรือฝึกพลังอีเธอร์'
+    },
+    subFocusIds: ['study', 'physical', 'power']
+  },
+  {
+    id: 'career_action',
+    label: 'ทำงาน / ผจญภัย',
+    icon: '⚔️',
+    oneLineDesc: {
+      isekai: 'เลือกทำงานหาเหรียญทอง หรือออกสำรวจดันเจี้ยน',
+      hunter: 'เลือกทำงานสร้างรายได้ หรือออกภารกิจสำรวจเกต'
+    },
+    subFocusIds: ['work', 'adventure']
+  },
+  {
+    id: 'social',
+    label: 'เข้าสังคม',
+    icon: '🤝',
+    oneLineDesc: {
+      isekai: 'ใช้เวลากับครอบครัว ผูกมิตร และสร้างสายสัมพันธ์',
+      hunter: 'ใกล้ชิดครอบครัว สร้างเพื่อนและคอนเนคชั่นในเมือง'
+    },
+    subFocusIds: ['social']
+  },
+  {
+    id: 'rest',
+    label: 'พักผ่อน',
+    icon: '🌿',
+    oneLineDesc: {
+      isekai: 'ฟื้นฟูร่างกาย ทำให้อารมณ์ดี และคลายความเครียด',
+      hunter: 'พักฟื้นสุขภาพ ลดความเหนื่อยล้าและความเครียดสะสม'
+    },
+    subFocusIds: ['rest']
+  }
+];
+
+export const RISK_LEVEL_LABELS: Record<
+  RiskLevel,
+  { label: string; shortLabel: string; icon: string; hintTh: string; colorClass: string }
+> = {
+  CERTAIN: {
+    label: '1. แน่นอน',
+    shortLabel: 'แน่นอน',
+    icon: '✓',
+    hintTh: 'โอกาสสำเร็จสูงมาก แทบไม่มีความเสี่ยงพลาด',
+    colorClass: 'text-emerald-400 border-emerald-500/40 bg-emerald-950/40'
+  },
+  LIKELY: {
+    label: '2. น่าจะสำเร็จ',
+    shortLabel: 'น่าจะสำเร็จ',
+    icon: '▲',
+    hintTh: 'แนวโน้มดี มีโอกาสผ่านสูงจากความสามารถปัจจุบัน',
+    colorClass: 'text-teal-300 border-teal-500/40 bg-teal-950/40'
+  },
+  RISKY: {
+    label: '3. เสี่ยง',
+    shortLabel: 'เสี่ยง',
+    icon: '◆',
+    hintTh: 'ผลลัพธ์ก้ำกึ่ง อาจสำเร็จหรือเผชิญอุปสรรคได้',
+    colorClass: 'text-amber-300 border-amber-500/40 bg-amber-950/40'
+  },
+  HIGH_RISK: {
+    label: '4. เสี่ยงสูง',
+    shortLabel: 'เสี่ยงสูง',
+    icon: '⚠',
+    hintTh: 'โอกาสพลาดสูงและอาจส่งผลกระทบหนักต่อสถานะ',
+    colorClass: 'text-orange-400 border-orange-500/40 bg-orange-950/40'
+  },
+  NEAR_IMPOSSIBLE: {
+    label: '5. แทบเป็นไปไม่ได้',
+    shortLabel: 'แทบเป็นไปไม่ได้',
+    icon: '✕',
+    hintTh: 'โอกาสสำเร็จต่ำมาก ควรเตรียมตัวหรือฝึกฝนเพิ่มก่อน',
+    colorClass: 'text-rose-400 border-rose-500/40 bg-rose-950/40'
+  },
+  IMPOSSIBLE: {
+    label: '6. เป็นไปไม่ได้เลย',
+    shortLabel: 'เป็นไปไม่ได้',
+    icon: '⛔',
+    hintTh: 'เกินขีดจำกัดปัจจุบันมาก แทบไม่มีโอกาสผ่านได้',
+    colorClass: 'text-red-500 border-red-600/50 bg-red-950/60'
+  }
 };

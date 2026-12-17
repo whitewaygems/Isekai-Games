@@ -469,26 +469,81 @@ export const PHASE10_RECOVERY_AND_GAP_EVENTS: GameEventDefinition[] = [
       uniqueOncePerLife: false,
       intensityLevel: 3,
       tags: ['phase10_recovery', chain.category.toLowerCase()],
-      choices: step.actionChoiceLabelsTh.map((label, idx) => ({
-        id: `${step.eventId}_c${idx + 1}`,
-        text: label,
-        difficulty: idx === 0 ? 25 : idx === 1 ? 20 : 12,
-        primaryStat: (idx === 0 ? 'int' : idx === 1 ? 'vit' : 'sense') as 'int' | 'vit' | 'sense',
-        actionBadgeThai: idx === 0 ? 'แก้ไขเชิงรุก' : idx === 1 ? 'วางรากฐานใหม่' : 'ขอคำปรึกษาและประสานงาน',
-        shortTermPreview: `ก้าวข้ามอุปสรรค (${step.titleTh}) และฟื้นฟูความพร้อม`,
-        longTermPreview: `เปลี่ยนความล้มเหลวเป็นประสบการณ์ที่มีค่าและเปิดเส้นทางก้าวหน้าต่อไป`,
-        successOutcome: {
-          statChanges: step.statRecoveryBonus,
-          setFlags: [step.grantsRecoveryFlag],
-          removeFlags: step.clearsFailureFlag ? [step.clearsFailureFlag] : undefined,
-          narrativeText: `คุณตัดสินใจเลือก "${label}" อย่างมุ่งมั่น สามารถพลิกสถานการณ์จากความล้มเหลวกลับมาตั้งหลักได้อย่างแข็งแกร่ง`
-        },
-        failureOutcome: {
-          statChanges: { int: 1, vit: 1, stress: -3 },
-          setFlags: [step.grantsRecoveryFlag],
-          narrativeText: `แม้การเลือก "${label}" จะต้องใช้เวลาและความอดทนมากกว่าที่คิด แต่คุณก็ได้บทเรียนสำคัญที่ช่วยให้ไม่ทำผิดซ้ำรอยเดิม`
-        }
-      }))
+      choices: step.actionChoiceLabelsTh.map((label, idx) => {
+        const baseBonus = step.statRecoveryBonus || {};
+        const scaledForIdx = (): Record<string, number> => {
+          const out: Record<string, number> = {};
+          if (idx === 0) {
+            // Proactive high-effort breakthrough: highest recovery reward + fame, higher difficulty & exertion
+            for (const [k, v] of Object.entries(baseBonus)) {
+              if (typeof v !== 'number') continue;
+              if (k === 'stress') {
+                out[k] = Math.round(v * 0.6); // less stress relief due to intense effort
+              } else if (k === 'money') {
+                out[k] = Math.round(v * 1.25);
+              } else {
+                out[k] = v > 0 ? Math.max(v + 1, Math.round(v * 1.25)) : v;
+              }
+            }
+            out.fame = (out.fame || 0) + 3;
+            out.hp = (out.hp || 0) - 3;
+          } else if (idx === 1) {
+            // Steady durable foundation: balanced stats + stronger vitality & stress relief, modest material investment
+            for (const [k, v] of Object.entries(baseBonus)) {
+              if (typeof v !== 'number') continue;
+              out[k] = k === 'stress' ? v - 4 : v;
+            }
+            out.vit = (out.vit || 0) + 2;
+            if (!baseBonus.money) {
+              out.money = (out.money || 0) - 35;
+            } else {
+              out.mood = (out.mood || 0) - 2;
+            }
+          } else {
+            // Guided lower-risk coordination: easier check, gentler ~65% stat recovery + sense/mood support
+            for (const [k, v] of Object.entries(baseBonus)) {
+              if (typeof v !== 'number') continue;
+              out[k] = k === 'stress' ? Math.min(-3, Math.round(v * 0.85)) : Math.max(1, Math.round(v * 0.65));
+            }
+            out.sense = (out.sense || 0) + 2;
+            out.mood = (out.mood || 0) + 4;
+          }
+          return out;
+        };
+
+        const approachFlag =
+          idx === 0
+            ? `${step.eventId}_proactive`
+            : idx === 1
+            ? `${step.eventId}_foundation`
+            : `${step.eventId}_guided`;
+
+        return {
+          id: `${step.eventId}_c${idx + 1}`,
+          text: label,
+          difficulty: idx === 0 ? 26 : idx === 1 ? 18 : 12,
+          primaryStat: (idx === 0 ? 'int' : idx === 1 ? 'vit' : 'sense') as 'int' | 'vit' | 'sense',
+          actionBadgeThai: idx === 0 ? 'แก้ไขเชิงรุก' : idx === 1 ? 'วางรากฐานใหม่' : 'ขอคำปรึกษาและประสานงาน',
+          shortTermPreview:
+            idx === 0
+              ? `ทุ่มสุดตัวเพื่อผลฟื้นตัวสูงสุดและชื่อเสียง แต่เหนื่อยล้าและเสี่ยงกว่า (${step.titleTh})`
+              : idx === 1
+              ? `วางระบบฟื้นตัวระยะยาวอย่างมั่นคงและคลายเครียดได้ดี (อาจมีต้นทุนลงแรง/ทรัพยากรเล็กน้อย)`
+              : `เลือกแนวทางประสานงานที่เสี่ยงต่ำและได้มุมมองเพิ่ม แต่ผลฟื้นตัวหลักค่อยเป็นค่อยไป`,
+          longTermPreview: `เปลี่ยนความล้มเหลวเป็นประสบการณ์ที่มีค่าและเปิดเส้นทางก้าวหน้าต่อไป`,
+          successOutcome: {
+            statChanges: scaledForIdx(),
+            setFlags: [step.grantsRecoveryFlag, approachFlag],
+            removeFlags: step.clearsFailureFlag ? [step.clearsFailureFlag] : undefined,
+            narrativeText: `คุณตัดสินใจเลือก "${label}" อย่างมุ่งมั่น สามารถพลิกสถานการณ์จากความล้มเหลวกลับมาตั้งหลักได้อย่างแข็งแกร่ง`
+          },
+          failureOutcome: {
+            statChanges: idx === 0 ? { int: 1, hp: -4, stress: 3 } : idx === 1 ? { vit: 1, stress: 1 } : { sense: 1, stress: -2 },
+            setFlags: [step.grantsRecoveryFlag],
+            narrativeText: `แม้การเลือก "${label}" จะต้องใช้เวลาและความอดทนมากกว่าที่คิด แต่คุณก็ได้บทเรียนสำคัญที่ช่วยให้ไม่ทำผิดซ้ำรอยเดิม`
+          }
+        };
+      })
     }))
   ),
   // Targeted Content Gap Events ensuring 100% non-zero coverage across all World x LifeStage x Power x Career cells

@@ -18,6 +18,18 @@ import {
 import { TopStatusHeader } from './components/TopStatusHeader';
 import { EventAndLogCenter } from './components/EventAndLogCenter';
 import { ActiveTabId, BottomControlDock } from './components/BottomControlDock';
+import { SecondaryGroupSubTabs } from './components/SecondaryGroupSubTabs';
+import type { SkippedQuietSpan } from './utils/quietMonthFold';
+import {
+  NAV_GROUPS,
+  TAB_DISPLAY_META,
+  getAllUnlockedProgressiveTabs,
+  getNavGroupForTab,
+  getTabUnlockStatus,
+  getUnlockedTabsForGroup,
+  loadSeenUnlockedTabs,
+  saveSeenUnlockedTabs,
+} from './engine/ProgressiveDisclosure';
 import { ChoiceEventModal } from './components/ChoiceEventModal';
 import { CharacterStatsModal } from './components/CharacterStatsModal';
 import { IsekaiPrologueModal } from './components/IsekaiPrologueModal';
@@ -58,6 +70,7 @@ export default function App() {
   const engineRef = useRef<GameEngine | null>(null);
   if (!engineRef.current) {
     Phase88SaveAndSettingsEngine.migrateLegacySingleSaveToSlot1();
+    Phase88SaveAndSettingsEngine.recompressLegacyUncompressedSlots();
     // Initialize a clean blank in-memory engine; do NOT bind or mutate any save slot until player explicitly loads/creates
     engineRef.current = new GameEngine();
   }
@@ -101,9 +114,18 @@ export default function App() {
   const [isIsolatedFixtureSession, setIsIsolatedFixtureSession] =
     useState<boolean>(false);
   const [toastMessage, setToastMessage] = useState<string | null>(null);
+  const [isSkippingToEvent, setIsSkippingToEvent] = useState<boolean>(false);
+  const [skippedQuietSpans, setSkippedQuietSpans] = useState<SkippedQuietSpan[]>([]);
 
   // Authoritative Session & Cancellation Refs (prevent stale closures & Auto Save resurrection)
   const isTickRunningRef = useRef<boolean>(false);
+  const isSkippingRef = useRef<boolean>(false);
+  const skipTimerRef = useRef<number | null>(null);
+  const skipRunMetaRef = useRef<{
+    firstTick: number | null;
+    lastTick: number | null;
+    monthsAdvanced: number;
+  }>({ firstTick: null, lastTick: null, monthsAdvanced: 0 });
   const activeSessionRef = useRef<SaveCommitToken | null>(null);
   const genesisOpTokenRef = useRef<number>(1);
   const [genesisOpToken, setGenesisOpToken] = useState<number>(1);
@@ -134,7 +156,19 @@ export default function App() {
    * Completely disposes active gameplay runtime state in memory (Phase 9.3.1 Section 11).
    * Stops simulation loop, invalidates session token, clears engine & UI modals without writing to storage.
    */
+  const cancelSkipTimerOnly = useCallback(() => {
+    if (skipTimerRef.current !== null) {
+      window.clearTimeout(skipTimerRef.current);
+      skipTimerRef.current = null;
+    }
+    isSkippingRef.current = false;
+    skipRunMetaRef.current = { firstTick: null, lastTick: null, monthsAdvanced: 0 };
+    setIsSkippingToEvent(false);
+  }, []);
+
   const disposeActiveRuntimeSession = useCallback(() => {
+    cancelSkipTimerOnly();
+    setSkippedQuietSpans([]);
     isTickRunningRef.current = false;
     activeSessionRef.current = null;
     setActiveSlotId(null);
@@ -149,7 +183,7 @@ export default function App() {
     setIsStatsModalOpen(false);
     setIsPauseMenuOpen(false);
     setIsFTUETutorialOpen(false);
-  }, []);
+  }, [cancelSkipTimerOnly]);
 
   const persistCurrentSlot = useCallback(
     (forceSave = false) => {
@@ -349,34 +383,103 @@ export default function App() {
   }, [screenMode]);
 
   // ==========================================================
+  // CENTRALIZED HOTFIX 11.3.1 PAUSE / BLOCKING GUARD
+  // ==========================================================
+  const isGameplaySimulationBlocked =
+    screenMode !== 'GAMEPLAY' ||
+    activeTab !== 'main' ||
+    isDockOpen ||
+    isReadingJournal ||
+    isStatsModalOpen ||
+    isAchievementsOpen ||
+    isLifeChronicleOpen ||
+    isPauseMenuOpen ||
+    isSettingsOpen ||
+    isHowToPlayOpen ||
+    isLegacyArchiveOpen ||
+    isFeedbackOpen ||
+    isAboutOpen ||
+    isFTUETutorialOpen ||
+    isDeveloperQAOpen ||
+    gameState.isekaiPrologueActive ||
+    Boolean(gameState.generationIntroBanner && !gameState.generationIntroBanner.dismissed) ||
+    gameState.pendingEvent !== null ||
+    gameState.lastOutcomeBanner !== null ||
+    Boolean(gameState.phase104?.activeMilestonePresentation) ||
+    !gameState.character.alive ||
+    gameState.status !== 'PLAYING';
+
+  const isGameplaySimulationBlockedRef = useRef<boolean>(isGameplaySimulationBlocked);
+  isGameplaySimulationBlockedRef.current = isGameplaySimulationBlocked;
+
+  const finishSkipToEvent = useCallback(
+    (stopReason: SkippedQuietSpan['stopReason'], notifyMessage?: string) => {
+      if (skipTimerRef.current !== null) {
+        window.clearTimeout(skipTimerRef.current);
+        skipTimerRef.current = null;
+      }
+      const wasSkipping = isSkippingRef.current;
+      isSkippingRef.current = false;
+      const meta = skipRunMetaRef.current;
+      skipRunMetaRef.current = { firstTick: null, lastTick: null, monthsAdvanced: 0 };
+      setIsSkippingToEvent(false);
+
+      if (!wasSkipping) return;
+
+      if (meta.monthsAdvanced >= 2 && meta.firstTick !== null && meta.lastTick !== null) {
+        const span: SkippedQuietSpan = {
+          id: `skip_${meta.firstTick}_${meta.lastTick}_${Date.now()}`,
+          startTick: meta.firstTick,
+          endTick: meta.lastTick,
+          monthsAdvanced: meta.monthsAdvanced,
+          stopReason,
+        };
+        setSkippedQuietSpans((prev) => [...prev.slice(-24), span]);
+      }
+
+      const saveInterval = globalSettings.autoSaveIntervalMonths || 3;
+      syncStateFromEngine(meta.monthsAdvanced >= saveInterval);
+
+      if (notifyMessage) {
+        showToast(notifyMessage);
+      } else if (stopReason === 'cap' && meta.monthsAdvanced > 0) {
+        showToast(`ข้ามผ่าน ${meta.monthsAdvanced} เดือนเงียบสงบแล้ว (ครบเพดาน 12 เดือน)`);
+      }
+    },
+    [globalSettings.autoSaveIntervalMonths, showToast, syncStateFromEngine]
+  );
+
+  // Immediately stop skip-to-event on ANY Hotfix 11.3.1 pause/modal/tab condition
+  useEffect(() => {
+    if (isGameplaySimulationBlocked && isSkippingRef.current) {
+      finishSkipToEvent('paused');
+    }
+  }, [isGameplaySimulationBlocked, finishSkipToEvent]);
+
+  // Stop skip-to-event if browser tab becomes hidden or component unmounts
+  useEffect(() => {
+    const onVisChange = () => {
+      if (document.visibilityState === 'hidden' && isSkippingRef.current) {
+        finishSkipToEvent('paused');
+      }
+    };
+    document.addEventListener('visibilitychange', onVisChange);
+    return () => {
+      document.removeEventListener('visibilitychange', onVisChange);
+      if (skipTimerRef.current !== null) {
+        window.clearTimeout(skipTimerRef.current);
+        skipTimerRef.current = null;
+      }
+      isSkippingRef.current = false;
+    };
+  }, [finishSkipToEvent]);
+
+  // ==========================================================
   // SINGLE AUTHORITATIVE SIMULATION LOOP (ONLY IN GAMEPLAY)
   // ==========================================================
   useEffect(() => {
-    if (screenMode !== 'GAMEPLAY') return;
     if (gameState.playbackMode !== 'RUNNING') return;
-    if (
-      activeTab !== 'main' ||
-      isDockOpen ||
-      isReadingJournal ||
-      isStatsModalOpen ||
-      isAchievementsOpen ||
-      isLifeChronicleOpen ||
-      isPauseMenuOpen ||
-      isSettingsOpen ||
-      isHowToPlayOpen ||
-      isLegacyArchiveOpen ||
-      isFeedbackOpen ||
-      isAboutOpen ||
-      isFTUETutorialOpen ||
-      isDeveloperQAOpen ||
-      gameState.isekaiPrologueActive ||
-      Boolean(gameState.generationIntroBanner && !gameState.generationIntroBanner.dismissed) ||
-      gameState.pendingEvent !== null ||
-      gameState.lastOutcomeBanner !== null ||
-      Boolean(gameState.phase104?.activeMilestonePresentation) ||
-      !gameState.character.alive ||
-      gameState.status !== 'PLAYING'
-    ) {
+    if (isGameplaySimulationBlocked || isSkippingToEvent) {
       return;
     }
 
@@ -442,6 +545,8 @@ export default function App() {
     isAboutOpen,
     isFTUETutorialOpen,
     isDeveloperQAOpen,
+    isGameplaySimulationBlocked,
+    isSkippingToEvent,
     syncStateFromEngine
   ]);
 
@@ -467,6 +572,8 @@ export default function App() {
       return;
     }
 
+    cancelSkipTimerOnly();
+    setSkippedQuietSpans([]);
     isTickRunningRef.current = false;
     setIsIsolatedFixtureSession(false);
     isIsolatedFixtureRef.current = false;
@@ -553,6 +660,8 @@ export default function App() {
     }
 
     // Complete runtime reset with brand-new life state & authoritative session token
+    cancelSkipTimerOnly();
+    setSkippedQuietSpans([]);
     isTickRunningRef.current = false;
     setIsIsolatedFixtureSession(false);
     isIsolatedFixtureRef.current = false;
@@ -675,6 +784,8 @@ export default function App() {
     if (!engineRef.current) return;
 
     // 1. Stop Auto Play & cancel any pending async operations
+    cancelSkipTimerOnly();
+    setSkippedQuietSpans([]);
     isTickRunningRef.current = false;
     bumpGenesisOperationToken();
 
@@ -750,7 +861,10 @@ export default function App() {
   // GAMEPLAY ACTION HANDLERS
   // ==========================================================
   const handleNextMonth = () => {
-    if (!engineRef.current || isTickRunningRef.current || activeTab !== 'main' || isReadingJournal || isDockOpen) return;
+    if (isSkippingRef.current) {
+      finishSkipToEvent('paused');
+    }
+    if (!engineRef.current || isTickRunningRef.current || isGameplaySimulationBlockedRef.current) return;
     isTickRunningRef.current = true;
     try {
       const res = engineRef.current.advanceOneMonth();
@@ -763,7 +877,111 @@ export default function App() {
     }
   };
 
+  const handleSkipToNextEvent = () => {
+    // Toggle off immediately if already skipping
+    if (isSkippingRef.current) {
+      finishSkipToEvent('paused', 'หยุดการข้ามเดือนว่างแล้ว');
+      return;
+    }
+    if (!engineRef.current || isTickRunningRef.current || isGameplaySimulationBlockedRef.current) {
+      return;
+    }
+
+    // Pause Auto Play cleanly before starting deterministic skip-to-event
+    if (engineRef.current.getState().playbackMode === 'RUNNING') {
+      engineRef.current.toggleUserAutoPlay();
+    }
+
+    const MAX_SKIP_MONTHS = 12;
+    isSkippingRef.current = true;
+    skipRunMetaRef.current = { firstTick: null, lastTick: null, monthsAdvanced: 0 };
+    setIsSkippingToEvent(true);
+
+    const stepNextQuietMonth = () => {
+      if (!isSkippingRef.current || !engineRef.current) return;
+      if (
+        isGameplaySimulationBlockedRef.current ||
+        (typeof document !== 'undefined' && document.visibilityState === 'hidden')
+      ) {
+        finishSkipToEvent('paused');
+        return;
+      }
+      if (isTickRunningRef.current) {
+        skipTimerRef.current = window.setTimeout(stepNextQuietMonth, 16);
+        return;
+      }
+
+      isTickRunningRef.current = true;
+      let shouldContinue = false;
+      let stopReason: SkippedQuietSpan['stopReason'] = 'cap';
+      let notifyMsg: string | undefined;
+
+      try {
+        const before = engineRef.current.getState();
+        if (
+          before.pendingEvent !== null ||
+          before.lastOutcomeBanner !== null ||
+          Boolean(before.phase104?.activeMilestonePresentation) ||
+          !before.character.alive ||
+          before.status !== 'PLAYING'
+        ) {
+          stopReason = before.pendingEvent ? 'event' : !before.character.alive ? 'death' : 'milestone';
+        } else {
+          // Exact same tick function as manual "+1 เดือน" (100% deterministic parity)
+          const res = engineRef.current.advanceOneMonth();
+          if (!res.advanced) {
+            stopReason = 'paused';
+            notifyMsg = res.reason;
+          } else {
+            const after = engineRef.current.getState();
+            const meta = skipRunMetaRef.current;
+            if (meta.firstTick === null) meta.firstTick = after.tick;
+            meta.lastTick = after.tick;
+            meta.monthsAdvanced += 1;
+
+            const hasMajorMilestoneLog = after.lifeLog.some(
+              (entry) =>
+                entry.tick === after.tick &&
+                entry.category === 'milestone' &&
+                Boolean(entry.isMajor)
+            );
+            const hasMilestoneStop =
+              Boolean(after.phase104?.activeMilestonePresentation) ||
+              Boolean(after.phase104?.pendingMilestoneQueue?.length) ||
+              after.lastOutcomeBanner !== null ||
+              hasMajorMilestoneLog;
+
+            if (res.diedThisTick || !after.character.alive || after.status !== 'PLAYING') {
+              stopReason = 'death';
+            } else if (res.hasNewPendingEvent || after.pendingEvent !== null) {
+              stopReason = 'event';
+            } else if (hasMilestoneStop) {
+              stopReason = 'milestone';
+            } else if (meta.monthsAdvanced >= MAX_SKIP_MONTHS) {
+              stopReason = 'cap';
+            } else {
+              shouldContinue = true;
+            }
+          }
+        }
+      } finally {
+        isTickRunningRef.current = false;
+      }
+
+      if (shouldContinue && isSkippingRef.current) {
+        skipTimerRef.current = window.setTimeout(stepNextQuietMonth, 16);
+      } else {
+        finishSkipToEvent(stopReason, notifyMsg);
+      }
+    };
+
+    skipTimerRef.current = window.setTimeout(stepNextQuietMonth, 0);
+  };
+
   const handleToggleAutoPlay = () => {
+    if (isSkippingRef.current) {
+      finishSkipToEvent('paused');
+    }
     if (!engineRef.current || activeTab !== 'main' || isReadingJournal || isDockOpen) return;
     engineRef.current.toggleUserAutoPlay();
     syncStateFromEngine(false);
@@ -775,17 +993,79 @@ export default function App() {
     syncStateFromEngine(false);
   };
 
+  // Progressive Disclosure: show a brief, non-blocking toast when new sub-tabs unlock during active play
+  // Never spams on initial load of an existing save (first observation baselines silently)
+  const unlockTrackKey = `${gameState.worldId || gameState.world.worldId || 'w'}_${gameState.seed || 0}_${gameState.character.characterId || gameState.activeCharacterId || 'c'}`;
+  useEffect(() => {
+    if (screenMode !== 'GAMEPLAY') return;
+    if (gameState.isekaiPrologueActive) return;
+
+    const currentUnlocked = getAllUnlockedProgressiveTabs(gameState);
+    const seen = loadSeenUnlockedTabs(unlockTrackKey);
+    if (seen === null) {
+      saveSeenUnlockedTabs(unlockTrackKey, currentUnlocked);
+      return;
+    }
+
+    const seenSet = new Set<ActiveTabId>(seen);
+    const newlyUnlocked = currentUnlocked.filter((t) => !seenSet.has(t));
+    if (newlyUnlocked.length > 0) {
+      const merged = Array.from(new Set<ActiveTabId>([...seen, ...newlyUnlocked]));
+      saveSeenUnlockedTabs(unlockTrackKey, merged);
+
+      if (gameState.status === 'PLAYING') {
+        const names = newlyUnlocked
+          .slice(0, 2)
+          .map((t) => TAB_DISPLAY_META[t]?.label || t)
+          .join(' และ ');
+        const extra = newlyUnlocked.length > 2 ? ` (+${newlyUnlocked.length - 2})` : '';
+        const firstGroupId = getNavGroupForTab(newlyUnlocked[0]);
+        const groupLabel = NAV_GROUPS.find((g) => g.id === firstGroupId)?.label;
+        showToast(
+          groupLabel
+            ? `✨ ปลดล็อกใหม่: ${names}${extra} (อยู่ในแท็บ "${groupLabel}")`
+            : `✨ ปลดล็อกระบบใหม่: ${names}${extra}`
+        );
+      }
+    }
+  }, [
+    screenMode,
+    unlockTrackKey,
+    gameState.tick,
+    gameState.isekaiPrologueActive,
+    gameState.status,
+  ]);
+
   const handleSelectTab = (nextTab: ActiveTabId) => {
     if (!engineRef.current) return;
-    if (nextTab === activeTab) return;
 
-    if (activeTab === 'main' && nextTab !== 'main') {
+    // Guard against cross-tab links pointing to a locked tab: never show a blank page
+    let resolvedTab: ActiveTabId = nextTab;
+    if (nextTab !== 'main' && nextTab !== 'saveload' && nextTab !== 'settings') {
+      const status = getTabUnlockStatus(gameState, nextTab);
+      if (!status.unlocked) {
+        showToast(status.reasonTh || 'ระบบนี้ยังไม่ปลดล็อกในวัยปัจจุบัน');
+        const groupId = getNavGroupForTab(nextTab);
+        const groupUnlocked = groupId ? getUnlockedTabsForGroup(gameState, groupId) : [];
+        if (groupUnlocked.length > 0 && groupUnlocked[0] !== activeTab) {
+          resolvedTab = groupUnlocked[0];
+        } else if (activeTab !== 'main') {
+          resolvedTab = 'main';
+        } else {
+          return;
+        }
+      }
+    }
+
+    if (resolvedTab === activeTab) return;
+
+    if (activeTab === 'main' && resolvedTab !== 'main') {
       engineRef.current.pauseForNavigation();
-    } else if (activeTab !== 'main' && nextTab === 'main') {
+    } else if (activeTab !== 'main' && resolvedTab === 'main') {
       engineRef.current.resumeFromNavigation();
     }
 
-    setActiveTab(nextTab);
+    setActiveTab(resolvedTab);
     syncStateFromEngine(false);
   };
 
@@ -919,6 +1199,20 @@ export default function App() {
           }
         }}
       />
+      {toastMessage && screenMode !== 'GAMEPLAY' && (
+        <div className="fixed top-3 left-1/2 -translate-x-1/2 z-[60] w-[calc(100vw-1.5rem)] max-w-lg pointer-events-auto">
+          <div className="px-4 py-2.5 rounded-xl border border-[#27E5FF]/50 bg-[#101C42]/95 text-[#E8F4FF] text-xs font-bold flex items-center justify-between gap-3 shadow-2xl backdrop-blur-md">
+            <span className="leading-snug break-words">{toastMessage}</span>
+            <button
+              type="button"
+              onClick={() => setToastMessage(null)}
+              className="text-xs text-[#27E5FF] hover:underline shrink-0"
+            >
+              ปิด
+            </button>
+          </div>
+        </div>
+      )}
       {screenMode === 'MAIN_MENU' && (
         <MainMenuScreen
           latestActiveSlot={latestContinuableSlot}
@@ -1036,7 +1330,7 @@ export default function App() {
                     : 'bg-[#17285C] border-[#27E5FF]/50 text-[#27E5FF]'
                 }`}
               >
-                <span className="truncate">{toastMessage}</span>
+                <span className="leading-snug break-words">{toastMessage}</span>
                 <button
                   type="button"
                   onClick={() => setToastMessage(null)}
@@ -1108,14 +1402,23 @@ export default function App() {
               <EventAndLogCenter
                 state={gameState}
                 settings={globalSettings}
+                skippedQuietSpans={skippedQuietSpans}
+                isSkippingToEvent={isSkippingToEvent}
                 onReadingChange={setIsReadingJournal}
                 onOpenStatsPopup={() => setIsStatsModalOpen(true)}
                 onRespondToOpportunity={handleRespondToOpportunity}
+                onSelectTab={handleSelectTab}
               />
             ) : (
-              <SecondaryPanels
-                activeTab={activeTab}
-                state={gameState}
+              <>
+                <SecondaryGroupSubTabs
+                  state={gameState}
+                  activeTab={activeTab}
+                  onSelectTab={handleSelectTab}
+                />
+                <SecondaryPanels
+                  activeTab={activeTab}
+                  state={gameState}
                 onBuyEquipment={(itemId) => {
                   const res = engineRef.current!.buyShopEquipment(itemId);
                   syncStateFromEngine(false);
@@ -1393,6 +1696,8 @@ export default function App() {
                     jsonStr
                   );
                   if (res.success && res.record?.gameState) {
+                    cancelSkipTimerOnly();
+                    setSkippedQuietSpans([]);
                     setIsIsolatedFixtureSession(false);
                     isIsolatedFixtureRef.current = false;
                     setActiveSlotId(currentGameplaySlotId);
@@ -1669,6 +1974,7 @@ export default function App() {
                   showToast(res.message);
                 }}
               />
+              </>
             )}
           </main>
 
@@ -1677,8 +1983,11 @@ export default function App() {
             state={gameState}
             activeTab={activeTab}
             onSelectTab={handleSelectTab}
+            onLockedNotice={showToast}
             onChangeFocus={handleChangeFocus}
             onNextMonth={handleNextMonth}
+            onSkipToNextEvent={handleSkipToNextEvent}
+            isSkippingToEvent={isSkippingToEvent}
             onToggleAutoPlay={handleToggleAutoPlay}
             speedMultiplier={gameState.speedMultiplier}
             onChangeSpeed={handleChangeSpeed}
@@ -1889,6 +2198,20 @@ export default function App() {
               activeSlotId={currentGameplaySlotId}
               onResume={handleResumeFromPauseMenu}
               onManualSave={handleQuickSave}
+              onOpenManageSlots={() => {
+                if (engineRef.current && screenModeRef.current === 'GAMEPLAY') {
+                  engineRef.current.pauseForNavigation();
+                  if (!isIsolatedFixtureRef.current && activeSessionRef.current) {
+                    persistCurrentSlot(true);
+                  }
+                }
+                activeSessionRef.current = null;
+                setIsPauseMenuOpen(false);
+                setIsSettingsOpen(false);
+                refreshSlotsAndArchive();
+                setSlotSelectionPurpose('LOAD_OR_MANAGE');
+                setScreenMode('LOAD_GAME');
+              }}
               onOpenSettings={() => setIsSettingsOpen(true)}
               onOpenHowToPlay={() => setIsHowToPlayOpen(true)}
               onOpenFeedback={() => setIsFeedbackOpen(true)}
@@ -1984,6 +2307,8 @@ export default function App() {
         onClose={() => setIsDeveloperQAOpen(false)}
         onLaunchIsolatedFixture={(fixtureState) => {
           bumpGenesisOperationToken();
+          cancelSkipTimerOnly();
+          setSkippedQuietSpans([]);
           activeSessionRef.current = null;
           setActiveSlotId(null);
           activeSlotIdRef.current = null;

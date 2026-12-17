@@ -92,8 +92,9 @@ function buildThreeStepBranchingChain(bp: ChainBlueprint): GameEventDefinition[]
       {
         id: `${bp.step1.id}_b`,
         text: bp.step1.branchBText,
-        difficulty: 0,
-        shortTermPreview: 'เลือกเส้นทางที่รัดกุมและค่อยเป็นค่อยไป',
+        difficulty: 16,
+        primaryStat: 'sense',
+        shortTermPreview: 'เลือกเส้นทางที่รัดกุมและค่อยเป็นค่อยไป (ความเสี่ยงต่ำ)',
         longTermPreview: `นำไปสู่บทที่ 2 ของ "${bp.chainName}"`,
         followUpEventId: bp.step2.id,
         followUpDelayMonths: 6,
@@ -106,6 +107,11 @@ function buildThreeStepBranchingChain(bp: ChainBlueprint): GameEventDefinition[]
             trustDelta: 8
           },
           narrativeText: bp.step1.branchBOutcome
+        },
+        failureOutcome: {
+          statChanges: { sense: 1, stress: 2 },
+          setFlags: [bp.step1.branchBFlag],
+          narrativeText: `${bp.step1.branchBOutcome} (ต้องใช้เวลาและแรงใจประคองสถานการณ์เพิ่มเติม)`
         }
       }
     ]
@@ -153,8 +159,9 @@ function buildThreeStepBranchingChain(bp: ChainBlueprint): GameEventDefinition[]
       {
         id: `${bp.step2.id}_b`,
         text: bp.step2.branchBText,
-        difficulty: 0,
-        shortTermPreview: 'ประนีประนอมและสร้างพันธมิตรหนุนหลัง',
+        difficulty: 20,
+        primaryStat: 'sense',
+        shortTermPreview: 'ประนีประนอมและสร้างพันธมิตรหนุนหลัง (ความเสี่ยงปานกลาง)',
         longTermPreview: `มุ่งสู่บทสรุปของ "${bp.chainName}"`,
         followUpEventId: bp.step3.id,
         followUpDelayMonths: 6,
@@ -167,6 +174,11 @@ function buildThreeStepBranchingChain(bp: ChainBlueprint): GameEventDefinition[]
             trustDelta: 10
           },
           narrativeText: bp.step2.branchBOutcome
+        },
+        failureOutcome: {
+          statChanges: { sense: 1, stress: 3 },
+          setFlags: [bp.step2.branchBFlag],
+          narrativeText: `${bp.step2.branchBOutcome} แม้การประสานงานจะเหนื่อยกว่าที่คาดไว้เล็กน้อย`
         }
       }
     ]
@@ -212,7 +224,8 @@ function buildThreeStepBranchingChain(bp: ChainBlueprint): GameEventDefinition[]
       {
         id: `${bp.step3.id}_ending_b`,
         text: bp.step3.endingBText,
-        difficulty: 0,
+        difficulty: 20,
+        primaryStat: 'sense',
         shortTermPreview: 'ฉากจบสายที่ 2: ความมั่นคงยั่งยืนและสายสัมพันธ์ที่อบอุ่น',
         longTermPreview: 'ปิดฉากเรื่องราวอย่างสมบูรณ์และมั่นคง',
         successOutcome: {
@@ -225,6 +238,16 @@ function buildThreeStepBranchingChain(bp: ChainBlueprint): GameEventDefinition[]
             trustDelta: 15
           },
           narrativeText: bp.step3.endingBOutcome
+        },
+        failureOutcome: {
+          statChanges: { sense: 2, mood: 2, stress: 3 },
+          setFlags: [bp.step3.endingBFlag, `chain_completed_${bp.chainId}`],
+          npcEffects: {
+            role: bp.npcRole,
+            affectionDelta: 6,
+            trustDelta: 6
+          },
+          narrativeText: `${bp.step3.endingBOutcome} แม้จะต้องแลกมาด้วยความเหน็ดเหนื่อยในโค้งสุดท้ายก็ตาม`
         }
       }
     ]

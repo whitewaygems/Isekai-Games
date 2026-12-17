@@ -13,7 +13,8 @@ import {
 
 // Public aliases for existing content packs and save readers.
 export { ENGINE_VERSION as ENGINE_2_VERSION, ENGINE_SCHEMA_VERSION as ENGINE_2_SAVE_SCHEMA_VERSION,
-  NARRATIVE_VERSION as PHASE_11_2_NARRATIVE_VERSION } from './core/Engine3';
+  NARRATIVE_VERSION as PHASE_11_2_NARRATIVE_VERSION,
+  NARRATIVE_VERSION as PHASE_12_NARRATIVE_VERSION } from './core/Engine3';
 export const PHASE_11_1_COGNITION_VERSION = '2.1.0';
 export const PHASE_11_3_SOCIETY_VERSION = '2.3.0';
 export const PHASE_11_4_CAREER_VERSION = '2.4.0';
@@ -1477,6 +1478,8 @@ export interface Engine2RuntimeState {
   relationship3?: RelationshipRuntimeState3;
   // Phase 11.9 Historical Dynasty & Legacy Simulation Runtime Sub-State
   dynasty3?: DynastyRuntimeState3;
+  // Phase 12 Narrative Engine 3.0 Runtime Sub-State
+  narrative3?: NarrativeEngine3RuntimeState;
 }
 
 // =========================================================================
@@ -1496,7 +1499,8 @@ export type NarrativeFactVisibility =
   | 'OBSERVERS_ONLY'
   | 'ORGANIZATION'
   | 'HOUSEHOLD'
-  | 'PRIVATE';
+  | 'PRIVATE'
+  | 'PLAYER_ONLY';
 
 export interface NarrativeFactRecord {
   factId: string;
@@ -8253,6 +8257,260 @@ export interface Phase12ExtensionContract3 {
   };
   compatibleDomains: string[];
   requiredPhase12Gates: string[];
+}
+
+// =========================================================================
+// PHASE 12 NARRATIVE ENGINE 3.0 TYPES
+// =========================================================================
+
+export type Narrative3PriorityTier =
+  | 'P0_PENDING_REQUIRED'
+  | 'P1_MANDATORY_MILESTONE'
+  | 'P2_URGENT_CRISIS'
+  | 'P3_DELAYED_CONSEQUENCE'
+  | 'P4_ACTIVE_ARC_PROGRESSION'
+  | 'P5_PERSONAL_STORY'
+  | 'P6_NPC_INITIATIVE'
+  | 'P7_CONTEXTUAL_OPTIONAL'
+  | 'P8_AMBIENT_LOG';
+
+export type NpcCommunicationStyle3 =
+  | 'WARM'
+  | 'DIRECT'
+  | 'FORMAL'
+  | 'PLAYFUL'
+  | 'RESERVED'
+  | 'SCHOLARLY'
+  | 'CAUTIOUS';
+
+export type PersonalMainStoryStage3 =
+  | 'SETUP'
+  | 'EMERGING_INTEREST'
+  | 'OPPORTUNITY'
+  | 'COMMITMENT'
+  | 'PROGRESS'
+  | 'OBSTACLE'
+  | 'TURNING_POINT'
+  | 'RESOLUTION'
+  | 'AFTERMATH';
+
+export type WorldStoryPerspective3 =
+  | 'OBSERVER'
+  | 'CIVILIAN_SUPPORT'
+  | 'PROFESSIONAL_ECONOMY'
+  | 'RESEARCH_ENGINEERING'
+  | 'POLITICAL_DIPLOMATIC'
+  | 'COMBAT';
+
+export type ConsequenceTimeHorizon3 =
+  | 'IMMEDIATE'
+  | 'SHORT_TERM'
+  | 'MEDIUM_TERM'
+  | 'LONG_TERM'
+  | 'GENERATIONAL';
+
+export interface DialogueFamilyDefinition3 {
+  familyId: string;
+  worldScope: WorldType | 'common';
+  eraScope: 'any' | 'pre_first_gate' | 'post_first_gate';
+  situationTag: string;
+  minAgeMonths: number;
+  maxAgeMonths: number;
+  allowedRoles: string[];
+  communicationStyles: NpcCommunicationStyle3[];
+  relationshipBand: 'STRANGER' | 'ACQUAINTANCE' | 'FRIEND' | 'CLOSE' | 'RIVAL' | 'ANY';
+  openingLinesTh: [string, string] | string[];
+  followUpLinesTh: [string, string] | string[];
+  closingLinesTh: [string, string] | string[];
+}
+
+export interface MysteryClueDef3 {
+  clueId: string;
+  labelTh: string;
+  discoveryHintTh: string;
+  revealedDetailTh: string;
+  requiresSkill: 'any' | 'sense' | 'int' | string;
+}
+
+export interface MysteryPatternDefinition3 {
+  patternId: string;
+  worldScope: WorldType | 'common';
+  eraScope: 'any' | 'pre_first_gate' | 'post_first_gate';
+  category:
+    | 'HISTORICAL_ARCHIVE'
+    | 'ECONOMY_FRAUD'
+    | 'FAMILY_SECRET'
+    | 'LOCAL_ANOMALY'
+    | 'ORGANIZATION_CONSPIRACY'
+    | 'LOST_TECHNIQUE'
+    | 'BLESSING_ORIGIN'
+    | 'GATE_PHENOMENON';
+  titleTh: string;
+  premiseTh: string;
+  minAgeMonths: number;
+  possibleTruths: Array<{
+    truthKey: string;
+    truthSummaryTh: string;
+    resolutionRewardTag: string;
+  }>;
+  clues: MysteryClueDef3[];
+}
+
+export interface MysteryInstance3 {
+  mysteryId: string;
+  patternId: string;
+  worldId: string;
+  titleTh: string;
+  premiseTh: string;
+  category: MysteryPatternDefinition3['category'];
+  underlyingTruthKey: string;
+  underlyingTruthSummaryTh: string;
+  truthDiscovered: boolean;
+  discoveredClueIds: string[];
+  totalClueCount: number;
+  status: 'ACTIVE' | 'SOLVED' | 'EXPIRED';
+  startedWorldMonth: number;
+  resolvedWorldMonth?: number;
+  relatedActorIds: string[];
+  originRecordId: string;
+}
+
+export interface NpcPersonalStoryTemplate3 {
+  templateId: string;
+  worldScope: WorldType | 'common';
+  eraScope: 'any' | 'pre_first_gate' | 'post_first_gate';
+  category:
+    | 'CAREER_AMBITION'
+    | 'FAMILY_RESPONSIBILITY'
+    | 'CREATIVE_RESEARCH'
+    | 'COMMUNITY_SERVICE'
+    | 'MIGRATION_CHANGE'
+    | 'POWER_DISCOVERY'
+    | 'RECOVERY_RENEWAL'
+    | 'RIVALRY_RECONCILIATION';
+  titleTh: string;
+  summaryTh: string;
+  minNpcAgeMonths: number;
+  maxNpcAgeMonths: number;
+  allowedRoles: string[];
+  requiredTraitTags: string[];
+  beatsTh: [string, string, string, string, string] | string[];
+  autonomousResolutionTh: string;
+  assistedResolutionTh: string;
+}
+
+export interface NpcPersonalStoryRuntime3 {
+  instanceId: string;
+  templateId: string;
+  npcId: string;
+  npcName: string;
+  titleTh: string;
+  category: NpcPersonalStoryTemplate3['category'];
+  currentBeatIndex: number;
+  status: 'ACTIVE' | 'RESOLVED_AUTONOMOUS' | 'RESOLVED_ASSISTED' | 'ABANDONED' | 'EXPIRED';
+  playerHelped: boolean;
+  playerDeclined: boolean;
+  startedWorldMonth: number;
+  lastUpdatedMonth: number;
+  lastBeatSummaryTh: string;
+  originRecordId: string;
+}
+
+export interface DelayedConsequencePattern3 {
+  patternId: string;
+  worldScope: WorldType | 'common';
+  eraScope: 'any' | 'pre_first_gate' | 'post_first_gate';
+  horizon: ConsequenceTimeHorizon3;
+  minDelayMonths: number;
+  maxDelayMonths: number;
+  domain: string;
+  titleTh: string;
+  outcomeSummaryTh: string;
+  requiresAliveActor: boolean;
+  expiryMonths: number;
+  resolutionHandlerId: string;
+}
+
+export interface LifeLogNarrativePattern3 {
+  patternId: string;
+  worldScope: WorldType | 'common';
+  eraScope: 'any' | 'pre_first_gate' | 'post_first_gate';
+  focusTag: string;
+  lifeStage: 'any' | 'childhood' | 'youth' | 'adult' | 'elder';
+  tone: 'PROGRESS' | 'REFLECTIVE' | 'CALM' | 'STRESS' | 'SOCIAL';
+  requiresRealDelta: boolean;
+  templateWithDeltaTh: string;
+  templateSteadyTh: string;
+}
+
+export interface NarrativeContextSnapshot3 {
+  revision: number;
+  worldMonth: number;
+  worldType: WorldType;
+  worldEra: 'isekai_standard' | 'pre_first_gate' | 'post_first_gate';
+  ageMonths: number;
+  lifeStage: string;
+  locationId: string;
+  worldTruthSummary: {
+    firstGateOpened: boolean;
+    activeCrisisCount: number;
+    marketStress: number;
+    worldStoryStage: number;
+  };
+  playerKnowledge: {
+    knownNpcIds: string[];
+    discoveredMysteryIds: string[];
+    discoveredClueIds: string[];
+    knownFactIds: string[];
+  };
+  npcKnowledgeByNpcId: Record<
+    string,
+    {
+      knowsPlayer: boolean;
+      sharedMemories: number;
+      locationId: string;
+      alive: boolean;
+      available: boolean;
+      communicationStyle: NpcCommunicationStyle3;
+    }
+  >;
+  unknownSummary: {
+    unsolvedMysteryCount: number;
+    hiddenNpcCount: number;
+  };
+}
+
+export interface NarrativeEngine3RuntimeState {
+  version: string;
+  personalStoryStage: PersonalMainStoryStage3;
+  personalStoryPaused: boolean;
+  personalStoryGoalHistory: Array<{
+    goalTitleTh: string;
+    stage: PersonalMainStoryStage3;
+    status: 'ACTIVE' | 'PAUSED' | 'ABANDONED' | 'PIVOTED' | 'COMPLETED';
+    startedMonth: number;
+    updatedMonth: number;
+    reasonTh: string;
+  }>;
+  worldStoryPerspective: WorldStoryPerspective3;
+  worldPerspectiveNotes: string[];
+  mysteries: MysteryInstance3[];
+  npcPersonalStories3: NpcPersonalStoryRuntime3[];
+  presentedStoryletMonths: Record<string, number>;
+  resolvedStoryletMonths: Record<string, number>;
+  presentedFamilyMonths: Record<string, number>;
+  presentedActorScenarioMonths: Record<string, number>;
+  firstMeetingPairs: string[];
+  oneTimeMilestonesTriggered: string[];
+  wordingRngState: number;
+  quarantinedContentIds: string[];
+  recentTones: string[];
+  directorStats: {
+    totalSelections: number;
+    noOptionalEventMonths: number;
+    childhoodOptionalCount: number;
+    lastSelectionPriority: Narrative3PriorityTier;
+  };
 }
 
 

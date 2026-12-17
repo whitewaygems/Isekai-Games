@@ -448,6 +448,7 @@ export function buildPhase91StandaloneEventsFromSeeds(
     }
 
     const maxAgeY = s.maxAgeYears || 90;
+    const isChildhoodOnly = s.category === 'childhood' || maxAgeY <= 11;
     return {
       id: s.id,
       title: s.title,
@@ -484,7 +485,7 @@ export function buildPhase91StandaloneEventsFromSeeds(
             : s.allowCommerceActions
             ? 'INVEST_MANAGE_BIZ'
             : 'DISCIPLINED_TRAIN',
-          difficulty: s.minAgeYears < 6 ? 0 : 22,
+          difficulty: isChildhoodOnly ? 0 : 22,
           primaryStat: s.choiceAStat,
           secondaryStat: 'sense',
           shortTermPreview: `ลงมือแก้ปัญหาเชิงรุกในสถานการณ์ "${s.title}"`,
@@ -505,18 +506,17 @@ export function buildPhase91StandaloneEventsFromSeeds(
               : undefined,
             narrativeText: s.choiceAOutcomeText,
           },
-          failureOutcome:
-            s.minAgeYears < 6
-              ? undefined
-              : {
-                  statChanges: {
-                    int: 1,
-                    stress: 4,
-                    hp: s.allowCombatActions ? -5 : 0,
-                  },
-                  setFlags: [`${s.id}_strained_a`],
-                  narrativeText: `${s.choiceAOutcomeText} แม้ผลลัพธ์จะไม่สมบูรณ์แบบและต้องใช้แรงมากกว่าที่คาดไว้ก็ตาม`,
+          failureOutcome: isChildhoodOnly
+            ? undefined
+            : {
+                statChanges: {
+                  int: 1,
+                  stress: 4,
+                  hp: s.allowCombatActions ? -5 : 0,
                 },
+                setFlags: [`${s.id}_strained_a`],
+                narrativeText: `${s.choiceAOutcomeText} แม้ผลลัพธ์จะไม่สมบูรณ์แบบและต้องใช้แรงมากกว่าที่คาดไว้ก็ตาม`,
+              },
         },
         {
           id: `${s.id}_c2`,
@@ -526,7 +526,7 @@ export function buildPhase91StandaloneEventsFromSeeds(
             : s.allowCommerceActions
             ? 'NEGOTIATE_TRADE'
             : 'STUDY_ANALYZE',
-          difficulty: 0,
+          difficulty: isChildhoodOnly ? 0 : 14,
           primaryStat: s.choiceBStat,
           secondaryStat: 'int',
           shortTermPreview: 'เลือกแนวทางวิเคราะห์หรือประสานงานอย่างรอบคอบ',
@@ -547,6 +547,16 @@ export function buildPhase91StandaloneEventsFromSeeds(
               : undefined,
             narrativeText: s.choiceBOutcomeText,
           },
+          failureOutcome: isChildhoodOnly
+            ? undefined
+            : {
+                statChanges: {
+                  int: 1,
+                  stress: 2,
+                },
+                setFlags: [`${s.id}_strained_b`],
+                narrativeText: `${s.choiceBOutcomeText} แม้จะต้องปรับแผนและออกแรงเพิ่มเติมมากกว่าที่คาดไว้`,
+              },
         },
         {
           id: `${s.id}_c3`,
@@ -557,7 +567,18 @@ export function buildPhase91StandaloneEventsFromSeeds(
           shortTermPreview: 'สงวนท่าทีหรือเลือกทางเลือกที่ปลอดภัยและไม่ฝืนเกินตัว',
           longTermPreview: 'รักษาสมดุลร่างกายและจิตใจโดยไม่สร้างภาระผูกพันเกินจำเป็น',
           successOutcome: {
-            statChanges: s.choiceCStats,
+            statChanges: (() => {
+              if (isChildhoodOnly) return s.choiceCStats;
+              const hasExistingCost = Object.entries(s.choiceCStats).some(
+                ([k, v]) => (k === 'stress' ? v > 0 : v < 0)
+              );
+              if (hasExistingCost) return s.choiceCStats;
+              return {
+                ...s.choiceCStats,
+                stress: Math.min(s.choiceCStats.stress ?? -3, -3),
+                fame: -1,
+              };
+            })(),
             setFlags: setFlagsC,
             narrativeText: s.choiceCOutcomeText,
           },
