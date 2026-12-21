@@ -1465,6 +1465,16 @@ export class ContextualRealismEngine {
     let adapted = baseText;
     const contextualNotes: string[] = [];
 
+    // The storylet renderer already includes the relevant relationship memory.
+    // Avoid repeating it, guessing private motives or assigning a fictional mission.
+    if (ev.id.startsWith('inf_stl::')) {
+      if (targetNpc?.location && targetNpc.location !== snapshot.locationId) {
+        state.realismMetrics!.remoteEncountersAdapted += 1;
+        return `${targetNpc.name} ส่งข่าวมาจาก${targetNpc.location}\n\n${baseText}`;
+      }
+      return baseText;
+    }
+
     // 1. Location & Distance Realism (Section 11)
     if (targetNpc && targetNpc.location && targetNpc.location !== snapshot.locationId) {
       state.realismMetrics!.remoteEncountersAdapted += 1;

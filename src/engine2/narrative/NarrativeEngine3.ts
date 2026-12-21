@@ -1,3 +1,4 @@
+import { fitsScene, groundedLines, type DialogueContext, type SpokenLine } from './ThaiDialogue';
 import { GameState, NPCEntity } from '../../types/game';
 import {
   DialogueFamilyDefinition3,
@@ -1450,16 +1451,13 @@ export class NarrativeEngine3 {
   // CONTEXTUAL THAI DIALOGUE COMPOSER 3.0 (Fixes REALISM-03, uses Wording RNG!)
   // =========================================================================
 
-  public static composeContextualDialogue3(params: {
+  public static composeContextualDialogue3(params: DialogueContext & {
     state: GameState;
     e2: Engine2RuntimeState;
     npc: NPCEntity;
-    situationTag?: string;
-    scenarioIntent?: string;
-    includeFollowUp?: boolean;
-  }): { lineTh: string; familyId: string; style: NpcCommunicationStyle3 } {
+  }): SpokenLine {
     const { state, e2, npc } = params;
-    const nar3 = this.ensureNarrative3State(state, e2);
+    const nar3 = e2.narrative3;
     const worldType = state.character.world;
     const worldEra =
       worldType === 'isekai'
@@ -1473,9 +1471,9 @@ export class NarrativeEngine3 {
     const relBand: DialogueFamilyDefinition3['relationshipBand'] =
       npc.role === 'rival'
         ? 'RIVAL'
-        : rel >= 65
+        : rel >= 65 && npc.trust >= 40
         ? 'CLOSE'
-        : rel >= 40
+        : rel >= 40 && npc.trust >= 25
         ? 'FRIEND'
         : rel >= 15
         ? 'ACQUAINTANCE'
@@ -1489,49 +1487,37 @@ export class NarrativeEngine3 {
       return true;
     });
 
-    // The scene must support the topic. A shared world or style alone is not
-    // enough to make a relative brief the player on a guild contract.
-    const topic = (params.situationTag || '').toLowerCase();
-    const words = new Set(topic.split('_').filter(word =>
-      word.length > 3 && !['world', 'personal', 'story', 'general'].includes(word)));
-    const aliases: Record<string, string> = {
-      economy: 'financial', craft: 'artisan', education: 'teacher', training: 'mentor',
-      health: 'healer', career: 'workplace', organization: 'guild', research: 'scholar',
-      tight_budget: 'financial', shock_of_change: 'shock', post_blessing_path: 'blessing',
-    };
-    const intent = params.scenarioIntent?.toLowerCase();
-    if (aliases[topic]) words.add(aliases[topic]);
-    if (intent && aliases[intent]) words.add(aliases[intent]);
-    const scored = pool.filter(d =>
+    const silent = { lineTh: '', familyId: '', style };
+    if (!npc.alive || npc.knownToPlayer === false) return silent;
+    const options = pool.filter(d =>
       d.allowedRoles.includes(npc.role) &&
       (d.relationshipBand === 'ANY' || d.relationshipBand === relBand) &&
-      (!topic || d.situationTag.split('_').some(word => words.has(word)))
-    ).map((d) => {
-      let sc = 0;
-      if (d.worldScope === worldType) sc += 25;
-      if (d.eraScope === worldEra) sc += 20;
-      if (d.communicationStyles.includes(style)) sc += 20;
-      if (d.relationshipBand === relBand) sc += 15;
-      if (params.situationTag && d.situationTag.includes(params.situationTag)) sc += 35;
-      return { d, sc };
-    });
+      fitsScene(d.situationTag, params)
+    ).flatMap(d => d.openingLinesTh.map(opening => ({
+      opening, familyId: d.familyId, follow: d.followUpLinesTh,
+      priority: 2 + Number(d.communicationStyles.includes(style)) + Number(d.relationshipBand === relBand)
+    })));
+    const local = groundedLines(state, npc, params, style);
+    if (local) {
+      for (const opening of local.lines) options.push({
+        opening, familyId: 'scene_' + local.id, follow: [], priority: local.id.startsWith('family_') ? 5 : 1
+      });
+    }
+    if (!options.length) return silent;
 
-    scored.sort((a, b) => b.sc - a.sc);
-    const maxSc = scored.length > 0 ? scored[0].sc : 0;
-    if (!scored.length) return { lineTh: '', familyId: '', style };
-    const topBand = scored.filter(x => x.sc === maxSc).map(x => x.d);
-    const chosen = pickWithWordingRng(nar3, topBand);
-
-    const opening = pickWithWordingRng(nar3, chosen.openingLinesTh);
-    const addFollow = params.includeFollowUp ?? pickWithWordingRng(nar3, [true, false]);
-    const follow = addFollow && chosen.followUpLinesTh.length > 0 ? ` ${pickWithWordingRng(nar3, chosen.followUpLinesTh)}` : '';
-    const composed = sanitizeThaiNarrativeText(`“${opening}${follow}” — ${npc.name}`, npc.name);
-
-    return {
-      lineTh: composed,
-      familyId: chosen.familyId,
-      style,
-    };
+    // Previewing a rejected candidate must not advance either RNG or its history.
+    const recent = nar3?.recentDialogueOpenings ?? [];
+    const unused = options.filter(o => !recent.includes(o.opening));
+    const seed = deterministicHash32([nar3?.wordingRngState ?? state.seed, state.tick,
+      npc.id, params.scenarioIntent, params.situationTag].join('|'));
+    const best = Math.max(...unused.map(o => o.priority));
+    const top = unused.filter(o => o.priority === best);
+    const chosen = top.length ? top[seed % top.length] :
+      options.reduce((a, b) => recent.indexOf(a.opening) > recent.indexOf(b.opening) ? a : b);
+    const extra = params.includeFollowUp && chosen.follow.length
+      ? ' ' + chosen.follow[(seed >>> 8) % chosen.follow.length] : '';
+    const lineTh = sanitizeThaiNarrativeText(`“${chosen.opening}${extra}” — ${npc.name}`, npc.name);
+    return { lineTh, familyId: chosen.familyId, style, opening: chosen.opening };
   }
 
   // =========================================================================

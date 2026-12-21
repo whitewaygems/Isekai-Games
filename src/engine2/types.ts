@@ -8505,6 +8505,8 @@ export interface NarrativeEngine3RuntimeState {
   firstMeetingPairs: string[];
   oneTimeMilestonesTriggered: string[];
   wordingRngState: number;
+  /** Most recent first. Optional for saves created before Phase 12.12. */
+  recentDialogueOpenings?: string[];
   quarantinedContentIds: string[];
   recentTones: string[];
   directorStats: {

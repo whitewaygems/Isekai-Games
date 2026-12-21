@@ -15,7 +15,8 @@ import {
   StoryletDefinition2
 } from '../types';
 import { Phase1051ChildhoodEventDirector } from '../../engine/Phase1051ChildhoodEventDirector';
-import { NarrativeEngine3 } from './NarrativeEngine3';
+import { NarrativeEngine3, sanitizeThaiNarrativeText } from './NarrativeEngine3';
+import { fillStoryNames } from './ThaiDialogue';
 import { CausalHistoryEngine } from './CausalHistoryEngine';
 import { DomainEventBus } from '../core/DomainEventBus';
 import { NarrativeContentRegistry2 } from '../packs/InfiniteNarrativeContentPack';
@@ -1081,10 +1082,12 @@ export class GameDirector3 {
         id: `bp::${bp.blueprintId}`,
         text: bp.labelTh,
         difficulty: 0,
-        shortTermPreview: `${bp.descriptionTh} (${bp.intent})`,
-        longTermPreview: storylet.arcTemplateId
-          ? 'ส่งผลต่อเส้นเรื่องระยะยาวและบันทึกเหตุและผลในโลกจริง'
-          : 'บันทึกผลลัพธ์ลงประวัติเหตุและผลของตัวละครและโลก',
+        shortTermPreview: bp.descriptionTh,
+        longTermPreview: storylet.arcTemplateId && storylet.storyletId.startsWith('stl12_')
+          ? bp.intent === 'DELAY' ? 'พักเรื่องนี้ไว้ก่อน'
+            : ['DECLINE', 'WITHDRAW'].includes(bp.intent) ? 'ถอยออกจากเรื่องนี้'
+            : 'เดินหน้าต่อในเรื่อง “' + realized.titleTh + '”'
+          : 'การตัดสินใจครั้งนี้จะเป็นส่วนหนึ่งของประวัติชีวิต',
         requirements: bp.resourceCost.money ? { minMoney: bp.resourceCost.money } : undefined,
         successOutcome: {
           statChanges: {
@@ -1148,6 +1151,12 @@ export class GameDirector3 {
     }
 
     NarrativeEngine3.recordStoryletPresented3(state, e2, storylet, boundActorIds);
+    if (realized.dialogueOpening && e2.narrative3) {
+      const previous = e2.narrative3.recentDialogueOpenings ?? [];
+      e2.narrative3.recentDialogueOpenings = [
+        realized.dialogueOpening, ...previous.filter(line => line !== realized.dialogueOpening)
+      ].slice(0, 8);
+    }
     e2.storyletLastTriggeredMonth[storylet.storyletId] = state.tick;
     recordSemanticPresentation(state, e2, {
       storyletId: storylet.storyletId,
@@ -1182,7 +1191,7 @@ export class GameDirector3 {
       state,
       synthesizedDef,
       'OPTIONAL',
-      `สถานการณ์ตามบริบทจริง: ${storylet.situationTh}`,
+      sanitizeThaiNarrativeText(fillStoryNames(storylet.stakeTh, boundNpc?.name || 'คนในพื้นที่', state.character.name, settlementName)),
       boundNpc ? { primary: boundNpc.id } : undefined,
       boundNpc?.id
     );
@@ -1216,13 +1225,20 @@ export class GameDirector3 {
     const playerId = state.character.characterId || state.activeCharacterId || 'player_gen_1';
     const actors = Array.from(new Set([playerId, ...boundActorIds]));
 
+    const primaryNpcId = actors.find((id) => id !== playerId);
+    const primaryNpc = primaryNpcId ? state.npcs.find((n) => n.id === primaryNpcId) : undefined;
+    const title = sanitizeThaiNarrativeText(fillStoryNames(storylet.titleTemplateTh,
+      primaryNpc?.name || 'คนในพื้นที่', state.character.name, primaryNpc?.location || state.world.primaryCityName || 'เมืองหลัก'));
+    const decision = blueprint ? `คุณเลือก “${blueprint.labelTh}”` : 'คุณตัดสินใจ';
+    const summaryTh = `${decision} ในเรื่อง “${title}”`;
+
     // 1. Record Canonical Causal Consequence
     const cRec = CausalHistoryEngine.recordNarrativeConsequence(state, e2, {
       domainEventId: `inf_resolve_${storylet.storyletId}_${blueprintId}_${state.tick}`,
       originRecordIds: [],
       linkType: 'DIRECT_CAUSE',
       actorIds: actors,
-      summaryTh: `ตัดสินใจ "${blueprint?.labelTh || choiceId}" ในเหตุการณ์ "${storylet.titleTemplateTh}"`
+      summaryTh
     });
 
     // 2. Record Canonical Narrative Fact
@@ -1232,21 +1248,19 @@ export class GameDirector3 {
       subjectIds: actors,
       sourceRecordIds: [cRec.recordId],
       knownValue: blueprint?.intent || choiceId,
-      summaryTh: `ผลการเลือก "${blueprint?.labelTh || choiceId}" ในสถานการณ์ ${storylet.situationTh}`,
+      summaryTh,
       visibilityScope: 'OBSERVERS_ONLY',
       verificationStatus: 'VERIFIED'
     });
 
     // 3. Register Long-Term Callback Candidate (if a living NPC was involved)
-    const primaryNpcId = actors.find((id) => id !== playerId);
-    const primaryNpc = primaryNpcId ? state.npcs.find((n) => n.id === primaryNpcId) : undefined;
     if (primaryNpc) {
       registerCallbackCandidate(state, e2, {
         originRecordId: cRec.recordId,
         actorId: primaryNpc.id,
         actorNameTh: primaryNpc.name,
         callbackType: storylet.semanticFamilyId,
-        summaryTh: `เมื่ออายุ ${Math.floor(state.character.ageMonths / 12)} ปี คุณและ ${primaryNpc.name} เคยตัดสินใจ "${blueprint?.labelTh || choiceId}" ในสถานการณ์${storylet.situationTh}`,
+        summaryTh: `ตอนอายุ ${Math.floor(state.character.ageMonths / 12)} ปี ${summaryTh} กับ${primaryNpc.name}`,
         memoryRelevanceScore: 75
       });
     }
