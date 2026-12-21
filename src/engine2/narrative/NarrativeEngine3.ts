@@ -1,3 +1,4 @@
+import { fitsScene, groundedLines, type DialogueContext, type SpokenLine } from './ThaiDialogue';
 import { GameState, NPCEntity } from '../../types/game';
 import {
   DialogueFamilyDefinition3,
@@ -102,7 +103,7 @@ export function deterministicHash32(input: string): number {
  * Mutates ONLY `nar3.wordingRngState` — completely isolated from gameplay MultiStreamRng!
  */
 export function nextWordingRandom(nar3: NarrativeEngine3RuntimeState): number {
-  let t = ((nar3.wordingRngState || 0x9e3779b9) + 0x6d2b79f5) >>> 0;
+  let t = ((nar3.wordingRngState ?? 0x9e3779b9) + 0x6d2b79f5) >>> 0;
   nar3.wordingRngState = t;
   t = Math.imul(t ^ (t >>> 15), t | 1);
   t ^= t + Math.imul(t ^ (t >>> 7), t | 61);
@@ -471,7 +472,7 @@ export class NarrativeEngine3 {
   ): NarrativeEngine3RuntimeState {
     this.ensurePhase12NarrativePackRegistered();
     if (e2.narrative3) {
-      if (!e2.narrative3.wordingRngState) {
+      if (!Number.isSafeInteger(e2.narrative3.wordingRngState)) {
         e2.narrative3.wordingRngState =
           deterministicHash32(`${state.worldId || 'world'}::wording::${state.character?.characterId || 'p1'}`) || 1337;
       }
@@ -796,6 +797,9 @@ export class NarrativeEngine3 {
 
     nar3.recentTones.unshift(storylet.opportunityType || storylet.storyFunction);
     if (nar3.recentTones.length > 8) nar3.recentTones.length = 8;
+    const activeArc = e2.infiniteNarrative?.storyArcs.some(a =>
+      a.arcDefinitionId === storylet.arcTemplateId && a.status === 'ACTIVE');
+    nar3.directorStats.lastSelectionPriority = this.mapPriorityTier3(storylet, !!activeArc);
     nar3.directorStats.totalSelections += 1;
     if (state.character.ageMonths < 144) {
       nar3.directorStats.childhoodOptionalCount += 1;
@@ -1277,7 +1281,11 @@ export class NarrativeEngine3 {
   }> {
     const nar3 = state.engine2?.narrative3;
     if (!nar3) return [];
-    return nar3.mysteries.map((m) => {
+    if (state.character.ageMonths < 156) return [];
+    return nar3.mysteries.filter(m => {
+      const pattern = PHASE12_MYSTERY_PATTERNS_80.find(p => p.patternId === m.patternId);
+      return pattern && state.character.ageMonths >= pattern.minAgeMonths;
+    }).map((m) => {
       const pattern = PHASE12_MYSTERY_PATTERNS_80.find((p) => p.patternId === m.patternId);
       const discoveredClues = m.discoveredClueIds
         .map((cid) => pattern?.clues.find((c) => c.clueId === cid))
@@ -1356,7 +1364,7 @@ export class NarrativeEngine3 {
 
     // 2. Assign new personal stories to living known NPCs (up to 4 concurrent active)
     const activeCount = nar3.npcPersonalStories3.filter((s) => s.status === 'ACTIVE').length;
-    if (activeCount >= 4 || now % 4 !== 0) return;
+    if (activeCount >= 4 || now <= 0 || now % 4 !== 0) return;
 
     const busyNpcIds = new Set(
       nar3.npcPersonalStories3.filter((s) => s.status === 'ACTIVE').map((s) => s.npcId)
@@ -1364,12 +1372,11 @@ export class NarrativeEngine3 {
     const usedTemplates = new Set(nar3.npcPersonalStories3.map((s) => s.templateId));
 
     const eligibleNpcs = state.npcs.filter(
-      (n) => n.alive && n.knownToPlayer !== false && !busyNpcIds.has(n.id) && (n.ageMonths || 240) >= 144
+      (n) => n.alive && n.knownToPlayer !== false && !busyNpcIds.has(n.id) && (n.ageMonths ?? 0) >= 144
     );
-    if (eligibleNpcs.length === 0) return;
-
+    if (!eligibleNpcs.length) return;
     const npc = eligibleNpcs[deterministicHash32(`${state.worldId}::npcstory::${now}`) % eligibleNpcs.length];
-    const npcAge = npc.ageMonths || 240;
+    const npcAge = npc.ageMonths ?? 0;
 
     const matchingTemplates = PHASE12_NPC_PERSONAL_STORIES_100.filter((t) => {
       if (usedTemplates.has(t.templateId)) return false;
@@ -1377,12 +1384,15 @@ export class NarrativeEngine3 {
       if (t.eraScope === 'pre_first_gate' && worldEra !== 'pre_first_gate') return false;
       if (t.eraScope === 'post_first_gate' && worldEra !== 'post_first_gate') return false;
       if (npcAge < t.minNpcAgeMonths || npcAge > t.maxNpcAgeMonths) return false;
+      if (t.allowedRoles.length && !t.allowedRoles.includes(npc.role)) return false;
       return true;
     });
 
     if (matchingTemplates.length === 0) return;
-    const tpl =
-      matchingTemplates[deterministicHash32(`${npc.id}::${now}`) % matchingTemplates.length];
+    const compatible = matchingTemplates.filter(t =>
+      t.requiredTraitTags.some(tag => npc.traits?.some(trait => trait.toLowerCase() === tag)));
+    const pool = compatible.length ? compatible : matchingTemplates;
+    const tpl = pool[deterministicHash32(`${npc.id}::${now}`) % pool.length];
 
     const instance: NpcPersonalStoryRuntime3 = {
       instanceId: `npcs3_${npc.id}_${tpl.templateId}_${now}`,
@@ -1441,15 +1451,13 @@ export class NarrativeEngine3 {
   // CONTEXTUAL THAI DIALOGUE COMPOSER 3.0 (Fixes REALISM-03, uses Wording RNG!)
   // =========================================================================
 
-  public static composeContextualDialogue3(params: {
+  public static composeContextualDialogue3(params: DialogueContext & {
     state: GameState;
     e2: Engine2RuntimeState;
     npc: NPCEntity;
-    situationTag?: string;
-    includeFollowUp?: boolean;
-  }): { lineTh: string; familyId: string; style: NpcCommunicationStyle3 } {
+  }): SpokenLine {
     const { state, e2, npc } = params;
-    const nar3 = this.ensureNarrative3State(state, e2);
+    const nar3 = e2.narrative3;
     const worldType = state.character.world;
     const worldEra =
       worldType === 'isekai'
@@ -1463,9 +1471,9 @@ export class NarrativeEngine3 {
     const relBand: DialogueFamilyDefinition3['relationshipBand'] =
       npc.role === 'rival'
         ? 'RIVAL'
-        : rel >= 65
+        : rel >= 65 && npc.trust >= 40
         ? 'CLOSE'
-        : rel >= 40
+        : rel >= 40 && npc.trust >= 25
         ? 'FRIEND'
         : rel >= 15
         ? 'ACQUAINTANCE'
@@ -1479,34 +1487,37 @@ export class NarrativeEngine3 {
       return true;
     });
 
-    // Score best-fitting dialogue families (role + style + relationship + situationTag)
-    const scored = pool.map((d) => {
-      let sc = 0;
-      if (d.worldScope === worldType) sc += 25;
-      if (d.eraScope === worldEra) sc += 20;
-      if (d.allowedRoles.includes(npc.role)) sc += 30;
-      if (d.communicationStyles.includes(style)) sc += 20;
-      if (d.relationshipBand === relBand || d.relationshipBand === 'ANY') sc += 15;
-      if (params.situationTag && d.situationTag.includes(params.situationTag)) sc += 35;
-      return { d, sc };
-    });
+    const silent = { lineTh: '', familyId: '', style };
+    if (!npc.alive || npc.knownToPlayer === false) return silent;
+    const options = pool.filter(d =>
+      d.allowedRoles.includes(npc.role) &&
+      (d.relationshipBand === 'ANY' || d.relationshipBand === relBand) &&
+      fitsScene(d.situationTag, params)
+    ).flatMap(d => d.openingLinesTh.map(opening => ({
+      opening, familyId: d.familyId, follow: d.followUpLinesTh,
+      priority: 2 + Number(d.communicationStyles.includes(style)) + Number(d.relationshipBand === relBand)
+    })));
+    const local = groundedLines(state, npc, params, style);
+    if (local) {
+      for (const opening of local.lines) options.push({
+        opening, familyId: 'scene_' + local.id, follow: [], priority: local.id.startsWith('family_') ? 5 : 1
+      });
+    }
+    if (!options.length) return silent;
 
-    scored.sort((a, b) => b.sc - a.sc);
-    const maxSc = scored.length > 0 ? scored[0].sc : 0;
-    const band = scored.filter((x) => x.sc >= maxSc - 30).slice(0, 18);
-    const topBand = (band.length >= 4 ? band : scored.slice(0, Math.min(14, scored.length))).map((x) => x.d);
-    const chosen = topBand.length > 0 ? pickWithWordingRng(nar3, topBand) : PHASE12_DIALOGUE_FAMILIES_120[0];
-
-    const opening = pickWithWordingRng(nar3, chosen.openingLinesTh);
-    const addFollow = params.includeFollowUp ?? pickWithWordingRng(nar3, [true, false]);
-    const follow = addFollow && chosen.followUpLinesTh.length > 0 ? ` ${pickWithWordingRng(nar3, chosen.followUpLinesTh)}` : '';
-    const composed = sanitizeThaiNarrativeText(`“${opening}${follow}” — ${npc.name}`, npc.name);
-
-    return {
-      lineTh: composed,
-      familyId: chosen.familyId,
-      style,
-    };
+    // Previewing a rejected candidate must not advance either RNG or its history.
+    const recent = nar3?.recentDialogueOpenings ?? [];
+    const unused = options.filter(o => !recent.includes(o.opening));
+    const seed = deterministicHash32([nar3?.wordingRngState ?? state.seed, state.tick,
+      npc.id, params.scenarioIntent, params.situationTag].join('|'));
+    const best = Math.max(...unused.map(o => o.priority));
+    const top = unused.filter(o => o.priority === best);
+    const chosen = top.length ? top[seed % top.length] :
+      options.reduce((a, b) => recent.indexOf(a.opening) > recent.indexOf(b.opening) ? a : b);
+    const extra = params.includeFollowUp && chosen.follow.length
+      ? ' ' + chosen.follow[(seed >>> 8) % chosen.follow.length] : '';
+    const lineTh = sanitizeThaiNarrativeText(`“${chosen.opening}${extra}” — ${npc.name}`, npc.name);
+    return { lineTh, familyId: chosen.familyId, style, opening: chosen.opening };
   }
 
   // =========================================================================
@@ -1536,6 +1547,7 @@ export class NarrativeEngine3 {
       study: 'study',
       research: 'research',
       train: 'train',
+      physical: 'train',
       combat_train: 'train',
       work: 'work',
       career: 'work',
@@ -1559,17 +1571,9 @@ export class NarrativeEngine3 {
     });
 
     const focusMatched = candidates.filter((p) => p.focusTag === normalizedFocus);
-    const generalCompatible = candidates.filter(
-      (p) => p.focusTag === 'balanced' || p.focusTag === 'any' || p.worldScope === worldType
-    );
-    const mergedPool =
-      focusMatched.length >= 6
-        ? focusMatched
-        : [...focusMatched, ...generalCompatible.filter((g) => !focusMatched.includes(g))];
-    const finalPool = mergedPool.length > 0 ? mergedPool : candidates;
-    if (finalPool.length === 0) return sanitizeThaiNarrativeText(fallbackSummary);
-
-    const chosen = pickWithWordingRng(nar3, finalPool);
+    // Keep the existing focus text if there is no matching activity.
+    if (!focusMap[focusId] || !focusMatched.length) return fallbackSummary;
+    const chosen = pickWithWordingRng(nar3, focusMatched);
 
     const rawText = hasRealStatOrSkillDelta ? chosen.templateWithDeltaTh : chosen.templateSteadyTh;
     return sanitizeThaiNarrativeText(rawText);
@@ -1579,8 +1583,29 @@ export class NarrativeEngine3 {
   // MONTHLY NARRATIVE ENGINE 3.0 TICK (Integrates cleanly inside Stage 13)
   // =========================================================================
 
+  // NPC lives and hidden world facts persist, but a child does not inherit the
+  // previous character's clues, choices, personal goals or presentation history.
+  public static transferToSuccessor(state: GameState, e2: Engine2RuntimeState, successorNpcId: string): void {
+    const previous = e2.narrative3;
+    e2.narrative3 = undefined;
+    const next = this.ensureNarrative3State(state, e2);
+    if (!previous) return;
+    next.quarantinedContentIds = previous.quarantinedContentIds;
+    next.npcPersonalStories3 = previous.npcPersonalStories3
+      .filter(s => s.npcId !== successorNpcId && s.status === 'ACTIVE')
+      .map(s => ({ ...s, playerHelped: false, playerDeclined: false }));
+    next.mysteries = previous.mysteries
+      .filter(m => m.status === 'ACTIVE')
+      .map(m => ({ ...m, truthDiscovered: false, discoveredClueIds: [] }));
+  }
+
   public static tickNarrativeEngine3Monthly(state: GameState, e2: Engine2RuntimeState): void {
     const nar3 = this.ensureNarrative3State(state, e2);
+
+    // Only the monthly kernel advances this clock. Restoring a pending decision
+    // or acknowledging a milestone must not produce a second NPC beat.
+    if (nar3.lastProcessedMonth === state.tick) return;
+    nar3.lastProcessedMonth = state.tick;
 
     // 1. Update Personal Main Story 9-stage progression
     this.syncPersonalMainStory3(state, e2);
@@ -1679,18 +1704,21 @@ export class NarrativeEngine3 {
       minAgeMonths?: number
     ) => {
       const joined = texts.join(' ');
+      CJK_HAN_REGEX.lastIndex = 0;
+      FORBIDDEN_EMOTION_REGEX.lastIndex = 0;
       if (CJK_HAN_REGEX.test(joined)) {
         pushErr('CJK_LEAK', id, 'Detected unintended CJK Han character in Thai text');
       }
       if (/\bundefined\b|\bnull\b|TODO/i.test(joined)) {
         pushErr('PLACEHOLDER_OR_UNDEFINED', id, 'Detected undefined/null/TODO token');
       }
-      // Allow ONLY known template tokens {{actorName}}, {{playerName}}, {{settlementName}}
+      // The renderer supports both the legacy and current name tokens.
       const strippedKnown = joined
         .replace(/\{\{actorName\}\}/g, '')
         .replace(/\{\{playerName\}\}/g, '')
         .replace(/\{\{settlementName\}\}/g, '');
-      if (PLACEHOLDER_REGEX.test(strippedKnown)) {
+      PLACEHOLDER_REGEX.lastIndex = 0;
+      if (PLACEHOLDER_REGEX.test(strippedKnown.replace(/\{(?:npcName|playerName|cityName)\}/g, ''))) {
         pushErr('UNSUPPORTED_PLACEHOLDER', id, 'Detected unsupported placeholder token');
       }
       if (FORBIDDEN_EMOTION_REGEX.test(joined)) {

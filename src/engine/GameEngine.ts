@@ -109,6 +109,7 @@ import { Phase10NextGenEngine } from './Phase10NextGenEngine';
 import { Phase104ReleaseCandidateEngine } from './Phase104ReleaseCandidateEngine';
 import { Phase1051ChildhoodEventDirector } from './Phase1051ChildhoodEventDirector';
 import { SimulationKernel3 } from '../engine2/core/SimulationKernel';
+import { NarrativeEngine3 } from '../engine2/narrative/NarrativeEngine3';
 import { GameDirector3 } from '../engine2/narrative/GameDirector2';
 import { NpcSocialAndInitiativeEngine } from '../engine2/cognition/NpcSocialAndInitiativeEngine';
 import {
@@ -1676,6 +1677,16 @@ export class GameEngine {
         active.targetNpcId,
         active.actorBindings
       );
+
+      if (active.eventId.startsWith('mys3::') && choiceId !== 'mys_later') {
+        const e2 = SimulationKernel3.ensureEngine2State(this.state);
+        const id = active.eventId.slice(6, active.eventId.lastIndexOf('::'));
+        const detail = choiceId === 'mys_solve'
+          ? NarrativeEngine3.solveMystery3(this.state, e2, id).truthSummaryTh
+          : NarrativeEngine3.discoverMysteryClue3(this.state, e2, id).revealedDetailTh;
+        if (!detail) throw new Error('Invalid mystery decision');
+        res.narrativeText += ' — ' + detail;
+      }
 
       // Phase 9.7E: Update multi-generation story chains, house relations & consequence memory
       Phase97EGenerationalStoryEngine.onChoiceResolved(

@@ -21,12 +21,14 @@ import {
   compileAndValidateNarrativeContent
 } from '../packs/InfiniteNarrativeContentPack';
 import {
+  deterministicHash32,
   NarrativeEngine3,
   mapNpcRoleToThai,
   mapPersonalStageToThai,
   mapWorldPerspectiveToThai,
   sanitizeThaiNarrativeText
 } from './NarrativeEngine3';
+import { fillStoryNames } from './ThaiDialogue';
 
 const PACING_PHASE_TH: Record<string, string> = {
   CALM: 'ช่วงสงบเรียบง่าย',
@@ -111,6 +113,7 @@ export interface RealizedNarrativeScene {
   titleTh: string;
   bodyTh: string;
   dialogueTh?: string;
+  dialogueOpening?: string;
   lengthTier: AdaptiveStoryLengthTier;
   knowledgeVisibility: 'VISIBLE' | 'PARTIAL';
 }
@@ -128,63 +131,42 @@ export function realizeKnowledgeAwareNarrative(params: {
   state?: GameState;
   e2?: Engine2RuntimeState;
 }): RealizedNarrativeScene {
-  const actorName = params.boundNpc?.name || 'ผู้เกี่ยวข้องในท้องถิ่น';
-  const rel = params.relationshipScore ?? params.boundNpc?.affection ?? 20;
-  const sharedCount = params.sharedMemoryCount ?? 0;
-
-  let titleTh = params.storylet.titleTemplateTh
-    .replace(/\{\{actorName\}\}/g, actorName)
-    .replace(/\{\{playerName\}\}/g, params.playerName)
-    .replace(/\{\{settlementName\}\}/g, params.settlementName);
-
-  let coreText = params.storylet.narrativeTemplateTh
-    .replace(/\{\{actorName\}\}/g, actorName)
-    .replace(/\{\{playerName\}\}/g, params.playerName)
-    .replace(/\{\{settlementName\}\}/g, params.settlementName);
-
-  // Knowledge-Aware wording when NPC's private motive is NOT disclosed (Section 30)
-  let knowledgeVisibility: 'VISIBLE' | 'PARTIAL' = 'VISIBLE';
-  if (params.hasUncertainNpcReason) {
-    knowledgeVisibility = 'PARTIAL';
-    if (!coreText.includes('ยังไม่ทราบเหตุผลที่แน่ชัด')) {
-      coreText += ` คุณรับรู้เพียงสิ่งที่ปรากฏภายนอก แต่ยังไม่ทราบเหตุผลส่วนตัวที่แน่ชัดของ${actorName}`;
-    }
+  const { storylet, boundNpc, state, e2 } = params;
+  const actorName = boundNpc?.name || 'คนในพื้นที่';
+  const expand = (template: string) => fillStoryNames(template, actorName, params.playerName, params.settlementName);
+  let titleTh = expand(storylet.titleTemplateTh);
+  let template = storylet.narrativeTemplateTh;
+  // Only shorten generated legacy suffixes. Authored scenes keep their prose.
+  const situation = storylet.situationTh;
+  if (/^(?:stl_soc|st_(?:rel|car|pwr|econ|civ|dyn))_/.test(storylet.storyletId) &&
+      template.startsWith(situation) && /^ (?:ณ|ในพื้นที่|ในเขต) \{cityName\} (?:.* )?โดย /.test(template.slice(situation.length))) {
+    const lead = [
+      'ที่{cityName} {npcName} ชวน {playerName} คุยเรื่องนี้',
+      '{playerName} ได้ฟังเรื่องนี้จาก {npcName} ที่{cityName}',
+      'ระหว่างที่อยู่ใน{cityName} {playerName} กับ {npcName} ได้คุยกัน'
+    ];
+    const remote = boundNpc?.location && state && boundNpc.location !== (state.playerLocation || state.world.primaryCityName);
+    template = remote ? situation : boundNpc
+      ? lead[deterministicHash32(storylet.storyletId) % lead.length] + '\n\n' + situation
+      : 'ที่{cityName} ' + situation;
   }
-
-  // Phase 12 REALISM-03: Contextual Thai Dialogue Composer 3.0 (120 families, style + relationship + era aware)
-  let dialogueTh: string | undefined;
-  if (params.boundNpc && params.storylet.presentationPolicy.adaptiveLength !== 'ROUTINE_LOG') {
-    if (params.state && params.e2) {
-      const dlg = NarrativeEngine3.composeContextualDialogue3({
-        state: params.state,
-        e2: params.e2,
-        npc: params.boundNpc,
-        situationTag: params.storylet.opportunityType || params.storylet.scenarioIntent,
-        includeFollowUp:
-          params.storylet.presentationPolicy.adaptiveLength === 'MAJOR_STORY_SCENE' ||
-          params.storylet.presentationPolicy.adaptiveLength === 'LIFE_TURNING_POINT'
-      });
-      dialogueTh = dlg.lineTh;
-    } else if (rel >= 60 && sharedCount > 0) {
-      dialogueTh = `“เราเคยผ่านเรื่องราวด้วยกันมาหลายครั้งแล้ว ถ้าช่วงนี้พอมีเวลา ลองดูเรื่องนี้ด้วยกันไหม” — ${actorName}`;
-    } else if (rel >= 30) {
-      dialogueTh = `“มีเรื่องที่อยากปรึกษาและแลกเปลี่ยนความคิดเห็นด้วยสักหน่อย หากสะดวก” — ${actorName}`;
-    } else {
-      dialogueTh = `“ขออนุญาตแจ้งรายละเอียดตามข้อเท็จจริง เพื่อให้พิจารณาตามความเหมาะสม” — ${actorName}`;
-    }
-  }
-
-  // Adaptive Story Length (Section 32)
-  const tier = params.storylet.presentationPolicy.adaptiveLength;
-  const paragraphs: string[] = [coreText];
-
-  if (tier === 'SIGNIFICANT_EVENT' || tier === 'MAJOR_STORY_SCENE' || tier === 'LIFE_TURNING_POINT') {
-    if (dialogueTh) paragraphs.push(dialogueTh);
-    if (params.callbackReferenceTh) {
-      paragraphs.push(`ความเชื่อมโยงจากอดีตที่เกิดขึ้นจริง: ${params.callbackReferenceTh}`);
-    }
-    paragraphs.push(`บริบทปัจจุบัน: ${params.storylet.situationTh} · สิ่งที่เกี่ยวข้อง: ${params.storylet.stakeTh}`);
-  }
+  const coreText = expand(template);
+  const tier = storylet.presentationPolicy.adaptiveLength;
+  const knowledgeVisibility = params.hasUncertainNpcReason ? 'PARTIAL' : 'VISIBLE';
+  const paragraphs = [coreText];
+  if (params.callbackReferenceTh) paragraphs.push(expand(params.callbackReferenceTh));
+  const dialogue = boundNpc && state && e2 && tier !== 'ROUTINE_LOG'
+    ? NarrativeEngine3.composeContextualDialogue3({
+        state, e2, npc: boundNpc,
+        situationTag: storylet.opportunityType,
+        scenarioIntent: storylet.scenarioIntent,
+        sceneText: storylet.titleTemplateTh + ' ' + storylet.narrativeTemplateTh,
+        includeFollowUp: tier === 'MAJOR_STORY_SCENE' || tier === 'LIFE_TURNING_POINT'
+      })
+    : undefined;
+  const dialogueTh = dialogue?.lineTh || undefined;
+  if (dialogueTh) paragraphs.push(dialogueTh);
+  if (params.hasUncertainNpcReason && boundNpc) paragraphs.push(`คุณยังไม่ทราบเหตุผลของ${actorName}แน่ชัด`);
 
   let bodyTh = paragraphs.join('\n\n');
   // Strip any accidental forced player emotion phrase
@@ -202,6 +184,7 @@ export function realizeKnowledgeAwareNarrative(params: {
     titleTh,
     bodyTh,
     dialogueTh,
+    dialogueOpening: dialogue?.opening,
     lengthTier: tier,
     knowledgeVisibility
   };
@@ -415,7 +398,8 @@ export function buildDynamicStoryJournalReadModel(
 
   // 3. บุคคลสำคัญ (Known living or remembered NPCs — observable facts ONLY, Thai roles + NPC personal story beats!)
   const importantPeople: StoryJournalCard2[] = state.npcs
-    .filter((n) => n.affection >= 25 || n.role === 'parent' || n.role === 'spouse' || n.role === 'child')
+    .filter((n) => npcStoriesByNpcId.has(n.id) || n.affection >= 25 || n.role === 'parent' || n.role === 'spouse' || n.role === 'child')
+    .sort((a, b) => Number(npcStoriesByNpcId.has(b.id)) - Number(npcStoriesByNpcId.has(a.id)))
     .slice(0, 12)
     .map((n) => {
       const npcStory = npcStoriesByNpcId.get(n.id);

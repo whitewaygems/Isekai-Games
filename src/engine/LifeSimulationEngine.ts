@@ -1,6 +1,7 @@
 import { GameState } from '../types/game';
 import { SeededRNG } from '../utils/rng';
 import { MONTHLY_FOCUS_DEFINITIONS } from '../data/common';
+import { NarrativeEngine3 } from '../engine2/narrative/NarrativeEngine3';
 import { getMonthlyFocusNarrative } from '../data/templates';
 import { TimeEngine } from './TimeEngine';
 import { CharacterEngine } from './CharacterEngine';
@@ -411,9 +412,14 @@ export class LifeSimulationEngine {
       const narrativeAndEventMs = nowMs() - tNarrativeStart;
 
       // Step 11: บันทึก Life Log ทุกเดือน (กระชับสำหรับเดือนทั่วไป และโดดเด่นสำหรับเหตุการณ์สำคัญ)
-      const focusNarrative =
-        childhoodRoutineRes.routineSummaryTh ||
+      let focusNarrative = childhoodRoutineRes.routineSummaryTh ||
         getMonthlyFocusNarrative(state, focusDef, focusResult.summary);
+      if (!childhoodRoutineRes.routineSummaryTh && !selectedEvent && state.character.ageMonths >= 144 &&
+          state.tick % 3 === 0 && !state.phase104?.activeMilestonePresentation) {
+        focusNarrative = NarrativeEngine3.composeMonthlyFocusNarrative3(
+          state, focusResult.appliedFocus, focusResult.statUps.length > 0, focusNarrative
+        );
+      }
       const detailParts: string[] = [focusNarrative];
       const impactList: string[] = [focusResult.summary];
       if (childhoodRoutineRes.memoryNoteTh) {

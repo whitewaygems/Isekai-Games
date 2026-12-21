@@ -8367,6 +8367,7 @@ export interface MysteryInstance3 {
   underlyingTruthSummaryTh: string;
   truthDiscovered: boolean;
   discoveredClueIds: string[];
+  lastOfferedMonth?: number;
   totalClueCount: number;
   status: 'ACTIVE' | 'SOLVED' | 'EXPIRED';
   startedWorldMonth: number;
@@ -8481,6 +8482,7 @@ export interface NarrativeContextSnapshot3 {
 }
 
 export interface NarrativeEngine3RuntimeState {
+  lastProcessedMonth?: number;
   version: string;
   personalStoryStage: PersonalMainStoryStage3;
   personalStoryPaused: boolean;
@@ -8503,6 +8505,8 @@ export interface NarrativeEngine3RuntimeState {
   firstMeetingPairs: string[];
   oneTimeMilestonesTriggered: string[];
   wordingRngState: number;
+  /** Most recent first. Optional for saves created before Phase 12.12. */
+  recentDialogueOpenings?: string[];
   quarantinedContentIds: string[];
   recentTones: string[];
   directorStats: {

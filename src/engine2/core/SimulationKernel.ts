@@ -68,6 +68,7 @@ import { NpcCognitionEngine2 } from '../cognition/NpcCognitionEngine2';
 import { NpcSocialAndInitiativeEngine } from '../cognition/NpcSocialAndInitiativeEngine';
 import { MultiScaleWorldEngine2 } from '../world/MultiScaleWorldEngine2';
 import { CausalHistoryEngine } from '../narrative/CausalHistoryEngine';
+import { NarrativeEngine3 } from '../narrative/NarrativeEngine3';
 import { GameDirector3 } from '../narrative/GameDirector2';
 import {
   ensureInfiniteNarrativeState,
@@ -314,6 +315,7 @@ export class SimulationKernel3 {
     ensureGlobalEconomyState(state, e2);
     RelationshipEngine3.ensureRelationshipState3(state, e2);
     DynastyEngine3.ensureDynastyState3(state, e2);
+    NarrativeEngine3.ensureNarrative3State(state, e2);
     return e2;
   }
 
@@ -368,6 +370,14 @@ export class SimulationKernel3 {
       ensureGlobalEconomyState(state, state.engine2);
       RelationshipEngine3.ensureRelationshipState3(state, state.engine2);
       DynastyEngine3.ensureDynastyState3(state, state.engine2);
+
+      // Saves from 12.10 can already have the current schema but lack this runtime.
+      // Keep state.narrative3 (the player's chronicle) separate from the engine state.
+      if (!legacy.narrative3) {
+        NarrativeEngine3.migrateSaveToNarrative3(state, legacy, legacy.schemaVersion);
+      } else {
+        NarrativeEngine3.ensureNarrative3State(state, legacy);
+      }
 
       // Preserve the 11.9 dynasty migration record and the Phase 12 journal.
       if (legacy.schemaVersion !== ENGINE_SCHEMA_VERSION || legacy.engineVersion !== ENGINE_VERSION) {
@@ -875,6 +885,7 @@ export class SimulationKernel3 {
             }
             // Phase 11.2: Multi-Generational Narrative Continuity (archive character arcs, keep world/dynasty arcs, zero free mastery copy)
             handleGenerationalNarrativeTransfer(nextState, nextE2, prevCharId, prevCharName, nextCharId);
+          NarrativeEngine3.transferToSuccessor(nextState, nextE2, successorNpcId);
             Phase1051ChildhoodEventDirector.ensureDirectorState(nextState);
             // Character-private memories are retired by handleGenerationalNarrativeTransfer.
             // Phase 11.3: Multi-Generational Living Society Continuity (preserve regions, institutions, cohorts, First Gate, cultural history)
@@ -2660,6 +2671,10 @@ export class SimulationKernel3 {
       e2,
       this.multiRng.getStream('narrativeVariants')
     );
+
+    if (state.character.alive && state.status === 'PLAYING') {
+      NarrativeEngine3.tickNarrativeEngine3Monthly(state, e2);
+    }
 
     // Stage 14: all decision sources now share the core presentation checkpoint.
     verifyMonthCommit(state, beforeTick, beforeAge);
