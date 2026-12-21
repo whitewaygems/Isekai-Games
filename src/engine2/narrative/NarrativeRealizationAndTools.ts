@@ -132,15 +132,13 @@ export function realizeKnowledgeAwareNarrative(params: {
   const rel = params.relationshipScore ?? params.boundNpc?.affection ?? 20;
   const sharedCount = params.sharedMemoryCount ?? 0;
 
-  let titleTh = params.storylet.titleTemplateTh
-    .replace(/\{\{actorName\}\}/g, actorName)
-    .replace(/\{\{playerName\}\}/g, params.playerName)
-    .replace(/\{\{settlementName\}\}/g, params.settlementName);
-
-  let coreText = params.storylet.narrativeTemplateTh
-    .replace(/\{\{actorName\}\}/g, actorName)
-    .replace(/\{\{playerName\}\}/g, params.playerName)
-    .replace(/\{\{settlementName\}\}/g, params.settlementName);
+  // Legacy and Phase 12 templates share this renderer. Substitute before sanitizing.
+  const expand = (template: string) => template
+    .replace(/\{\{actorName\}\}|\{npcName\}/g, () => actorName)
+    .replace(/\{\{playerName\}\}|\{playerName\}/g, () => params.playerName)
+    .replace(/\{\{settlementName\}\}|\{cityName\}/g, () => params.settlementName);
+  let titleTh = expand(params.storylet.titleTemplateTh);
+  let coreText = params.storylet.narrativeTemplateTh;
 
   // Knowledge-Aware wording when NPC's private motive is NOT disclosed (Section 30)
   let knowledgeVisibility: 'VISIBLE' | 'PARTIAL' = 'VISIBLE';
@@ -154,12 +152,13 @@ export function realizeKnowledgeAwareNarrative(params: {
   // Phase 12 REALISM-03: Contextual Thai Dialogue Composer 3.0 (120 families, style + relationship + era aware)
   let dialogueTh: string | undefined;
   if (params.boundNpc && params.storylet.presentationPolicy.adaptiveLength !== 'ROUTINE_LOG') {
-    if (params.state && params.e2) {
+    if (params.state && params.e2 && params.storylet.presentationPolicy.adaptiveLength !== 'PERSONAL_UPDATE') {
       const dlg = NarrativeEngine3.composeContextualDialogue3({
         state: params.state,
         e2: params.e2,
         npc: params.boundNpc,
         situationTag: params.storylet.opportunityType || params.storylet.scenarioIntent,
+        scenarioIntent: params.storylet.scenarioIntent,
         includeFollowUp:
           params.storylet.presentationPolicy.adaptiveLength === 'MAJOR_STORY_SCENE' ||
           params.storylet.presentationPolicy.adaptiveLength === 'LIFE_TURNING_POINT'
@@ -196,7 +195,7 @@ export function realizeKnowledgeAwareNarrative(params: {
 
   // Guarantee zero unresolved placeholders, undefined/null, or CJK leaks
   titleTh = sanitizeThaiNarrativeText(titleTh, actorName);
-  bodyTh = sanitizeThaiNarrativeText(bodyTh, actorName);
+  bodyTh = sanitizeThaiNarrativeText(expand(bodyTh), actorName);
 
   return {
     titleTh,
@@ -415,7 +414,8 @@ export function buildDynamicStoryJournalReadModel(
 
   // 3. บุคคลสำคัญ (Known living or remembered NPCs — observable facts ONLY, Thai roles + NPC personal story beats!)
   const importantPeople: StoryJournalCard2[] = state.npcs
-    .filter((n) => n.affection >= 25 || n.role === 'parent' || n.role === 'spouse' || n.role === 'child')
+    .filter((n) => npcStoriesByNpcId.has(n.id) || n.affection >= 25 || n.role === 'parent' || n.role === 'spouse' || n.role === 'child')
+    .sort((a, b) => Number(npcStoriesByNpcId.has(b.id)) - Number(npcStoriesByNpcId.has(a.id)))
     .slice(0, 12)
     .map((n) => {
       const npcStory = npcStoriesByNpcId.get(n.id);

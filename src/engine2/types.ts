@@ -8367,6 +8367,7 @@ export interface MysteryInstance3 {
   underlyingTruthSummaryTh: string;
   truthDiscovered: boolean;
   discoveredClueIds: string[];
+  lastOfferedMonth?: number;
   totalClueCount: number;
   status: 'ACTIVE' | 'SOLVED' | 'EXPIRED';
   startedWorldMonth: number;
@@ -8481,6 +8482,7 @@ export interface NarrativeContextSnapshot3 {
 }
 
 export interface NarrativeEngine3RuntimeState {
+  lastProcessedMonth?: number;
   version: string;
   personalStoryStage: PersonalMainStoryStage3;
   personalStoryPaused: boolean;

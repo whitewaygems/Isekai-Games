@@ -15,6 +15,7 @@ import {
   StoryletDefinition2
 } from '../types';
 import { Phase1051ChildhoodEventDirector } from '../../engine/Phase1051ChildhoodEventDirector';
+import { NarrativeEngine3 } from './NarrativeEngine3';
 import { CausalHistoryEngine } from './CausalHistoryEngine';
 import { DomainEventBus } from '../core/DomainEventBus';
 import { NarrativeContentRegistry2 } from '../packs/InfiniteNarrativeContentPack';
@@ -366,6 +367,10 @@ export class GameDirector3 {
     if (state.pendingEvent !== null) return null;
     // Childhood (<12y) is strictly protected by Hotfix 10.5.1 Childhood Catalog & Budget
     if (state.character.ageMonths < 144) return null;
+
+    // Mysteries use the same optional decision slot, never a separate timer or overlay.
+    const investigation = this.tryOfferMystery(state, e2);
+    if (investigation) return investigation;
 
     // Phase 11.2: Primary Infinite Narrative Framework Composer (180 Storylets + Custom Packs)
     const infiniteComposed = this.composeInfiniteStorylet(state, e2, rng, { maxOptional });
@@ -853,6 +858,54 @@ export class GameDirector3 {
   // =========================================================================
   // PHASE 11.2 — INFINITE STORYLET COMPOSER (Layers 2, 3, 5, 6)
   // =========================================================================
+  public static tryOfferMystery(state: GameState, e2: Engine2RuntimeState): ActiveEventInstance | null {
+    if (state.pendingEvent || state.lastOutcomeBanner || state.phase104?.activeMilestonePresentation ||
+        state.phase104?.pendingMilestoneQueue?.length || !state.character.alive || state.status !== 'PLAYING') return null;
+    const mysteries = e2.narrative3?.mysteries ?? [];
+    if (mysteries.some(m => m.lastOfferedMonth !== undefined && state.tick - m.lastOfferedMonth < 12)) return null;
+    const visible = NarrativeEngine3.getPlayerVisibleMysteriesReadOnly(state);
+    const due = (id: string) => {
+      const m = mysteries.find(x => x.mysteryId === id)!;
+      return m.lastOfferedMonth ?? m.startedWorldMonth;
+    };
+    const current = visible.filter(m => m.status === 'ACTIVE' && state.tick - m.startedWorldMonth >= 6)
+      .sort((a, b) => due(a.mysteryId) - due(b.mysteryId))[0];
+    if (!current) return null;
+    const mystery = mysteries.find(m => m.mysteryId === current.mysteryId)!;
+    const ready = current.discoveredCount >= 2;
+    const event: GameEventDefinition = {
+      id: `mys3::${current.mysteryId}::${state.tick}`,
+      world: state.character.world,
+      category: 'chain',
+      title: current.titleTh,
+      requirements: { minAgeYears: 13 },
+      descriptionTemplate: [current.premiseTh, ...current.discoveredClues.map(c => c.detailTh)].join('\n\n'),
+      weight: 1,
+      cooldownMonths: 12,
+      choices: [
+        {
+          id: ready ? 'mys_solve' : 'mys_investigate',
+          text: ready ? 'นำเบาะแสมาเทียบกันเพื่อหาคำตอบ' : 'ตามหาเบาะแสเพิ่มเติม',
+          difficulty: 0,
+          shortTermPreview: ready ? 'ตรวจสอบข้อสรุปจากหลักฐานที่มี' : 'บันทึกข้อมูลใหม่หนึ่งชิ้น',
+          longTermPreview: ready ? 'ย้ายเรื่องนี้ไปยังเรื่องราวที่สิ้นสุดแล้ว' : 'ใช้เบาะแสอย่างน้อยสองชิ้นเพื่อคลี่คลายปริศนา',
+          successOutcome: { narrativeText: ready ? 'คุณทบทวนหลักฐานที่รวบรวมไว้' : 'คุณพบเบาะแสใหม่' }
+        },
+        {
+          shortTermPreview: 'เก็บหลักฐานเดิมไว้ทั้งหมด',
+          longTermPreview: 'เรื่องนี้จะยังอยู่ในบันทึกเหตุการณ์ที่ยังไม่คลี่คลาย',
+          id: 'mys_later', text: 'จดเรื่องนี้ไว้ก่อน', difficulty: 0,
+          successOutcome: { narrativeText: 'คุณเก็บบันทึกไว้ เผื่อมีโอกาสกลับมาตรวจสอบอีกครั้ง' }
+        }
+      ]
+    };
+    if (!this.arbitratePlayerEventCandidate(state, e2, event, 'NarrativeEngine3', 'PERSONAL_STORY').approved) return null;
+    mystery.lastOfferedMonth = state.tick;
+    return Phase1051ChildhoodEventDirector.instantiateWithIdempotency(
+      state, event, 'OPTIONAL', 'ติดตามปริศนาจากบันทึกชีวิต'
+    );
+  }
+
   public static composeInfiniteStorylet(
     state: GameState,
     e2: Engine2RuntimeState,
@@ -894,6 +947,11 @@ export class GameDirector3 {
     const playerId = state.character.characterId || state.activeCharacterId || 'player_gen_1';
 
     for (const stl of allStorylets) {
+      // First-day news must not replay years later or for the next generation.
+      if (stl.scenarioIntent === 'SHOCK_OF_CHANGE' && stl.storyletId.startsWith('stl12_hnt_') &&
+          (state.tick - (state.worldMilestones?.firstGateOpenedWorldMonth ?? 144) > 1 ||
+           (state.generationNumber || 1) > 1)) continue;
+
       // 1. Hard Eligibility (world, era, age, required/forbidden facts, living actors)
       const elig = evaluateStoryletHardEligibility(stl, ctx);
       if (!elig.eligible) {
@@ -905,6 +963,12 @@ export class GameDirector3 {
       const novelty = this.evaluateSixLevelSemanticNovelty(state, e2, stl, elig.boundActorIds);
       if (!novelty.allowed) {
         if (rejectedReasonsList.length < 12) rejectedReasonsList.push(novelty.blockedReason || 'SEMANTIC_NOVELTY');
+        continue;
+      }
+
+      const repeat = NarrativeEngine3.checkAntiRepetition3(state, e2, stl, elig.boundActorIds);
+      if (!repeat.allowed) {
+        if (rejectedReasonsList.length < 12) rejectedReasonsList.push(repeat.reason || 'NARRATIVE_COOLDOWN');
         continue;
       }
 
@@ -931,30 +995,19 @@ export class GameDirector3 {
         });
         return resCheck.allowed;
       });
-      if (!usable.length) {
+      // A Phase 12 decision needs a real alternative, including after resource filtering.
+      if (!usable.length || (stl.storyletId.startsWith('stl12_') && usable.length < 2)) {
         if (rejectedReasonsList.length < 12) rejectedReasonsList.push('RESOURCE_CONFLICT');
         continue;
       }
 
-      // 5. P0–P7 Context Priority Scoring
-      let score = novelty.noveltyScore;
-      const tier = stl.presentationPolicy.priorityTier;
-      if (tier === 'P0_PENDING_REQUIRED' || tier === 'P1_MANDATORY_MILESTONE') score += 500;
-      else if (tier === 'P2_DUE_CONSEQUENCE') score += 300;
-      else if (tier === 'P3_URGENT_PERSONAL') score += 220;
-      else if (tier === 'P4_ACTIVE_STORY') score += 180;
-      else if (tier === 'P5_GOAL_OPPORTUNITY') score += 120;
-      else if (tier === 'P6_CONTEXTUAL_OPTIONAL') score += 80;
-
-      if (stl.arcTemplateId && nar.storyArcs.some((a) => a.arcDefinitionId === stl.arcTemplateId && a.status === 'ACTIVE')) {
-        score += 120;
-      }
-
+      // One ranking pass after all hard eligibility and resource checks.
+      const score = NarrativeEngine3.scoreStorylet3(state, e2, stl, elig.boundActorIds);
       candidates.push({
         storylet: stl,
         boundActorIds: elig.boundActorIds,
         feasibleBlueprints: usable,
-        priorityScore: score
+        priorityScore: score.totalScore
       });
     }
 
@@ -995,6 +1048,8 @@ export class GameDirector3 {
     const callback = findEligibleNarrativeCallback(state, e2, boundActorIds);
     const settlementName = boundNpc?.location || state.world.primaryCityName || 'เมืองหลัก';
     const realized = realizeKnowledgeAwareNarrative({
+      state,
+      e2,
       storylet,
       playerName: state.character.name,
       ageMonths: state.character.ageMonths,
@@ -1092,6 +1147,7 @@ export class GameDirector3 {
       callback.presentedChannel = 'CHOICE_POPUP';
     }
 
+    NarrativeEngine3.recordStoryletPresented3(state, e2, storylet, boundActorIds);
     e2.storyletLastTriggeredMonth[storylet.storyletId] = state.tick;
     recordSemanticPresentation(state, e2, {
       storyletId: storylet.storyletId,
@@ -1195,9 +1251,13 @@ export class GameDirector3 {
       });
     }
 
+    const phase12 = storylet.storyletId.startsWith('stl12_');
+    const declined = phase12 && ['DECLINE', 'WITHDRAW'].includes(blueprint?.intent || '');
+    const deferred = phase12 && blueprint?.intent === 'DELAY';
+
     // 4. Start or Advance Linked Story Arc (always backed by real causeRecordId!)
     let arcId: string | undefined;
-    if (storylet.arcTemplateId) {
+    if (storylet.arcTemplateId && !deferred) {
       const nar = ensureInfiniteNarrativeState(state, e2);
       let activeArc = nar.storyArcs.find(
         (a) => a.arcDefinitionId === storylet.arcTemplateId && a.status === 'ACTIVE'
@@ -1214,13 +1274,23 @@ export class GameDirector3 {
       }
       if (activeArc) {
         arcId = activeArc.arcId;
-        const approachId =
+        let approachId =
           blueprint?.intent === 'withdraw' || blueprint?.intent === 'defer'
             ? 'cautious'
             : blueprint?.expectedEffectDomain === 'combat' || blueprint?.expectedEffectDomain === 'power'
             ? 'direct'
             : 'diplomatic';
-        transitionStoryArcState(
+        if (phase12) {
+          const step = NarrativeContentRegistry2.getStoryArcTemplateById(storylet.arcTemplateId)
+            ?.states.find(s => s.stateId === activeArc.currentStateId);
+          const forward = step?.allowedTransitions.filter(t => t.approachId !== 'step_back_gracefully') ?? [];
+          const alternate = ['CHANGE_PLAN', 'NEGOTIATE', 'SEEK_MEDIATION', 'REQUEST_ASSISTANCE'].includes(blueprint?.intent || '');
+          const route = declined ? step?.allowedTransitions.find(t => t.approachId === 'step_back_gracefully')
+            : forward[alternate && forward.length > 1 ? 1 : 0];
+          approachId = route?.approachId ?? '';
+        }
+        // Never fall back to an affirmative path when the player declined.
+        if (approachId) transitionStoryArcState(
           state,
           e2,
           activeArc.arcId,
@@ -1233,7 +1303,7 @@ export class GameDirector3 {
 
     // 5. Schedule Acyclic Idempotent Delayed Consequence(s)
     const scheduledConsequenceIds: string[] = [];
-    for (const ruleId of storylet.followUpRuleIds.slice(0, 2)) {
+    for (const ruleId of declined || deferred ? [] : storylet.followUpRuleIds.slice(0, 2)) {
       const rule = NarrativeContentRegistry2.getFollowUpRuleById(ruleId);
       if (!rule) continue;
       const npcIds = actors.filter((id) => id !== playerId);
@@ -1249,8 +1319,11 @@ export class GameDirector3 {
       if (dcons) scheduledConsequenceIds.push(dcons.consequenceId);
     }
 
+    NarrativeEngine3.recordStoryletResolved3(state, e2, storylet.storyletId);
+
     // 6. Sync Life Chapters & Personal Main Story
     evaluatePersonalMainStory(state, e2);
+    NarrativeEngine3.syncPersonalMainStory3(state, e2);
     syncLifeChapters2(state, e2);
 
     return {
